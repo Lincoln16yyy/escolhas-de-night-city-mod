@@ -1,0 +1,8 @@
+ChoiceIcons.EDNC_FreeGain:
+  $type: UIIcon
+  atlasResourcePath: base\gameplay\gui\common\icons\atlas_common.inkatlas
+  atlasPartName: quest_file_completed
+
+ChoiceCaptionParts.EDNC_FreeGain:
+  $type: ChoiceCaptionIconPart
+  texturePartID: ChoiceIcons.EDNC_FreeGain
