@@ -1871,6 +1871,66 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // The Heist: the optional direct hack grants its own reward. (q005, node 914)
+    case "Lemme neutralize him.":
+      if HasChoice(choices, "What now?") {
+        return "icon";
+      }
+      break;
+    case "Deixa eu neutralizar ele.":
+      if HasChoice(choices, "E agora?") {
+        return "icon";
+      }
+      break;
+
+    // Only Pain: hear the explanation and keep the payment option open. (mq005, node 63)
+    case "The truth. What did they want from you?":
+      if HasChoice(choices, "Nothing. It's your lucky day.") {
+        return "icon";
+      }
+      break;
+    case "A verdade. O que eles queriam de você?":
+      if HasChoice(choices, "Nada. É o seu dia de sorte.") {
+        return "icon";
+      }
+      break;
+
+    // Only Pain: request payment without attacking. (mq005, node 71)
+    case "Hand over your eddies.":
+      if HasChoice(choices, "Go on, get outta here.") {
+        return "icon";
+      }
+      break;
+    case "Me passa seus edinhos.":
+      if HasChoice(choices, "Vai, some daqui.") {
+        return "icon";
+      }
+      break;
+
+    // Only Pain: request the larger payment when the check is available. (mq005, node 159)
+    case "Give me everything you've got.":
+      if HasChoice(choices, "That'll do.") {
+        return "icon";
+      }
+      break;
+    case "Pode vir com tudo o que você tem.":
+      if HasChoice(choices, "Vai resolver.") {
+        return "icon";
+      }
+      break;
+
+    // Violence: optional payment route after securing the evidence. (mq019, node 4)
+    case "Snoopin' on you, Liam.":
+      if HasChoice(choices, "Sorry, wrong room.") {
+        return "  ·  Gather the evidence before confronting him.";
+      }
+      break;
+    case "Só de olho em você, Liam.":
+      if HasChoice(choices, "Opa, sala errada.") {
+        return "  ·  Reúna as provas antes de confrontá-lo.";
+      }
+      break;
+
     // Full Disclosure: the dialogue unlocked by Intelligence increases the payout.
     case "What daemons did you use?":
     case "Que daemons você usou?":
