@@ -1823,6 +1823,42 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Spellbound: accept the payout after negotiating. (node 61)
+    case "Sounds right.":
+      if HasChoice(choices, "Fuck you.") {
+        return "icon";
+      }
+      break;
+    case "Acho justo.":
+      if HasChoice(choices, "Vai se foder.") {
+        return "icon";
+      }
+      break;
+
+    // Raymond Chandler Evening: intervene without opening the fight. (node 18)
+    case "Mama Welles doesn't like fights.":
+      if HasChoice(choices, "Fine. Do what you want.") {
+        return "icon";
+      }
+      break;
+    case "A Mama Welles não gosta de briga.":
+      if HasChoice(choices, "Beleza. Faz o que você quiser.") {
+        return "icon";
+      }
+      break;
+
+    // Accept Bill’s payment when he offers it. (node 21)
+    case "Nice of ya, thanks.":
+      if HasChoice(choices, "Bill, don't be a gonk.") {
+        return "icon";
+      }
+      break;
+    case "Legal da sua parte, valeu.":
+      if HasChoice(choices, "Bill, larga de bobeira.") {
+        return "icon";
+      }
+      break;
+
     // Full Disclosure: the dialogue unlocked by Intelligence increases the payout.
     case "What daemons did you use?":
     case "Que daemons você usou?":
