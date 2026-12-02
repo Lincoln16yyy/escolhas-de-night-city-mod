@@ -12,6 +12,16 @@ public func SetData(title: script_ref<String>, optional: Bool, tracked: Bool, cu
   let text = inkTextRef.GetText(this.m_objectiveTitle);
 
   switch description {
+    // Addicted to Chaos: the garage code is in Rinder's messages.
+    case "LocKey#87069":
+    case "Story-ep1-journal-quests-minor_quest-wst_ep1_04-Go_to_rinders_garage_description":
+      if Equals(text, "Vá para o esconderijo do Rinder.") {
+        inkTextRef.SetText(this.m_objectiveTitle, text + " Confira no SMS o código para abrir a garagem.");
+      } else if Equals(text, "Go to Rinder’s stash.") {
+        inkTextRef.SetText(this.m_objectiveTitle, text + " Check your texts for the garage code.");
+      }
+      break;
+
     // Dazed and Confused: the twin shoot leaves the motorcycle outside.
     case "LocKey#87091":
     case "Story-ep1-journal-quests-minor_quest-mq303_addict-02_twin_gift_description":

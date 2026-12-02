@@ -748,3 +748,18 @@ que atravessem outros tipos de recurso.
   de reprogramar indica a recompensa posterior. Deixar o robô em
   paz permite voltar mais tarde, inclusive quando falta o atributo
   para reprogramar. [Guia](https://www.gamesradar.com/cyberpunk-2077-1ronclad-software-locations-phantom-liberty-rewards/)
+
+### Respostas à avó de Judy e mensagens de Rinder
+
+- Os quatro grupos com divergências de `sq030_rom_ext_interrogation`
+  alteram `sq030_rom_ext_abuela_counter`. Na fase
+  `sq030_msg_judy_romance_extension`, esse contador seleciona as reações
+  de aprovação, reserva ou desaprovação no fim da conversa. O contato
+  descreve V como parceira de Judy já na abertura. Nos arquivos de fases
+  e cenas exportados, não foi identificado efeito sobre acesso a missão,
+  recompensa ou ao romance. As respostas ficam sem destaque.
+- As duas respostas ao primeiro SMS de Rinder comentam uma transferência
+  já feita. As duas respostas ao presente também levam ao código já
+  oferecido. O rastreador de Addicted to Chaos aponta para a mensagem com
+  o código quando o objetivo é ir ao esconderijo.
+  [Conversa](https://raiddex.com/en/cyberpunk-2077/contacts/leon-rinder)
