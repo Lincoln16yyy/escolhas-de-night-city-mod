@@ -1735,6 +1735,9 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       if HasChoice(choices, "Enfia no rabo.") {
         return "icon";
       }
+      if HasChoice(choices, "A arma é sua, não posso aceitar.") {
+        return "icon";
+      }
       break;
 
     // Heroes: complete the optional funeral speech. (sq018, node 1048)
@@ -1772,6 +1775,54 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
         return "icon";
       }
       break;
+    // We Gotta Live Together: accept the revolver after winning the contest.
+    case "[Take revolver] Thanks.":
+      if HasChoice(choices, "Your gun, can't accept it.") {
+        return "icon";
+      }
+      break;
+    case "[Pegar o revólver.] Obrigada.":
+      if HasChoice(choices, "A arma é sua, não posso aceitar.") {
+        return "icon";
+      }
+      break;
+
+    // Search and Destroy: use the agreed signal to get inside. (q112, node 39)
+    case "[Knock four times]":
+      if HasChoice(choices, "[Knock once]") {
+        return "icon";
+      }
+      break;
+    case "[Bater quatro vezes.]":
+      if HasChoice(choices, "[Bater uma vez.]") {
+        return "icon";
+      }
+      break;
+
+    // Shoot to Thrill: enter the contest instead of declining. (mq008, node 40)
+    case "I'm in.":
+      if HasChoice(choices, "Nah, not for me.") {
+        return "icon";
+      }
+      break;
+    case "Tô dentro.":
+      if HasChoice(choices, "Não é pra mim.") {
+        return "icon";
+      }
+      break;
+
+    // The Pickup: accept the credchip to retain the optional payment route. (q003, node 2869)
+    case "[Take credchip] Fine. Deal.":
+      if HasChoice(choices, "Nah. Deal's off.") {
+        return "icon";
+      }
+      break;
+    case "[Pegar chipcard.] Beleza. Fechado.":
+      if HasChoice(choices, "Não. Nada feito.") {
+        return "icon";
+      }
+      break;
+
     // Full Disclosure: the dialogue unlocked by Intelligence increases the payout.
     case "What daemons did you use?":
     case "Que daemons você usou?":
