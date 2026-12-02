@@ -671,3 +671,7 @@ O cruzamento comparou os prefixos de missão dos 286 registros com os códigos d
 | Welcome to Paradise | Nenhum destaque foi acrescentado para a Yasha. |
 
 As regras condicionais e as entradas compartilhadas aprovadas permanecem intactas. A conferência por código depende das extrações locais. Chaves sem código e arquivos de cenas preservados no jogo não permitem inferir, sozinhos, todos os caminhos de execução ou todas as consequências.
+
+### Woman of La Mancha, rota pacífica
+
+No nó 206, a resposta evasiva leva aos nós 84 e 94, onde a saída pacífica exige a opção Nômade. O destaque geral passa para a resposta sobre os colegas da polícia. O nó 211 oferece duas respostas que seguem para os mesmos desfechos, e o nó 255 oferece duas formas de transferir as coordenadas na rota Nômade. O tempo esgotado na negociação pode iniciar combate. [Guia da cena](https://cyberpunk.fandom.com/wiki/Gig%3A_Woman_of_La_Mancha)

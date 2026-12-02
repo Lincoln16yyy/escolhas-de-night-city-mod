@@ -352,7 +352,7 @@ A exportação da Cyberpunk Wiki tem 290 registros com títulos únicos. Quatro 
 | [Welcome Home: Japantown](https://cyberpunk.fandom.com/wiki/Welcome_Home:_Japantown) | Entrada individual de apartamento. Revisar custo e gatilho de conclusão. |
 | [Welcome Home: Northside](https://cyberpunk.fandom.com/wiki/Welcome_Home:_Northside) | Entrada individual de apartamento. Revisar custo e gatilho de conclusão. |
 | [Welcome Home: The Glen](https://cyberpunk.fandom.com/wiki/Welcome_Home:_The_Glen) | Entrada individual de apartamento. Revisar custo e gatilho de conclusão. |
-| [I'll Fly Away](https://cyberpunk.fandom.com/wiki/I'll_Fly_Away) | O walkthrough confirma a recompensa do pedido de Mitch. Ainda falta associar as falas de aceitação e as condições em que o pedido deixa de estar disponível. |
+| [I'll Fly Away](https://cyberpunk.fandom.com/wiki/I'll_Fly_Away) | O rastreador avisa sobre a janela após o resgate de Saul. O nó 51 de `mq001_01_funeral_aftermath.scene` contém o aceite “Eu te ajudo.” ao lado de “Agora não posso.”, com destaque aplicável em PT-BR e inglês. |
 
 ## Correspondências de títulos da Wiki
 
@@ -386,3 +386,349 @@ A exportação da Cyberpunk Wiki tem 290 registros com títulos únicos. Quatro 
 | --- | --- |
 | Caça dos curingas de Jim B | As duas variantes de aceite já recebem destaque e abrem a caça. [Guia](https://www.pushsquare.com/guides/cyberpunk-2077-all-joker-locations-in-secret-balatro-quest) |
 | Proposta de Ariadne | O envio da foto já tem aviso para vestir o conjunto completo, condição do pagamento. [Guia](https://www.gamesradar.com/games/cyberpunk-2077-ariadne/) |
+
+## Cruzamento das cenas com o código
+
+Execute a partir da raiz do repositório com o índice dos arquivos extraídos localmente.
+
+```sh
+python3 tools/inventory_choices.py ../cyberpunk_choice_groups.json ../inventario-de-cenas.csv
+python3 tools/audit_hints.py --index ../cyberpunk_choice_groups.json
+```
+
+O CSV identifica a cena, o nó, as opções, as fontes já associadas e as linhas
+das regras aplicáveis por idioma. Com o índice local, cada idioma registrou
+591 grupos com regra aplicável, 10.307 grupos sem regra identificada e 701 sem
+texto indexado, de um total de 11.599 registros. O total inclui variantes
+de arquivos e cenas sem missão associada. Uma regra aplicável pode depender
+de quais opções condicionais estão visíveis.
+
+A classificação mede correspondência estática. Os grupos sem regra incluem
+diálogo de ambientação, preferências do jogador e possíveis lacunas. Para
+concluir a cobertura, é preciso documentar a consequência ou o motivo para
+deixar sem marcação. SMS do diário, avisos do rastreador e regras dos mods
+externos exigem cruzamentos próprios.
+
+## Ramificações por resposta
+
+```sh
+python3 tools/trace_choices.py ../cyberpunk_choice_groups.json ../wkit-raw ../ramificacoes-de-dialogo.jsonl
+```
+
+O relatório percorre os caminhos de cada resposta dentro da cena e lista as
+saídas e os nós de missão alcançáveis. Ele preserva as variantes e confere a
+ordem das opções com o índice antes de atribuir os caminhos.
+
+Priorize na revisão as divergências que incluem saídas de combate e sucesso,
+seguidas de mudanças nos nós de missão. Em *Woman of La Mancha*, a resposta
+do nó 206 que desvia da rota geral alcança uma escolha posterior que exige
+o passado Nômade para evitar o combate.
+
+A análise segue todas as conexões, inclusive condições mutuamente excludentes.
+Perfis iguais ainda podem ocultar diferenças de pagamento, condições de
+origem ou efeitos aplicados fora da cena. Uma saída também pode aparecer
+por causa de uma decisão posterior, interrupção ou tempo esgotado. Um perfil
+igual exige verificação antes de ser usado como evidência de equivalência.
+
+### Saldo da fila prioritária de combate ou falha
+
+Dos 52 grupos com texto que passaram pelo filtro inicial, 51 têm regra
+aplicável em ambos os idiomas. Em You Know My Name, o nó 160 separa o
+trajeto que aciona a neutralização do guarda (nó 2572) do desvio que
+aciona a espera pela patrulha (nó 2568). O desvio recebe destaque quando
+as duas propostas estão disponíveis.
+
+Em Lucretia My Reflection, o nó 3428 tem uma segunda opção de teste
+condicionada a `q302_impossible_to_get_fact` e sem destino. Esse registro
+foi descartado da fila de escolhas jogáveis.
+
+### Resultado da roleta na conversa de Firestarter
+
+Os nós 5334, 5397 e 5452 de `q304_07_deal.scene` usam falas diferentes
+para lembrar o resultado da roleta. A recomendação lê
+`q303_casino_bet_won`, o mesmo fato usado pelas condições 5448 e 5502
+da cena. Ela exige que a alternativa irmã esteja presente e destaca
+somente a resposta coerente com o resultado salvo. Os quatro menus de
+aposta permanecem sem recomendação de cor.
+
+### Pagamentos e apostas restantes
+
+- Ghost Town, nó 1724. O pagamento a Rogue é necessário para prosseguir.
+- No Easy Way Out, nó 434. A primeira luta de Aaron tem vencedor fixo.
+  O destaque usa a aposta comum, disponível para qualquer passado de V;
+  a aposta tripla é uma alternativa exclusiva de Buscavidas.
+- For My Son, nó 7. O porteiro cede à intimidação sem cobrar entrada.
+  [Transcrição](https://raiddex.com/en/cyberpunk-2077/quests/gig-for-my-son/dialogue)
+- Automatic Love, nó 925. O pagamento libera a entrada pela recepção.
+  [Guia](https://www.powerpyx.com/cyberpunk-2077-automatic-love-walkthrough/)
+- Killing in the Name, nó 1078. A leitura é opcional; o progresso vem
+  de acessar o roteador.
+  [Guia](https://www.powerpyx.com/cyberpunk-2077-killing-in-the-name-walkthrough/)
+- Sweet Dreams, nó 31. O pagamento inicial abre o conteúdo completo;
+  declinar preserva o dinheiro. O reembolso posterior tem destaque próprio.
+- Firestarter, nó 650. O pagamento compra ajuda para encontrar o
+  interruptor; é possível localizar o interruptor por conta própria.
+  [Transcrição](https://raiddex.com/en/cyberpunk-2077/quests/firestarter/dialogue)
+
+### Respostas de SMS nos diários do jogo
+
+O inventário usa os dois arquivos `cooked_journal.journal` do jogo base e
+da expansão. Extraia-os com `WolvenKit.CLI unbundle` e o filtro
+`-w '*.journal'`, depois converta com `WolvenKit.CLI cr2w -s`.
+
+```sh
+python3 tools/index_phone_choices.py ../wkit-journal ../wkit-raw ../inventario-de-sms.jsonl
+```
+
+Há 793 grupos e 1.573 respostas, com 28 respostas sem texto em pelo menos
+um idioma. O diário marca 298 grupos como importantes para missões; 286
+deles ainda não têm destaque. O sinalizador aparece também em respostas
+equivalentes e avisos de encerramento. O inventário localiza os textos;
+a consequência de cada escolha precisa ser confirmada na missão.
+
+O convite de Meredith inclui uma confirmação posterior ao flerte, agora
+sinalizada. O envio das coordenadas a Mr. Hands ganhou lembrete para
+preservar a recompensa extra.
+
+### Convite de Wilson e relatórios de Regina
+
+- Shoot to Thrill: o aceite de Wilson em `mq011_holocall_hook` recebe
+  destaque. Vencer a competição libera a Lexington x-MOD2.
+  [Missão](https://cyberpunk.fandom.com/wiki/Shoot_To_Thrill)
+- Psycho Killer: os 33 grupos sinalizados do contato Regina Jones são
+  relatórios de avistamentos. As opções de relatório variam com o estado
+  em que o alvo já foi neutralizado. A recompensa final exige concluir
+  os avistamentos. [Missão](https://cyberpunk.fandom.com/wiki/Psycho_Killer)
+
+### Pedidos de ajuda e mensagens de despedida
+
+- Balls to the Wall: três grupos de SMS sinalizam o pedido de transporte
+  a Panam, o pedido de ajuda a River e a pista de Rogue retomada com
+  River. As versões equivalentes dos pedidos recebem a mesma dica.
+  [Missão](https://cyberpunk.fandom.com/wiki/Balls_to_the_Wall)
+- As 12 despedidas sinalizadas de Panam, River e Kerry em
+  `q307_*_pre_coma` ficam sem destaque. A escolha da rota acontece antes
+  dessas mensagens. O grupo `03_ch_explain` de Panam também fica em branco:
+  ele ocorre depois de V já ter contado o plano a Saul.
+
+### Veículos por SMS
+
+- Motorbreath: três novos grupos sinalizam a retomada. Os três grupos
+  `mq057_afterchase` e os três `mq057_failchase` ficam sem destaque:
+  comunicam um resultado que já ocorreu durante a perseguição.
+- Freedom: a resposta que insiste em pegar o carro lembra que a
+  recompensa depende de segui-lo. [Missão](https://cyberpunk.fandom.com/wiki/Freedom)
+- Where Eagles Dare: sete grupos de `mq058_00_hook_old` e um de
+  `mq058_02_resolution_old` estão sem texto nos dois idiomas. São
+  registros de conversas antigas e ficam fora da fila jogável.
+
+### Relatórios e encontros em Dogtown
+
+- Dazed and Confused: o SMS que confirma a gravação após o pagamento
+  recebe destaque. As duas respostas a Shank em `00a_lina_in` informam
+  o mesmo compromisso. Os sete grupos `mq303/debrief_ch_*` reportam o
+  resultado já definido na gravação. [Missão](https://cyberpunk.fandom.com/wiki/Dazed_and_Confused)
+- Mr. Hands: quatro grupos `wst_ep1_22_katya_data` são obsoletos.
+  Os quatro grupos sobre a captura de Nele e a entrega ou destruição
+  do biomonitor ocorrem depois das decisões dos contratos.
+- Black Steel in the Hour of Chaos: os quatro grupos de confirmação de
+  visita a Sandra, Nix, Yoko e Chang-Hoon variam o horário informado;
+  a escolha do netrunner e o envio das coordenadas têm efeitos próprios.
+- Baby Let Me Take You: o grupo `courier_outro_car/v_response_01`
+  pede informação tática. A decisão de resgate ocorre no porto.
+
+### Encerramentos e coleta de recompensas
+
+- Delamain: 13 grupos sinalizados dos táxis e do contato principal
+  comentam a recuperação dos carros ou o destino dos táxis. O grupo
+  adicional da central de táxis comenta um desconto já oferecido.
+  As escolhas de preservação do núcleo continuam no diálogo presencial.
+- Fool on the Hill: as duas respostas a Misty em `mq033_minor_reward`
+  mudam quando V diz que vai visitar. A entrega ocorre pessoalmente.
+  [Missão](https://cyberpunk.fandom.com/wiki/Fool_on_the_Hill)
+- Dazed and Confused: o rastreador da variante `02_twin_gift` indica
+  que o presente deve ser procurado do lado de fora do Brainporium.
+  [Localização da recompensa](https://wiki.eso-ui.com/index.php/Cyberpunk2077%3AARCH_Malina-mobile)
+
+### Preferências e conversas após decisões de história
+
+| Conversas no diário | Grupos | Resultado da revisão |
+| --- | ---: | --- |
+| `mq055_invite` | 9 | Escolher um apartamento define o local do próximo encontro. Adiar deixa o romance disponível e os encontros podem ser repetidos. [Missão](https://cyberpunk.fandom.com/wiki/I_Really_Want_to_Stay_at_Your_House_%28quest%29) |
+| `mq055_gifts` | 6 | Os menus escolhem o tipo de presente, o modelo ou a cor, o bilhete e a pessoa que recebe. A preferência do jogador determina o pedido. |
+| `q307_*_pre_coma`, Viktor e Judy | 11 | Mensagens de despedida e explicações sobre a viagem, disponíveis depois de a rota já ter sido escolhida. |
+| `mq018_aftermath` | 7 | Nancy reage ao estado do caso de Swedenborg. As respostas comentam as decisões tomadas durante a missão, quando a recompensa é definida. [Missão](https://www.powerpyx.com/cyberpunk-2077-killing-in-the-name-walkthrough/) |
+| `mq028_thanks` e `mq028_dead` | 8 | Blue Moon e Red Menace respondem ao desfecho da escolta. O convite para jantar é recusado por falta de tempo e fica na conversa. [Blue Moon](https://cyberpunk.fandom.com/wiki/Blue_Moon) |
+
+Os 41 grupos ficam sem destaque. Após este lote, restam 126 grupos
+sinalizados na fila de revisão por SMS.
+
+### Contatos iniciais e entrega de dados
+
+- Over the Edge: o SMS que inicia a busca com Muamar tem destaque.
+  Os três grupos posteriores, um por passado de V, continuam a conversa
+  e levam ao contato de Falco. [Missão](https://artemiop.com/cyberpunk-2077-guide/en/chapters/over-the-edge/)
+- Black Steel in the Hour of Chaos: quatro variantes de entrega de
+  informações a Reed recebem a mesma dica. A conversa contém a variante
+  correspondente ao netrunner escolhido.
+- Dazed and Confused: os dois grupos `mq303_tool` consultam Judy e Viktor
+  sobre o problema. A escolha que decide o resultado ocorre na gravação.
+- As duas reações de V a Reed em `q305_reed_epilogue_songbird_*` ocorrem
+  depois das decisões que definem a rota e ficam sem destaque.
+
+### Continuação e mensagens sem decisão de rota
+
+- Moving Heat: as duas respostas ao pedido de apagar os dados agora
+  lembram que essa ação permite ficar com o carro. Os grupos
+  `message_elevator_answer` e `message6_answer` apenas confirmam
+  a entrada e a execução. `message7_answer` está obsoleto.
+  [Missão](https://artemiop.com/cyberpunk-2077-guide/en/chapters/moving-heat/)
+- Who Wants to Live Forever: o SMS `q307_ready/ping_location` confirma
+  o local de embarque depois de V escolher seguir essa rota.
+  [Missão](https://dotesports.com/cyberpunk/news/how-to-complete-the-who-wants-to-live-forever-quest-in-phantom-liberty)
+- The Beast in Me: quatro grupos de Claire, `01_ch_v_end_leave`,
+  as duas ocorrências de `01_ch_v_answer` e `03_ch_2`, variam o tom
+  das desculpas, da confirmação das corridas ou da conversa antes da final.
+- Jessy: `mq027_return_04_ch_steal`, `mq027_success_04_ch_money` e
+  `mq027_success_11_ch_clean` comentam o retorno, o pagamento ou a
+  repercussão. A localização do carro vem na sequência de sucesso.
+- Kerry: quatro grupos `sq011_*` reportam os preparativos ou a presença
+  na reunião. As decisões sobre a formação e a conclusão da apresentação
+  acontecem nas cenas.
+- Viktor: os três grupos `mq048_cw_alt_hook` comentam a visita a um
+  medicânico. A personalização depende da instalação da atualização.
+
+Este lote abrange dois grupos com destaque e 17 sem marcação. Restam
+95 grupos na fila de SMS.
+
+### Confirmações de progresso e relatos equivalentes
+
+Seis grupos ganham destaque: a confirmação com Rogue em Blistering Love,
+o pedido de ajuda a Rogue em Balls to the Wall, os dois contatos iniciais
+e o envio gratuito de dados em Where Eagles Dare, e a confirmação da
+última transferência presencial do Ironclad.
+
+Outros 19 ficam sem marcação. São três conversas de Saul e uma de Mitch
+após a decisão sobre o plano de Panam, três jogos de conversa de Kerry
+em `sq028_after_partner_*`, o relato da obtenção do cartão a Mr. Hands,
+a pergunta de Falco sobre David, a resposta de retorno a Jackie e o
+agradecimento a Dex, dois conselhos de Carol, duas respostas que encaminham
+ao mesmo encontro em `mq061_end` e quatro mensagens a Babs após a fuga.
+
+Saldo verificado no diário: 298 grupos sinalizados, 48 com destaque,
+180 revisados sem marcação e 70 pendentes.
+
+### Ironclad, Paco e Nele
+
+| Cadeia | Grupos | Resultado |
+| --- | ---: | --- |
+| Ironclad | 12 | Os grupos restantes apresentam o robô, esclarecem os pedidos ou comentam o resultado. A decisão que determina a recompensa é tomada no terminal, após a última transferência. [Guia](https://www.gamesradar.com/cyberpunk-2077-1ronclad-software-locations-phantom-liberty-rewards/) |
+| Balls to the Wall | 12 | O SMS que explica a urgência a River ganha destaque. As duas variantes do encontro com Paco e os outros nove grupos dos pedidos de ajuda são perguntas, agradecimentos ou formas equivalentes de explicar a situação. [Guia](https://cyberpunk.fandom.com/wiki/Balls_to_the_Wall) |
+| Roads to Redemption e One Way or Another | 5 | A mensagem que confirma o encontro com Nele ganha destaque. As outras quatro variam a reação ou confirmam informações que ela já enviou. O acesso à missão adicional depende do encontro anterior. [Missão](https://cyberpunk.fandom.com/wiki/One_Way_or_Another) |
+
+Após este lote, restam 41 grupos sinalizados na fila de SMS.
+
+### Convites, retomadas e mensagens sem efeito sobre a rota
+
+Cinco grupos ganharam marcação: o flerte que leva ao convite de Meredith,
+a última variante de retomada de Motorbreath, a resposta ao convite da
+Orbital Air, a confirmação de preparo para o serviço de Freedom e a
+confirmação do encontro com Rogue após o motel.
+
+Outros 15 ficam sem marcação. Os três de Zane revelam detalhes de
+Bullets depois do combate, os três de Wakako encaminham ao mesmo
+encontro em Clampdown e o grupo de King ocorre após a desistência.
+A reação ao presente de Meredith não altera a entrega. Duas mensagens
+de Reed e duas de Rogue comentam decisões já tomadas ou confirmam
+horário sem recusar o objetivo. Em This Corrosion o remetente mantém
+a oferta aberta mesmo após a reação hostil. As duas conversas sobre
+as coordenadas de So Mi permitem seguir as coordenadas já recebidas.
+
+Restam 21 grupos sinalizados na fila de SMS.
+
+### Últimos grupos de serviços por SMS
+
+- Where Eagles Dare: a resposta de V indicando que não pode pagar
+  agora lembra que Claire aceita retomar a negociação depois.
+  Os outros dois grupos de perguntas discutem pistas já recebidas.
+- Freedom: os três grupos restantes informam o problema ou perguntam
+  sobre o cliente. A decisão que permite obter o veículo ocorre ao
+  persegui-lo e pegá-lo, já com aviso no rastreador.
+- Welcome to Paradise: os dois grupos iniciais usam texto literal
+  em inglês no diário, sem chaves de tradução. O diálogo exportado
+  termina com V aceitando investigar o fragmento inclusive após pedir
+  esclarecimento. A decisão de entregar o fragmento ocorre mais tarde.
+- Jessy: o lembrete de esperar ou comparecer consta em material de
+  missão descartada. [Dados da missão](https://tcrf.tiago.zip/wiki/Cyberpunk_2077-2fQuest_Data)
+- River: dois grupos após I Fought the Law comentam o caso encerrado;
+  as três perguntas do primeiro grupo de Motorbreath antecedem a
+  confirmação do serviço, que já tem marcação.
+
+Restam nove grupos sinalizados de Panam e River, ligados a amizade e romance.
+
+### Fechamento da fila sinalizada do diário
+
+Os seis grupos de River em `sq021_after_quest` e os três grupos de
+Panam em `sq027_panam_midquest_lovers` e
+`sq027_panam_midquest_friendship` ficam sem destaque. Foram conferidos
+nos arquivos do jogo `sq021_txt_messages_after.questphase` e
+`sq027_msg_panam_midquest.questphase`. Todas as entradas de diário
+acionadas por essas fases pertencem às conversas de celular. As fases
+leem condições para selecionar a conversa e não gravam fatos de missão.
+As respostas mudam o tom ou o assunto, incluindo os flertes do River
+e as variantes de amizade ou romance já estabelecidas com Panam.
+
+Saldo da fila sinalizada: **298 grupos revisados**, dos quais **56 têm
+destaque** e **242 ficam sem marcação**. O inventário completo dos dois
+diários tem 793 grupos. Os **495 grupos sem sinalizador de importância**
+ainda exigem triagem para verificar se algum altera o progresso.
+
+### SMS sem sinalizador do diário
+
+A extração local contém 3.837 arquivos `.questphase` do jogo base e da
+expansão. Para cruzar os caminhos das respostas com fatos e objetivos
+referenciados nessas fases:
+
+```sh
+python3 tools/audit_phone_phases.py ../inventario-de-sms.jsonl ../wkit-all-phases ../auditoria-sms-fases.jsonl
+```
+
+Dos 495 grupos sem sinalizador, três agora têm destaque, incluindo
+o aceite de Kirk em Small Man, Big Mouth. Há 251 grupos em fases com
+mudanças de fatos ou outros caminhos do diário, 95 em fases sem esses
+sinais e 146 sem referência direta na extração. Os números servem para
+priorizar a leitura do grafo. Uma mudança na mesma fase pode decorrer
+de outro evento, e uma referência ainda pode estar em outro tipo de
+arquivo. [Convite de Kirk](https://raiddex.com/en/cyberpunk-2077/contacts/kirk-sawyer)
+
+### Efeitos alcançáveis após uma resposta
+
+A auditoria também percorre as conexões a partir das condições
+`Succeeded` de cada resposta. O relatório registra fatos alterados,
+mudanças no diário e saídas para outras fases. Entre os 495 grupos
+sem sinalizador, 334 têm uma condição de resposta rastreável. Em 29,
+o percurso encontrou diferenças de fatos ou objetivos entre as respostas.
+A análise segue todas as conexões de cada nó e para em outras condições
+de resposta. Esses números não provam que uma alteração ocorra em todo save.
+
+- Black Steel in the Hour of Chaos: as respostas a Carol selecionam
+  tabelas de recompensa diferentes. Cada resposta identifica o tipo
+  de presente que deixa disponível.
+- Dazed and Confused: explicar o caso a Judy aciona o pedido opcional
+  de orientação. O marcador aparece na resposta que continua a consulta.
+
+### Revisão das 29 divergências de SMS
+
+| Grupos | Resultado |
+| --- | --- |
+| 3 | Carol, Judy e Claire receberam destaque. Claire ainda apresenta duas variantes de diálogo presencial após o convite, ambas com marcação. O fato de recusar inicialmente é lido na cena do Afterlife e muda o menu que conduz à apresentação das corridas. |
+| 4 | As sugestões para o nome da agência de River alteram a preferência registrada. |
+| 3 | As respostas afetivas de River em `sq029_after_partner_4` leem e gravam estado na própria fase de conversa. Sem evidência de que iniciem ou encerrem o romance já estabelecido. |
+| 7 | Convites recorrentes escolhem o apartamento ou adiam a visita. |
+| 6 | Os fatos de resposta de Judy e Kerry às mensagens de Dogtown só aparecem nas respectivas fases de mensagem entre os arquivos exportados. Sem bloqueio de missão verificado. |
+| 4 | As respostas à avó de Judy alteram um contador de reação. O efeito posterior na conversa de Judy permanece em revisão. |
+| 2 | As diferenças em Jim e Lizzy ainda precisam de confirmação do caminho executado. |
+
+Os exames de dependências incluem os arquivos de fases e cenas extraídos.
+O rastreamento estático não substitui a revisão da escolha e de efeitos
+que atravessem outros tipos de recurso.

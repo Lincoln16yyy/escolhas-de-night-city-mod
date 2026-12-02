@@ -12,6 +12,16 @@ public func SetData(title: script_ref<String>, optional: Bool, tracked: Bool, cu
   let text = inkTextRef.GetText(this.m_objectiveTitle);
 
   switch description {
+    // Dazed and Confused: the twin shoot leaves the motorcycle outside.
+    case "LocKey#87091":
+    case "Story-ep1-journal-quests-minor_quest-mq303_addict-02_twin_gift_description":
+      if Equals(text, "Vá para o Brainporium para pegar o presente da Lina.") {
+        inkTextRef.SetText(this.m_objectiveTitle, text + " Procure do lado de fora.");
+      } else if Equals(text, "Go to the Brainporium to collect Lina's gift.") {
+        inkTextRef.SetText(this.m_objectiveTitle, text + " Look outside.");
+      }
+      break;
+
     // Fixer, Merc, Soldier, Spy: avoid alarms to preserve the optional bonus.
     case "LocKey#12891":
       if Equals(text, "Vá para a cobertura de Mikhail Akulov.") {

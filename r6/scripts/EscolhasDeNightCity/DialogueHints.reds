@@ -11,6 +11,580 @@ private func HasChoice(choices: array<String>, text: String) -> Bool {
 
 private func DialogueRecommendation(choices: array<String>, text: String) -> String {
   switch text {
+    // The Beast in Me: ask about the races if the initial invitation was declined.
+    case "Yeah, street races, tell me.":
+      if HasChoice(choices, "No, sorry, here for somethin' else.") {
+        return "icon";
+      }
+      break;
+    case "É, a corrida de rua. Conta pra mim.":
+      if HasChoice(choices, "Não, foi mal, eu vim pra outra coisa.") {
+        return "icon";
+      }
+      break;
+    case "Oh right, tell me.":
+      if HasChoice(choices, "Sorry, here for somethin' else.") {
+        return "icon";
+      }
+      break;
+    case "Ah, sim. Fala pra mim.":
+      if HasChoice(choices, "Foi mal, vim por outra coisa.") {
+        return "icon";
+      }
+      break;
+
+    // For My Son: get past the gatekeeper without paying.
+    case "Out of my way.":
+      if HasChoice(choices, "[Pay] Here you go.") {
+        return "icon";
+      }
+      break;
+    case "Sai da minha frente.":
+      if HasChoice(choices, "[Pagar.] Prontinho.") {
+        return "icon";
+      }
+      break;
+
+    // Automatic Love: pay for admission at the Clouds reception.
+    case "[Pay] Here.":
+      if HasChoice(choices, "[Jack out] Don't wanna pay.") {
+        return "  ·  Pays for admission.";
+      }
+      break;
+    case "[Pagar.] Aqui.":
+      if HasChoice(choices, "[Desconectar.] Não quero pagar.") {
+        return "  ·  Paga a entrada.";
+      }
+      break;
+
+    // Killing in the Name: skip the optional fortune.
+    case "Don't have any change.":
+      if HasChoice(choices, "[Pay to hear fortune]") {
+        return "  ·  Skip the fee and check the router.";
+      }
+      break;
+    case "Tô sem trocado.":
+      if HasChoice(choices, "[Pagar uma leitura da sorte.]") {
+        return "  ·  Poupa a taxa. Verifique o roteador.";
+      }
+      break;
+
+    // Firestarter: skip the optional hint and keep looking.
+    case "No thanks.":
+      if HasChoice(choices, "[Pay] Got yourself a deal.") {
+        return "  ·  You can find the switch yourself.";
+      }
+      break;
+    case "Não, valeu.":
+      if HasChoice(choices, "[Pagar.] Negócio fechado.") {
+        return "  ·  Você pode encontrar o interruptor sem ajuda.";
+      }
+      break;
+
+    // Ghost Town: Rogue requires payment before sharing the lead.
+    case "[Pay] This enough?":
+      if HasChoice(choices, "And if I don't have the cash?") {
+        return "  ·  Required to continue.";
+      }
+      break;
+    case "[Pagar.] Isso aqui dá?":
+      if HasChoice(choices, "E se eu não tiver a grana?") {
+        return "  ·  Pagamento necessário para avançar.";
+      }
+      break;
+
+    // No Easy Way Out: the opening bout has a fixed winner.
+    case "[Pay] Fine. Bettin' on Aaron.":
+      if HasChoice(choices, "[Pay] My money's on Will.") {
+        return "icon";
+      }
+      break;
+    case "[Pagar.] Beleza. Aposto no Aaron.":
+      if HasChoice(choices, "[Pagar.] Vou apostar no Will.") {
+        return "icon";
+      }
+      break;
+
+    // Never Fade Away: ask about Rogue directly to get the same lead without paying.
+    case "Seen Rogue?":
+      if HasChoice(choices, "[Pay] It's your lucky day.") {
+        return "icon";
+      }
+      break;
+    case "Viu a Rogue?":
+      if HasChoice(choices, "[Pagar.] É seu dia de sorte.") {
+        return "icon";
+      }
+      break;
+
+    // I Don't Wanna Hear It: apply the Streetkid discount before buying tickets.
+    case "Know some guys selling 'em cheaper.":
+      if HasChoice(choices, "[Pay] I'll take 'em.") {
+        return "icon";
+      }
+      break;
+    case "Sei de um cara que tá vendendo por mais barato.":
+      if HasChoice(choices, "[Pagar.] Vou levar.") {
+        return "icon";
+      }
+      break;
+
+    // Heaviest of Hearts: get the location from Jack without paying.
+    case "How would you like to make some real money?":
+      if HasChoice(choices, "[Pay] Better be worth it.") {
+        return "icon";
+      }
+      break;
+    case "O que você acha de ganhar uma grana de verdade?":
+      if HasChoice(choices, "[Pagar.] É melhor valer a pena.") {
+        return "icon";
+      }
+      break;
+
+    // An Inconvenient Killer: use the Streetkid bluff to avoid the cover charge.
+    case "Scouting fresh talent for illegal braindances.":
+      if HasChoice(choices, "Got any VIP rooms?") {
+        return "icon";
+      }
+      break;
+    case "Tô procurando gente pra gravar neurodança ilegal.":
+      if HasChoice(choices, "Tem alguma sala VIP?") {
+        return "icon";
+      }
+      break;
+
+    // Fixer, Merc, Soldier, Spy: distract the receptionist to avoid paying.
+    case "[Distract] Show seems interesting...":
+      if HasChoice(choices, "[Pay]") {
+        return "  ·  Distracts the receptionist. Slip past while they look away.";
+      }
+      break;
+    case "[Distrair.] O show parece interessante...":
+      if HasChoice(choices, "[Pagar.]") {
+        return "  ·  Distrai a recepção. Passe enquanto olham pro outro lado.";
+      }
+      break;
+
+    // Violence: pass the Body check to get the information free.
+    case "Know what I can do?":
+      if HasChoice(choices, "[Pay] I'll pay.") || HasChoice(choices, "It's important.") {
+        return "icon";
+      }
+      break;
+    case "Sabe o que posso fazer?":
+      if HasChoice(choices, "[Pagar.] Eu pago.") || HasChoice(choices, "É importante.") {
+        return "icon";
+      }
+      break;
+
+    // The Space in Between: waiting reaches Fingers without paying the patients.
+    case "[Wait] Fine, I'll wait.":
+      if HasChoice(choices, "[Pay] Find yourselves a better ripperdoc.") {
+        return "icon";
+      }
+      break;
+    case "[Esperar.] Tá, eu espero.":
+      if HasChoice(choices, "[Pagar.] Vê se acha um medicânico melhor.") {
+        return "icon";
+      }
+      break;
+
+    // Sweet Dreams: warn about the refund before confirming the rental.
+    case "I want my eddies back.":
+      if HasChoice(choices, "OK, let's try yours.") || HasChoice(choices, "[Pay] OK, let's try it on yours.") {
+        return "  ·  Requests a refund and can end the job early.";
+      }
+      break;
+    case "Quero meus edinhos de volta.":
+      if HasChoice(choices, "Tá, vamos experimentar.") || HasChoice(choices, "[Pagar.] Tá, vamos experimentar na sua.") {
+        return "  ·  Pede reembolso e pode encerrar a missão mais cedo.";
+      }
+      break;
+
+    // You Know My Name: let Reed use the alternate route past the guard.
+    case "See another way.":
+      if HasChoice(choices, "Got a clear shot. Just need your go-ahead.") {
+        return "  ·  Reed waits for the patrol to pass.";
+      }
+      break;
+    case "Tô vendo outro caminho.":
+      if HasChoice(choices, "Tá na mira. Só preciso do seu sinal.") {
+        return "  ·  Reed espera a patrulha passar.";
+      }
+      break;
+
+    // Automatic Love: offer technical help to keep the deal open.
+    case "You have to isolate the chip's core layers.":
+      if HasChoice(choices, "Not telling you shit.") {
+        return "icon";
+      }
+      break;
+    case "Você precisa isolar as camadas do núcleo do chip.":
+      if HasChoice(choices, "Não vou contar porra nenhuma.") {
+        return "icon";
+      }
+      break;
+
+    // Pisces: back Judy while keeping a later peaceful response available.
+    case "Clouds declares its independence.":
+      if HasChoice(choices, "Maiko is taking over Clouds.") {
+        return "  ·  Backs Judy; expect a confrontation.";
+      }
+      break;
+    case "A Clouds decreta sua independência.":
+      if HasChoice(choices, "A Maiko está assumindo a Clouds.") {
+        return "  ·  Apoia a Judy, mas pode iniciar um confronto.";
+      }
+      break;
+
+    // Pisces: back Judy if the discussion reaches the alternate proposal.
+    case "Clouds will be a doll collective.":
+      if HasChoice(choices, "Maiko'll run things as she does now. Only officially so.") {
+        return "  ·  Backs Judy; expect a confrontation.";
+      }
+      break;
+    case "A Clouds será uma cooperativa de bonecas.":
+      if HasChoice(choices, "A Maiko vai assumir como ela já faz. Só... oficialmente.") {
+        return "  ·  Apoia a Judy, mas pode iniciar um confronto.";
+      }
+      break;
+
+    // The Killing Moon: drop the banter and follow the security check.
+    case "Sorry, humor's my go-to when I'm tense.":
+      if HasChoice(choices, "Damn, you're tense. Got a friend with a thing for paunches…") {
+        return "icon";
+      }
+      break;
+    case "Foi mal. Quando bate a tensão, sempre recorro a piadas.":
+      if HasChoice(choices, "Nossa, você tá tenso. Conheço uma pessoa que pode ajudar…") {
+        return "icon";
+      }
+      break;
+
+    // Tiny Mike: trade the documents to end the standoff peacefully.
+    case "Fine, take the docs.":
+      if HasChoice(choices, "Over my dead body.") {
+        return "  ·  Ends the standoff by handing over the docs.";
+      }
+      break;
+    case "Tá, pega os documentos.":
+      if HasChoice(choices, "Só por cima do meu cadáver.") {
+        return "  ·  Encerra o confronto entregando os documentos.";
+      }
+      break;
+
+    // Automatic Love: use the lead about Shobo.
+    case "Shobo had an unlucky meeting.":
+      if HasChoice(choices, "Could crush you with my bare hands.") {
+        return "icon";
+      }
+      break;
+    case "O Shobo teve uma reunião não muito boa.":
+      if HasChoice(choices, "Eu acabo contigo com as minhas próprias mãos.") {
+        return "icon";
+      }
+      break;
+
+    // Automatic Love: use the evidence of theft to keep talking.
+    case "I know you've been stealing.":
+      if HasChoice(choices, "Could end you with my bare hands.") {
+        return "icon";
+      }
+      break;
+    case "Eu sei que você andou roubando.":
+      if HasChoice(choices, "Se eu quiser, acabo contigo no braço.") {
+        return "icon";
+      }
+      break;
+
+    // Automatic Love: keep negotiating instead of starting a fight.
+    case "Maybe not, but then again...":
+      if HasChoice(choices, "Could end you with my bare hands.") {
+        return "icon";
+      }
+      break;
+    case "Talvez não, mas, de novo...":
+      if HasChoice(choices, "Se eu quiser, acabo contigo no braço.") {
+        return "icon";
+      }
+      break;
+
+    // Automatic Love: return to the negotiation without picking a fight.
+    case "Just wanna make a donation.":
+      if HasChoice(choices, "You look worse than that…") {
+        return "icon";
+      }
+      break;
+    case "Só queria fazer uma doação.":
+      if HasChoice(choices, "Você parece pior, hein...") {
+        return "icon";
+      }
+      break;
+
+    // Automatic Love: use the evidence to press for answers.
+    case "Wonder what your Tyger Claws bosses would think.":
+      if HasChoice(choices, "Could end you with my bare hands.") {
+        return "icon";
+      }
+      break;
+    case "O que será que os cabeças dos Garras de Tygre vão pensar?":
+      if HasChoice(choices, "Se eu quiser, acabo contigo no braço.") {
+        return "icon";
+      }
+      break;
+
+    // Automatic Love: keep the interview going.
+    case "One way or another, I'll find out...":
+      if HasChoice(choices, "Could end you with my bare hands.") {
+        return "icon";
+      }
+      break;
+    case "De uma forma ou de outra, vou descobrir...":
+      if HasChoice(choices, "Se eu quiser, acabo contigo no braço.") {
+        return "icon";
+      }
+      break;
+
+    // Play It Safe: use the inspection as a pretext at the checkpoint.
+    case "Unscheduled inspection, sir.":
+      if HasChoice(choices, "Turn a blind eye. Make it worth your while.") {
+        return "icon";
+      }
+      break;
+    case "Inspeção imprevista, senhor.":
+      if HasChoice(choices, "Faz vista grossa. Pode valer a pena.") {
+        return "icon";
+      }
+      break;
+
+    // The Pickup: drawing first keeps the negotiation open.
+    case "[Draw weapon]":
+      if HasChoice(choices, "[Take down Royce]") {
+        return "  ·  Keeps negotiation available.";
+      }
+      break;
+    case "[Sacar arma.]":
+      if HasChoice(choices, "[Derrubar Royce.]") {
+        return "  ·  Mantém a negociação aberta.";
+      }
+      break;
+
+    // A Day In The Life: act before the vendor is harmed.
+    case "[Punch]":
+      if HasChoice(choices, "Leave him alone.") {
+        return "  ·  Protects the vendor by intervening.";
+      }
+      break;
+    case "[Descer a porrada.]":
+      if HasChoice(choices, "Deixa o cara em paz.") {
+        return "  ·  Protege o vendedor ao intervir.";
+      }
+      break;
+
+    // Going Up or Down: keep the conversation about the rods open.
+    case "You have scandium rods, right?":
+      if HasChoice(choices, "Hey, relax.") && HasChoice(choices, "Nothing. Just leaving.") {
+        return "  ·  Keeps the deal open.";
+      }
+      break;
+    case "Você tem umas barras de escândio, né?":
+      if HasChoice(choices, "Ei, relaxa.") && HasChoice(choices, "Nada. Tô de saída.") {
+        return "  ·  Mantém o acordo de pé.";
+      }
+      break;
+
+    // The Space in Between: defuse the encounter outside the clinic.
+    case "I don't want any trouble.":
+      if HasChoice(choices, "Don't start.") {
+        return "icon";
+      }
+      break;
+    case "Não quero treta nenhuma.":
+      if HasChoice(choices, "Nem começa.") {
+        return "icon";
+      }
+      break;
+
+    // The Space in Between: keep the conversation outside the clinic peaceful.
+    case "Yes.":
+      if HasChoice(choices, "No, but you are.") {
+        return "icon";
+      }
+      break;
+    case "Sim.":
+      if HasChoice(choices, "Não, mas você faz.") {
+        return "icon";
+      }
+      break;
+
+    // A Day In The Life: keep intervening for the vendor.
+    case "I'll blow your brains out.":
+      if HasChoice(choices, "I changed my mind. Do whatever you want.") {
+        return "  ·  Protects the vendor, but can start a fight.";
+      }
+      break;
+    case "Vou explodir teus miolos.":
+      if HasChoice(choices, "Mudei de ideia. Faz o que você quiser.") {
+        return "  ·  Protege o vendedor, mas pode iniciar um confronto.";
+      }
+      break;
+
+    // Coin Operated Boy: scare off the vandal.
+    case "Get lost or you'll regret it.":
+      if HasChoice(choices, "Brendan didn't mean anything by it.") {
+        return "icon";
+      }
+      break;
+    case "Some ou vai se arrepender.":
+      if HasChoice(choices, "O Brendan não tinha más intenções.") {
+        return "icon";
+      }
+      break;
+
+    // I Fought the Law: avoid provoking the Animals at the entrance.
+    case "Not lookin' to fight any Animals.":
+      if HasChoice(choices, "How 'bout you fuck off.") {
+        return "icon";
+      }
+      break;
+    case "Não quero briga com os Animais.":
+      if HasChoice(choices, "Que tal você vazar dessa porra?") {
+        return "icon";
+      }
+      break;
+
+    // Pisces: keep a peaceful response available.
+    case "What?":
+      if HasChoice(choices, "I do. Either you leave Clouds or I kill you next.") {
+        return "icon";
+      }
+      break;
+    case "O quê?":
+      if HasChoice(choices, "Sim. Ou você sai da Clouds ou eu mato você também.") {
+        return "icon";
+      }
+      break;
+
+    // Pisces: leave the conversation without another fight.
+    case "Can't know that for sure.":
+      if HasChoice(choices, "That's no longer your problem.") && HasChoice(choices, "You tried to cheat us all.") {
+        return "icon";
+      }
+      break;
+    case "Não dá pra saber de certeza.":
+      if HasChoice(choices, "Isso não é mais seu problema.") && HasChoice(choices, "Você tentou enganar todo mundo.") {
+        return "icon";
+      }
+      break;
+
+    // Going Up or Down: end the exchange without starting combat.
+    case "Nope, none at all.":
+      if HasChoice(choices, "Keep talking like that.") {
+        return "icon";
+      }
+      break;
+    case "Nada. Nada mesmo.":
+      if HasChoice(choices, "Continua falando desse jeito pra você ver.") {
+        return "icon";
+      }
+      break;
+
+    // Stadium Love: keep the shooting contest available.
+    case "Chill. Just wanna have some fun.":
+      if HasChoice(choices, "What'd you say to me?") {
+        return "icon";
+      }
+      break;
+    case "Calma. Só quero me divertir.":
+      if HasChoice(choices, "Você falou o quê?!") {
+        return "icon";
+      }
+      break;
+
+    // Stadium Love: leave the confrontation without drawing a weapon.
+    case "Sorry. I'll be off.":
+      if HasChoice(choices, "[Draw weapon]") {
+        return "icon";
+      }
+      break;
+    case "Foi mal. Tô indo.":
+      if HasChoice(choices, "[Sacar arma.]") {
+        return "icon";
+      }
+      break;
+
+    // Spellbound: buy the shard before the deal falls through.
+    case "[Pay] Fine.":
+      if HasChoice(choices, "No deal. Keep it.") {
+        return "  ·  Keeps the deal open.";
+      }
+      break;
+    case "[Pagar.] Beleza.":
+      if HasChoice(choices, "Não. Pode ficar com ele.") {
+        return "  ·  Mantém o acordo de pé.";
+      }
+      break;
+
+    // Spellbound: accept the counteroffer and keep the job open.
+    case "[Pay] So be it. Take you at your word.":
+      if HasChoice(choices, "Conversation's over.") {
+        return "  ·  Keeps the deal open.";
+      }
+      break;
+    case "[Pagar.] Então beleza. Vou confiar na sua palavra.":
+      if HasChoice(choices, "A conversa acabou.") {
+        return "  ·  Mantém o acordo de pé.";
+      }
+      break;
+
+    // I Fought the Law: defuse the encounter at the market.
+    case "Your friend'll be out after the election.":
+      if HasChoice(choices, "Fuck off, scopshitters.") {
+        return "icon";
+      }
+      break;
+    case "Seu amigo vai sumir depois da eleição.":
+      if HasChoice(choices, "Vão se foder, seus merdas.") {
+        return "icon";
+      }
+      break;
+
+    // There Is A Light That Never Goes Out: continue with Joshua.
+    case "[Stand] Let's go.":
+      if HasChoice(choices, "[Stand] Had enough of this, Josh. I'm out.") {
+        return "icon";
+      }
+      break;
+    case "[Levantar.] Vamos.":
+      if HasChoice(choices, "[Levantar.] Já chega disso, Josh. Acabou.") {
+        return "icon";
+      }
+      break;
+
+    // Sinnerman: hear Joshua out before abandoning the job.
+    case "What the hell you want from me?":
+      if HasChoice(choices, "Screw this, I'm out.") {
+        return "icon";
+      }
+      break;
+    case "Mas o que você quer de mim?":
+      if HasChoice(choices, "Que se foda, tô fora.") {
+        return "icon";
+      }
+      break;
+
+    // Run This Town: preserve the negotiation with Bennett.
+    case "What if Jago weren't a problem?":
+      if HasChoice(choices, "You will forget about Arasaka.") {
+        return "icon";
+      }
+      break;
+    case "E se o Jago não fosse um problema?":
+      if HasChoice(choices, "Você vai esquecer a Arasaka.") {
+        return "icon";
+      }
+      break;
+
     // Sparring Partner: ask about the bot without insulting the vendor.
     case "Looking for a training bot.":
       if HasChoice(choices, "Nice dump.") {
@@ -1171,16 +1745,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
         return "icon";
       }
       break;
-    case "It doesn't matter.":
-      if HasChoice(choices, "Your buddies at the NCPD.") {
+    // The evasive reply leads to a route that requires the Nomad exit.
+    case "Your buddies at the NCPD.":
+      if HasChoice(choices, "It doesn't matter.") {
         return "icon";
       }
       break;
-    case "Não importa.":
-      if HasChoice(choices, "Seus camaradas da polícia.") {
+    case "Seus camaradas da polícia.":
+      if HasChoice(choices, "Não importa.") {
         return "icon";
       }
       break;
+
     // Roads to Redemption: preserve the chance to intervene after hearing them out.
     case "[Draw weapon] Cuff me. I dare you.":
       return "  ·  Recommended: Protects the client, but starts a fight.";
@@ -2001,6 +2577,82 @@ private func EDNC_WithIcon(caption: InteractionChoiceCaption, icon: ref<ChoiceCa
   return caption;
 }
 
+// The identity check uses the result of the last casino bet.
+@addMethod(DialogHubLogicController)
+private func EDNC_RouletteAnswer(choices: array<String>, text: String) -> String {
+  let winningAnswer: Bool;
+  switch text {
+    case "We won a mountain of cash in the end.":
+      if !(HasChoice(choices, "We lost it all.")) {
+        return "";
+      }
+      winningAnswer = true;
+      break;
+    case "Ganhamos muito edinho no final.":
+      if !(HasChoice(choices, "Perdemos toda a grana.")) {
+        return "";
+      }
+      winningAnswer = true;
+      break;
+    case "We lost it all.":
+      if !(HasChoice(choices, "We won a mountain of cash in the end.")) {
+        return "";
+      }
+      winningAnswer = false;
+      break;
+    case "Perdemos toda a grana.":
+      if !(HasChoice(choices, "Ganhamos muito edinho no final.")) {
+        return "";
+      }
+      winningAnswer = false;
+      break;
+    case "We lost everything.":
+      if !(HasChoice(choices, "We made a fat stack of cash.") || HasChoice(choices, "We won heaps of eddies.")) {
+        return "";
+      }
+      winningAnswer = false;
+      break;
+    case "Perdemos tudo.":
+      if !(HasChoice(choices, "Fizemos muita grana.") || HasChoice(choices, "Ganhamos pilhas de edinhos.")) {
+        return "";
+      }
+      winningAnswer = false;
+      break;
+    case "We won heaps of eddies.":
+      if !(HasChoice(choices, "We lost everything.")) {
+        return "";
+      }
+      winningAnswer = true;
+      break;
+    case "Ganhamos pilhas de edinhos.":
+      if !(HasChoice(choices, "Perdemos tudo.")) {
+        return "";
+      }
+      winningAnswer = true;
+      break;
+    case "We made a fat stack of cash.":
+      if !(HasChoice(choices, "We lost everything.")) {
+        return "";
+      }
+      winningAnswer = true;
+      break;
+    case "Fizemos muita grana.":
+      if !(HasChoice(choices, "Perdemos tudo.")) {
+        return "";
+      }
+      winningAnswer = true;
+      break;
+    default:
+      return "";
+  }
+
+  let quests = GameInstance.GetQuestsSystem(GetGameInstance());
+  if IsDefined(quests) && Equals(quests.GetFactStr("q303_casino_bet_won") != 0, winningAnswer) {
+    return "icon";
+  }
+  return "";
+}
+
 @wrapMethod(DialogHubLogicController)
 private func UpdateDialogHubData() {
   let choices: array<String>;
@@ -2014,6 +2666,9 @@ private func UpdateDialogHubData() {
   let i = 0;
   for text in choices {
     let match = DialogueRecommendation(choices, text);
+    if Equals(match, "") {
+      match = this.EDNC_RouletteAnswer(choices, text);
+    }
     if NotEquals(match, "") {
       if recommendedIndex >= 0 {
         recommendedIndex = -1;

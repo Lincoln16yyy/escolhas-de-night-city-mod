@@ -130,6 +130,8 @@ def main():
     report = []
     recommendations = defaultdict(list)
     for function, captions, condition, hint, line in hints(Path(args.hints)):
+        if not hint:
+            continue
         for caption in captions:
             total += 1
             if function == "DialogueRecommendation" and hint:
