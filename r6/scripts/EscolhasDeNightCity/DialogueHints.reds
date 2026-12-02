@@ -1859,6 +1859,30 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Raymond Chandler Evening: the sympathetic reply grants the larger payment.
+    case "'Cause I knew you were in trouble.":
+      if HasChoice(choices, "'Cause I know you got scratch.") {
+        return "icon";
+      }
+      break;
+    case "Porque eu sabia que você tava com problema.":
+      if HasChoice(choices, "Porque eu sei que você tem grana.") {
+        return "icon";
+      }
+      break;
+
+    // Concrete Cage Trap: use the inhaler found for Tiny Mike before using your own.
+    case "[Give inhaler] There.":
+      if HasChoice(choices, "[Give your inhaler] There.") {
+        return "icon";
+      }
+      break;
+    case "[Entregar inalador.] Toma.":
+      if HasChoice(choices, "[Entregar seu inalador.] Toma.") {
+        return "icon";
+      }
+      break;
+
     // Accept Bill’s payment when he offers it. (node 21)
     case "Nice of ya, thanks.":
       if HasChoice(choices, "Bill, don't be a gonk.") {
