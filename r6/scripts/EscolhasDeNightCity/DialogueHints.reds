@@ -2164,6 +2164,28 @@ private func EDNC_StoryDecision(choices: array<String>, text: String) -> String 
   }
 
   switch text {
+    // Ironclad: reprogram for the reward or return later.
+    case "[Reprogram the robot]":
+      if HasChoice(choices, "[Wipe the robot's memory]") {
+        return "  ·  Opens a later reward.";
+      }
+      break;
+    case "[Reprogramar o robô.]":
+      if HasChoice(choices, "[Apagar a memória do robô.]") {
+        return "  ·  Libera uma recompensa depois.";
+      }
+      break;
+    case "[Leave the robot be]":
+      if HasChoice(choices, "[Wipe the robot's memory]") {
+        return "  ·  Lets you return and reprogram it later.";
+      }
+      break;
+    case "[Deixar o robô em paz.]":
+      if HasChoice(choices, "[Apagar a memória do robô.]") {
+        return "  ·  Permite voltar e reprogramar depois.";
+      }
+      break;
+
     case "Could still call Reed. You forget I have that option?":
       if HasChoice(choices, "Think trusting Arasaka's risky but worth it.") {
         return "  ·  Story choice";

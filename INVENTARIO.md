@@ -732,3 +732,19 @@ de resposta. Esses números não provam que uma alteração ocorra em todo save.
 Os exames de dependências incluem os arquivos de fases e cenas extraídos.
 O rastreamento estático não substitui a revisão da escolha e de efeitos
 que atravessem outros tipos de recurso.
+
+### Convergência em Jim e Lizzy e recompensa de Ironclad
+
+- Jim, `01_ride_ch`. Em `mws_jim.questphase`, o nó 215 consulta
+  se V perguntou o que fazer com o objeto. Esse ramo espera a reação
+  e uma pausa (217 e 216) antes de chegar ao nó 53. O outro ramo vai
+  direto ao 53. A mensagem final e a recompensa continuam comuns.
+- Lizzy, `02_ch_no_trouble`. Em `mq019_03_night_club.questphase`,
+  os três nós que aguardam uma resposta enviada (10, 14 e 15 no mesmo
+  subgrafo) seguem para o mesmo nó de junção e para a mesma orientação.
+  As condições posteriores que consultam as respostas não representam
+  uma nova decisão. O grupo fica sem marcação.
+- Ironclad, nó 191 de `mws_cz_14_robot_interactions.scene`. A opção
+  de reprogramar indica a recompensa posterior. Deixar o robô em
+  paz permite voltar mais tarde, inclusive quando falta o atributo
+  para reprogramar. [Guia](https://www.gamesradar.com/cyberpunk-2077-1ronclad-software-locations-phantom-liberty-rewards/)
