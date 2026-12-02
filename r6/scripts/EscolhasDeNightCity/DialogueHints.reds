@@ -1847,6 +1847,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Run This Town: the conciliatory report can preserve the regular payment.
+    case "Did what I could.":
+      if HasChoice(choices, "It is what it is. Gotta live with it.") {
+        return "icon";
+      }
+      break;
+    case "Fiz o que dava.":
+      if HasChoice(choices, "É vida que segue. Aceita que dói menos.") {
+        return "icon";
+      }
+      break;
+
     // Accept Bill’s payment when he offers it. (node 21)
     case "Nice of ya, thanks.":
       if HasChoice(choices, "Bill, don't be a gonk.") {
