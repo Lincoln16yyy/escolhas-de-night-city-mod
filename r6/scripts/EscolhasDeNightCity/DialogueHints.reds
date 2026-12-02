@@ -1676,6 +1676,91 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
     case "[Levantar.] De boa, eu ajudo.":
       return "icon";
 
+    // Spellbound: negotiate a higher payout on the alternate sale branch. (mq015, node 11)
+    case "Not sellin' at that price. Need more.":
+      if HasChoice(choices, "All yours.") {
+        return "icon";
+      }
+      break;
+    case "Não vendo por esse preço. Quero mais.":
+      if HasChoice(choices, "Todo seu.") {
+        return "icon";
+      }
+      break;
+
+    // Report the lead to collect the mission payment. (mq018, node 21)
+    case "Not exactly...":
+      if HasChoice(choices, "That's right. No new information.") {
+        return "icon";
+      }
+      break;
+    case "Não exatamente...":
+      if HasChoice(choices, "Pois é. Não descobri nada.") {
+        return "icon";
+      }
+      break;
+
+    // Full Disclosure: admit reading the data to preserve the better payout. (mq024, node 18)
+    case "All right, you got me.":
+      if HasChoice(choices, "It couldn't have been me.") {
+        return "icon";
+      }
+      break;
+    case "Tá, você me pegou.":
+      if HasChoice(choices, "Não tem como ter sido eu.") {
+        return "icon";
+      }
+      break;
+
+    // Full Disclosure: back out of blackmail to preserve the normal reward. (mq024, node 94)
+    case "I was just kidding.":
+      if HasChoice(choices, "How much for keeping my mouth shut?") {
+        return "icon";
+      }
+      break;
+    case "Era só brincadeira.":
+      if HasChoice(choices, "Quanto pra eu calar a minha boca?") {
+        return "icon";
+      }
+      break;
+
+    // Accept the offered reward instead of refusing it. (mq025, node 504)
+    case "Thanks.":
+      if HasChoice(choices, "Shove it.") {
+        return "icon";
+      }
+      break;
+    case "Obrigada.":
+    case "Obrigado.":
+      if HasChoice(choices, "Enfia no rabo.") {
+        return "icon";
+      }
+      break;
+
+    // Heroes: complete the optional funeral speech. (sq018, node 1048)
+    case "[Stand] Always go back to the time we first met.":
+      if HasChoice(choices, "[Stand and say nothing]") {
+        return "icon";
+      }
+      break;
+    case "[Levantar.] Sempre me lembro de quando nos conhecemos.":
+      if HasChoice(choices, "[Levantar-se e ficar em silêncio.]") {
+        return "icon";
+      }
+      break;
+
+    // Complete the recording before leaving to preserve the completion reward. (sq023, node 934)
+    case "[Hammer nail]":
+      if HasChoice(choices, "[Quit]") {
+        return "icon";
+      }
+      break;
+    case "[Martelar o prego.]":
+      if HasChoice(choices, "[Sair.]") {
+        return "icon";
+      }
+      break;
+
     // Full Disclosure: answering honestly opens the higher-paying branch.
     case "Yes, I did.":
       if HasChoice(choices, "Of course not.") {
