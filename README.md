@@ -16,7 +16,7 @@ O mod só acrescenta indicações à interface. Você continua escolhendo cada r
 ## Instalação
 
 1. Instale as dependências [redscript](https://github.com/jac3km4/redscript/releases/latest), [RED4ext](https://github.com/WopsS/RED4ext/releases/latest) e [TweakXL](https://github.com/psiberx/cp2077-tweak-xl/releases/latest), em versões compatíveis com seu jogo.
-2. Feche o jogo e baixe **Escolhas-de-Night-City-v1.1.0.zip** em [Releases](https://github.com/Lincoln16yyy/escolhas-de-night-city-mod/releases). O GitHub também oferece arquivos de código-fonte na página da versão. Use o ZIP com o nome do mod.
+2. Feche o jogo e baixe **Escolhas-de-Night-City-v1.1.1.zip** em [Releases](https://github.com/Lincoln16yyy/escolhas-de-night-city-mod/releases). O GitHub também oferece arquivos de código-fonte na página da versão. Use o ZIP com o nome do mod.
 3. Extraia o conteúdo para a pasta principal do Cyberpunk 2077, onde ficam as pastas `bin` e `r6`. Abra o jogo normalmente.
 
 **Atualizar:** feche o jogo e extraia a nova versão na mesma pasta, substituindo os arquivos do mod.
@@ -25,7 +25,8 @@ O mod só acrescenta indicações à interface. Você continua escolhendo cada r
 
 ## Cobertura e suporte
 
-A v1.1.0 inclui 590 entradas de diálogo auditadas e 62 grupos de SMS com destaque. A auditoria estática e a compilação confirmam as regras cadastradas. A cobertura de todas as decisões do jogo e a exibição em todas as combinações de mods ainda estão em revisão.
+**Sem marcação = nenhuma consequência identificada.** Veja o
+[relatório de cobertura](RELATORIO.md) e o [roteiro de teste em jogo](TESTES-EM-JOGO.md).
 
 O [mapa de cobertura](COBERTURA.md) contém spoilers e registra o escopo auditado. Consulte também o [critério das dicas](CRITERIO.md), o [inventário](INVENTARIO.md) e a [fila de revisão](FILA-DE-COBERTURA.md).
 
@@ -40,7 +41,7 @@ O projeto foi desenvolvido para complementar os destaques de [romance](https://w
 **Escolhas de Night City** highlights consequential choices in Cyberpunk 2077 and *Phantom Liberty* on PC. It adds short hints, icons, quest tracker reminders, and selected phone reply markers. English and Brazilian Portuguese are supported.
 
 1. Install [redscript](https://github.com/jac3km4/redscript/releases/latest), [RED4ext](https://github.com/WopsS/RED4ext/releases/latest), and [TweakXL](https://github.com/psiberx/cp2077-tweak-xl/releases/latest).
-2. Close the game. Download the named **Escolhas-de-Night-City-v1.1.0.zip** from [Releases](https://github.com/Lincoln16yyy/escolhas-de-night-city-mod/releases/latest) and extract it into the game folder containing `bin` and `r6`.
+2. Close the game. Download the named **Escolhas-de-Night-City-v1.1.1.zip** from [Releases](https://github.com/Lincoln16yyy/escolhas-de-night-city-mod/releases/latest) and extract it into the game folder containing `bin` and `r6`.
 3. To uninstall, remove `r6/scripts/EscolhasDeNightCity/` and `r6/tweaks/EscolhasDeNightCity/`.
 
 The release was compiled and audited against extracted game data. In-game display has not been tested across all supported scenes and mod setups. [Report an issue](https://github.com/Lincoln16yyy/escolhas-de-night-city-mod/issues/new).

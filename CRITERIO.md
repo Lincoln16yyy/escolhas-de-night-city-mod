@@ -25,7 +25,15 @@ do início ao fim), mas a meta é o jogo inteiro.
 ## Desempate
 
 Se duas opções dão o mesmo item, o mesmo valor ou só mudam o tom da conversa,
-**nenhuma recebe dica**. Silêncio é a resposta padrão; a dica é exceção.
+**nenhuma recebe dica**. O critério de fechamento é
+**sem marcação = nenhuma consequência identificada** pela análise ou
+regra aplicável ao menu. Uma escolha sem marcação pode estar na fila
+de revisão.
+
+A geração automática exige evidência de uma consequência dos níveis
+1 ou 2 e uma correspondência segura entre a escolha e o menu. Casos
+sem evidência suficiente ficam em `pendentes.csv`. As regras já
+existentes continuam sujeitas aos critérios originais.
 
 Quando os dois lados rendem coisas diferentes (ex.: Ghost Town, caçar Nash ou
 não), a dica vai na opção de maior retorno total, e a perda do outro lado fica

@@ -1738,9 +1738,6 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       if HasChoice(choices, "Enfia no rabo.") {
         return "icon";
       }
-      if HasChoice(choices, "A arma é sua, não posso aceitar.") {
-        return "icon";
-      }
       break;
 
     // Heroes: complete the optional funeral speech. (sq018, node 1048)

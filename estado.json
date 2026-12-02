@@ -1,0 +1,29 @@
+{
+  "classes": {
+    "LIVRE": 1678,
+    "COSMÉTICO": 37,
+    "DESCARTADO": 7883,
+    "REVISAR": 2794
+  },
+  "por_tipo": {
+    "cena": {
+      "LIVRE": 1559,
+      "COSMÉTICO": 37,
+      "DESCARTADO": 7704,
+      "REVISAR": 2299
+    },
+    "sms": {
+      "LIVRE": 119,
+      "COSMÉTICO": 0,
+      "DESCARTADO": 179,
+      "REVISAR": 495
+    }
+  },
+  "grupos_no_diario_por_tipo": {
+    "gameJournalPhoneChoiceGroup": 793
+  },
+  "fatos_com_referencia": 14322,
+  "automaticas": 0,
+  "regras_existentes": 299,
+  "pendentes": 2495
+}
