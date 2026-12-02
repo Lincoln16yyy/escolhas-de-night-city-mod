@@ -1506,6 +1506,9 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
     case "Com certeza.":
+      if HasChoice(choices, "Tenho que ir.") && HasChoice(choices, "Nada pra mim, valeu.") {
+        return "icon";
+      }
       if HasChoice(choices, "Tô fora.") {
         return "  ·  Recomendado: Aceite e vá até lá em até 24 horas do jogo.";
       }
@@ -1879,6 +1882,35 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       break;
     case "[Entregar inalador.] Toma.":
       if HasChoice(choices, "[Entregar seu inalador.] Toma.") {
+        return "icon";
+      }
+      break;
+
+    // Spy in the Jungle: hear the offer and accept the deal to open an optional job.
+    case "Make it quick.":
+      if HasChoice(choices, "Too bad. Got a \"job\" to do too.") {
+        return "icon";
+      }
+      break;
+    case "Fala logo.":
+      if HasChoice(choices, "Uma pena. Tenho um “trabalho” pra fazer também.") {
+        return "icon";
+      }
+      break;
+    case "Fine. Deal.":
+      if HasChoice(choices, "Unfortunately, I do care.") {
+        return "icon";
+      }
+      break;
+    case "Beleza. Fechado.":
+      if HasChoice(choices, "Infelizmente eu ligo.") {
+        return "icon";
+      }
+      break;
+
+    // I'll Fly Away: stay until the end to receive the optional rewards.
+    case "Sure thing.":
+      if HasChoice(choices, "I gotta go.") && HasChoice(choices, "Nothing for me, thanks.") {
         return "icon";
       }
       break;
