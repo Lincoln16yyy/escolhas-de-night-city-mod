@@ -1176,7 +1176,7 @@ cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_06b_fingers_interrogat
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_06c_finding_studio.scene.json,12,3,continuação ou evidência incompleta,"[""1548705495184818176"", ""1548705495184818192""]",,
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_06c_finding_studio.scene.json,250,3,continuação ou evidência incompleta,"[""1637524562070167552"", ""1672395999352152064""]",,
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_06c_finding_studio.scene.json,313,3,continuação ou evidência incompleta,"[""1711758081233989636"", ""1711759120750292992"", ""1712454665756160000"", ""1712455194272018432""]",,
-cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_06d_fixer_holocall.scene.json,31,3,continuação ou evidência incompleta,"[""1621192468731961344"", ""1638807748209238016""]",,
+cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_06d_fixer_holocall.scene.json,31,revisado_por_missao,continuação ou evidência incompleta,"[""1621192468731961344"", ""1638807748209238016""]","Automatic Love: sem consequência (grafo de cena, Lote 36)",3
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_06d_fixer_holocall.scene.json,359,3,continuação ou evidência incompleta,"[""1621192468731961344"", ""1638807748209238016""]",,
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_11_judys_evelyn.scene.json,2154,3,continuação ou evidência incompleta,"[""1792430641802600452"", ""1792431641942777856"", ""1792442218870169600""]",,
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_11_judys_evelyn.scene.json,2245,3,continuação ou evidência incompleta,"[""1826948728685813764"", ""1826980437305286656""]",,
