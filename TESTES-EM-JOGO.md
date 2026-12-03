@@ -31,11 +31,14 @@ romance e final secreto, e SMS. Este roteiro contém spoilers.
 
 ## Casos novos desta rodada
 
-Nenhuma dica nova foi aplicada nesta rodada: as candidatas de prioridade 1
-ficaram em [candidatas.md](candidatas.md) aguardando aprovação. Não há caso novo
-de dica instalada para testar. Quando aprovadas, as candidatas com entrada de
-objetivo no diário (Reggie, Padre, Yoko, arma assombrada e Judy no epílogo) são
-as primeiras a entrar no roteiro.
+Em The Killing Moon, salve antes de negociar a entrega no confronto final.
+Repita em PT-BR e EN.
+
+| Nó | Como testar | Resultado esperado |
+| --- | --- | --- |
+| `3308` | Abra o menu que oferece três respostas depois de aceitar negociar. Escolha o ID `3507161805862903808` e acompanhe a continuação em um save separado. | Só a resposta recomendada mostra a dica. A alternativa de entregar sem pedir nada fica sem dica. A escolha mantém disponível a rota adicional. |
+| `5110` | Abra a variante de duas respostas em que V pode cobrar a cura já oferecida. Escolha o ID `3763879384920678404`. | A dica aparece na resposta indicada e uma única vez. A escolha mantém disponível a rota adicional. |
+| `3370` | No menu de confirmação com duas perguntas, faça uma pergunta, volte ao menu e selecione o ID `3482809081834938372`. Repita os menus `2010` e `5451`. | A dica nova aparece só na confirmação do nó `3370`, sem duplicar ao retornar. Os outros menus mantêm as indicações anteriores. |
 
 ## Se algo falhar
 

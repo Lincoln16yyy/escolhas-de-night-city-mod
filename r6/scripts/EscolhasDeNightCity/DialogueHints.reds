@@ -249,6 +249,159 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Every Breath You Take: mq028_01_holocall.scene.json node 12.
+    case "Happy to help.":
+      if HasChoice(choices, "Now's not a good time.") {
+        return "  ·  Preserves an optional job.";
+      }
+      break;
+    case "Feliz em ajudar.":
+      if HasChoice(choices, "Agora não é uma boa hora.") {
+        return "  ·  Preserva uma missão opcional.";
+      }
+      break;
+    // Lucretia My Reflection: q302_04_squot.scene.json node 494.
+    case "Live to see another day.":
+      if HasChoice(choices, "Dead men tell no tales.") {
+        return "  ·  Keeps the conversation peaceful.";
+      }
+      break;
+    case "Viva para ver outro dia.":
+      if HasChoice(choices, "Defunto não fala.") {
+        return "  ·  Mantém a conversa pacífica.";
+      }
+      break;
+
+    // No Easy Way Out: mq306_01_intro.scene.json node 58.
+    case "Wouldn't be here otherwise.":
+      if HasChoice(choices, "Got more important things on my mind right now.") {
+        return "  ·  Keeps the job open.";
+      }
+      break;
+    case "É por isso que eu tô aqui.":
+      if HasChoice(choices, "Tenho assuntos mais importantes pra resolver agora.") {
+        return "  ·  Mantém a missão aberta.";
+      }
+      break;
+    // No Easy Way Out: mq306_01_intro.scene.json node 350.
+    case "Sure.":
+      if HasChoice(choices, "No.") {
+        return "  ·  Keeps the job open.";
+      }
+      break;
+    case "Decidi.":
+      if HasChoice(choices, "Não.") {
+        return "  ·  Mantém a missão aberta.";
+      }
+      break;
+    // Run This Town: mq304_02_hands_briefing.scene.json node 557.
+    case "Count me in.":
+      if HasChoice(choices, "Pass. Plain sick of politics.") {
+        return "  ·  Keeps the job open.";
+      }
+      break;
+
+    // Riders on the Storm: sq004_02_intro.scene.json node 515.
+    case "Yeah, 'course.":
+      if HasChoice(choices, "Going on my own. See you there.") {
+        return "  ·  Avoids the risk of arriving late.";
+      }
+      break;
+    case "Sim, claro.":
+      if HasChoice(choices, "Vou sozinha. Te vejo lá.") || HasChoice(choices, "Vou sozinho. Te vejo lá.") {
+        return "  ·  Evita o risco de chegar tarde.";
+      }
+      break;
+
+    // Fortunate Son: mq021_01_briefing.scene.json node 23.
+
+    // Raymond Chandler Evening: mq040_01_bar.scene.json node 115.
+    case "Sure, I'm in.":
+      if HasChoice(choices, "Where do I find your wife?") {
+        return "  ·  Accepts an optional job.";
+      }
+      break;
+    case "Claro, estou dentro.":
+      if HasChoice(choices, "Onde eu acho a sua esposa?") {
+        return "  ·  Aceita uma missão opcional.";
+      }
+      break;
+
+    // The Man Who Killed Jason Foreman: sts_ep1_03_wagner_standoff.scene.json node 506.
+    case "Rinder? This isn't the look I was expecting.":
+      if HasChoice(choices, "[Shoot] I'm here to kill you.") {
+        return "  ·  Keeps an optional job available.";
+      }
+      break;
+    case "Rinder? Não esperava alguém com essa aparência.":
+      if HasChoice(choices, "[Atirar.] Vim aqui pra te matar.") {
+        return "  ·  Mantém uma missão opcional disponível.";
+      }
+      break;
+
+    // Prototype in the Scraper: sts_ep1_04_hasan_final.scene.json node 25.
+    case "Prototype's my responsibility now.":
+      if HasChoice(choices, "Fine. Watch yourself out there.") {
+        return "  ·  Keeps a follow-up available.";
+      }
+      break;
+    case "O protótipo é minha responsabilidade agora.":
+      if HasChoice(choices, "Beleza. Se cuida aí.") {
+        return "  ·  Mantém uma missão posterior disponível.";
+      }
+      break;
+
+    // Pyramid Song: sq030_09_pier.scene.json node 159.
+    case "Well... all right, then.":
+      if HasChoice(choices, "No dice. Let's go.") {
+        return "  ·  Keeps an optional scene available.";
+      }
+      break;
+    case "Ah... Tá bom, então.":
+      if HasChoice(choices, "Sem chance. Vamos embora.") {
+        return "  ·  Mantém uma cena opcional disponível.";
+      }
+      break;
+
+    // Sacrum Profanum: mq032_01_hook.scene.json node 17.
+    case "I'm here to help.":
+      if HasChoice(choices, "I'd rather not get involved.") {
+        return "  ·  Accepts an optional job.";
+      }
+      break;
+    case "Tô aqui pra ajudar.":
+      if HasChoice(choices, "Prefiro não me envolver.") {
+        return "  ·  Aceita uma missão opcional.";
+      }
+      break;
+
+    // The Killing Moon: keep the optional ending after choosing to negotiate.
+    case "Combinado.":
+      if HasChoice(choices, "A matriz neural… Como você vai recuperá-la?") {
+        return "  ·  Mantém outro final disponível.";
+      }
+      break;
+    case "Wanna live on.":
+      if HasChoice(choices, "Just take 'er, don't want a thing from you.") {
+        return "  ·  Keeps another ending available.";
+      }
+      break;
+    case "Quero sobreviver.":
+      if HasChoice(choices, "Pode levar ela. Não quero nada de você.") {
+        return "  ·  Mantém outro final disponível.";
+      }
+      break;
+    case "That's right. Offered me a cure, so make good on it.":
+      if HasChoice(choices, "Just take 'er, don't want a thing from you.") {
+        return "  ·  Keeps another ending available.";
+      }
+      break;
+    case "Isso mesmo. Me ofereceu uma cura, então cumpra com a palavra.":
+      if HasChoice(choices, "Pode levar ela. Não quero nada de você.") {
+        return "  ·  Mantém outro final disponível.";
+      }
+      break;
+
     // The Killing Moon: drop the banter and follow the security check.
     case "Sorry, humor's my go-to when I'm tense.":
       if HasChoice(choices, "Damn, you're tense. Got a friend with a thing for paunches…") {
@@ -986,11 +1139,20 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
 
     // Talkin' 'Bout a Revolution: agree to keep the plan progressing.
     case "You can count on me.":
+      if HasChoice(choices, "I'm sorry, but I can't.") {
+        return "  ·  Accepts an optional job.";
+      }
       if HasChoice(choices, "Sorry, not for me. Gotta manage on your own.") {
         return "icon";
       }
       break;
     case "Pode contar comigo.":
+      if HasChoice(choices, "Foi mal, mas não vai dar.") {
+        return "  ·  Aceita uma missão opcional.";
+      }
+      if HasChoice(choices, "Eu passo. Já cansei de política.") {
+        return "  ·  Mantém a missão aberta.";
+      }
       if HasChoice(choices, "Foi mal, não conta comigo. Vai ter que se virar sozinha.") {
         return "icon";
       }
@@ -1221,6 +1383,11 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
 
     // Big Pete's Got Big Problems: taking the deal completes the gig and pays more.
     case "Deal.":
+      if HasChoice(choices, "Neural matrix – how'll you get it back?")
+        && !HasChoice(choices, "[Hang up] No deal, not handin' Songbird over.")
+        && !HasChoice(choices, "She's yours, but I want nothing in return.") {
+        return "  ·  Keeps another ending available.";
+      }
       if HasChoice(choices, "Fuck you.") {
         return "icon";
       }

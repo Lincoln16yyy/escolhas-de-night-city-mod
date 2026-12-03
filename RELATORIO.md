@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 40 | 7883 | 2380 | 12392 |
 
-Grupos com nova dica automática: **0**.
+Grupos com nova dica automática: **15**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **2070**.
-Grupos com veredito de missão (sem prioridade): **42**.
-Conferência: **2380 = 0 + 310 + 2070** (fecha).
+Grupos em `pendentes.csv`: **2055**.
+Grupos com veredito de missão (sem prioridade): **322**.
+Conferência: **2380 = 15 + 310 + 2055** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -46,7 +46,7 @@ Uma dica automática só é criada quando o grupo REVISAR tem evidência de
 uma consequência de nível 1 ou 2 do [critério](CRITERIO.md) e uma âncora
 segura no mesmo menu. Nesta entrega, nenhum grupo REVISAR restante reuniu
 esses dois requisitos sem já estar coberto por uma regra existente.
-Por isso não houve dica automática nova. A maior parte dos grupos com
+A primeira rodada terminou sem dica automática nova. A revisão seguinte confirmou os nós 3308, 5110 e 3370 de The Killing Moon. A maior parte dos grupos com
 regra existente continua em REVISAR. Os restantes são grupos de SMS com
 dica instalada: o classificador não os declara LIVRE, porque o fluxo de
 mensagens pode esconder um objetivo que a caminhada estática das fases
@@ -120,31 +120,85 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **42** (`revisado_por_missao`).
-- Prioridade 1: **592**; 2: **238**; 3: **1198**; revisado_por_missao: **42**.
+- Grupos marcados por veredito de missão: **322** (`revisado_por_missao`).
+- Prioridade 1: **504**; 2: **185**; 3: **1044**; revisado_por_missao: **322**.
 
 | Veredito | Grupos |
 | --- | ---: |
+| sem consequência | 163 |
+| revisado_por_missao | 107 |
 | convergência | 21 |
 | ação física | 16 |
+| já coberta | 10 |
 | sem escolha de diálogo | 4 |
 | decisão do jogador | 1 |
 
 | Missão | Grupos marcados |
 | --- | ---: |
+| I Really Want to Stay at Your House | 52 |
+| Lucretia My Reflection | 31 |
+| Tapeworm | 22 |
+| Ghost Town | 20 |
+| Who Wants to Live Forever | 16 |
 | Heaviest of Hearts | 9 |
 | Desperate Measures | 8 |
+| Machine Gun | 8 |
+| The Heist | 8 |
+| The Information | 8 |
+| Cadeia de Brendan | 7 |
+| Beat on the Brat | 6 |
+| Clampdown | 6 |
 | The Prophet's Song | 6 |
 | Balls to the Wall | 5 |
+| Concrete Cage Trap | 5 |
+| Killing In The Name | 5 |
+| Pyramid Song | 5 |
+| Shot by Both Sides | 5 |
+| Dogtown Saints | 4 |
+| Happy Together | 4 |
+| Love Rollercoaster | 4 |
+| No Easy Way Out | 4 |
+| Riders on the Storm | 4 |
+| Run This Town | 4 |
+| Spellbound | 4 |
 | Big in Japan | 3 |
+| Hippocratic Oath | 3 |
+| KOLD MIRAGE | 3 |
+| New Dawn Fades | 3 |
+| A Day In The Life | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
+| Fixer, Merc, Soldier, Spy | 2 |
+| Fortunate Son | 2 |
+| Full Disclosure | 2 |
 | Going-away Party | 2 |
+| Monster Hunt | 2 |
+| On a Tight Leash | 2 |
+| Raymond Chandler Evening | 2 |
+| Send in the Clowns | 2 |
+| Shoot To Thrill | 2 |
+| Sweet Dreams | 2 |
 | The Ballad of Buck Ravers | 2 |
+| The Man Who Killed Jason Foreman | 2 |
+| Violence | 2 |
+| Woman of La Mancha | 2 |
+| Backs Against the Wall | 1 |
 | Cuckoo's Nest | 1 |
+| Dirty Biz | 1 |
+| Every Breath You Take | 1 |
+| Eye for an Eye | 1 |
+| Goodbye, Night City | 1 |
+| I'll Fly Away | 1 |
 | Jeopardy | 1 |
+| Life's Work | 1 |
+| Never Fade Away (quest) | 1 |
+| Sacrum Profanum | 1 |
 | The Lord Giveth and Taketh Away | 1 |
+| Upgrade U | 1 |
+| Waiting for Dodger | 1 |
+| Wakako's Favorite | 1 |
 | War Pigs | 1 |
 | We Have Your Wife | 1 |
+| Where is My Mind? | 1 |
 
 Grupos não marcados, por motivo: código de missão ambíguo (12); lote de triagem aponta mais de uma missão (605); missão não identificada no caminho (915); missão sem veredito de fechamento (496).
 <!-- prioridades:fim -->
@@ -167,7 +221,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **2070** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **2055** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -235,13 +289,13 @@ Primeiros **100** de **2070** grupos, do maior para o menor risco: primeiro reco
 | 62 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `323` | fato lido: arr_12_pickup_shard |
 | 63 | revisado_por_missao | cena | sts_std_rcr_03_meeting_hayashi.scene.json · `240` | fato lido: #rcr_03_to_car |
 | 64 | 1 | cena | sts_wat_kab_01_dirtboys.scene.json · `21` | fato lido: kab_01_entry_hinted |
-| 65 | 1 | cena | sts_wat_kab_01_tiny_mike.scene.json · `307` | fato lido: kab_01_fixer_ride_arrived, kab_01_tiny_mike_follow, sts_wat_kab_01_tiny_interrupted_by_combat |
-| 66 | 1 | cena | sts_wat_kab_01_tiny_mike_ground_floor.scene.json · `431` | fato lido: kab_01_mike_escort, kab_01_mike_follows_v |
-| 67 | 1 | cena | sts_wat_kab_02_scene.scene.json · `867` | fato lido: sts_wat_kab_02_patient_dead |
-| 68 | 1 | cena | sts_wat_kab_03_scene.scene.json · `727` | fato lido: kab_03_johnny, kab_03_peace |
+| 65 | revisado_por_missao | cena | sts_wat_kab_01_tiny_mike.scene.json · `307` | fato lido: kab_01_fixer_ride_arrived, kab_01_tiny_mike_follow, sts_wat_kab_01_tiny_interrupted_by_combat |
+| 66 | revisado_por_missao | cena | sts_wat_kab_01_tiny_mike_ground_floor.scene.json · `431` | fato lido: kab_01_mike_escort, kab_01_mike_follows_v |
+| 67 | revisado_por_missao | cena | sts_wat_kab_02_scene.scene.json · `867` | fato lido: sts_wat_kab_02_patient_dead |
+| 68 | revisado_por_missao | cena | sts_wat_kab_03_scene.scene.json · `727` | fato lido: kab_03_johnny, kab_03_peace |
 | 69 | 1 | cena | sts_wat_kab_04_give_the_shard.scene.json · `22` | fato lido: holo_v_calls_reggie_end_activate |
-| 70 | 1 | cena | sts_wat_kab_08_food_courier.scene.json · `10` | fato lido: sts_wat_kab_08_npc_persuaded |
-| 71 | 1 | cena | sts_wat_kab_08_food_courier.scene.json · `48` | fato lido: sts_wat_kab_08_npc_persuaded |
+| 70 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `10` | fato lido: sts_wat_kab_08_npc_persuaded |
+| 71 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `48` | fato lido: sts_wat_kab_08_npc_persuaded |
 | 72 | 1 | cena | sts_wat_lch_03_ricky_wu.scene.json · `15` | fato lido: lch_03_ricky_follow |
 | 73 | 1 | cena | sts_wat_nid_01_hal.scene.json · `15` | fato lido: nid_01_lie |
 | 74 | 1 | cena | sts_wat_nid_01_hal.scene.json · `67` | fato lido: nid_01_hal_rescued |
@@ -249,7 +303,7 @@ Primeiros **100** de **2070** grupos, do maior para o menor risco: primeiro reco
 | 76 | 1 | cena | sts_wbr_hil_07.scene.json · `178` | fato lido: hil_07_paid |
 | 77 | 1 | cena | sts_wbr_jpn_01_alex.scene.json · `22` | fato lido: jpn_01_know_alex, jpn_01_trunk_open |
 | 78 | 1 | cena | sts_wbr_jpn_01_meeting_sergei.scene.json · `8` | fato lido: jpn_01_garage_open, jpn_01_sergei_moves |
-| 79 | 1 | cena | sts_wbr_jpn_05_ren_cheng.scene.json · `212` | fato lido: jpn_05_nam_endings |
+| 79 | revisado_por_missao | cena | sts_wbr_jpn_05_ren_cheng.scene.json · `212` | fato lido: jpn_05_nam_endings |
 | 80 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `152` | fato lido: jpn_09_leave_car |
 | 81 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `82` | fato lido: jpn_09_situation_known |
 | 82 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `89` | fato lido: jpn_09_procedure_started, jpn_09_redirection_implemented |
@@ -356,7 +410,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 2028 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1733 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -1,27 +1,51 @@
 {
-  "marcados": 42,
+  "marcados": 322,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
-    "sem escolha de diálogo": 4
+    "sem escolha de diálogo": 4,
+    "revisado_por_missao": 107,
+    "sem consequência": 163,
+    "já coberta": 10
   },
   "por_evidencia": {
     "código": 1,
-    "lote": 41
+    "lote": 41,
+    "grafo de cena": 280
   },
   "prioridade_original": {
-    "1": 13,
-    "2": 3,
-    "3": 26
+    "1": 89,
+    "2": 55,
+    "3": 178
   },
   "por_prioridade": {
-    "1": 592,
-    "2": 238,
-    "3": 1198,
-    "revisado_por_missao": 42
+    "1": 504,
+    "revisado_por_missao": 322,
+    "2": 185,
+    "3": 1044
   },
   "missoes": [
+    {
+      "missao": "I Really Want to Stay at Your House",
+      "grupos": 52
+    },
+    {
+      "missao": "Lucretia My Reflection",
+      "grupos": 31
+    },
+    {
+      "missao": "Tapeworm",
+      "grupos": 22
+    },
+    {
+      "missao": "Ghost Town",
+      "grupos": 20
+    },
+    {
+      "missao": "Who Wants to Live Forever",
+      "grupos": 16
+    },
     {
       "missao": "Heaviest of Hearts",
       "grupos": 9
@@ -29,6 +53,30 @@
     {
       "missao": "Desperate Measures",
       "grupos": 8
+    },
+    {
+      "missao": "Machine Gun",
+      "grupos": 8
+    },
+    {
+      "missao": "The Heist",
+      "grupos": 8
+    },
+    {
+      "missao": "The Information",
+      "grupos": 8
+    },
+    {
+      "missao": "Cadeia de Brendan",
+      "grupos": 7
+    },
+    {
+      "missao": "Beat on the Brat",
+      "grupos": 6
+    },
+    {
+      "missao": "Clampdown",
+      "grupos": 6
     },
     {
       "missao": "The Prophet's Song",
@@ -39,11 +87,83 @@
       "grupos": 5
     },
     {
+      "missao": "Concrete Cage Trap",
+      "grupos": 5
+    },
+    {
+      "missao": "Killing In The Name",
+      "grupos": 5
+    },
+    {
+      "missao": "Pyramid Song",
+      "grupos": 5
+    },
+    {
+      "missao": "Shot by Both Sides",
+      "grupos": 5
+    },
+    {
+      "missao": "Dogtown Saints",
+      "grupos": 4
+    },
+    {
+      "missao": "Happy Together",
+      "grupos": 4
+    },
+    {
+      "missao": "Love Rollercoaster",
+      "grupos": 4
+    },
+    {
+      "missao": "No Easy Way Out",
+      "grupos": 4
+    },
+    {
+      "missao": "Riders on the Storm",
+      "grupos": 4
+    },
+    {
+      "missao": "Run This Town",
+      "grupos": 4
+    },
+    {
+      "missao": "Spellbound",
+      "grupos": 4
+    },
+    {
       "missao": "Big in Japan",
       "grupos": 3
     },
     {
+      "missao": "Hippocratic Oath",
+      "grupos": 3
+    },
+    {
+      "missao": "KOLD MIRAGE",
+      "grupos": 3
+    },
+    {
+      "missao": "New Dawn Fades",
+      "grupos": 3
+    },
+    {
+      "missao": "A Day In The Life",
+      "grupos": 2
+    },
+    {
       "missao": "Bring Me the Head of Gustavo Orta",
+      "grupos": 2
+    },
+    {
+      "missao": "Fixer, Merc, Soldier, Spy",
+      "grupos": 2
+    },
+    {
+      "missao": "Fortunate Son",
+      "grupos": 2
+    },
+    {
+      "missao": "Full Disclosure",
       "grupos": 2
     },
     {
@@ -51,11 +171,71 @@
       "grupos": 2
     },
     {
+      "missao": "Monster Hunt",
+      "grupos": 2
+    },
+    {
+      "missao": "On a Tight Leash",
+      "grupos": 2
+    },
+    {
+      "missao": "Raymond Chandler Evening",
+      "grupos": 2
+    },
+    {
+      "missao": "Send in the Clowns",
+      "grupos": 2
+    },
+    {
+      "missao": "Shoot To Thrill",
+      "grupos": 2
+    },
+    {
+      "missao": "Sweet Dreams",
+      "grupos": 2
+    },
+    {
       "missao": "The Ballad of Buck Ravers",
       "grupos": 2
     },
     {
+      "missao": "The Man Who Killed Jason Foreman",
+      "grupos": 2
+    },
+    {
+      "missao": "Violence",
+      "grupos": 2
+    },
+    {
+      "missao": "Woman of La Mancha",
+      "grupos": 2
+    },
+    {
+      "missao": "Backs Against the Wall",
+      "grupos": 1
+    },
+    {
       "missao": "Cuckoo's Nest",
+      "grupos": 1
+    },
+    {
+      "missao": "Dirty Biz",
+      "grupos": 1
+    },
+    {
+      "missao": "Every Breath You Take",
+      "grupos": 1
+    },
+    {
+      "missao": "Eye for an Eye",
+      "grupos": 1
+    },
+    {
+      "missao": "Goodbye, Night City",
+      "grupos": 1
+    },
+    {
+      "missao": "I'll Fly Away",
       "grupos": 1
     },
     {
@@ -63,7 +243,31 @@
       "grupos": 1
     },
     {
+      "missao": "Life's Work",
+      "grupos": 1
+    },
+    {
+      "missao": "Never Fade Away (quest)",
+      "grupos": 1
+    },
+    {
+      "missao": "Sacrum Profanum",
+      "grupos": 1
+    },
+    {
       "missao": "The Lord Giveth and Taketh Away",
+      "grupos": 1
+    },
+    {
+      "missao": "Upgrade U",
+      "grupos": 1
+    },
+    {
+      "missao": "Waiting for Dodger",
+      "grupos": 1
+    },
+    {
+      "missao": "Wakako's Favorite",
       "grupos": 1
     },
     {
@@ -72,6 +276,10 @@
     },
     {
       "missao": "We Have Your Wife",
+      "grupos": 1
+    },
+    {
+      "missao": "Where is My Mind?",
       "grupos": 1
     }
   ],

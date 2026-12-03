@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 40 | 7883 | 2380 | 12392 |
 
-Grupos com nova dica automática: **0**.
+Grupos com nova dica automática: **15**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **2070**.
-Grupos com veredito de missão (sem prioridade): **42**.
-Conferência: **2380 = 0 + 310 + 2070** (fecha).
+Grupos em `pendentes.csv`: **2055**.
+Grupos com veredito de missão (sem prioridade): **322**.
+Conferência: **2380 = 15 + 310 + 2055** (fecha).
 <!-- estado:fim -->
 
 A unidade é um grupo no recurso exportado. O diário exportado contém
@@ -33,23 +33,31 @@ o que aparece em jogo.
 
 ## Itens abertos de missão (veredito)
 
-A varredura de [missoes-abertas.md](missoes-abertas.md) fechou os itens que
-ainda pediam revisão no mapa de cobertura. Nenhuma dica nova foi aplicada.
+As evidências, os nós e os motivos de espera estão na [revisão por missão](missoes-abertas.md).
 
-| Missão | O que faltava | Veredito |
-| --- | --- | --- |
-| Birds with Broken Wings | Associar a visita opcional à Alex ao nó de aceite. | já coberta |
-| Run This Town | Confirmar as condições das variantes com Jago. | já coberta |
-| The Sun | Confirmar a coleta de Pride no epílogo. | sem consequência |
-| Sparring Partner | Confirmar as falas do vendedor e os caminhos que preservam a loja. | já coberta |
-| Push It to the Limit | Localizar a escolha de aceite no índice. | já coberta |
-| Push It to the Limit | Confirmar um rótulo selecionável na cena de introdução. | já coberta |
-| Clampdown | Confirmar a guarda do aceite genérico em PT-BR. | já coberta |
-| Clampdown | Confirmar a opção vizinha de «Nada feito.» na cena desejada. | já coberta |
-| Fortunate Son | Verificar a disponibilidade na interface do teste de atributo. | já coberta |
-| História principal | Revisar as rotas finais além do final secreto. | já coberta |
-| Missões secundárias | Revisar as falas do jantar e da gravação de Joshua. | já coberta |
-| Phantom Liberty | Revisar as variantes de Killing Moon, Shot by Both Sides e Run This Town. | já coberta |
-| Contratos | Revisar os demais contratos de cada fixer. | sem consequência |
-| Cobertura e capítulos fora da fila | Comprovar a revisão individual das categorias fora da fila. | já coberta |
-| Revisão de cobertura | Passar pelo catálogo e verificar duplicação. | já coberta |
+| # | Missão ou escopo | Veredito |
+| ---: | --- | --- |
+| 1 | Birds with Broken Wings | já coberta por `Takemura.reds`, `LocKey#84409` |
+| 2 | Run This Town | já coberta por `DialogueRecommendation`, acordo no velório e relatório final |
+| 3 | The Sun / Path of Glory | sem consequência de diálogo para a coleta de Pride |
+| 4 | Sparring Partner | já coberta por `DialogueRecommendation`, abordagem e compra sem ameaçar |
+| 5 | Push It to the Limit, aceite | já coberta por `Takemura.reds`, `LocKey#88425` |
+| 6 | Push It to the Limit, rótulo de introdução | já coberta por `Takemura.reds`, objetivo `courier_test/Intro_talk_with_muamar` |
+| 7 | Clampdown, primeiro aceite | já coberta por `DialogueRecommendation`, primeiro aceite de King |
+| 8 | Clampdown, segundo aceite | já coberta por `DialogueRecommendation`, segundo aceite de King |
+| 9 | Fortunate Son | já coberta por `DialogueRecommendation` no teste e `Takemura.reds` na alternativa |
+| 10 | História principal, rotas finais | já coberta por `EDNC_StoryDecision` nos menus de final e pelo mod complementar na rota secreta |
+| 11 | Cadeia de Joshua, jantar e gravação | já coberta por `DialogueRecommendation` nos pontos de continuidade |
+| 12 | Phantom Liberty, variantes dos confrontos | aguardando |
+| 13 | Demais gigs por fixer | aguardando |
+| 14 | Capítulos fora da fila | aguardando |
+| 15 | Revisão de cobertura e duplicação | aguardando |
+
+Na revisão seguinte, os nós `q306_10_finale#3308/#5110` de
+The Killing Moon receberam dicas de nível 1 para manter um final
+adicional disponível. O item 12 ainda inclui outras variantes
+pendentes. [Evidências da revisão](missoes-abertas.md#atualização-do-confronto-em-the-killing-moon)
+
+A confirmação final de The Killing Moon também tem dica no nó
+`q306_10_finale#3370`. A guarda em inglês distingue a confirmação
+dos menus `2010` e `5451`, que usam a mesma fala de aceite.
