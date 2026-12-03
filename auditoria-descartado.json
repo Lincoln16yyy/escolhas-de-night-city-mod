@@ -1,0 +1,407 @@
+{
+  "regras_existentes": {
+    "total": 299,
+    "em_descartado": 0,
+    "ausentes": 0,
+    "exemplos": []
+  },
+  "missoes": {
+    "total": 286,
+    "com_grupos": 207,
+    "sem_grupos": 79,
+    "todas_descartadas": 0,
+    "exemplos": [],
+    "sem_grupos_titulos": [
+      "(Don't Fear) The Reaper",
+      "Nocturne Op55N1",
+      "Phantom Liberty (quest)",
+      "Addicted To Chaos",
+      "Baby Let Me Take You",
+      "Beat on the Brat: Arroyo",
+      "Beat on the Brat: Pacifica",
+      "Beat on the Brat: Rancho Coronado",
+      "Coin Operated Boy",
+      "Ezekiel Saw the Wheel",
+      "Houses In Motion: Makeovers",
+      "I Can See Clearly Now",
+      "New Person, Same Old Mistakes",
+      "One Way or Another",
+      "Only Pain",
+      "Over the Edge",
+      "Small Man, Big Mouth",
+      "Space Oddity",
+      "Spray Paint",
+      "The Beast In Me",
+      "The Distance",
+      "The Gift",
+      "The Gig",
+      "The Gun",
+      "Welcome Home: Corpo Plaza",
+      "Welcome Home: Japantown",
+      "Welcome Home: Northside",
+      "Welcome Home: The Glen",
+      "Gig: Catch a Tyger's Toe",
+      "Gig: Dancing on a Minefield",
+      "Gig: Error 404",
+      "Gig: Family Heirloom",
+      "Gig: Family Matters",
+      "Gig: Flying Drugs",
+      "Gig: Greed Never Pays",
+      "Gig: Hacking the Hacker",
+      "Gig: Hot Merchandise",
+      "Gig: Lousy Kleppers",
+      "Gig: Many Ways to Skin a Cat",
+      "Gig: Old Friends",
+      "Gig: Playing for Keeps",
+      "Gig: Psychofan",
+      "Gig: Race to the Top",
+      "Gig: Radar Love",
+      "Gig: Rite of Passage",
+      "Gig: Severance Package",
+      "Gig: Shark in the Water",
+      "Gig: Small Man, Big Evil",
+      "Gig: Sparring Partner",
+      "Gig: The Frolics of Councilwoman Cole",
+      "Gig: The Heisenberg Principle",
+      "Gig: Trevor's Last Ride",
+      "Gig: Troublesome Neighbors",
+      "Gig: Two Wrongs Makes Us Right",
+      "Gig: Until Death Do Us Part",
+      "Gig: A Shrine Defiled",
+      "Gig: Welcome to America, Comrade",
+      "Career Opportunities",
+      "Clampdown",
+      "Dressed to Kill",
+      "Every Grain of Sand",
+      "Freedom",
+      "Gas Gas Gas",
+      "Go Your Own Way",
+      "God Bless This Mess",
+      "I'm in Love with My Car",
+      "Just Another Story",
+      "Last Call",
+      "Money For Nothing",
+      "Motorbreath",
+      "Murk Man Returns Again Once More Forever",
+      "Nitro (Youth Energy)",
+      "Paid in Full",
+      "Professional Widow",
+      "Psycho Killer",
+      "Push It to the Limit",
+      "Ride Captain Ride",
+      "Sex On Wheels",
+      "Where Eagles Dare"
+    ]
+  },
+  "sem_alcance": {
+    "total": 187,
+    "por_razao": {
+      "todas as saídas vazias": 2,
+      "opção única": 184,
+      "sem opções": 1
+    },
+    "amostra": [
+      {
+        "tipo": "cena",
+        "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+        "grupo": 385,
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "1756191108524679168"
+        ]
+      },
+      {
+        "tipo": "cena",
+        "arquivo": "scenes/base/quest/minor_quests/mq007/scenes/mq007_04_skippy_return.scene.json",
+        "grupo": 35,
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "1853284793735729156"
+        ]
+      },
+      {
+        "tipo": "cena",
+        "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_11_01a_after_chase.scene.json",
+        "grupo": 100,
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "1959291300928512000"
+        ]
+      },
+      {
+        "tipo": "cena",
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_01/scenes/sts_ep1_01_final.scene.json",
+        "grupo": 213,
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "3275351819897839620"
+        ]
+      },
+      {
+        "tipo": "cena",
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_08/scenes/sts_ep1_08_target_meeting.scene.json",
+        "grupo": 2224,
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "3933473402367225860"
+        ]
+      },
+      {
+        "tipo": "cena",
+        "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_01_pickup.scene.json",
+        "grupo": 1479,
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "3486788968687771652"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/carol/q305_ambush_gift/04_v_thanks_bye",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "04a_ch_v_thanks_carol"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/delamain/sq025_divergent_found/all_returned_ch",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "all_returned_ch_01"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/delamain/sq025_scan_results/scan07_ch_posted",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "scan04b_not_deeper"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/delamain_deep/sq025_deep_universe/sq025_deep04_ch_fuck",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "sq025_deep03_ch_fuck"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/dex/q003_flathead_price/q003_02_ch_understood",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "q003_02a_understood"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/el_cesar/cesar_msg_baby/cesar_ch_baby",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "01_ch_good_luck"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/emmerick/q203_taxi_ride/03_ch_delamain_ride",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "03a_ch_delamain_ride"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/jim/hunt/00_start_ch_restart",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "01_yes"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/jim/hunt/congratulations_ch2",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "ch_01"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/judy/mq055_invite/02_00_ch_v_invite",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "02_00_v_invite"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/judy/mq303_tool/08_ch_v_changed_mind",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "ch_01"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/judy/q307_judy_pre_coma/q307_judy_pre_01_ch",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "q307_judy_pre_01_ch_01"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/judy/q307_judy_pre_coma/q307_judy_pre_04_b_ch",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "q307_judy_pre_04_b_ch_a"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/judy/q307_judy_pre_coma/q307_judy_pre_06_b_ch",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "q307_judy_pre_06_b_ch_a"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/kerry_eurodyne/mq055_invite/02_00_ch_v_invite",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "02_00_v_invite"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/kerry_eurodyne/q302_rom_after_crash/26_ch_contact_later",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "26a_ch_contact_later"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/kerry_eurodyne/q307_kerry_pre_coma/q307_kerry_pre_01_ch",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "q307_kerry_pre_01_ch_a"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/kerry_eurodyne/q307_kerry_pre_coma/q307_kerry_pre_06_a_ch",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "q307_kerry_pre_06_a_ch_a"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/kerry_eurodyne/q307_kerry_pre_coma/q307_kerry_pre_06_b_ch",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "q307_kerry_pre_06_b_ch_b"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/kerry_eurodyne/sq011_flirt_kerry/sq011_02_ch_accept",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "sq011_02a_msg_accept"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/kerry_eurodyne/sq011_henry/sq031_04_ch_working",
+        "razao": "opção única",
+        "opcoes": 1,
+        "ids": [
+          "sq031_04a_msg_working_on_it"
+        ]
+      },
+      {
+        "tipo": "sms",
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "grupo": "contacts/jefferson_peralez/sq006_finale/01_ch_jefferson_finale_truth",
+        "razao": "sem opções",
+        "opcoes": 0,
+        "ids": []
+      },
+      {
+        "tipo": "cena",
+        "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02_ripperdoc.scene.json",
+        "grupo": 1538,
+        "razao": "todas as saídas vazias",
+        "opcoes": 3,
+        "ids": [
+          "1703840397506830340",
+          "1744825070818877440",
+          "1744825127156768768"
+        ]
+      },
+      {
+        "tipo": "cena",
+        "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_04_lake_dive_start.scene.json",
+        "grupo": 37,
+        "razao": "todas as saídas vazias",
+        "opcoes": 2,
+        "ids": [
+          "1395397015058235392",
+          "1395397015058235408"
+        ]
+      }
+    ]
+  }
+}

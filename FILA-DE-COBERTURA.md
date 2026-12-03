@@ -4,15 +4,21 @@
 | Origem | LIVRE | COSMÉTICO | DESCARTADO | REVISAR | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | cena | 1559 | 37 | 7704 | 2299 | 11599 |
-| sms | 119 | 0 | 179 | 495 | 793 |
-| Total | 1678 | 37 | 7883 | 2794 | 12392 |
+| sms | 530 | 3 | 179 | 81 | 793 |
+| Total | 2089 | 40 | 7883 | 2380 | 12392 |
 
 Grupos com nova dica automática: **0**.
-Grupos com regra existente identificada: **299**.
-Grupos em `pendentes.csv`: **2495**.
+Grupos com regra existente identificada: **310**.
+Grupos em `pendentes.csv`: **2070**.
+Grupos com veredito de missão (sem prioridade): **42**.
+Conferência: **2380 = 0 + 310 + 2070** (fecha).
 <!-- estado:fim -->
 
 A lista [pendentes.csv](pendentes.csv) contém os casos REVISAR sem
-dica automática ou regra já encontrada. A coluna de motivo distingue
-efeitos diferentes, continuação diferente e evidência incompleta.
-O histórico dos lotes anteriores permanece no histórico do arquivo.
+dica automática ou regra confirmada. Grupos de SMS com dica instalada em
+`PhoneHints.reds` contam como regra existente.
+A coluna `prioridade` ordena
+por risco: recompensa, item ou fato lido; depois diário; por último
+continuação ou evidência incompleta. A coluna `motivo` registra a
+evidência de cada linha. O histórico dos lotes anteriores permanece
+no histórico do arquivo.

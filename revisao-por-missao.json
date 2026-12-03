@@ -1,0 +1,237 @@
+{
+  "marcados": 42,
+  "por_veredito": {
+    "ação física": 16,
+    "convergência": 21,
+    "decisão do jogador": 1,
+    "sem escolha de diálogo": 4
+  },
+  "por_evidencia": {
+    "código": 1,
+    "lote": 41
+  },
+  "prioridade_original": {
+    "1": 13,
+    "2": 3,
+    "3": 26
+  },
+  "por_prioridade": {
+    "1": 592,
+    "2": 238,
+    "3": 1198,
+    "revisado_por_missao": 42
+  },
+  "missoes": [
+    {
+      "missao": "Heaviest of Hearts",
+      "grupos": 9
+    },
+    {
+      "missao": "Desperate Measures",
+      "grupos": 8
+    },
+    {
+      "missao": "The Prophet's Song",
+      "grupos": 6
+    },
+    {
+      "missao": "Balls to the Wall",
+      "grupos": 5
+    },
+    {
+      "missao": "Big in Japan",
+      "grupos": 3
+    },
+    {
+      "missao": "Bring Me the Head of Gustavo Orta",
+      "grupos": 2
+    },
+    {
+      "missao": "Going-away Party",
+      "grupos": 2
+    },
+    {
+      "missao": "The Ballad of Buck Ravers",
+      "grupos": 2
+    },
+    {
+      "missao": "Cuckoo's Nest",
+      "grupos": 1
+    },
+    {
+      "missao": "Jeopardy",
+      "grupos": 1
+    },
+    {
+      "missao": "The Lord Giveth and Taketh Away",
+      "grupos": 1
+    },
+    {
+      "missao": "War Pigs",
+      "grupos": 1
+    },
+    {
+      "missao": "We Have Your Wife",
+      "grupos": 1
+    }
+  ],
+  "ignorados": {
+    "código de missão ambíguo": 12,
+    "lote de triagem aponta mais de uma missão": 605,
+    "missão não identificada no caminho": 915,
+    "missão sem veredito de fechamento": 496
+  },
+  "amostra_ignorados": [
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/fixers/dakota/scenes/dakota_smith_defaut.scene.json",
+      "grupo": "22",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/fixers/dyno/scenes/dyno_default.scene.json",
+      "grupo": "9",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/fixers/el_capitan/scenes/muamar_reyes_default.scene.json",
+      "grupo": "10",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/fixers/mr_hands/scenes/mr_hands_default.scene.json",
+      "grupo": "9",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/fixers/padre/scenes/padre_default.scene.json",
+      "grupo": "9",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/fixers/reggie/scenes/reggie_default.scene.json",
+      "grupo": "61",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/fixers/wakako/scenes/wakako_okada_default.scene.json",
+      "grupo": "24",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_station_v3.scene.json",
+      "grupo": "1",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_station_v3.scene.json",
+      "grupo": "3",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_stations.scene.json",
+      "grupo": "9",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_stations_v2.scene.json",
+      "grupo": "16",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/passenger/scenes/thepassenger.scene.json",
+      "grupo": "1826",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1074",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1075",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1076",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1077",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1078",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1157",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1159",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1196",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1336",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1338",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1340",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1402",
+      "prioridade": "1"
+    },
+    {
+      "motivo": "missão não identificada no caminho",
+      "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+      "grupo": "1436",
+      "prioridade": "1"
+    }
+  ],
+  "grupos_totais": 2070
+}

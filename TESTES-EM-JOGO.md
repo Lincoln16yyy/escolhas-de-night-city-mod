@@ -20,9 +20,31 @@ romance e final secreto, e SMS. Este roteiro contém spoilers.
 | The Killing Moon | Compare os menus do trem com alternativas diferentes do mesmo ponto da história. | O marcador de história não é duplicado nem aparece fora da bifurcação. |
 | Shot by Both Sides | Abra as variantes da negociação final com Bree. | A indicação do ramo recomendado aparece no menu correto, inclusive quando uma alternativa condicional fica oculta. |
 | Spy in the Jungle | Abra os menus da oferta e da decisão de Katya. | Ouvir e aceitar têm ícone. Os primeiros menus que convergem ficam sem destaque deste mod. |
+| Fortunate Son | Abra o menu do hospital (`mq021_02_hospital_meeting`, nó `33`) com a condição do `bluelineCondition` satisfeita e depois com ela não satisfeita. | A dica aparece uma única vez, apenas na variante em que a opção condicional está visível. |
+| Controle negativo | Abra a conversa padrão com Dakota Smith (`dakota_smith_defaut`, nó `22`) e percorra as opções de conversa e a despedida. | Nenhum ícone ou aviso deste mod aparece; o menu permanece igual ao vanilla. |
 | I’ll Fly Away | Abra o SMS inicial e permaneça na conversa no penhasco. | O SMS sinalizado e o ícone presencial funcionam. Encerrar e reabrir não duplica indicadores. |
 | Black Steel in the Hour of Chaos | Abra as opções de SMS de Carol. | Cada opção prevista mostra o tipo de recompensa registrado, sem mudar o texto enviado. |
 | The Beast in Me | Abra o convite da Claire, adie e retome a conversa presencial. | O telefone e as variantes seguintes mostram as dicas correspondentes. |
 | Dazed and Confused | Abra a consulta por SMS e o retorno ao Brainporium. | O marcador aparece só na resposta e no contexto previstos. |
 | Romance | Ative Be With You. Abra uma cena compatível de Judy ou Panam, incluindo uma resposta condicional. Repita com o complementar desativado. | O coração do complementar mantém o estilo próprio. O mod principal continua funcionando sem o complementar. |
 | Final secreto | Ative Secret Ending Dialogue Highlighter. Teste a conversa de Chippin’ In e depois o terraço de Nocturne Op55N1. Repita com o complementar desativado. | Os destaques de cada mod aparecem nos respectivos menus e o marcador do final secreto permanece legível. |
+
+## Casos novos desta rodada
+
+Nenhuma dica nova foi aplicada nesta rodada: as candidatas de prioridade 1
+ficaram em [candidatas.md](candidatas.md) aguardando aprovação. Não há caso novo
+de dica instalada para testar. Quando aprovadas, as candidatas com entrada de
+objetivo no diário (Reggie, Padre, Yoko, arma assombrada e Judy no epílogo) são
+as primeiras a entrar no roteiro.
+
+## Se algo falhar
+
+1. Abra `r6/logs/redscript_rCURRENT.log` e procure o erro de compilação ou a linha do `DialogueHints.reds`/`PhoneHints.reds` citada.
+2. Ache o grupo no índice pelo código da missão e pelo nó (`node_id`) em `cyberpunk_choice_groups.json`; confirme o texto no dump de legendas e em [pendentes.csv](pendentes.csv) ou [COBERTURA.md](COBERTURA.md).
+3. Para desativar só uma dica, remova o `case` dela (ou o bloco entre `// BEGIN EDNC AUTO` e `// END EDNC AUTO`) no arquivo de dicas, sem tocar nas outras regras; recompile e confirme que o restante continua aparecendo.
+
+## Modelo de registro
+
+| caso | idioma | origem/atributo | mods ativos | apareceu o esperado? | duplicou? | observação |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |

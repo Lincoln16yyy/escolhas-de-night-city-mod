@@ -1,0 +1,470 @@
+{
+  "dicas_instaladas": 62,
+  "classes": {
+    "DESCARTADO": 21,
+    "REVISAR": 41
+  },
+  "livre": 0,
+  "livre_antes": 35,
+  "amostra": 30,
+  "amostra_com_dica": 24,
+  "amostra_correta": 6,
+  "grupos": [
+    {
+      "grupo": "contacts/alex/q304_heart_to_heart_intro/05_ch_about_visit",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "05a_sure",
+        "05b_question",
+        "05c_not_interested"
+      ]
+    },
+    {
+      "grupo": "contacts/alex/q304_heart_to_heart_intro/08_ch_about_visit_2",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "08a_on_my_way",
+        "08b_not_a_good_idea"
+      ]
+    },
+    {
+      "grupo": "contacts/announcer_mq056/mq056_hook/02_response",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "ações diferentes entre opções",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "01_yes",
+        "02_no"
+      ]
+    },
+    {
+      "grupo": "contacts/dan_taylor/q304_car_retrieval/m1_1",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "m1_a1",
+        "m1_a2"
+      ]
+    },
+    {
+      "grupo": "contacts/dan_taylor/q304_car_retrieval/message2_answer",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "m2_a1",
+        "m2_a2"
+      ]
+    },
+    {
+      "grupo": "contacts/dan_taylor/q304_car_retrieval/message3_answer",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "m3_a1",
+        "m3_a2"
+      ]
+    },
+    {
+      "grupo": "contacts/dan_taylor/q304_car_retrieval/message4_answer",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "m4_a1",
+        "m4_a2"
+      ]
+    },
+    {
+      "grupo": "contacts/dan_taylor/q304_car_retrieval/message_purgedata_answer",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "m_purgedata_1",
+        "m_purgedata_2"
+      ]
+    },
+    {
+      "grupo": "contacts/jim/hunt/00_start_ch_01",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "01_yes",
+        "02_no"
+      ]
+    },
+    {
+      "grupo": "contacts/kirk_sawyer/mq017_holocall_hook/01_ch_v",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "ações diferentes entre opções",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "01_ch1",
+        "01_ch2",
+        "01_ch3"
+      ]
+    },
+    {
+      "grupo": "contacts/marianne/mq058_00_hook/02b_v1",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "02b_ch1_1",
+        "02b_ch2_1"
+      ]
+    },
+    {
+      "grupo": "contacts/marianne/mq058_00_hook/02b_v2",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "02b_ch3_1",
+        "02b_ch4_1"
+      ]
+    },
+    {
+      "grupo": "contacts/marianne/sq024_00_after_dam/01_ch_1",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "ações diferentes entre opções",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "01_ch1",
+        "01_ch2",
+        "01_ch3"
+      ]
+    },
+    {
+      "grupo": "contacts/muamar_el_capitan_reyes/mq059/muamar_quit_choice",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "ações diferentes entre opções",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "quit",
+        "notquit"
+      ]
+    },
+    {
+      "grupo": "contacts/muamar_el_capitan_reyes/mq059/start_mq059",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "start_mq059_choice_1",
+        "start_mq059_choice_2"
+      ]
+    },
+    {
+      "grupo": "contacts/mws_cz_14_robot/mws_cz_14_item5/mws_cz_14_item5_03_vs_final_reply",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "mws_cz_14_item5_03_ch_01_v_cheerful",
+        "mws_cz_14_item5_03_ch_02_v_menacing"
+      ]
+    },
+    {
+      "grupo": "contacts/reed/q305_reed_payment_and_alex/3_reed_payment_ch",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "3_v_ask_meeting",
+        "3_v_thanks"
+      ]
+    },
+    {
+      "grupo": "contacts/reed/q306_deal_denied/02_ch_v_answers",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "02_alright",
+        "02_fuck_off"
+      ]
+    },
+    {
+      "grupo": "contacts/reed/q306_launchpad_retreated_scenario/05_v_answer_cure_offer",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "05_v_answer_cure_offer_accept",
+        "05_v_answer_cure_offer_refuse"
+      ]
+    },
+    {
+      "grupo": "contacts/reed/q306_launchpad_retreated_scenario/06_v_answer_cure_offer_response_refuse",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "06_v_answer_cure_offer_response_refuse_accept",
+        "06_v_answer_cure_offer_response_refuse_reason_001",
+        "06_v_answer_cure_offer_response_refuse_reason_002",
+        "06_v_answer_cure_offer_response_refuse_reason_003"
+      ]
+    },
+    {
+      "grupo": "contacts/river_ward/sq029_rejected_holocall/sq029_02_ch_dinner",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "sq029_02a_msg_yes",
+        "sq029_02b_msg_no"
+      ]
+    },
+    {
+      "grupo": "contacts/stout/q003_stout_won/q003_05_ch_sex",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "q003_05a_ch_agree",
+        "q003_05b_ch_not_agree"
+      ]
+    },
+    {
+      "grupo": "contacts/unknown/q305_haunted_weapon_breadcrumbs/q305_delay_v_reaction",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "ações diferentes entre opções",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "q305_thoughts",
+        "q305_denial"
+      ]
+    },
+    {
+      "grupo": "contacts/wilson/mq011_holocall_hook/01_v_choice",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "ações diferentes entre opções",
+      "classe_amostra": "LIVRE",
+      "classe_final": "REVISAR",
+      "motivo_final": "provisório: roteamento de SMS com dica instalada; conferir em jogo",
+      "dica": true,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "01_ch1",
+        "01_ch2"
+      ]
+    },
+    {
+      "grupo": "contacts/aaron/mq306/02a_ch_dive_reply",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "LIVRE",
+      "motivo_final": "sem sinal de consequência nas fases",
+      "dica": false,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "ch_01",
+        "ch_02"
+      ]
+    },
+    {
+      "grupo": "contacts/aaron/mq306/02b_ch_fight_clean_reply",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "LIVRE",
+      "motivo_final": "sem sinal de consequência nas fases",
+      "dica": false,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "ch_01",
+        "ch_02"
+      ]
+    },
+    {
+      "grupo": "contacts/aaron/mq306/03a_aaron_disgraced_reply",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "LIVRE",
+      "motivo_final": "sem sinal de consequência nas fases",
+      "dica": false,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "reply1",
+        "reply2"
+      ]
+    },
+    {
+      "grupo": "contacts/aaron/mq306/03b_aaron_abroad_reply",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "LIVRE",
+      "motivo_final": "sem sinal de consequência nas fases",
+      "dica": false,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "reply1",
+        "reply2"
+      ]
+    },
+    {
+      "grupo": "contacts/aaron/mq306_meeting/01_aaron_meeting_reply",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "LIVRE",
+      "motivo_final": "sem sinal de consequência nas fases",
+      "dica": false,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "reply1",
+        "reply2"
+      ]
+    },
+    {
+      "grupo": "contacts/administration/mq000_cleaning_services/mq000_01_ch_service_start",
+      "classe_antes": "REVISAR",
+      "motivo_antes": "continuações diferentes ou alcance incompleto",
+      "classe_amostra": "LIVRE",
+      "classe_final": "LIVRE",
+      "motivo_final": "sem sinal de consequência nas fases",
+      "dica": false,
+      "diferenca": "nenhuma ação exclusiva",
+      "motivo": "sem sinal de consequência nas fases",
+      "ids_das_opcoes": [
+        "mq000_01_ch_service_start_01",
+        "mq000_01_ch_service_start_02",
+        "mq000_01_ch_service_start_03"
+      ]
+    }
+  ]
+}

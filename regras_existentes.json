@@ -1,0 +1,4531 @@
+{
+  "total": 905,
+  "em_revisar": 310,
+  "grupos": [
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/badlands/inland_avenue/sts_bls_ina_02/scenes/sts_bls_ina_02_big_pete_scene.scene.json",
+      "grupo": "21"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/badlands/inland_avenue/sts_bls_ina_02/scenes/versions/gold/sts_bls_ina_02_big_pete_scene.scene.json",
+      "grupo": "21"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/badlands/inland_avenue/sts_bls_ina_02/scenes/versions/patch0/sts_bls_ina_02_big_pete_scene.scene.json",
+      "grupo": "21"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_02/scenes/sts_cct_dtn_02_bouncer_main_door.scene.json",
+      "grupo": "6"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_02/scenes/sts_cct_dtn_02_red_thunder.scene.json",
+      "grupo": "10"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_02/scenes/sts_cct_dtn_02_red_thunder.scene.json",
+      "grupo": "16"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_02/scenes/versions/gold/sts_cct_dtn_02_bouncer_main_door.scene.json",
+      "grupo": "6"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_02/scenes/versions/gold/sts_cct_dtn_02_red_thunder.scene.json",
+      "grupo": "10"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_02/scenes/versions/gold/sts_cct_dtn_02_red_thunder.scene.json",
+      "grupo": "16"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_02/scenes/versions/patch0/sts_cct_dtn_02_bouncer_main_door.scene.json",
+      "grupo": "6"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_02/scenes/versions/patch0/sts_cct_dtn_02_red_thunder.scene.json",
+      "grupo": "10"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_02/scenes/versions/patch0/sts_cct_dtn_02_red_thunder.scene.json",
+      "grupo": "16"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_02/scenes/versions/patch1_2/sts_cct_dtn_02_red_thunder.scene.json",
+      "grupo": "10"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_02/scenes/versions/patch1_2/sts_cct_dtn_02_red_thunder.scene.json",
+      "grupo": "16"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_01/scenes/sts_hey_gle_01_tucker.scene.json",
+      "grupo": "22"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_01/scenes/sts_hey_gle_01_tucker.scene.json",
+      "grupo": "69"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_01/scenes/versions/gold/sts_hey_gle_01_tucker.scene.json",
+      "grupo": "22"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_01/scenes/versions/gold/sts_hey_gle_01_tucker.scene.json",
+      "grupo": "69"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_05/scenes/sts_hey_gle_05_el_gallo_conversation.scene.json",
+      "grupo": "38"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_05/scenes/sts_hey_gle_05_el_gallo_conversation.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_05/scenes/sts_hey_gle_05_el_gallo_conversation.scene.json",
+      "grupo": "113"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_05/scenes/versions/gold/sts_hey_gle_05_el_gallo_conversation.scene.json",
+      "grupo": "38"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_05/scenes/versions/gold/sts_hey_gle_05_el_gallo_conversation.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_05/scenes/versions/gold/sts_hey_gle_05_el_gallo_conversation.scene.json",
+      "grupo": "113"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_05/scenes/versions/patch0/sts_hey_gle_05_el_gallo_conversation.scene.json",
+      "grupo": "38"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_05/scenes/versions/patch0/sts_hey_gle_05_el_gallo_conversation.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_05/scenes/versions/patch0/sts_hey_gle_05_el_gallo_conversation.scene.json",
+      "grupo": "113"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/vista_del_rey/sts_hey_rey_01/scenes/sts_hey_rey_01_03_gustavo.scene.json",
+      "grupo": "236"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/heywood/vista_del_rey/sts_hey_rey_01/scenes/versions/gold/sts_hey_rey_01_03_gustavo.scene.json",
+      "grupo": "236"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/pacifica/west_wind_estates/sts_pac_wwd_05/scenes/sts_pac_wwd_05_gate_keeper.scene.json",
+      "grupo": "7"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/pacifica/west_wind_estates/sts_pac_wwd_05/scenes/versions/gold/sts_pac_wwd_05_gate_keeper.scene.json",
+      "grupo": "7"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/pacifica/west_wind_estates/sts_pac_wwd_05/scenes/versions/patch0/sts_pac_wwd_05_gate_keeper.scene.json",
+      "grupo": "7"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_06/scenes/sts_std_arr_06_scn.scene.json",
+      "grupo": "140"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_06/scenes/versions/gold/sts_std_arr_06_scn.scene.json",
+      "grupo": "140"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_06/scenes/versions/patch0/sts_std_arr_06_scn.scene.json",
+      "grupo": "140"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_06/scenes/versions/patch1_3/sts_std_arr_06_scn.scene.json",
+      "grupo": "140"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_01/scenes/sts_wat_kab_01_tiny_mike.scene.json",
+      "grupo": "208"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_02/scenes/sts_wat_kab_02_scene.scene.json",
+      "grupo": "861"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_02/scenes/versions/gold/sts_wat_kab_02_scene.scene.json",
+      "grupo": "861"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_02/scenes/versions/patch0/sts_wat_kab_02_scene.scene.json",
+      "grupo": "861"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_03/scenes/sts_wat_kab_03_scene.scene.json",
+      "grupo": "557"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_03/scenes/sts_wat_kab_03_scene.scene.json",
+      "grupo": "701"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_03/scenes/sts_wat_kab_03_scene.scene.json",
+      "grupo": "712"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_03/scenes/sts_wat_kab_03_scene.scene.json",
+      "grupo": "751"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_03/scenes/versions/gold/sts_wat_kab_03_scene.scene.json",
+      "grupo": "557"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_03/scenes/versions/gold/sts_wat_kab_03_scene.scene.json",
+      "grupo": "701"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_03/scenes/versions/gold/sts_wat_kab_03_scene.scene.json",
+      "grupo": "712"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_03/scenes/versions/gold/sts_wat_kab_03_scene.scene.json",
+      "grupo": "751"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_04/scenes/sts_wat_kab_04_receptionist.scene.json",
+      "grupo": "56"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_04/scenes/sts_wat_kab_04_receptionist.scene.json",
+      "grupo": "128"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_04/scenes/versions/gold/sts_wat_kab_04_receptionist.scene.json",
+      "grupo": "56"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_04/scenes/versions/gold/sts_wat_kab_04_receptionist.scene.json",
+      "grupo": "128"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_04/scenes/versions/patch0/sts_wat_kab_04_receptionist.scene.json",
+      "grupo": "56"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_04/scenes/versions/patch0/sts_wat_kab_04_receptionist.scene.json",
+      "grupo": "128"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_04/scenes/versions/patch1_2/sts_wat_kab_04_receptionist.scene.json",
+      "grupo": "56"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_04/scenes/versions/patch1_2/sts_wat_kab_04_receptionist.scene.json",
+      "grupo": "128"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_05/scenes/sts_wat_kab_05_ripperdoc.scene.json",
+      "grupo": "106"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_05/scenes/sts_wat_kab_05_ripperdoc.scene.json",
+      "grupo": "113"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_05/scenes/versions/gold/sts_wat_kab_05_ripperdoc.scene.json",
+      "grupo": "106"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_05/scenes/versions/gold/sts_wat_kab_05_ripperdoc.scene.json",
+      "grupo": "113"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "5"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "76"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "94"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "206"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/sts_wat_kab_08_food_courier.scene.json",
+      "grupo": "4"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/versions/gold/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "5"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/versions/gold/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "76"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/versions/gold/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "94"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/versions/gold/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "206"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/versions/gold/sts_wat_kab_08_food_courier.scene.json",
+      "grupo": "4"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/versions/patch0/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "5"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/versions/patch0/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "76"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/versions/patch0/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "94"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/versions/patch0/sts_wat_kab_08_dave_hamill.scene.json",
+      "grupo": "206"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_105/scenes/sts_wat_kab_105_final_confrontation.scene.json",
+      "grupo": "9"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_105/scenes/versions/gold/sts_wat_kab_105_final_confrontation.scene.json",
+      "grupo": "9"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_04/scenes/sts_wat_nid_04_gottfrid_fredrik.scene.json",
+      "grupo": "359"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_04/scenes/versions/gold/sts_wat_nid_04_gottfrid_fredrik.scene.json",
+      "grupo": "359"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_07/scenes/sts_wat_nid_07_aaron_mccarlson.scene.json",
+      "grupo": "15"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_07/scenes/sts_wat_nid_07_aaron_mccarlson.scene.json",
+      "grupo": "24"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_07/scenes/versions/gold/sts_wat_nid_07_aaron_mccarlson.scene.json",
+      "grupo": "15"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_07/scenes/versions/gold/sts_wat_nid_07_aaron_mccarlson.scene.json",
+      "grupo": "24"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "293"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "299"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "320"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "331"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "481"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/versions/gold/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "293"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/versions/gold/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "299"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/versions/gold/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "320"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/versions/gold/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "331"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/versions/gold/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "481"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/versions/patch0/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "293"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/versions/patch0/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "299"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/versions/patch0/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "320"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/versions/patch0/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "331"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/watson/northside_industrial_district/sts_wat_nid_12/scenes/versions/patch0/sts_wat_nid_12_max_jones.scene.json",
+      "grupo": "481"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_01/scenes/sts_wbr_jpn_01_alex.scene.json",
+      "grupo": "91"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_01/scenes/sts_wbr_jpn_01_alex.scene.json",
+      "grupo": "399"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_01/scenes/versions/gold/sts_wbr_jpn_01_alex.scene.json",
+      "grupo": "91"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_01/scenes/versions/gold/sts_wbr_jpn_01_alex.scene.json",
+      "grupo": "399"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_01/scenes/versions/patch0/sts_wbr_jpn_01_alex.scene.json",
+      "grupo": "91"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_01/scenes/versions/patch0/sts_wbr_jpn_01_alex.scene.json",
+      "grupo": "399"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/vendors/badlands/inland_avenue_se1/bls_ina_se1_junkshop_01/bls_ina_se1_junkshop_01.scene.json",
+      "grupo": "6"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/vendors/badlands/inland_avenue_se1/bls_ina_se1_junkshop_01/bls_ina_se1_junkshop_01.scene.json",
+      "grupo": "34"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/vendors/badlands/inland_avenue_se1/bls_ina_se1_junkshop_01/bls_ina_se1_junkshop_01.scene.json",
+      "grupo": "39"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/vendors/badlands/inland_avenue_se1/bls_ina_se1_junkshop_01/versions/gold/bls_ina_se1_junkshop_01.scene.json",
+      "grupo": "6"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/vendors/badlands/inland_avenue_se1/bls_ina_se1_junkshop_01/versions/gold/bls_ina_se1_junkshop_01.scene.json",
+      "grupo": "34"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/vendors/badlands/inland_avenue_se1/bls_ina_se1_junkshop_01/versions/gold/bls_ina_se1_junkshop_01.scene.json",
+      "grupo": "39"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/vendors/badlands/inland_avenue_se1/bls_ina_se1_junkshop_01/versions/patch0/bls_ina_se1_junkshop_01.scene.json",
+      "grupo": "6"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/vendors/badlands/inland_avenue_se1/bls_ina_se1_junkshop_01/versions/patch0/bls_ina_se1_junkshop_01.scene.json",
+      "grupo": "34"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/vendors/badlands/inland_avenue_se1/bls_ina_se1_junkshop_01/versions/patch0/bls_ina_se1_junkshop_01.scene.json",
+      "grupo": "39"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_netrunner_01/versions/patch2_0/wat_kab_netrunner_01.scene.json",
+      "grupo": "177"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_netrunner_01/wat_kab_netrunner_01.scene.json",
+      "grupo": "177"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_07_cabin_day_30.scene.json",
+      "grupo": "2038"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/versions/gold/q201_07_cabin_day_30.scene.json",
+      "grupo": "2038"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/versions/patch0/q201_07_cabin_day_30.scene.json",
+      "grupo": "2038"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/q103_03_rogue.scene.json",
+      "grupo": "1724"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/q103_11_tunnel_drive.scene.json",
+      "grupo": "56"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/q103_11_tunnel_drive.scene.json",
+      "grupo": "82"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/versions/gold/q103_03_rogue.scene.json",
+      "grupo": "1724"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/versions/gold/q103_11_tunnel_drive.scene.json",
+      "grupo": "56"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/versions/gold/q103_11_tunnel_drive.scene.json",
+      "grupo": "82"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/versions/patch0/q103_03_rogue.scene.json",
+      "grupo": "1724"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/versions/patch1_2/q103_11_tunnel_drive.scene.json",
+      "grupo": "56"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/versions/patch1_2/q103_11_tunnel_drive.scene.json",
+      "grupo": "82"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/versions/patch1_3/q103_03_rogue.scene.json",
+      "grupo": "1724"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q104/scenes/q104_05_av_debris.scene.json",
+      "grupo": "809"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q104/scenes/q104_05_av_debris.scene.json",
+      "grupo": "815"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q104/scenes/versions/gold/q104_05_av_debris.scene.json",
+      "grupo": "809"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q104/scenes/versions/gold/q104_05_av_debris.scene.json",
+      "grupo": "815"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q104/scenes/versions/patch0/q104_05_av_debris.scene.json",
+      "grupo": "809"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q104/scenes/versions/patch0/q104_05_av_debris.scene.json",
+      "grupo": "815"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q104/scenes/versions/patch1_3/q104_05_av_debris.scene.json",
+      "grupo": "809"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q104/scenes/versions/patch1_3/q104_05_av_debris.scene.json",
+      "grupo": "815"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q104/scenes/versions/patch2_0/q104_05_av_debris.scene.json",
+      "grupo": "809"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q104/scenes/versions/patch2_0/q104_05_av_debris.scene.json",
+      "grupo": "815"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_manager.scene.json",
+      "grupo": "925"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "1357"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "2453"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3257"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3259"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3260"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3261"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3285"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3351"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3397"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3424"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_05_fingers_enter.scene.json",
+      "grupo": "622"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_05_fingers_enter.scene.json",
+      "grupo": "773"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_05_fingers_enter.scene.json",
+      "grupo": "1974"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06b_fingers_interrogation.scene.json",
+      "grupo": "2196"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_03a_dollhouse_manager.scene.json",
+      "grupo": "925"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "1357"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "2453"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3257"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3259"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3260"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3261"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3285"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3351"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3397"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3424"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_05_fingers_enter.scene.json",
+      "grupo": "622"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_05_fingers_enter.scene.json",
+      "grupo": "773"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_05_fingers_enter.scene.json",
+      "grupo": "1974"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/gold/q105_06b_fingers_interrogation.scene.json",
+      "grupo": "2196"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch0/q105_06b_fingers_interrogation.scene.json",
+      "grupo": "2196"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch1_2/q105_03a_dollhouse_manager.scene.json",
+      "grupo": "925"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch1_3/q105_03a_dollhouse_manager.scene.json",
+      "grupo": "925"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch1_3/q105_06b_fingers_interrogation.scene.json",
+      "grupo": "2196"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch1_5/q105_06b_fingers_interrogation.scene.json",
+      "grupo": "2196"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_03a_dollhouse_manager.scene.json",
+      "grupo": "925"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "1357"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "2453"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3257"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3259"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3260"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3261"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3285"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3351"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3397"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_03c_dollhouse_woodman.scene.json",
+      "grupo": "3424"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/versions/patch2_0/q105_06b_fingers_interrogation.scene.json",
+      "grupo": "2196"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_13_atlantis_memory.scene.json",
+      "grupo": "63"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/versions/gold/q108_13_atlantis_memory.scene.json",
+      "grupo": "63"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/versions/patch0/q108_13_atlantis_memory.scene.json",
+      "grupo": "63"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/versions/patch1_3/q108_13_atlantis_memory.scene.json",
+      "grupo": "63"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_08a_agent.scene.json",
+      "grupo": "640"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_08a_agent.scene.json",
+      "grupo": "661"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_08a_agent.scene.json",
+      "grupo": "671"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_08a_agent.scene.json",
+      "grupo": "760"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_08a_agent.scene.json",
+      "grupo": "770"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_08a_agent.scene.json",
+      "grupo": "1263"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_08a_agent.scene.json",
+      "grupo": "2429"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_16b_closing_funeral.scene.json",
+      "grupo": "63"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_16b_closing_funeral.scene.json",
+      "grupo": "88"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/gold/q110_08a_agent.scene.json",
+      "grupo": "640"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/gold/q110_08a_agent.scene.json",
+      "grupo": "661"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/gold/q110_08a_agent.scene.json",
+      "grupo": "671"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/gold/q110_08a_agent.scene.json",
+      "grupo": "760"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/gold/q110_08a_agent.scene.json",
+      "grupo": "770"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/gold/q110_08a_agent.scene.json",
+      "grupo": "1263"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/gold/q110_08a_agent.scene.json",
+      "grupo": "2429"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/gold/q110_16b_closing_funeral.scene.json",
+      "grupo": "63"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/gold/q110_16b_closing_funeral.scene.json",
+      "grupo": "88"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch0/q110_08a_agent.scene.json",
+      "grupo": "640"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch0/q110_08a_agent.scene.json",
+      "grupo": "661"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch0/q110_08a_agent.scene.json",
+      "grupo": "671"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch0/q110_08a_agent.scene.json",
+      "grupo": "760"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch0/q110_08a_agent.scene.json",
+      "grupo": "770"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch0/q110_08a_agent.scene.json",
+      "grupo": "1263"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch0/q110_08a_agent.scene.json",
+      "grupo": "2429"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch1_2/q110_08a_agent.scene.json",
+      "grupo": "640"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch1_2/q110_08a_agent.scene.json",
+      "grupo": "661"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch1_2/q110_08a_agent.scene.json",
+      "grupo": "671"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch1_2/q110_08a_agent.scene.json",
+      "grupo": "760"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch1_2/q110_08a_agent.scene.json",
+      "grupo": "770"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch1_2/q110_08a_agent.scene.json",
+      "grupo": "1263"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch1_2/q110_08a_agent.scene.json",
+      "grupo": "2429"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch1_2/q110_16b_closing_funeral.scene.json",
+      "grupo": "63"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/versions/patch1_2/q110_16b_closing_funeral.scene.json",
+      "grupo": "88"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_00c_wakako.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_01_market_02.scene.json",
+      "grupo": "1526"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_05c_guard_fluff.scene.json",
+      "grupo": "85"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_10_safe_house.scene.json",
+      "grupo": "39"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/versions/gold/q112_00c_wakako.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/versions/gold/q112_01_market_02.scene.json",
+      "grupo": "1526"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/versions/gold/q112_05c_guard_fluff.scene.json",
+      "grupo": "85"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/versions/gold/q112_10_safe_house.scene.json",
+      "grupo": "39"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/versions/patch0/q112_00c_wakako.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/versions/patch0/q112_01_market_02.scene.json",
+      "grupo": "1526"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/versions/patch1_3/q112_01_market_02.scene.json",
+      "grupo": "1526"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/versions/patch1_3/q112_10_safe_house.scene.json",
+      "grupo": "39"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/versions/patch2_0/q112_00c_wakako.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/versions/patch2_0/q112_10_safe_house.scene.json",
+      "grupo": "39"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q114/scenes/q114_04b_party.scene.json",
+      "grupo": "1299"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q114/scenes/versions/gold/q114_04b_party.scene.json",
+      "grupo": "1299"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q114/scenes/versions/patch0/q114_04b_party.scene.json",
+      "grupo": "1299"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q114/scenes/versions/patch1_2/q114_04b_party.scene.json",
+      "grupo": "1299"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+      "grupo": "718"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+      "grupo": "739"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+      "grupo": "4250"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+      "grupo": "385"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/versions/gold/q115_02b_ripperdoc_roof.scene.json",
+      "grupo": "718"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/versions/gold/q115_02b_ripperdoc_roof.scene.json",
+      "grupo": "739"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/versions/patch1_2/q115_02b_ripperdoc_roof.scene.json",
+      "grupo": "718"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/versions/patch1_2/q115_02b_ripperdoc_roof.scene.json",
+      "grupo": "739"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+      "grupo": "412"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+      "grupo": "628"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+      "grupo": "633"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+      "grupo": "1463"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+      "grupo": "4631"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+      "grupo": "4644"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/gold/q116_05_mikoshi.scene.json",
+      "grupo": "412"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/gold/q116_05_mikoshi.scene.json",
+      "grupo": "628"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/gold/q116_05_mikoshi.scene.json",
+      "grupo": "633"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/gold/q116_05_mikoshi.scene.json",
+      "grupo": "1463"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/gold/q116_05_mikoshi.scene.json",
+      "grupo": "4631"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/gold/q116_05_mikoshi.scene.json",
+      "grupo": "4644"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch0/q116_05_mikoshi.scene.json",
+      "grupo": "412"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch0/q116_05_mikoshi.scene.json",
+      "grupo": "628"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch0/q116_05_mikoshi.scene.json",
+      "grupo": "633"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch0/q116_05_mikoshi.scene.json",
+      "grupo": "1463"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch0/q116_05_mikoshi.scene.json",
+      "grupo": "4631"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch0/q116_05_mikoshi.scene.json",
+      "grupo": "4644"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch1_3/q116_05_mikoshi.scene.json",
+      "grupo": "412"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch1_3/q116_05_mikoshi.scene.json",
+      "grupo": "628"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch1_3/q116_05_mikoshi.scene.json",
+      "grupo": "633"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch1_3/q116_05_mikoshi.scene.json",
+      "grupo": "1463"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch1_3/q116_05_mikoshi.scene.json",
+      "grupo": "4631"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/versions/patch1_3/q116_05_mikoshi.scene.json",
+      "grupo": "4644"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q001/scenes/q001_04_ripperdoc.scene.json",
+      "grupo": "253"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q001/scenes/versions/gold/q001_04_ripperdoc.scene.json",
+      "grupo": "253"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q001/scenes/versions/patch0/q001_04_ripperdoc.scene.json",
+      "grupo": "253"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q001/scenes/versions/patch1_2/q001_04_ripperdoc.scene.json",
+      "grupo": "253"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q001/scenes/versions/patch1_3/q001_04_ripperdoc.scene.json",
+      "grupo": "253"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q001/scenes/versions/patch2_0/q001_04_ripperdoc.scene.json",
+      "grupo": "253"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_01a_militech.scene.json",
+      "grupo": "1351"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_01a_militech.scene.json",
+      "grupo": "2869"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_03_deal.scene.json",
+      "grupo": "3896"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_03_deal.scene.json",
+      "grupo": "4097"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_03_deal.scene.json",
+      "grupo": "6889"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_03_deal.scene.json",
+      "grupo": "7859"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_03_deal.scene.json",
+      "grupo": "7884"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_05_transition.scene.json",
+      "grupo": "693"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/gold/q003_01a_militech.scene.json",
+      "grupo": "1351"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/gold/q003_01a_militech.scene.json",
+      "grupo": "2869"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/gold/q003_03_deal.scene.json",
+      "grupo": "3896"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/gold/q003_03_deal.scene.json",
+      "grupo": "4097"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/gold/q003_03_deal.scene.json",
+      "grupo": "6889"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/gold/q003_03_deal.scene.json",
+      "grupo": "7859"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/gold/q003_03_deal.scene.json",
+      "grupo": "7884"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/gold/q003_05_transition.scene.json",
+      "grupo": "693"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch0/q003_01a_militech.scene.json",
+      "grupo": "1351"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch0/q003_01a_militech.scene.json",
+      "grupo": "2869"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch0/q003_03_deal.scene.json",
+      "grupo": "3896"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch0/q003_03_deal.scene.json",
+      "grupo": "4097"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch0/q003_03_deal.scene.json",
+      "grupo": "6889"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch0/q003_03_deal.scene.json",
+      "grupo": "7859"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch0/q003_03_deal.scene.json",
+      "grupo": "7884"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch1_2/q003_03_deal.scene.json",
+      "grupo": "3896"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch1_2/q003_03_deal.scene.json",
+      "grupo": "4097"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch1_2/q003_03_deal.scene.json",
+      "grupo": "6889"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch1_2/q003_03_deal.scene.json",
+      "grupo": "7859"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch1_2/q003_03_deal.scene.json",
+      "grupo": "7884"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch2_0/q003_03_deal.scene.json",
+      "grupo": "3896"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch2_0/q003_03_deal.scene.json",
+      "grupo": "4097"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch2_0/q003_03_deal.scene.json",
+      "grupo": "6889"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch2_0/q003_03_deal.scene.json",
+      "grupo": "7859"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/versions/patch2_0/q003_03_deal.scene.json",
+      "grupo": "7884"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_04_spiderbot.scene.json",
+      "grupo": "914"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_14_after_escape.scene.json",
+      "grupo": "952"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/versions/gold/q005_04_spiderbot.scene.json",
+      "grupo": "914"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/versions/gold/q005_14_after_escape.scene.json",
+      "grupo": "952"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/versions/patch0/q005_14_after_escape.scene.json",
+      "grupo": "952"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/versions/patch1_2/q005_14_after_escape.scene.json",
+      "grupo": "952"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/versions/patch2_0/q005_04_spiderbot.scene.json",
+      "grupo": "914"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/versions/patch2_0/q005_14_after_escape.scene.json",
+      "grupo": "952"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq001/scenes/mq001_01_funeral_aftermath.scene.json",
+      "grupo": "51"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq001/scenes/mq001_03_cliff.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq001/scenes/versions/gold/mq001_01_funeral_aftermath.scene.json",
+      "grupo": "51"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq001/scenes/versions/gold/mq001_03_cliff.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq001/scenes/versions/patch1_2/mq001_01_funeral_aftermath.scene.json",
+      "grupo": "51"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq001/scenes/versions/patch1_2/mq001_03_cliff.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq001/scenes/versions/patch1_3/mq001_03_cliff.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq001/scenes/versions/patch1_5/mq001_03_cliff.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq001/scenes/versions/patch2_0/mq001_03_cliff.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq002/scenes/mq002_01_deal.scene.json",
+      "grupo": "96"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq002/scenes/versions/gold/mq002_01_deal.scene.json",
+      "grupo": "96"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq002/scenes/versions/patch0/mq002_01_deal.scene.json",
+      "grupo": "96"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq002/scenes/versions/patch1_2/mq002_01_deal.scene.json",
+      "grupo": "96"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq002/scenes/versions/patch1_3/mq002_01_deal.scene.json",
+      "grupo": "96"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq002/scenes/versions/patch1_5/mq002_01_deal.scene.json",
+      "grupo": "96"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq003/scenes/mq003_01_homeless.scene.json",
+      "grupo": "50"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq003/scenes/versions/gold/mq003_01_homeless.scene.json",
+      "grupo": "50"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq003/scenes/versions/patch0/mq003_01_homeless.scene.json",
+      "grupo": "50"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq003/scenes/versions/patch1_2/mq003_01_homeless.scene.json",
+      "grupo": "50"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq003/scenes/versions/patch1_5/mq003_01_homeless.scene.json",
+      "grupo": "50"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/mq005_01_alley.scene.json",
+      "grupo": "20"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/mq005_01_alley.scene.json",
+      "grupo": "32"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/mq005_01_alley.scene.json",
+      "grupo": "63"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/mq005_01_alley.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/mq005_01_alley.scene.json",
+      "grupo": "159"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/gold/mq005_01_alley.scene.json",
+      "grupo": "20"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/gold/mq005_01_alley.scene.json",
+      "grupo": "32"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/gold/mq005_01_alley.scene.json",
+      "grupo": "63"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/gold/mq005_01_alley.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/gold/mq005_01_alley.scene.json",
+      "grupo": "159"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/patch1_2/mq005_01_alley.scene.json",
+      "grupo": "20"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/patch1_2/mq005_01_alley.scene.json",
+      "grupo": "32"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/patch1_2/mq005_01_alley.scene.json",
+      "grupo": "63"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/patch1_2/mq005_01_alley.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/patch1_2/mq005_01_alley.scene.json",
+      "grupo": "159"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/patch1_3/mq005_01_alley.scene.json",
+      "grupo": "20"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/patch1_3/mq005_01_alley.scene.json",
+      "grupo": "32"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/patch1_3/mq005_01_alley.scene.json",
+      "grupo": "63"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/patch1_3/mq005_01_alley.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq005/scenes/versions/patch1_3/mq005_01_alley.scene.json",
+      "grupo": "159"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq006/scenes/mq006_01_intro.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq006/scenes/versions/gold/mq006_01_intro.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq006/scenes/versions/patch0/mq006_01_intro.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq006/scenes/versions/patch1_2/mq006_01_intro.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq006/scenes/versions/patch1_3/mq006_01_intro.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq006/scenes/versions/patch1_5/mq006_01_intro.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq007/scenes/mq007_04_skippy_return.scene.json",
+      "grupo": "15"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq007/scenes/mq007_04_skippy_return.scene.json",
+      "grupo": "35"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq007/scenes/versions/gold/mq007_04_skippy_return.scene.json",
+      "grupo": "15"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq007/scenes/versions/patch1_5/mq007_04_skippy_return.scene.json",
+      "grupo": "15"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/mq008_02_shooting_contest.scene.json",
+      "grupo": "27"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/mq008_02_shooting_contest.scene.json",
+      "grupo": "40"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/mq008_02_shooting_contest.scene.json",
+      "grupo": "314"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/mq008_02_shooting_contest.scene.json",
+      "grupo": "336"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/gold/mq008_02_shooting_contest.scene.json",
+      "grupo": "27"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/gold/mq008_02_shooting_contest.scene.json",
+      "grupo": "40"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/gold/mq008_02_shooting_contest.scene.json",
+      "grupo": "314"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/gold/mq008_02_shooting_contest.scene.json",
+      "grupo": "336"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/patch0/mq008_02_shooting_contest.scene.json",
+      "grupo": "27"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/patch0/mq008_02_shooting_contest.scene.json",
+      "grupo": "40"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/patch0/mq008_02_shooting_contest.scene.json",
+      "grupo": "314"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/patch0/mq008_02_shooting_contest.scene.json",
+      "grupo": "336"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/patch1_2/mq008_02_shooting_contest.scene.json",
+      "grupo": "27"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/patch1_2/mq008_02_shooting_contest.scene.json",
+      "grupo": "40"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/patch1_2/mq008_02_shooting_contest.scene.json",
+      "grupo": "314"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/versions/patch1_2/mq008_02_shooting_contest.scene.json",
+      "grupo": "336"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq010/scenes/mq010_02_barry_talk.scene.json",
+      "grupo": "70"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq010/scenes/mq010_02_barry_talk.scene.json",
+      "grupo": "190"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq010/scenes/mq010_04_police_talk.scene.json",
+      "grupo": "4"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq010/scenes/versions/gold/mq010_02_barry_talk.scene.json",
+      "grupo": "70"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq010/scenes/versions/gold/mq010_02_barry_talk.scene.json",
+      "grupo": "190"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq010/scenes/versions/gold/mq010_04_police_talk.scene.json",
+      "grupo": "4"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq010/scenes/versions/patch1_2/mq010_02_barry_talk.scene.json",
+      "grupo": "70"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq010/scenes/versions/patch1_2/mq010_02_barry_talk.scene.json",
+      "grupo": "190"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq010/scenes/versions/patch1_2/mq010_04_police_talk.scene.json",
+      "grupo": "4"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq012/scenes/mq012_00_stud.scene.json",
+      "grupo": "53"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq012/scenes/versions/gold/mq012_00_stud.scene.json",
+      "grupo": "53"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq012/scenes/versions/patch0/mq012_00_stud.scene.json",
+      "grupo": "53"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq012/scenes/versions/patch1_3/mq012_00_stud.scene.json",
+      "grupo": "53"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq013/scenes/mq013_00_punks.scene.json",
+      "grupo": "9"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq013/scenes/mq013_00_punks.scene.json",
+      "grupo": "34"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq013/scenes/mq013_00_punks.scene.json",
+      "grupo": "89"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq013/scenes/versions/gold/mq013_00_punks.scene.json",
+      "grupo": "9"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq013/scenes/versions/gold/mq013_00_punks.scene.json",
+      "grupo": "34"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq013/scenes/versions/gold/mq013_00_punks.scene.json",
+      "grupo": "89"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq013/scenes/versions/patch0/mq013_00_punks.scene.json",
+      "grupo": "9"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq013/scenes/versions/patch0/mq013_00_punks.scene.json",
+      "grupo": "34"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq013/scenes/versions/patch0/mq013_00_punks.scene.json",
+      "grupo": "89"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_01_hook.scene.json",
+      "grupo": "22"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_03_second.scene.json",
+      "grupo": "20"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_05_third.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_07_fourth.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/gold/mq014_01_hook.scene.json",
+      "grupo": "22"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/gold/mq014_03_second.scene.json",
+      "grupo": "20"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/gold/mq014_05_third.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/gold/mq014_07_fourth.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch0/mq014_01_hook.scene.json",
+      "grupo": "22"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch0/mq014_03_second.scene.json",
+      "grupo": "20"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch0/mq014_05_third.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch0/mq014_07_fourth.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch1_2/mq014_01_hook.scene.json",
+      "grupo": "22"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch1_2/mq014_03_second.scene.json",
+      "grupo": "20"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch1_2/mq014_05_third.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch1_2/mq014_07_fourth.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch2_0/mq014_05_third.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch2_0/mq014_07_fourth.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch2_1/mq014_01_hook.scene.json",
+      "grupo": "22"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/versions/patch2_1/mq014_03_second.scene.json",
+      "grupo": "20"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/mq015_03_restaurant.scene.json",
+      "grupo": "49"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/mq015_03_restaurant.scene.json",
+      "grupo": "54"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/mq015_03_restaurant.scene.json",
+      "grupo": "62"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/mq015_05_afterlife.scene.json",
+      "grupo": "11"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/mq015_05_afterlife.scene.json",
+      "grupo": "40"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/mq015_05_afterlife.scene.json",
+      "grupo": "61"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/mq015_05_afterlife.scene.json",
+      "grupo": "68"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/gold/mq015_03_restaurant.scene.json",
+      "grupo": "49"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/gold/mq015_03_restaurant.scene.json",
+      "grupo": "54"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/gold/mq015_03_restaurant.scene.json",
+      "grupo": "62"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/gold/mq015_05_afterlife.scene.json",
+      "grupo": "11"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/gold/mq015_05_afterlife.scene.json",
+      "grupo": "40"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/gold/mq015_05_afterlife.scene.json",
+      "grupo": "61"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/gold/mq015_05_afterlife.scene.json",
+      "grupo": "68"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/patch1_2/mq015_03_restaurant.scene.json",
+      "grupo": "49"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/patch1_2/mq015_03_restaurant.scene.json",
+      "grupo": "54"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/patch1_2/mq015_03_restaurant.scene.json",
+      "grupo": "62"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/patch1_3/mq015_03_restaurant.scene.json",
+      "grupo": "49"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/patch1_3/mq015_03_restaurant.scene.json",
+      "grupo": "54"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/patch1_3/mq015_03_restaurant.scene.json",
+      "grupo": "62"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/patch2_0/mq015_05_afterlife.scene.json",
+      "grupo": "11"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/patch2_0/mq015_05_afterlife.scene.json",
+      "grupo": "40"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/patch2_0/mq015_05_afterlife.scene.json",
+      "grupo": "61"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/versions/patch2_0/mq015_05_afterlife.scene.json",
+      "grupo": "68"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq017/scenes/mq017_streetkid_02_reunion.scene.json",
+      "grupo": "23"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq017/scenes/versions/gold/mq017_streetkid_02_reunion.scene.json",
+      "grupo": "23"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq017/scenes/versions/patch2_0/mq017_streetkid_02_reunion.scene.json",
+      "grupo": "23"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq018/scenes/mq018_02_fortuneteller.scene.json",
+      "grupo": "1078"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq018/scenes/mq018_03_call02.scene.json",
+      "grupo": "21"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq018/scenes/versions/gold/mq018_02_fortuneteller.scene.json",
+      "grupo": "1078"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq018/scenes/versions/gold/mq018_03_call02.scene.json",
+      "grupo": "21"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq018/scenes/versions/patch1_3/mq018_02_fortuneteller.scene.json",
+      "grupo": "1078"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq018/scenes/versions/patch1_3/mq018_03_call02.scene.json",
+      "grupo": "21"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/mq019_03_night_club.scene.json",
+      "grupo": "19"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/mq019_03_night_club.scene.json",
+      "grupo": "182"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/mq019_03_night_club.scene.json",
+      "grupo": "251"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/mq019_04_manager.scene.json",
+      "grupo": "4"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/mq019_04_manager.scene.json",
+      "grupo": "96"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/mq019_05_holocall.scene.json",
+      "grupo": "136"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/mq019_06_finale.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/gold/mq019_03_night_club.scene.json",
+      "grupo": "19"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/gold/mq019_03_night_club.scene.json",
+      "grupo": "182"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/gold/mq019_03_night_club.scene.json",
+      "grupo": "251"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/gold/mq019_04_manager.scene.json",
+      "grupo": "4"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/gold/mq019_04_manager.scene.json",
+      "grupo": "96"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/gold/mq019_05_holocall.scene.json",
+      "grupo": "136"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/gold/mq019_06_finale.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/patch0/mq019_03_night_club.scene.json",
+      "grupo": "19"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/patch0/mq019_03_night_club.scene.json",
+      "grupo": "182"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/patch0/mq019_03_night_club.scene.json",
+      "grupo": "251"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/patch0/mq019_05_holocall.scene.json",
+      "grupo": "136"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/patch1_3/mq019_06_finale.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq019/scenes/versions/patch2_0/mq019_05_holocall.scene.json",
+      "grupo": "136"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq021/scenes/mq021_02_hospital_meeting.scene.json",
+      "grupo": "33"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq021/scenes/mq021_03_ending.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq021/scenes/versions/gold/mq021_02_hospital_meeting.scene.json",
+      "grupo": "33"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq021/scenes/versions/gold/mq021_03_ending.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq021/scenes/versions/patch1_2/mq021_02_hospital_meeting.scene.json",
+      "grupo": "33"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq021/scenes/versions/patch1_2/mq021_03_ending.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq022/scenes/mq022_01_diner.scene.json",
+      "grupo": "104"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq022/scenes/versions/gold/mq022_01_diner.scene.json",
+      "grupo": "104"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq022/scenes/versions/patch1_3/mq022_01_diner.scene.json",
+      "grupo": "104"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq023/scenes/mq023_03_street_vendor.scene.json",
+      "grupo": "9"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq023/scenes/mq023_03_street_vendor.scene.json",
+      "grupo": "21"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq023/scenes/mq023_03_street_vendor.scene.json",
+      "grupo": "88"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq023/scenes/versions/gold/mq023_03_street_vendor.scene.json",
+      "grupo": "9"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq023/scenes/versions/gold/mq023_03_street_vendor.scene.json",
+      "grupo": "21"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq023/scenes/versions/gold/mq023_03_street_vendor.scene.json",
+      "grupo": "88"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq023/scenes/versions/patch1_3/mq023_03_street_vendor.scene.json",
+      "grupo": "9"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq023/scenes/versions/patch1_3/mq023_03_street_vendor.scene.json",
+      "grupo": "21"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq023/scenes/versions/patch1_3/mq023_03_street_vendor.scene.json",
+      "grupo": "88"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/mq024_02_meet_sandra.scene.json",
+      "grupo": "12"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/mq024_02_meet_sandra.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/mq024_02_meet_sandra.scene.json",
+      "grupo": "25"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/mq024_02_meet_sandra.scene.json",
+      "grupo": "29"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/mq024_02_meet_sandra.scene.json",
+      "grupo": "94"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/gold/mq024_02_meet_sandra.scene.json",
+      "grupo": "12"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/gold/mq024_02_meet_sandra.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/gold/mq024_02_meet_sandra.scene.json",
+      "grupo": "25"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/gold/mq024_02_meet_sandra.scene.json",
+      "grupo": "29"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/gold/mq024_02_meet_sandra.scene.json",
+      "grupo": "94"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch1_2/mq024_02_meet_sandra.scene.json",
+      "grupo": "12"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch1_2/mq024_02_meet_sandra.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch1_2/mq024_02_meet_sandra.scene.json",
+      "grupo": "25"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch1_2/mq024_02_meet_sandra.scene.json",
+      "grupo": "29"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch1_2/mq024_02_meet_sandra.scene.json",
+      "grupo": "94"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch1_3/mq024_02_meet_sandra.scene.json",
+      "grupo": "12"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch1_3/mq024_02_meet_sandra.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch1_3/mq024_02_meet_sandra.scene.json",
+      "grupo": "25"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch1_3/mq024_02_meet_sandra.scene.json",
+      "grupo": "29"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch1_3/mq024_02_meet_sandra.scene.json",
+      "grupo": "94"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch2_0/mq024_02_meet_sandra.scene.json",
+      "grupo": "12"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch2_0/mq024_02_meet_sandra.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch2_0/mq024_02_meet_sandra.scene.json",
+      "grupo": "25"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch2_0/mq024_02_meet_sandra.scene.json",
+      "grupo": "29"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq024/scenes/versions/patch2_0/mq024_02_meet_sandra.scene.json",
+      "grupo": "94"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/mq025_03_arroyo.scene.json",
+      "grupo": "10"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/mq025_05_glen.scene.json",
+      "grupo": "93"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/mq025_06_pacifica.scene.json",
+      "grupo": "91"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/mq025_08_finale.scene.json",
+      "grupo": "268"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/mq025_08_finale.scene.json",
+      "grupo": "504"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/gold/mq025_03_arroyo.scene.json",
+      "grupo": "10"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/gold/mq025_05_glen.scene.json",
+      "grupo": "93"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/gold/mq025_06_pacifica.scene.json",
+      "grupo": "91"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/gold/mq025_08_finale.scene.json",
+      "grupo": "268"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/gold/mq025_08_finale.scene.json",
+      "grupo": "504"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/patch0/mq025_05_glen.scene.json",
+      "grupo": "93"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/patch0/mq025_06_pacifica.scene.json",
+      "grupo": "91"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/patch1_2/mq025_03_arroyo.scene.json",
+      "grupo": "10"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/patch1_2/mq025_05_glen.scene.json",
+      "grupo": "93"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/patch1_2/mq025_06_pacifica.scene.json",
+      "grupo": "91"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/patch1_2/mq025_08_finale.scene.json",
+      "grupo": "268"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/versions/patch1_2/mq025_08_finale.scene.json",
+      "grupo": "504"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq026/scenes/mq026_03_nomad.scene.json",
+      "grupo": "45"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq026/scenes/versions/gold/mq026_03_nomad.scene.json",
+      "grupo": "45"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq026/scenes/versions/patch1_2/mq026_03_nomad.scene.json",
+      "grupo": "45"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq029/scenes/mq029_01_james.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq029/scenes/versions/gold/mq029_01_james.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq029/scenes/versions/patch1_3/mq029_01_james.scene.json",
+      "grupo": "57"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq036/scenes/mq036_stefan_dialogues.scene.json",
+      "grupo": "60"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq036/scenes/mq036_stefan_dialogues.scene.json",
+      "grupo": "121"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq036/scenes/versions/gold/mq036_stefan_dialogues.scene.json",
+      "grupo": "60"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq036/scenes/versions/gold/mq036_stefan_dialogues.scene.json",
+      "grupo": "121"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq036/scenes/versions/patch1_2/mq036_stefan_dialogues.scene.json",
+      "grupo": "60"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq036/scenes/versions/patch1_2/mq036_stefan_dialogues.scene.json",
+      "grupo": "121"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq037/scenes/mq037_01_brendan_scenes.scene.json",
+      "grupo": "130"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq037/scenes/versions/gold/mq037_01_brendan_scenes.scene.json",
+      "grupo": "130"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq037/scenes/versions/patch0/mq037_01_brendan_scenes.scene.json",
+      "grupo": "130"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/mq040_01_bar.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/mq040_01_bar.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/mq040_03_ripperdoc.scene.json",
+      "grupo": "17"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/mq040_03_ripperdoc.scene.json",
+      "grupo": "81"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/mq040_03_ripperdoc.scene.json",
+      "grupo": "130"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/gold/mq040_01_bar.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/gold/mq040_01_bar.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/gold/mq040_03_ripperdoc.scene.json",
+      "grupo": "17"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/gold/mq040_03_ripperdoc.scene.json",
+      "grupo": "81"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/gold/mq040_03_ripperdoc.scene.json",
+      "grupo": "130"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/patch0/mq040_01_bar.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/patch0/mq040_01_bar.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/patch0/mq040_03_ripperdoc.scene.json",
+      "grupo": "17"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/patch0/mq040_03_ripperdoc.scene.json",
+      "grupo": "81"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/patch0/mq040_03_ripperdoc.scene.json",
+      "grupo": "130"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/patch1_2/mq040_03_ripperdoc.scene.json",
+      "grupo": "17"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/patch1_2/mq040_03_ripperdoc.scene.json",
+      "grupo": "81"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/patch1_2/mq040_03_ripperdoc.scene.json",
+      "grupo": "130"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/patch1_3/mq040_01_bar.scene.json",
+      "grupo": "18"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/versions/patch1_3/mq040_01_bar.scene.json",
+      "grupo": "71"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq041/scenes/mq041_corpo_02_confrontation.scene.json",
+      "grupo": "41"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq041/scenes/mq041_corpo_02_confrontation.scene.json",
+      "grupo": "185"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq041/scenes/versions/gold/mq041_corpo_02_confrontation.scene.json",
+      "grupo": "41"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq041/scenes/versions/gold/mq041_corpo_02_confrontation.scene.json",
+      "grupo": "185"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq041/scenes/versions/patch0/mq041_corpo_02_confrontation.scene.json",
+      "grupo": "41"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq041/scenes/versions/patch0/mq041_corpo_02_confrontation.scene.json",
+      "grupo": "185"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq041/scenes/versions/patch1_2/mq041_corpo_02_confrontation.scene.json",
+      "grupo": "41"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq041/scenes/versions/patch1_2/mq041_corpo_02_confrontation.scene.json",
+      "grupo": "185"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq042/scenes/mq042_nomad_02_car_found.scene.json",
+      "grupo": "115"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq042/scenes/versions/gold/mq042_nomad_02_car_found.scene.json",
+      "grupo": "115"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq042/scenes/versions/patch0/mq042_nomad_02_car_found.scene.json",
+      "grupo": "115"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq042/scenes/versions/patch1_2/mq042_nomad_02_car_found.scene.json",
+      "grupo": "115"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/minor_quests/mq042/scenes/versions/patch1_3/mq042_nomad_02_car_found.scene.json",
+      "grupo": "115"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_07a_final_choice.scene.json",
+      "grupo": "88"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq006/scenes/versions/gold/sq006_07a_final_choice.scene.json",
+      "grupo": "88"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq006/scenes/versions/patch1_3/sq006_07a_final_choice.scene.json",
+      "grupo": "88"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_05b_market_interview.scene.json",
+      "grupo": "61"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06a_rqr_ext.scene.json",
+      "grupo": "6"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "24"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/versions/gold/sq012_05b_market_interview.scene.json",
+      "grupo": "61"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/versions/gold/sq012_06a_rqr_ext.scene.json",
+      "grupo": "6"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/versions/gold/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "24"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/versions/patch0/sq012_05b_market_interview.scene.json",
+      "grupo": "61"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/versions/patch0/sq012_06a_rqr_ext.scene.json",
+      "grupo": "6"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/versions/patch0/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "24"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_05_car_chase.scene.json",
+      "grupo": "14"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_08_club_outside.scene.json",
+      "grupo": "131"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_10_us_crack_intro.scene.json",
+      "grupo": "292"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_10_us_crack_intro.scene.json",
+      "grupo": "341"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_10_us_crack_intro.scene.json",
+      "grupo": "352"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/versions/gold/sq017_05_car_chase.scene.json",
+      "grupo": "14"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/versions/gold/sq017_08_club_outside.scene.json",
+      "grupo": "131"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/versions/gold/sq017_10_us_crack_intro.scene.json",
+      "grupo": "292"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/versions/gold/sq017_10_us_crack_intro.scene.json",
+      "grupo": "341"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/versions/gold/sq017_10_us_crack_intro.scene.json",
+      "grupo": "352"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/versions/patch0/sq017_05_car_chase.scene.json",
+      "grupo": "14"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/versions/patch0/sq017_10_us_crack_intro.scene.json",
+      "grupo": "292"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/versions/patch0/sq017_10_us_crack_intro.scene.json",
+      "grupo": "341"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/versions/patch0/sq017_10_us_crack_intro.scene.json",
+      "grupo": "352"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_03_funeral.scene.json",
+      "grupo": "613"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_03_funeral.scene.json",
+      "grupo": "1048"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_03a_misty.scene.json",
+      "grupo": "231"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/versions/gold/sq018_03_funeral.scene.json",
+      "grupo": "613"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/versions/gold/sq018_03_funeral.scene.json",
+      "grupo": "1048"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/versions/gold/sq018_03a_misty.scene.json",
+      "grupo": "231"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/versions/patch0/sq018_03_funeral.scene.json",
+      "grupo": "613"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/versions/patch0/sq018_03_funeral.scene.json",
+      "grupo": "1048"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/versions/patch1_2/sq018_03_funeral.scene.json",
+      "grupo": "613"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/versions/patch1_2/sq018_03_funeral.scene.json",
+      "grupo": "1048"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/versions/patch1_2/sq018_03a_misty.scene.json",
+      "grupo": "231"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/versions/patch1_3/sq018_03_funeral.scene.json",
+      "grupo": "613"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/versions/patch1_3/sq018_03_funeral.scene.json",
+      "grupo": "1048"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/sq021_07_ride_back.scene.json",
+      "grupo": "502"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/sq021_11_finale.scene.json",
+      "grupo": "163"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/sq021_11_finale.scene.json",
+      "grupo": "318"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/gold/sq021_07_ride_back.scene.json",
+      "grupo": "502"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/gold/sq021_11_finale.scene.json",
+      "grupo": "163"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/gold/sq021_11_finale.scene.json",
+      "grupo": "318"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/patch0/sq021_07_ride_back.scene.json",
+      "grupo": "502"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/patch0/sq021_11_finale.scene.json",
+      "grupo": "163"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/patch0/sq021_11_finale.scene.json",
+      "grupo": "318"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/patch1_2/sq021_07_ride_back.scene.json",
+      "grupo": "502"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/patch1_3/sq021_07_ride_back.scene.json",
+      "grupo": "502"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/patch1_3/sq021_11_finale.scene.json",
+      "grupo": "163"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/patch1_3/sq021_11_finale.scene.json",
+      "grupo": "318"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/patch2_0/sq021_07_ride_back.scene.json",
+      "grupo": "502"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/patch2_0/sq021_11_finale.scene.json",
+      "grupo": "163"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/versions/patch2_0/sq021_11_finale.scene.json",
+      "grupo": "318"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_03_call.scene.json",
+      "grupo": "225"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_04_glorias_house.scene.json",
+      "grupo": "408"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_07_restaurant.scene.json",
+      "grupo": "655"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_10_bd_studio.scene.json",
+      "grupo": "243"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_10_bd_studio.scene.json",
+      "grupo": "285"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_10_bd_studio.scene.json",
+      "grupo": "288"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_10_bd_studio.scene.json",
+      "grupo": "934"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_10_bd_studio.scene.json",
+      "grupo": "942"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_10_bd_studio.scene.json",
+      "grupo": "953"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_10_bd_studio.scene.json",
+      "grupo": "958"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_10_bd_studio.scene.json",
+      "grupo": "969"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_10_bd_studio.scene.json",
+      "grupo": "974"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_11_01a_after_chase.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_11_01a_after_chase.scene.json",
+      "grupo": "16"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_11_01a_after_chase.scene.json",
+      "grupo": "100"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_03_call.scene.json",
+      "grupo": "225"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_04_glorias_house.scene.json",
+      "grupo": "408"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_07_restaurant.scene.json",
+      "grupo": "655"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_10_bd_studio.scene.json",
+      "grupo": "243"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_10_bd_studio.scene.json",
+      "grupo": "285"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_10_bd_studio.scene.json",
+      "grupo": "288"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_10_bd_studio.scene.json",
+      "grupo": "934"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_10_bd_studio.scene.json",
+      "grupo": "942"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_10_bd_studio.scene.json",
+      "grupo": "953"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_10_bd_studio.scene.json",
+      "grupo": "958"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_10_bd_studio.scene.json",
+      "grupo": "969"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_10_bd_studio.scene.json",
+      "grupo": "974"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_11_01a_after_chase.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/gold/sq023_11_01a_after_chase.scene.json",
+      "grupo": "16"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_03_call.scene.json",
+      "grupo": "225"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_04_glorias_house.scene.json",
+      "grupo": "408"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_07_restaurant.scene.json",
+      "grupo": "655"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_10_bd_studio.scene.json",
+      "grupo": "243"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_10_bd_studio.scene.json",
+      "grupo": "285"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_10_bd_studio.scene.json",
+      "grupo": "288"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_10_bd_studio.scene.json",
+      "grupo": "934"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_10_bd_studio.scene.json",
+      "grupo": "942"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_10_bd_studio.scene.json",
+      "grupo": "953"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_10_bd_studio.scene.json",
+      "grupo": "958"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_10_bd_studio.scene.json",
+      "grupo": "969"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_10_bd_studio.scene.json",
+      "grupo": "974"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_11_01a_after_chase.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch0/sq023_11_01a_after_chase.scene.json",
+      "grupo": "16"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_2/sq023_04_glorias_house.scene.json",
+      "grupo": "408"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_3/sq023_04_glorias_house.scene.json",
+      "grupo": "408"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_3/sq023_07_restaurant.scene.json",
+      "grupo": "655"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_3/sq023_10_bd_studio.scene.json",
+      "grupo": "243"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_3/sq023_10_bd_studio.scene.json",
+      "grupo": "285"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_3/sq023_10_bd_studio.scene.json",
+      "grupo": "288"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_3/sq023_10_bd_studio.scene.json",
+      "grupo": "934"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_3/sq023_10_bd_studio.scene.json",
+      "grupo": "942"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_3/sq023_10_bd_studio.scene.json",
+      "grupo": "953"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_3/sq023_10_bd_studio.scene.json",
+      "grupo": "958"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_3/sq023_10_bd_studio.scene.json",
+      "grupo": "969"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch1_3/sq023_10_bd_studio.scene.json",
+      "grupo": "974"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch2_0/sq023_04_glorias_house.scene.json",
+      "grupo": "408"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch2_0/sq023_07_restaurant.scene.json",
+      "grupo": "655"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch2_0/sq023_11_01a_after_chase.scene.json",
+      "grupo": "13"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/versions/patch2_0/sq023_11_01a_after_chase.scene.json",
+      "grupo": "16"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_01b_claire_afterlife.scene.json",
+      "grupo": "97"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_01b_claire_afterlife.scene.json",
+      "grupo": "98"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end.scene.json",
+      "grupo": "157"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end.scene.json",
+      "grupo": "321"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_05b_trauma_team.scene.json",
+      "grupo": "227"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/versions/gold/sq024_01b_claire_afterlife.scene.json",
+      "grupo": "97"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/versions/gold/sq024_01b_claire_afterlife.scene.json",
+      "grupo": "98"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/versions/gold/sq024_02b_santo_domingo_race_end.scene.json",
+      "grupo": "157"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/versions/gold/sq024_02b_santo_domingo_race_end.scene.json",
+      "grupo": "321"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/versions/gold/sq024_05b_trauma_team.scene.json",
+      "grupo": "227"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/versions/patch0/sq024_01b_claire_afterlife.scene.json",
+      "grupo": "97"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/versions/patch0/sq024_01b_claire_afterlife.scene.json",
+      "grupo": "98"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq025/scenes/sq025_10_resolution.scene.json",
+      "grupo": "8"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq025/scenes/versions/gold/sq025_10_resolution.scene.json",
+      "grupo": "8"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_02_holocall_judy.scene.json",
+      "grupo": "40"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_08_plan.scene.json",
+      "grupo": "1114"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_13_hiromi.scene.json",
+      "grupo": "305"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_13_hiromi.scene.json",
+      "grupo": "360"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_13_hiromi.scene.json",
+      "grupo": "466"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_13_hiromi.scene.json",
+      "grupo": "472"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_13_hiromi.scene.json",
+      "grupo": "493"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/versions/gold/sq026_02_holocall_judy.scene.json",
+      "grupo": "40"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/versions/gold/sq026_08_plan.scene.json",
+      "grupo": "1114"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/versions/gold/sq026_13_hiromi.scene.json",
+      "grupo": "305"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/versions/gold/sq026_13_hiromi.scene.json",
+      "grupo": "360"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/versions/gold/sq026_13_hiromi.scene.json",
+      "grupo": "466"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/versions/gold/sq026_13_hiromi.scene.json",
+      "grupo": "472"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/versions/gold/sq026_13_hiromi.scene.json",
+      "grupo": "493"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/versions/patch0/sq026_08_plan.scene.json",
+      "grupo": "1114"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_02_panam_and_santiago.scene.json",
+      "grupo": "576"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_03_saul_whistleblowing.scene.json",
+      "grupo": "12"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/versions/gold/sq027_02_panam_and_santiago.scene.json",
+      "grupo": "576"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/versions/gold/sq027_03_saul_whistleblowing.scene.json",
+      "grupo": "12"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/versions/patch0/sq027_02_panam_and_santiago.scene.json",
+      "grupo": "576"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/versions/patch0/sq027_03_saul_whistleblowing.scene.json",
+      "grupo": "12"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/versions/patch1_2/sq027_02_panam_and_santiago.scene.json",
+      "grupo": "576"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/versions/patch2_0/sq027_02_panam_and_santiago.scene.json",
+      "grupo": "576"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq031/scenes/sq031_04_grayson.scene.json",
+      "grupo": "133"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq031/scenes/versions/gold/sq031_04_grayson.scene.json",
+      "grupo": "133"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq031/scenes/versions/patch0/sq031_04_grayson.scene.json",
+      "grupo": "133"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq031/scenes/versions/patch1_2/sq031_04_grayson.scene.json",
+      "grupo": "133"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/side_quests/sq031/scenes/versions/patch2_0/sq031_04_grayson.scene.json",
+      "grupo": "133"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/versions/gold/victor_vector_default.scene.json",
+      "grupo": "4"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/versions/gold/victor_vector_default.scene.json",
+      "grupo": "351"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/versions/gold/victor_vector_default.scene.json",
+      "grupo": "434"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/versions/patch1_2/victor_vector_default.scene.json",
+      "grupo": "4"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/versions/patch1_2/victor_vector_default.scene.json",
+      "grupo": "351"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/versions/patch1_2/victor_vector_default.scene.json",
+      "grupo": "434"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/versions/patch1_5/victor_vector_default.scene.json",
+      "grupo": "351"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/versions/patch1_5/victor_vector_default.scene.json",
+      "grupo": "434"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/versions/patch1_5/victor_vector_default.scene.json",
+      "grupo": "840"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/victor_vector_default.scene.json",
+      "grupo": "351"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/victor_vector_default.scene.json",
+      "grupo": "434"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/victor_vector_default.scene.json",
+      "grupo": "840"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/mini_world_stories/combat_zone/mws_cz_14/scenes/mws_cz_14_robot_interactions.scene.json",
+      "grupo": "191"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_01/scenes/sts_ep1_01_final.scene.json",
+      "grupo": "67"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_01/scenes/sts_ep1_01_final.scene.json",
+      "grupo": "103"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_01/scenes/sts_ep1_01_final.scene.json",
+      "grupo": "243"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_01/scenes/sts_ep1_01_final.scene.json",
+      "grupo": "501"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_01/scenes/sts_ep1_01_final.scene.json",
+      "grupo": "213"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_03/scenes/sts_ep1_03_wagner_standoff.scene.json",
+      "grupo": "488"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_03/scenes/sts_ep1_03_wagner_standoff.scene.json",
+      "grupo": "558"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_03/scenes/sts_ep1_03_wagner_standoff.scene.json",
+      "grupo": "582"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_04/scenes/sts_ep1_04_hasan_final.scene.json",
+      "grupo": "48"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_04/scenes/sts_ep1_04_hasan_final.scene.json",
+      "grupo": "315"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_06_zembinsky/scenes/sts_ep1_06_client.scene.json",
+      "grupo": "81"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_06_zembinsky/scenes/sts_ep1_06_drug_dealer.scene.json",
+      "grupo": "153"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_06_zembinsky/scenes/sts_ep1_06_george.scene.json",
+      "grupo": "1123"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_06_zembinsky/scenes/sts_ep1_06_george.scene.json",
+      "grupo": "1603"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_07/scenes/sts_ep1_07_final_meeting.scene.json",
+      "grupo": "59"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_07/scenes/sts_ep1_07_final_meeting.scene.json",
+      "grupo": "763"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_07/scenes/sts_ep1_07_final_meeting.scene.json",
+      "grupo": "1177"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_08/scenes/sts_ep1_08_client_ending.scene.json",
+      "grupo": "483"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_08/scenes/sts_ep1_08_target_meeting.scene.json",
+      "grupo": "1085"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_08/scenes/sts_ep1_08_target_meeting.scene.json",
+      "grupo": "1107"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_08/scenes/sts_ep1_08_target_meeting.scene.json",
+      "grupo": "2224"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_10/scenes/sts_ep1_10_dodger_garage_scene.scene.json",
+      "grupo": "874"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_10/scenes/versions/patch2_0/sts_ep1_10_dodger_garage_scene.scene.json",
+      "grupo": "874"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_10/scenes/versions/patch2_1/sts_ep1_10_dodger_garage_scene.scene.json",
+      "grupo": "874"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_final_scene.scene.json",
+      "grupo": "221"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_final_scene.scene.json",
+      "grupo": "547"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_fiona.scene.json",
+      "grupo": "653"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_fiona.scene.json",
+      "grupo": "1488"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_04_squot.scene.json",
+      "grupo": "3503"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_07_oath.scene.json",
+      "grupo": "2668"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_03_voodoo_boys.scene.json",
+      "grupo": "616"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_06b_paradise_technical_gameplay.scene.json",
+      "grupo": "160"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_07_finale.scene.json",
+      "grupo": "6853"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_08_reed_conversation.scene.json",
+      "grupo": "718"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/versions/patch2_0/q303_07_finale.scene.json",
+      "grupo": "6853"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_02c_car_rental_kids.scene.json",
+      "grupo": "644"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_02c_car_rental_kids.scene.json",
+      "grupo": "650"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_04_entering_stadium.scene.json",
+      "grupo": "545"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_05_garage.scene.json",
+      "grupo": "3474"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json",
+      "grupo": "265"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json",
+      "grupo": "422"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json",
+      "grupo": "1509"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/versions/patch2_0/q304_02c_car_rental_kids.scene.json",
+      "grupo": "644"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/versions/patch2_0/q304_02c_car_rental_kids.scene.json",
+      "grupo": "650"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/versions/patch2_0/q304_07_deal.scene.json",
+      "grupo": "265"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/versions/patch2_0/q304_07_deal.scene.json",
+      "grupo": "422"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/versions/patch2_0/q304_07_deal.scene.json",
+      "grupo": "1509"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_02e_sandra.scene.json",
+      "grupo": "43"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_10_songbird_finale.scene.json",
+      "grupo": "7"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_10_songbird_finale.scene.json",
+      "grupo": "328"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_10_songbird_finale.scene.json",
+      "grupo": "604"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_10_songbird_finale.scene.json",
+      "grupo": "737"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_10_songbird_finale.scene.json",
+      "grupo": "931"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_11_border_crossing.scene.json",
+      "grupo": "131"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_11_border_crossing.scene.json",
+      "grupo": "2619"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/versions/patch2_0/q305_02e_sandra.scene.json",
+      "grupo": "43"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_02_terminal_recon.scene.json",
+      "grupo": "974"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_09_monorail.scene.json",
+      "grupo": "846"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_09_monorail.scene.json",
+      "grupo": "2010"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+      "grupo": "2387"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+      "grupo": "2389"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+      "grupo": "3663"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+      "grupo": "3724"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+      "grupo": "5451"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_01_pickup.scene.json",
+      "grupo": "1719"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_01_pickup.scene.json",
+      "grupo": "1479"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq301/scenes/mq301_03_delivery.scene.json",
+      "grupo": "1809"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_02_linas_mansion.scene.json",
+      "grupo": "114"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_02_linas_mansion.scene.json",
+      "grupo": "120"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_03_finale.scene.json",
+      "grupo": "2033"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_05_bennett.scene.json",
+      "grupo": "35"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_06_kurts_wake.scene.json",
+      "grupo": "72"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_06_kurts_wake.scene.json",
+      "grupo": "82"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_06_kurts_wake.scene.json",
+      "grupo": "2256"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_07_end_holocall.scene.json",
+      "grupo": "73"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/versions/patch2_0/mq304_05_bennett.scene.json",
+      "grupo": "35"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/versions/patch2_0/mq304_06_kurts_wake.scene.json",
+      "grupo": "72"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/versions/patch2_0/mq304_06_kurts_wake.scene.json",
+      "grupo": "82"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/versions/patch2_0/mq304_06_kurts_wake.scene.json",
+      "grupo": "2256"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq305/scenes/mq305_05_outcome_mr_hands.scene.json",
+      "grupo": "141"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq306/scenes/mq306_01_intro.scene.json",
+      "grupo": "434"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq306/scenes/mq306_03_expo_ripper.scene.json",
+      "grupo": "78"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/minor_quests/mq306/scenes/mq306_03_expo_ripper.scene.json",
+      "grupo": "179"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/ep1/quest/tertiary_characters/default_dialogs/bill_default/sts_10_bill_default.scene.json",
+      "grupo": "21"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+      "grupo": "168"
+    },
+    {
+      "tipo": "cena",
+      "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+      "grupo": "174"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/wilson/mq011_holocall_hook/01_v_choice"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/stout/q003_stout_won/q003_02_ch_flirt"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/stout/q003_stout_won/q003_05_ch_sex"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/unknown/q305_haunted_weapon_breadcrumbs/q305_delay_v_reaction"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/sq029_rejected_holocall/sq029_02_ch_dinner"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq301_generators/mq301_01_ch_need_favour"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq301_generators/mq301_09_ch_save_lifes"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq301_generators/mq301_06b_ch_rogue_hint"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq057/08_hook_choice"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq057/12_choice_hook"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq057_newtry/v_message"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq057_newtry/02b_newtry_choice"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq057_newtry/02c_newtry_choice"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/rogue/sq031_after_motel/sq031_03_ch_grayson"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/rogue/sq031_movie/sq031_02_ch_understood"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/rogue/mq301_generators/mq301_01_ch_need_help"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/marianne/sq024_badlands_race_leaving/02_ch_continue"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/marianne/sq024_city_race_leaving_start/02_ch_continue"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/marianne/sq024_00_after_dam/01_ch_1"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/marianne/sq024_holocall_hook/01_ch"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/marianne/mq058_00_hook/00a_v_start"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/marianne/mq058_00_hook/02a_v1"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/marianne/mq058_00_hook/00b_v_start"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/marianne/mq058_00_hook/02b_v1"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/marianne/mq058_00_hook/02b_v2"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/jim/hunt/00_start_ch_01"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/jim/hunt/00_start_ch_restart"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/mr_hands/q305/q305_ambush_info"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/mr_hands/q304_gear_return/03_ch_return_items"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/kirk_sawyer/mq017_holocall_hook/01_ch_v"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/judy/mq303_tool/04_ch_v_additional"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/panam/mq301_transport/mq301_01_ch_transport_gig"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/muamar_el_capitan_reyes/mq049_about_david_01/01_ch_do_you_know_david"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/muamar_el_capitan_reyes/mq059/start_mq059"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/muamar_el_capitan_reyes/mq059/muamar_quit_choice"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/muamar_el_capitan_reyes/mq059/choice_v_readyquest"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/announcer_mq056/mq056_hook/02_response"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/carol/q305_ambush_gift/02_ch_response"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/nele_spranger/wst_ep1_09/v_where_are_you"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/mws_cz_14_robot/mws_cz_14_item1/mws_cz_14_item1_03_robot_thanks_accepting_transfer_request"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/mws_cz_14_robot/mws_cz_14_item2/mws_cz_14_item2_01_robot_thanks_v"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/mws_cz_14_robot/mws_cz_14_item3/mws_cz_14_item3_01_v_sends_data"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/mws_cz_14_robot/mws_cz_14_item4/mws_cz_14_item4_01_delivering_data"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/mws_cz_14_robot/mws_cz_14_item5/mws_cz_14_item5_03_vs_final_reply"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/reed/q305_ambush_info_message/00_info_for_reed"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/reed/q305_ambush_info_message/00_info_for_reed_nix"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/reed/q305_ambush_info_message/00_info_for_reed_sandra"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/reed/q305_ambush_info_message/00_info_for_reed_yoko"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/reed/q307_ready/ping_location"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/reed/q306_launchpad_retreated_scenario/05_v_answer_cure_offer"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/reed/q306_launchpad_retreated_scenario/06_v_answer_cure_offer_response_refuse"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/reed/q305_reed_payment_and_alex/3_reed_payment_ch"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/reed/q306_deal_denied/02_ch_v_answers"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/orbital_air/impulse/invitation_ch"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/lina_malina/money/money_transfer"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/dan_taylor/q304_car_retrieval/m1_1"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/dan_taylor/q304_car_retrieval/message2_answer"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/dan_taylor/q304_car_retrieval/message3_answer"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/dan_taylor/q304_car_retrieval/message4_answer"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/dan_taylor/q304_car_retrieval/message_purgedata_answer"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/alex/q304_heart_to_heart_intro/05_ch_about_visit"
+    },
+    {
+      "tipo": "sms",
+      "arquivo": "ep1/journal/cooked_journal.journal.json",
+      "grupo": "contacts/alex/q304_heart_to_heart_intro/08_ch_about_visit_2"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
   "classes": {
-    "LIVRE": 1678,
-    "COSMÉTICO": 37,
+    "LIVRE": 2089,
+    "COSMÉTICO": 40,
     "DESCARTADO": 7883,
-    "REVISAR": 2794
+    "REVISAR": 2380
   },
   "por_tipo": {
     "cena": {
@@ -13,10 +13,10 @@
       "REVISAR": 2299
     },
     "sms": {
-      "LIVRE": 119,
-      "COSMÉTICO": 0,
+      "LIVRE": 530,
+      "COSMÉTICO": 3,
       "DESCARTADO": 179,
-      "REVISAR": 495
+      "REVISAR": 81
     }
   },
   "grupos_no_diario_por_tipo": {
@@ -24,6 +24,14 @@
   },
   "fatos_com_referencia": 14322,
   "automaticas": 0,
-  "regras_existentes": 299,
-  "pendentes": 2495
+  "regras_existentes": 310,
+  "regras_existentes_total": 310,
+  "pendentes": 2070,
+  "revisado_por_missao": 42,
+  "por_prioridade": {
+    "1": 592,
+    "2": 238,
+    "3": 1198,
+    "revisado_por_missao": 42
+  }
 }

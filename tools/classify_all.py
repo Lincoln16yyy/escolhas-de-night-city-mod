@@ -30,6 +30,10 @@ BOUNDS = {
 }
 INTERNAL = re.compile(r"/(?:versions|test|tests|debug|cut_content)/|chicken_?test|_quest_setup\.scene|/e3_20")
 CLASSES = ("LIVRE", "COSMÉTICO", "DESCARTADO", "REVISAR")
+PHONE_CLASSES = {
+    "gameJournalPhoneMessage", "gameJournalPhoneChoiceGroup",
+    "gameJournalPhoneChoiceEntry", "gameJournalPhoneConversation",
+}
 
 
 def root(data):
@@ -65,6 +69,54 @@ def canonical(value):
     if isinstance(value, list):
         return [canonical(child) for child in value]
     return value
+
+
+def consequence_signals(row, reads):
+    """Per-option consequences, ignoring phone message routing."""
+    signals = []
+    for option in row["opcoes"]:
+        found = set()
+        for effect in option.get("acoes", []):
+            kind = effect["tipo"]
+            data = unwrap(effect["dados"])
+            if kind in ("recompensa", "item"):
+                found.add((kind, json.dumps(canonical(data), sort_keys=True,
+                                            ensure_ascii=False)))
+            elif kind == "fato":
+                name = data.get("factName")
+                if isinstance(name, str) and name and name != "None":
+                    found.add(("fato", name, name in reads))
+            elif kind == "diario":
+                path = unwrap(data.get("path"))
+                if path.get("className") not in PHONE_CLASSES:
+                    found.add(("diario", path.get("className", ""),
+                               path.get("realPath", ""), data.get("state", "")))
+        signals.append(found)
+    return signals
+
+
+def risk_priority(row, reads, phase_reads):
+    """Classify pending groups by the consequence that still needs review."""
+    signals = consequence_signals(row, reads)
+    union = set.union(*signals)
+    delta = union - set.intersection(*signals)
+    rewards = sorted({kind for kind, *_ in delta if kind in ("recompensa", "item")})
+    facts = sorted({item[1] for item in delta
+                    if item[0] == "fato" and item[1] in phase_reads})
+    journals = sorted({kind for kind, *_ in delta if kind == "diario"})
+    if rewards or facts:
+        parts = []
+        if rewards:
+            parts.append("/".join(rewards))
+        if facts:
+            shown = ", ".join(facts[:3])
+            if len(facts) > 3:
+                shown += f" (+{len(facts) - 3})"
+            parts.append("fato lido: " + shown)
+        return 1, "; ".join(parts)
+    if journals:
+        return 2, "diário: " + ", ".join(journals)
+    return 3, "continuação ou evidência incompleta"
 
 
 def action(node):
@@ -220,7 +272,32 @@ def record(kind, source, group, options, outcomes, unreachable=False):
                 outcomes=outcomes, sem_alcance=unreachable)
 
 
-def classify(row, reads):
+def classify_sms(row, reads, references=None, marked=frozenset()):
+    """SMS: phone routing is not a consequence; no quest signal means LIVRE.
+
+    A group that already carries an installed hint is never declared LIVRE:
+    the hint may rest on a message flow that the static phase walk cannot see.
+    """
+    options = row["opcoes"]
+    captions = [t for o in options for locale in ("text_en", "text_ptbr") for t in o[locale]]
+    signals = consequence_signals(row, reads)
+    if all(signal == signals[0] for signal in signals):
+        if marked.intersection(captions):
+            return "REVISAR", "regra existente: dica instalada em PhoneHints.reds"
+        return "LIVRE", "sem sinal de consequência nas fases"
+    if not captions:
+        return "REVISAR", "texto indisponível com sinais diferentes"
+    union = set.union(*signals)
+    delta = union - set.intersection(*signals)
+    if delta and all(item[0] == "fato" and not item[2] for item in delta):
+        return "COSMÉTICO", "diferença restrita a fatos sem leitor no corpus"
+    found = references(row) if references else []
+    if found:
+        return "REVISAR", "consequência diferente; referência em " + ", ".join(found)
+    return "REVISAR", "consequência diferente sem referência externa"
+
+
+def classify(row, reads, references=None, marked=frozenset()):
     options = row["opcoes"]
     captions = [t for o in options for locale in ("text_en", "text_ptbr") for t in o[locale]]
     if INTERNAL.search(row["arquivo"]) or (
@@ -229,6 +306,8 @@ def classify(row, reads):
         return "DESCARTADO", "recurso interno ou variante arquivada"
     if len(options) < 2 or row["sem_alcance"]:
         return "DESCARTADO", "opção única ou todas as saídas vazias"
+    if row["tipo"] == "sms":
+        return classify_sms(row, reads, references, marked)
     if not captions or not row["outcomes"]:
         return "REVISAR", "texto ou grafo indisponível"
     results, boundaries = zip(*row["outcomes"])
@@ -246,14 +325,70 @@ def classify(row, reads):
     return "REVISAR", "ações diferentes entre opções"
 
 
+def contact_references(paths):
+    pattern = re.compile(rb"contacts/[A-Za-z0-9_./-]+")
+    found = set()
+    for path in paths:
+        found.update(match.decode() for match in pattern.findall(path.read_bytes()))
+    return found
+
+
+def phase_references(exports):
+    return contact_references(
+        path for suffix in ("*.questphase.json", "*.quest.json")
+        for path in exports.rglob(suffix))
+
+
+def reference_finder(phase_refs, journal_refs):
+    def find(row):
+        group = row["grupo"]
+        ids = [o.get("id") for o in row["opcoes"] if o.get("id")]
+        needles = [group] + ids
+        found = []
+        if any(needle in phase_refs for needle in needles):
+            found.append("fase")
+        if any(needle in ref for ref in journal_refs for needle in ids
+               if ref != group and not ref.startswith(group + "/")):
+            found.append("diário")
+        roots = [
+            Path.home() / "Games/Cyberpunk2077/r6/tweaks",
+            Path.home() / "Games/Cyberpunk2077/r6/scripts",
+            Path("r6/tweaks"), Path("r6/scripts"),
+        ]
+        for root in roots:
+            if not root.exists():
+                continue
+            for path in root.rglob("*"):
+                if not path.is_file():
+                    continue
+                try:
+                    text = path.read_text(encoding="utf-8", errors="ignore")
+                except OSError:
+                    continue
+                if any(needle in text for needle in needles):
+                    found.append("tweak/script")
+                    return found
+        return found
+    return find
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("trace", "scenes", "phases", "phone", "journals", "output"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--hints", type=Path,
+                        default=Path("r6/scripts/EscolhasDeNightCity/PhoneHints.reds"),
+                        help="PhoneHints.reds with hints already installed")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
+    marked = frozenset()
+    if args.hints and args.hints.exists():
+        from audit_hints import hints
+        marked = frozenset(caption for _, captions, _, hint, _ in hints(args.hints)
+                           if hint for caption in captions)
     reads = set()
     phone = scan_phases(args.phases, reads)
+    phase_reads = set(reads)
     journals = sorted(args.journals.rglob("*.journal.json"))
     journal_types = Counter()
     for journal in journals:
@@ -263,24 +398,37 @@ def main():
                              o.get("$type", "").startswith("gameJournal") and "ChoiceGroup" in o["$type"])
     rows = list(scene_records(args.trace, args.scenes, reads))
     rows.extend(phone_records(args.phone, phone))
+    find_references = reference_finder(phase_references(args.phases),
+                                       contact_references(journals))
     counts = defaultdict(Counter)
-    with (args.output / "classificacao.jsonl").open("w", encoding="utf-8") as detail, (
-        args.output / "pendentes.csv"
-    ).open("w", newline="", encoding="utf-8") as pending:
-        writer = csv.writer(pending)
-        writer.writerow(["tipo", "arquivo", "grupo", "motivo", "ids_das_opcoes"])
+    pending_rows = []
+    with (args.output / "classificacao.jsonl").open("w", encoding="utf-8") as detail:
         for row in rows:
-            label, reason = classify(row, reads)
-            counts[row["tipo"]][label] += 1
             options = row["opcoes"]
-            for option, (effects, limits) in zip(options, row.pop("outcomes")):
+            for option, (effects, limits) in zip(options, row["outcomes"]):
                 option["acoes"] = [{"tipo": kind, "dados": json.loads(payload)}
                                    for kind, payload in sorted(effects)]
                 option["limites"] = sorted(limits)
-            detail.write(json.dumps(dict(row, classe=label, motivo=reason), ensure_ascii=False) + "\n")
+            label, reason = classify(row, reads, find_references, marked)
+            if label == "REVISAR" and reason.startswith("regra existente"):
+                priority, risk = 0, "dica instalada em SMS; conferir se a resposta muda objetivo ou recompensa"
+            else:
+                priority, risk = (risk_priority(row, reads, phase_reads)
+                                  if label == "REVISAR" else (0, ""))
+            counts[row["tipo"]][label] += 1
+            row.pop("outcomes")
+            detail.write(json.dumps(dict(row, classe=label, motivo=reason,
+                                         prioridade=priority, motivo_prioridade=risk),
+                                    ensure_ascii=False) + "\n")
             if label == "REVISAR":
-                writer.writerow([row["tipo"], row["arquivo"], row["grupo"], reason,
-                                 json.dumps([o.get("id", o.get("string_id")) for o in options])])
+                pending_rows.append([row["tipo"], row["arquivo"], row["grupo"], priority,
+                                     risk or reason,
+                                     json.dumps([o.get("id", o.get("string_id")) for o in options])])
+    pending_rows.sort(key=lambda entry: (entry[3], entry[0], entry[1], str(entry[2])))
+    with (args.output / "pendentes.csv").open("w", newline="", encoding="utf-8") as pending:
+        writer = csv.writer(pending, lineterminator="\n")
+        writer.writerow(["tipo", "arquivo", "grupo", "prioridade", "motivo", "ids_das_opcoes"])
+        writer.writerows(pending_rows)
     totals = Counter()
     for tally in counts.values():
         totals.update(tally)

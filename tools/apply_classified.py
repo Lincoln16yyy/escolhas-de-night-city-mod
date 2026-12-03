@@ -142,31 +142,53 @@ def main():
     captions = build_menu_index(rows)
     blocks = defaultdict(list)
     automatic = []
-    existing = pending = 0
+    existing_by_key = {}
+    installed_keys = set()
+    pending_rows = []
+    existing = 0
+    for row in rows:
+        kind, file, group = route_key(row)
+        phone_match = kind == "sms" and all(any(
+            set(cases).intersection(t for o in row["opcoes"] for t in o[locale])
+            and guard_holds(guard, set()) for _, cases, guard, _, _ in phone_rules
+        ) for locale in ("text_en", "text_ptbr"))
+        # SMS that already carry an installed hint are existing rules, not pending
+        # work: the classifier labels them so they are counted on the existing side.
+        installed_sms = kind == "sms" and row.get("motivo", "").startswith("regra existente")
+        has_existing = installed_sms or ((kind == "cena" and (file, group) in covered)
+                                          or phone_match)
+        if has_existing:
+            existing_by_key[(kind, file, group)] = {"tipo": kind, "arquivo": file, "grupo": group}
+        if installed_sms:
+            installed_keys.add((kind, file, group))
+        if row["classe"] != "REVISAR":
+            continue
+        if has_existing:
+            existing += 1
+            continue
+        selected = choose(row)
+        if selected and (cases := make_cases(row, *selected, captions, used[kind])):
+            blocks[kind].append(cases)
+            target, level = selected
+            automatic.append({"tipo": kind, "arquivo": file, "grupo": group, "nivel": level,
+                              "opcao": row["opcoes"][target]["text_ptbr"]})
+            continue
+        pending_rows.append([kind, file, group, int(row.get("prioridade", 3)),
+                             row.get("motivo_prioridade") or row["motivo"],
+                             json.dumps([o.get("id", o.get("string_id"))
+                                         for o in row["opcoes"]])])
+    pending_rows.sort(key=lambda entry: (entry[3], entry[0], entry[1], str(entry[2])))
     with (args.report / "pendentes.csv").open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.writer(stream)
-        writer.writerow(["tipo", "arquivo", "grupo", "motivo", "ids_das_opcoes"])
-        for row in rows:
-            if row["classe"] != "REVISAR":
-                continue
-            kind, file, group = route_key(row)
-            phone_match = kind == "sms" and all(any(
-                set(cases).intersection(t for o in row["opcoes"] for t in o[locale])
-                and guard_holds(guard, set()) for _, cases, guard, _, _ in phone_rules
-            ) for locale in ("text_en", "text_ptbr"))
-            if (kind == "cena" and (file, group) in covered) or phone_match:
-                existing += 1
-                continue
-            selected = choose(row)
-            if selected and (cases := make_cases(row, *selected, captions, used[kind])):
-                blocks[kind].append(cases)
-                target, level = selected
-                automatic.append({"tipo": kind, "arquivo": file, "grupo": group, "nivel": level,
-                                  "opcao": row["opcoes"][target]["text_ptbr"]})
-                continue
-            pending += 1
-            writer.writerow([kind, file, group, row["motivo"], json.dumps([
-                o.get("id", o.get("string_id")) for o in row["opcoes"]])])
+        writer = csv.writer(stream, lineterminator="\n")
+        writer.writerow(["tipo", "arquivo", "grupo", "prioridade", "motivo",
+                         "ids_das_opcoes"])
+        writer.writerows(pending_rows)
+    existing_keys = list(existing_by_key.values())
+    pending = len(pending_rows)
+    (args.report / "regras_existentes.json").write_text(
+        json.dumps({"total": len(existing_keys), "em_revisar": existing,
+                    "grupos": existing_keys}, ensure_ascii=False,
+                   indent=2) + "\n", encoding="utf-8")
     for kind, sections in blocks.items():
         path = scripts[kind]
         data = path.read_text(encoding="utf-8")
@@ -176,7 +198,14 @@ def main():
         path.write_text(data, encoding="utf-8")
     path = args.report / "estado.json"
     state = json.loads(path.read_text(encoding="utf-8"))
-    state.update(automaticas=len(automatic), regras_existentes=existing, pendentes=pending)
+    total_existing = len(existing_keys)
+    baseline = args.report / "regras-existentes-299.json"
+    if baseline.exists():
+        total_existing = len({route_key(item) for item in
+                              json.loads(baseline.read_text(encoding="utf-8"))["grupos"]}
+                             | installed_keys)
+    state.update(automaticas=len(automatic), regras_existentes=existing,
+                 regras_existentes_total=total_existing, pendentes=pending)
     assert state["classes"]["REVISAR"] == len(automatic) + existing + pending
     path.write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (args.report / "automaticas.json").write_text(

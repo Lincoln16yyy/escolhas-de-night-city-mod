@@ -2,3 +2,21 @@
 
 __pycache__/
 *.pyc
+
+# Exportações locais e dados extraídos do jogo
+wkit-*
+dumps/
+dump/
+cyberpunk_choice_groups.json
+classificacao.jsonl
+*.scene
+*.scene.json
+*.journal
+*.journal.json
+*.quest
+*.quest.json
+*.questphase
+*.questphase.json
+*.archive
+
+/candidatas.local.md
