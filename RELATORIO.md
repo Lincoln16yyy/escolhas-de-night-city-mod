@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **445**.
+Grupos com veredito de missão (sem prioridade): **446**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,13 +120,13 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **445** (`revisado_por_missao`).
-- Prioridade 1: **465**; 2: **181**; 3: **962**; revisado_por_missao: **445**.
+- Grupos marcados por veredito de missão: **446** (`revisado_por_missao`).
+- Prioridade 1: **465**; 2: **181**; 3: **961**; revisado_por_missao: **446**.
 
 | Veredito | Grupos |
 | --- | ---: |
 | sem consequência | 247 |
-| revisado_por_missao | 145 |
+| revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
 | já coberta | 11 |
@@ -142,7 +142,7 @@ muda depois de descontado o roteamento de mensagens.
 | Ghost Town | 20 |
 | I Fought the Law | 16 |
 | Who Wants to Live Forever | 16 |
-| Play It Safe / Search and Destroy | 14 |
+| Play It Safe / Search and Destroy | 15 |
 | Pyramid Song | 13 |
 | The Pickup | 13 |
 | Heaviest of Hearts | 9 |
@@ -420,7 +420,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1608 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1607 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

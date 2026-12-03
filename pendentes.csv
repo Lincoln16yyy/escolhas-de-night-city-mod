@@ -1226,7 +1226,7 @@ cena,scenes/base/quest/main_quests/part1/q110/scenes/q110_14_alt.scene.json,947,
 cena,scenes/base/quest/main_quests/part1/q110/scenes/q110_14_alt.scene.json,976,3,continuação ou evidência incompleta,"[""1954897791392960516"", ""1954900887057747968""]",,
 cena,scenes/base/quest/main_quests/part1/q110/scenes/q110_14_alt.scene.json,994,3,continuação ou evidência incompleta,"[""1954917137620160516"", ""1954917734587060224""]",,
 cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_000_setup.scene.json,11,3,continuação ou evidência incompleta,"[""1651925268530479104"", ""1651925268530479120"", ""2138632237616283648""]",,
-cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_000_setup.scene.json,59,3,continuação ou evidência incompleta,"[""1651925269520334848"", ""1651925269520334864"", ""1651925269520334880""]",,
+cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_000_setup.scene.json,59,revisado_por_missao,continuação ou evidência incompleta,"[""1651925269520334848"", ""1651925269520334864"", ""1651925269520334880""]","Play It Safe / Search and Destroy: revisado_por_missao (grafo de cena, Lote 39)",3
 cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_00b_secret_meeting.scene.json,109,3,continuação ou evidência incompleta,"[""1711308227917922308"", ""1711309147158364160"", ""1719646663117508608""]",,
 cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_00b_secret_meeting.scene.json,1234,3,continuação ou evidência incompleta,"[""1904117636988420100"", ""1904118121497640960""]",,
 cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_00b_secret_meeting.scene.json,2582,3,continuação ou evidência incompleta,"[""1712797813425704964"", ""1712799266500382720"", ""1712797996851007488""]",,

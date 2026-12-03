@@ -1,29 +1,29 @@
 {
-  "marcados": 445,
+  "marcados": 446,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 145,
+    "revisado_por_missao": 146,
     "sem consequência": 247,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 403
+    "grafo de cena": 404
   },
   "prioridade_original": {
     "1": 126,
     "2": 59,
-    "3": 260
+    "3": 261
   },
   "por_prioridade": {
     "1": 465,
-    "revisado_por_missao": 445,
+    "revisado_por_missao": 446,
     "2": 181,
-    "3": 962
+    "3": 961
   },
   "missoes": [
     {
@@ -56,7 +56,7 @@
     },
     {
       "missao": "Play It Safe / Search and Destroy",
-      "grupos": 14
+      "grupos": 15
     },
     {
       "missao": "Pyramid Song",
