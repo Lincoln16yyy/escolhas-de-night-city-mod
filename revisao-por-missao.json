@@ -1,29 +1,29 @@
 {
-  "marcados": 322,
+  "marcados": 366,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 107,
-    "sem consequência": 163,
+    "revisado_por_missao": 114,
+    "sem consequência": 200,
     "já coberta": 10
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 280
+    "grafo de cena": 324
   },
   "prioridade_original": {
     "1": 89,
     "2": 55,
-    "3": 178
+    "3": 222
   },
   "por_prioridade": {
     "1": 504,
-    "revisado_por_missao": 322,
+    "revisado_por_missao": 366,
     "2": 185,
-    "3": 1044
+    "3": 1000
   },
   "missoes": [
     {
@@ -43,8 +43,16 @@
       "grupos": 20
     },
     {
+      "missao": "I Fought the Law",
+      "grupos": 16
+    },
+    {
       "missao": "Who Wants to Live Forever",
       "grupos": 16
+    },
+    {
+      "missao": "Pyramid Song",
+      "grupos": 13
     },
     {
       "missao": "Heaviest of Hearts",
@@ -95,7 +103,7 @@
       "grupos": 5
     },
     {
-      "missao": "Pyramid Song",
+      "missao": "New Dawn Fades",
       "grupos": 5
     },
     {
@@ -107,7 +115,15 @@
       "grupos": 4
     },
     {
+      "missao": "Following the River",
+      "grupos": 4
+    },
+    {
       "missao": "Happy Together",
+      "grupos": 4
+    },
+    {
+      "missao": "Heroes",
       "grupos": 4
     },
     {
@@ -119,11 +135,19 @@
       "grupos": 4
     },
     {
+      "missao": "Phantom Liberty (quest)",
+      "grupos": 4
+    },
+    {
       "missao": "Riders on the Storm",
       "grupos": 4
     },
     {
       "missao": "Run This Town",
+      "grupos": 4
+    },
+    {
+      "missao": "Sacrum Profanum",
       "grupos": 4
     },
     {
@@ -140,10 +164,6 @@
     },
     {
       "missao": "KOLD MIRAGE",
-      "grupos": 3
-    },
-    {
-      "missao": "New Dawn Fades",
       "grupos": 3
     },
     {
@@ -171,7 +191,15 @@
       "grupos": 2
     },
     {
+      "missao": "I'll Fly Away",
+      "grupos": 2
+    },
+    {
       "missao": "Monster Hunt",
+      "grupos": 2
+    },
+    {
+      "missao": "Never Fade Away (quest)",
       "grupos": 2
     },
     {
@@ -235,10 +263,6 @@
       "grupos": 1
     },
     {
-      "missao": "I'll Fly Away",
-      "grupos": 1
-    },
-    {
       "missao": "Jeopardy",
       "grupos": 1
     },
@@ -247,11 +271,7 @@
       "grupos": 1
     },
     {
-      "missao": "Never Fade Away (quest)",
-      "grupos": 1
-    },
-    {
-      "missao": "Sacrum Profanum",
+      "missao": "Path of Glory",
       "grupos": 1
     },
     {

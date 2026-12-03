@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **15**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2055**.
-Grupos com veredito de missão (sem prioridade): **322**.
+Grupos com veredito de missão (sem prioridade): **366**.
 Conferência: **2380 = 15 + 310 + 2055** (fecha).
 <!-- estado:fim -->
 
