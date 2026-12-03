@@ -1,29 +1,29 @@
 {
-  "marcados": 428,
+  "marcados": 431,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 132,
-    "sem consequência": 243,
+    "sem consequência": 246,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 386
+    "grafo de cena": 389
   },
   "prioridade_original": {
     "1": 112,
     "2": 59,
-    "3": 257
+    "3": 260
   },
   "por_prioridade": {
     "1": 479,
-    "revisado_por_missao": 428,
+    "revisado_por_missao": 431,
     "2": 181,
-    "3": 965
+    "3": 962
   },
   "missoes": [
     {
@@ -172,6 +172,10 @@
     },
     {
       "missao": "Hippocratic Oath",
+      "grupos": 3
+    },
+    {
+      "missao": "I Walk the Line / Transmission",
       "grupos": 3
     },
     {
