@@ -1,29 +1,29 @@
 {
-  "marcados": 423,
+  "marcados": 427,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 132,
-    "sem consequência": 238,
+    "sem consequência": 242,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 381
+    "grafo de cena": 385
   },
   "prioridade_original": {
     "1": 112,
     "2": 59,
-    "3": 252
+    "3": 256
   },
   "por_prioridade": {
     "1": 479,
-    "revisado_por_missao": 423,
+    "revisado_por_missao": 427,
     "2": 181,
-    "3": 970
+    "3": 966
   },
   "missoes": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "missao": "Automatic Love",
-      "grupos": 36
+      "grupos": 40
     },
     {
       "missao": "Lucretia My Reflection",
