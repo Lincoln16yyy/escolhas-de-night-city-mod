@@ -1,27 +1,27 @@
 {
-  "marcados": 407,
+  "marcados": 418,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 119,
-    "sem consequência": 235,
+    "revisado_por_missao": 127,
+    "sem consequência": 238,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 365
+    "grafo de cena": 376
   },
   "prioridade_original": {
-    "1": 101,
+    "1": 112,
     "2": 59,
     "3": 247
   },
   "por_prioridade": {
-    "1": 490,
-    "revisado_por_missao": 407,
+    "1": 479,
+    "revisado_por_missao": 418,
     "2": 181,
     "3": 975
   },
@@ -31,16 +31,16 @@
       "grupos": 52
     },
     {
+      "missao": "Automatic Love",
+      "grupos": 31
+    },
+    {
       "missao": "Lucretia My Reflection",
       "grupos": 31
     },
     {
       "missao": "Tapeworm",
       "grupos": 22
-    },
-    {
-      "missao": "Automatic Love",
-      "grupos": 20
     },
     {
       "missao": "Ghost Town",
