@@ -1,27 +1,27 @@
 {
-  "marcados": 431,
+  "marcados": 445,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 132,
-    "sem consequência": 246,
+    "revisado_por_missao": 145,
+    "sem consequência": 247,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 389
+    "grafo de cena": 403
   },
   "prioridade_original": {
-    "1": 112,
+    "1": 126,
     "2": 59,
     "3": 260
   },
   "por_prioridade": {
-    "1": 479,
-    "revisado_por_missao": 431,
+    "1": 465,
+    "revisado_por_missao": 445,
     "2": 181,
     "3": 962
   },
@@ -53,6 +53,10 @@
     {
       "missao": "Who Wants to Live Forever",
       "grupos": 16
+    },
+    {
+      "missao": "Play It Safe / Search and Destroy",
+      "grupos": 14
     },
     {
       "missao": "Pyramid Song",
