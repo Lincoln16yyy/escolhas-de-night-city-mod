@@ -1,29 +1,29 @@
 {
-  "marcados": 366,
+  "marcados": 407,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 114,
-    "sem consequência": 200,
-    "já coberta": 10
+    "revisado_por_missao": 119,
+    "sem consequência": 235,
+    "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 324
+    "grafo de cena": 365
   },
   "prioridade_original": {
-    "1": 89,
-    "2": 55,
-    "3": 222
+    "1": 101,
+    "2": 59,
+    "3": 247
   },
   "por_prioridade": {
-    "1": 504,
-    "revisado_por_missao": 366,
-    "2": 185,
-    "3": 1000
+    "1": 490,
+    "revisado_por_missao": 407,
+    "2": 181,
+    "3": 975
   },
   "missoes": [
     {
@@ -39,6 +39,10 @@
       "grupos": 22
     },
     {
+      "missao": "Automatic Love",
+      "grupos": 20
+    },
+    {
       "missao": "Ghost Town",
       "grupos": 20
     },
@@ -52,6 +56,10 @@
     },
     {
       "missao": "Pyramid Song",
+      "grupos": 13
+    },
+    {
+      "missao": "The Pickup",
       "grupos": 13
     },
     {
@@ -107,7 +115,15 @@
       "grupos": 5
     },
     {
+      "missao": "Sacrum Profanum",
+      "grupos": 5
+    },
+    {
       "missao": "Shot by Both Sides",
+      "grupos": 5
+    },
+    {
+      "missao": "Where is My Mind?",
       "grupos": 5
     },
     {
@@ -147,10 +163,6 @@
       "grupos": 4
     },
     {
-      "missao": "Sacrum Profanum",
-      "grupos": 4
-    },
-    {
       "missao": "Spellbound",
       "grupos": 4
     },
@@ -164,6 +176,10 @@
     },
     {
       "missao": "KOLD MIRAGE",
+      "grupos": 3
+    },
+    {
+      "missao": "The Hunt",
       "grupos": 3
     },
     {
@@ -296,10 +312,6 @@
     },
     {
       "missao": "We Have Your Wife",
-      "grupos": 1
-    },
-    {
-      "missao": "Where is My Mind?",
       "grupos": 1
     }
   ],

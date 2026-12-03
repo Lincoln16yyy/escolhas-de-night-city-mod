@@ -375,6 +375,30 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // The Pickup: q003_05_transition.scene.json node 903.
+    case "[Disarm charge]":
+      if HasChoice(choices, "[Set off charge]") {
+        return "  ·  Keeps a later encounter available.";
+      }
+      break;
+    case "[Desarmar alarme.]":
+      if HasChoice(choices, "[Disparar alarme.]") {
+        return "  ·  Preserva um encontro posterior.";
+      }
+      break;
+
+    // Automatic Love: q105_03c_dollhouse_woodman.scene.json node 3345.
+    case "Tit for tat – only if you help me.":
+      if HasChoice(choices, "Sorry, done playing nice.") {
+        return "  ·  Keeps a later encounter available.";
+      }
+      break;
+    case "Olho por olho — mas só se você ajudar.":
+      if HasChoice(choices, "Foi mal, cansei de pegar leve.") {
+        return "  ·  Preserva um encontro posterior.";
+      }
+      break;
+
     // The Killing Moon: keep the optional ending after choosing to negotiate.
     case "Combinado.":
       if HasChoice(choices, "A matriz neural… Como você vai recuperá-la?") {

@@ -217,5 +217,35 @@
     ],
     "testado_em_jogo": false,
     "lote": 22
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_05_transition.scene.json",
+    "grupo": 903,
+    "missao": "The Pickup",
+    "nivel": 1,
+    "id_opcao": "2052337224479817744",
+    "id_ancora": "2052337224479817728",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 30
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+    "grupo": 3345,
+    "missao": "Automatic Love",
+    "nivel": 1,
+    "id_opcao": "1927052313392906244",
+    "id_ancora": "1927054336926482432",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 31
   }
 ]

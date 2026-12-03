@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 40 | 7883 | 2380 | 12392 |
 
-Grupos com nova dica automática: **15**.
+Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **2055**.
-Grupos com veredito de missão (sem prioridade): **366**.
-Conferência: **2380 = 15 + 310 + 2055** (fecha).
+Grupos em `pendentes.csv`: **2053**.
+Grupos com veredito de missão (sem prioridade): **407**.
+Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -120,16 +120,16 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **366** (`revisado_por_missao`).
-- Prioridade 1: **504**; 2: **185**; 3: **1000**; revisado_por_missao: **366**.
+- Grupos marcados por veredito de missão: **407** (`revisado_por_missao`).
+- Prioridade 1: **490**; 2: **181**; 3: **975**; revisado_por_missao: **407**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 200 |
-| revisado_por_missao | 114 |
+| sem consequência | 235 |
+| revisado_por_missao | 119 |
 | convergência | 21 |
 | ação física | 16 |
-| já coberta | 10 |
+| já coberta | 11 |
 | sem escolha de diálogo | 4 |
 | decisão do jogador | 1 |
 
@@ -138,10 +138,12 @@ muda depois de descontado o roteamento de mensagens.
 | I Really Want to Stay at Your House | 52 |
 | Lucretia My Reflection | 31 |
 | Tapeworm | 22 |
+| Automatic Love | 20 |
 | Ghost Town | 20 |
 | I Fought the Law | 16 |
 | Who Wants to Live Forever | 16 |
 | Pyramid Song | 13 |
+| The Pickup | 13 |
 | Heaviest of Hearts | 9 |
 | Desperate Measures | 8 |
 | Machine Gun | 8 |
@@ -155,7 +157,9 @@ muda depois de descontado o roteamento de mensagens.
 | Concrete Cage Trap | 5 |
 | Killing In The Name | 5 |
 | New Dawn Fades | 5 |
+| Sacrum Profanum | 5 |
 | Shot by Both Sides | 5 |
+| Where is My Mind? | 5 |
 | Dogtown Saints | 4 |
 | Following the River | 4 |
 | Happy Together | 4 |
@@ -165,11 +169,11 @@ muda depois de descontado o roteamento de mensagens.
 | Phantom Liberty (quest) | 4 |
 | Riders on the Storm | 4 |
 | Run This Town | 4 |
-| Sacrum Profanum | 4 |
 | Spellbound | 4 |
 | Big in Japan | 3 |
 | Hippocratic Oath | 3 |
 | KOLD MIRAGE | 3 |
+| The Hunt | 3 |
 | A Day In The Life | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
@@ -203,7 +207,6 @@ muda depois de descontado o roteamento de mensagens.
 | Wakako's Favorite | 1 |
 | War Pigs | 1 |
 | We Have Your Wife | 1 |
-| Where is My Mind? | 1 |
 
 Grupos não marcados, por motivo: código de missão ambíguo (12); lote de triagem aponta mais de uma missão (605); missão não identificada no caminho (915); missão sem veredito de fechamento (496).
 <!-- prioridades:fim -->
@@ -226,7 +229,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **2055** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **2053** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -415,7 +418,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1689 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1646 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
