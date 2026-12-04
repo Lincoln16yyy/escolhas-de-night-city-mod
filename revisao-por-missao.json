@@ -1,12 +1,12 @@
 {
-  "marcados": 1133,
+  "marcados": 1154,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 875,
+    "sem consequência": 896,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 421
+    "família": 442
   },
   "prioridade_original": {
-    "1": 297,
+    "1": 299,
     "2": 140,
-    "3": 696
+    "3": 715
   },
   "por_prioridade": {
-    "revisado_por_missao": 1133,
-    "1": 263,
+    "revisado_por_missao": 1154,
+    "1": 261,
     "2": 100,
-    "3": 520
+    "3": 501
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 131
+      "grupos": 135
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -51,11 +51,15 @@
       "grupos": 23
     },
     {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
-      "grupos": 20
+      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
+      "grupos": 22
     },
     {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
+      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
+      "grupos": 22
+    },
+    {
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
       "grupos": 20
     },
     {
@@ -64,10 +68,6 @@
     },
     {
       "missao": "I Fought the Law",
-      "grupos": 20
-    },
-    {
-      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
       "grupos": 20
     },
     {
@@ -103,6 +103,10 @@
       "grupos": 16
     },
     {
+      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
+      "grupos": 15
+    },
+    {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
       "grupos": 14
     },
@@ -119,12 +123,12 @@
       "grupos": 13
     },
     {
-      "missao": "The Pickup",
+      "missao": "The Information",
       "grupos": 13
     },
     {
-      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
-      "grupos": 12
+      "missao": "The Pickup",
+      "grupos": 13
     },
     {
       "missao": "Never Fade Away (quest)",
@@ -133,6 +137,14 @@
     {
       "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 12
+    },
+    {
+      "missao": "Things Done Changed / Who Wants to Live Forever",
+      "grupos": 12
+    },
+    {
+      "missao": "Down on the Street / Gimme Danger / Play It Safe / Search and Destroy",
+      "grupos": 11
     },
     {
       "missao": "Following the River",
@@ -169,18 +181,6 @@
     {
       "missao": "The Heist",
       "grupos": 10
-    },
-    {
-      "missao": "The Information",
-      "grupos": 10
-    },
-    {
-      "missao": "Things Done Changed / Who Wants to Live Forever",
-      "grupos": 10
-    },
-    {
-      "missao": "Down on the Street / Gimme Danger / Play It Safe / Search and Destroy",
-      "grupos": 9
     },
     {
       "missao": "Heaviest of Hearts",
@@ -311,6 +311,10 @@
       "grupos": 4
     },
     {
+      "missao": "Path of Glory",
+      "grupos": 4
+    },
+    {
       "missao": "Phantom Liberty (quest)",
       "grupos": 4
     },
@@ -363,11 +367,11 @@
       "grupos": 3
     },
     {
-      "missao": "Path of Glory",
+      "missao": "Sinnerman",
       "grupos": 3
     },
     {
-      "missao": "Sinnerman",
+      "missao": "The Rescue / The Ride / The Ripperdoc",
       "grupos": 3
     },
     {
@@ -612,10 +616,6 @@
     },
     {
       "missao": "The Pickup / Venus in Furs",
-      "grupos": 1
-    },
-    {
-      "missao": "The Rescue / The Ride / The Ripperdoc",
       "grupos": 1
     },
     {

@@ -4427,3 +4427,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 957b47725b1b | 2 | sem consequência | As perguntas retornam a 113 ou 134. As opções de avanço compartilham o registro da credencial e as ações que levam à mesma saída 41. Nós: sq017_09_club_inside.scene.json #113, sq017_09_club_inside.scene.json #134. |
 | 99e64572543a | 2 | sem consequência | Os dois menus variam o caminho da conversa antes de sair por 488. As opções de contexto de 1357 retornam ao próprio menu, e os caminhos completos compartilham as ações de missão. Nós: q101_07_ripperdoc.scene.json #1343, q101_07_ripperdoc.scene.json #1357. |
 | bf9ee5879f1e | 2 | sem consequência | Os tópicos retornam a 1868. As duas opções de avanço chegam a 2098. Os caminhos por 2105 e 2127 compartilham as ações de missão até 2053. Nós: q114_02_saul_sitrep.scene.json #1868, q114_02_saul_sitrep.scene.json #2098. |
+
+## Lote 217 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 870f7fbf159a | 3 | sem consequência | As perguntas retornam à conversa com Kerry. As opções de avanço convergem no mesmo conjunto de ações, incluindo os nós de ligação após 1333. Nós: sq011_01_kerry_mansion.scene.json #1040, sq011_01_kerry_mansion.scene.json #1316, sq011_01_kerry_mansion.scene.json #1333. |
+| bcc63acb5306 | 3 | sem consequência | Os três menus variam a conversa e o trajeto pelo clube. Os caminhos completos compartilham as ações de missão e chegam às mesmas saídas. Nós: q004_02_meeting_evelyn.scene.json #848, q004_02_meeting_evelyn.scene.json #1182, q004_02_meeting_evelyn.scene.json #1888. |
+| 2050994648fd | 2 | sem consequência | Os comentários retornam a 1302 ou 1320 sem alterar estado. O avanço disponível nos dois menus compartilha a mesma continuação da negociação. Nós: q304_07_deal.scene.json #1302, q304_07_deal.scene.json #1320. |
+| 3ee805c23d8d | 2 | sem consequência | Cada pergunta retorna ao próprio menu. A opção de avanço permanece disponível, com os mesmos resultados possíveis até as saídas do consultório. Nós: q001_04_ripperdoc.scene.json #201, q001_04_ripperdoc.scene.json #305. |
+| b6a386e5117a | 2 | sem consequência | Os menus variam os tópicos na chamada. As respostas de avanço compartilham as ações de encerramento e a saída 2. Nós: q307_03a_friends_holocall.scene.json #474, q307_03a_friends_holocall.scene.json #694. |
+| d1cfa374a7f0 | 2 | sem consequência | As perguntas retornam a 38 ou 208, sem gravar fatos. Os avanços passam por 437 e convergem nas mesmas saídas da garagem. Nós: q000_nomad_01_garage.scene.json #38, q000_nomad_01_garage.scene.json #208. |
+| df06bc3307e2 | 2 | sem consequência | As variantes de avanço compartilham os mesmos nós e chegam a 289. Os tópicos podem alternar entre 235 e 2263 sem modificar o estado da missão. Nós: q112_10_safe_house.scene.json #235, q112_10_safe_house.scene.json #2263. |
+| 362ab8651d21 | 2 | sem consequência | As perguntas podem voltar a 636 ou passar por 21. Os caminhos de encerramento compartilham as mesmas ações na saída 2. Nós: sobchak_default.scene.json #10, sobchak_default.scene.json #636. |
+| a76c9a8ea470 | 2 | sem consequência | As duas opções de avanço de 5 compartilham o nó 565 e chegam a 205. Os tópicos retornam ao próprio menu sem ações de missão. Nós: sa_ep1_courier_outro_muammar_dam.scene.json #5, sa_ep1_courier_outro_muammar_dam.scene.json #205. |
+| 1082eb0a5adc | 1 | sem consequência | As duas respostas de avanço compartilham os nós 124, 127 e 2186. A terceira passa pela conversa em 58. Os caminhos completos alcançam as mesmas ações de missão e saídas. Nós: q203_02b_kerry.scene.json #45. |

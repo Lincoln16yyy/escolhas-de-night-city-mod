@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1133**.
+Grupos com veredito de missão (sem prioridade): **1154**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1133** (`revisado_por_missao`).
-- Prioridade 1: **263**; 2: **100**; 3: **520**; revisado_por_missao: **1133**.
+- Grupos marcados por veredito de missão: **1154** (`revisado_por_missao`).
+- Prioridade 1: **261**; 2: **100**; 3: **501**; revisado_por_missao: **1154**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 875 |
+| sem consequência | 896 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,16 +136,16 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 131 |
+| Cena sem código de missão | 135 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
 | Tapeworm | 23 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 22 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 20 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 20 |
 | Ghost Town | 20 |
 | I Fought the Law | 20 |
-| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 20 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
@@ -154,14 +154,17 @@ muda depois de descontado o roteamento de mensagens.
 | Pyramid Song | 17 |
 | The Damned / You Know My Name | 16 |
 | Who Wants to Live Forever | 16 |
+| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 14 |
 | The Hunt | 14 |
 | Dream On | 13 |
+| The Information | 13 |
 | The Pickup | 13 |
-| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 12 |
 | Never Fade Away (quest) | 12 |
 | Queen of the Highway / With a Little Help from My Friends | 12 |
+| Things Done Changed / Who Wants to Live Forever | 12 |
+| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 11 |
 | Following the River | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
 | Love Like Fire / Playing for Time | 11 |
@@ -171,9 +174,6 @@ muda depois de descontado o roteamento de mensagens.
 | Rádio Growl | 10 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 10 |
 | The Heist | 10 |
-| The Information | 10 |
-| Things Done Changed / Who Wants to Live Forever | 10 |
-| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 9 |
 | Heaviest of Hearts | 9 |
 | New Dawn Fades | 9 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 8 |
@@ -206,6 +206,7 @@ muda depois de descontado o roteamento de mensagens.
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
 | No Easy Way Out | 4 |
+| Path of Glory | 4 |
 | Phantom Liberty (quest) | 4 |
 | Spellbound | 4 |
 | mq009 | 4 |
@@ -219,8 +220,8 @@ muda depois de descontado o roteamento de mensagens.
 | Hippocratic Oath | 3 |
 | I'll Fly Away | 3 |
 | KOLD MIRAGE | 3 |
-| Path of Glory | 3 |
 | Sinnerman | 3 |
+| The Rescue / The Ride / The Ripperdoc | 3 |
 | Violence | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
@@ -282,7 +283,6 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Reed em Phantom Liberty | 1 |
 | The Lord Giveth and Taketh Away | 1 |
 | The Pickup / Venus in Furs | 1 |
-| The Rescue / The Ride / The Ripperdoc | 1 |
 | Upgrade U | 1 |
 | Waiting for Dodger | 1 |
 | Wakako's Favorite | 1 |
@@ -508,7 +508,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 883 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 862 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
