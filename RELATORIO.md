@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **641**.
+Grupos com veredito de missão (sem prioridade): **646**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **641** (`revisado_por_missao`).
-- Prioridade 1: **406**; 2: **157**; 3: **849**; revisado_por_missao: **641**.
+- Grupos marcados por veredito de missão: **646** (`revisado_por_missao`).
+- Prioridade 1: **405**; 2: **156**; 3: **846**; revisado_por_missao: **646**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 442 |
+| sem consequência | 447 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -137,11 +137,11 @@ muda depois de descontado o roteamento de mensagens.
 | --- | ---: |
 | Automatic Love | 52 |
 | I Really Want to Stay at Your House | 52 |
-| Cena sem código de missão | 42 |
+| Cena sem código de missão | 43 |
 | Lucretia My Reflection | 31 |
 | Tapeworm | 22 |
 | Ghost Town | 20 |
-| Play It Safe / Search and Destroy | 18 |
+| Play It Safe / Search and Destroy | 19 |
 | I Fought the Law | 17 |
 | Who Wants to Live Forever | 16 |
 | I Walk the Line / Transmission | 14 |
@@ -162,6 +162,7 @@ muda depois de descontado o roteamento de mensagens.
 | Clampdown | 6 |
 | Following the River | 6 |
 | Missões de Judy entre Both Sides, Now e Pisces | 6 |
+| Rota de Rogue | 6 |
 | Rota dos Aldecaldos | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
@@ -170,7 +171,6 @@ muda depois de descontado o roteamento de mensagens.
 | Killing In The Name | 5 |
 | New Dawn Fades | 5 |
 | Prólogo e treinamento | 5 |
-| Rota de Rogue | 5 |
 | Sacrum Profanum | 5 |
 | Shot by Both Sides | 5 |
 | Where is My Mind? | 5 |
@@ -182,6 +182,7 @@ muda depois de descontado o roteamento de mensagens.
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
 | Riders on the Storm | 4 |
+| Rota de Songbird em Phantom Liberty | 4 |
 | Run This Town | 4 |
 | Spellbound | 4 |
 | mq009 | 4 |
@@ -191,7 +192,6 @@ muda depois de descontado o roteamento de mensagens.
 | Dream On | 3 |
 | Hippocratic Oath | 3 |
 | KOLD MIRAGE | 3 |
-| Rota de Songbird em Phantom Liberty | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
@@ -223,6 +223,7 @@ muda depois de descontado o roteamento de mensagens.
 | Cuckoo's Nest | 1 |
 | Dazed and Confused / Get It Together | 1 |
 | Dirty Biz | 1 |
+| Dog Eat Dog / Hole in the Sky / Spider and the Fly | 1 |
 | Double Life | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
@@ -458,7 +459,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1412 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1407 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

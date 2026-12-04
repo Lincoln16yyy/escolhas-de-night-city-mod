@@ -1,29 +1,29 @@
 {
-  "marcados": 641,
+  "marcados": 646,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 442,
+    "sem consequência": 447,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 599
+    "grafo de cena": 604
   },
   "prioridade_original": {
-    "1": 185,
-    "2": 83,
-    "3": 373
+    "1": 186,
+    "2": 84,
+    "3": 376
   },
   "por_prioridade": {
-    "1": 406,
-    "revisado_por_missao": 641,
-    "2": 157,
-    "3": 849
+    "1": 405,
+    "revisado_por_missao": 646,
+    "2": 156,
+    "3": 846
   },
   "missoes": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "missao": "Cena sem código de missão",
-      "grupos": 42
+      "grupos": 43
     },
     {
       "missao": "Lucretia My Reflection",
@@ -52,7 +52,7 @@
     },
     {
       "missao": "Play It Safe / Search and Destroy",
-      "grupos": 18
+      "grupos": 19
     },
     {
       "missao": "I Fought the Law",
@@ -135,6 +135,10 @@
       "grupos": 6
     },
     {
+      "missao": "Rota de Rogue",
+      "grupos": 6
+    },
+    {
       "missao": "Rota dos Aldecaldos",
       "grupos": 6
     },
@@ -164,10 +168,6 @@
     },
     {
       "missao": "Prólogo e treinamento",
-      "grupos": 5
-    },
-    {
-      "missao": "Rota de Rogue",
       "grupos": 5
     },
     {
@@ -215,6 +215,10 @@
       "grupos": 4
     },
     {
+      "missao": "Rota de Songbird em Phantom Liberty",
+      "grupos": 4
+    },
+    {
       "missao": "Run This Town",
       "grupos": 4
     },
@@ -248,10 +252,6 @@
     },
     {
       "missao": "KOLD MIRAGE",
-      "grupos": 3
-    },
-    {
-      "missao": "Rota de Songbird em Phantom Liberty",
       "grupos": 3
     },
     {
@@ -376,6 +376,10 @@
     },
     {
       "missao": "Dirty Biz",
+      "grupos": 1
+    },
+    {
+      "missao": "Dog Eat Dog / Hole in the Sky / Spider and the Fly",
       "grupos": 1
     },
     {
