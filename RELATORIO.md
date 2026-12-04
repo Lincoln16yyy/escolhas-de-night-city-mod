@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2017**.
-Grupos com veredito de missão (sem prioridade): **777**.
+Grupos com veredito de missão (sem prioridade): **781**.
 Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **777** (`revisado_por_missao`).
-- Prioridade 1: **343**; 2: **141**; 3: **756**; revisado_por_missao: **777**.
+- Grupos marcados por veredito de missão: **781** (`revisado_por_missao`).
+- Prioridade 1: **343**; 2: **138**; 3: **755**; revisado_por_missao: **781**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 519 |
+| sem consequência | 523 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -146,8 +146,8 @@ muda depois de descontado o roteamento de mensagens.
 | I Fought the Law | 17 |
 | I Walk the Line / Transmission | 17 |
 | Who Wants to Live Forever | 16 |
+| Pyramid Song | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
-| Pyramid Song | 14 |
 | The Hunt | 13 |
 | The Pickup | 13 |
 | Rádio Growl | 10 |
@@ -164,6 +164,7 @@ muda depois de descontado o roteamento de mensagens.
 | Cadeia de Brendan | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
+| Where is My Mind? | 7 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
@@ -173,7 +174,6 @@ muda depois de descontado o roteamento de mensagens.
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
-| Where is My Mind? | 6 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Heroes | 5 |
@@ -233,6 +233,7 @@ muda depois de descontado o roteamento de mensagens.
 | q004 | 2 |
 | sts_wat_nid_01 | 2 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 1 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 1 |
 | Backs Against the Wall | 1 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 1 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 1 |
@@ -244,6 +245,7 @@ muda depois de descontado o roteamento de mensagens.
 | Double Life | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
+| Gig: Roads to Redemption / Roads to Redemption | 1 |
 | Goodbye, Night City | 1 |
 | Jeopardy | 1 |
 | Last Caress / Totalimmortal | 1 |
@@ -480,7 +482,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1240 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1236 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -2844,3 +2844,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 49c9b0841485 | 1 | sem consequência | As perguntas opcionais voltam ao nó 224. Ir inspecionar o apartamento leva ao mesmo objetivo da investigação. Nós: sq006_01a_apartment_welcome.scene.json #224. |
 | 4a7322d4128c | 1 | sem consequência | As perguntas sobre os testes retornam a 2305. Iniciar a avaliação continua disponível e leva a 2327. Nós: q201_04_cabin_day_2.scene.json #2305. |
 | 4abdeee93798 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 4179 → 2718, 4179. Nós: q301_00_holocall_hook.scene.json #4179. |
+
+## Lote 112 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 4af0dbec816e | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 132 → 2, 132. Nós: q115_02c_holocalls.scene.json #132. |
+| 4b1b07fb49e6 | 1 | sem consequência | O comentário sobre o gerador retorna a 1447. Ir ligá-lo continua disponível e leva a 1351. Nós: sq030_09_pier.scene.json #1447. |
+| 4b3d4a3d8a9a | 1 | sem consequência | As perguntas sobre o estado de Evelyn retornam a 708. A ação de tirá-la dali continua disponível e vai a 2070. Nós: q105_09_braindance_evelyn.scene.json #708. |
+| 4c23e00459ea | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 424 → 84, 424, 705, 745. Nós: sq011_00_intro.scene.json #424. |
+| 4c6ef9e18d0d | 1 | sem consequência | As perguntas sobre o dispositivo e a motivação retornam a 581. Pedir as instruções do contrato continua disponível e leva a 309. Nós: sts_ep1_07_client_meeting.scene.json #581. |
+| 4cebf7f13c1b | 1 | sem consequência | Os comentários sobre os equipamentos voltam a 50. A pergunta que avança permanece disponível e chega a 778. Nós: q201_03_cabin_day_1.scene.json #50. |
+| 4d59f55b3771 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 18 → 18, 24, 230. Nós: sq024_01a_claire_garage.scene.json #18. |
+| 4ddab038eeb7 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 466 → 130, 466, 1762. Nós: q304_02b_car_rental.scene.json #466. |
+| 4e27bbfb74a2 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 595 → 605, 624, 1189. Nós: sq031_05_grave.scene.json #595. |
+| 4f159ee9e894 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 503 → 517. Nós: sts_wat_lch_03_dojo_owner.scene.json #503. |
