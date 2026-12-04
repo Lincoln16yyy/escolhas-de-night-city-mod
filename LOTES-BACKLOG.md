@@ -3992,3 +3992,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | c3630721e0bd | 1 | sem consequência | As perguntas sobre Evelyn retornam a 1226. Um fato comum acelera a conversa, e os demais distinguem os tópicos na própria cena. Nós: q105_02_lizzy_meet_judy.scene.json #1226. |
 | db29826be53f | 1 | sem consequência | Dizer o nome ou pedir que Joshua explique leva ao nó 36. O fato do nome é referenciado somente em variantes dessa conversa. Nós: sq023_11_01a_after_chase.scene.json #33. |
 | 0e7c6b5dfb83 | 1 | sem consequência | O comentário retorna ao menu 206 sem alterar o diário ou inventário. Tirar a foto continua disponível, concede a recompensa e segue a 255. Nós: mq303_04_bdprincess.scene.json #206. |
+
+## Lote 188 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 9b14245cf9f8 | 1 | sem consequência | A pergunta sobre a liderança retorna a 359 sem executar ação de missão. A opção de procurar Nancy permanece disponível e mantém as atualizações de diário. Nós: sq011_07b_thugs.scene.json #359. |
+| a085e95e397d | 1 | sem consequência | As duas despedidas levam aos mesmos destinos e atualizam os mesmos objetivos. Aceitar o cigarro retorna ao nó 138; o marcador do cigarro aparece apenas nessa cena. Nós: q204_09_bus_station.scene.json #138. |
+| b1b8f486e910 | 1 | sem consequência | As respostas de avanço levam às mesmas saídas 953 e 1532. Pedir detalhes retorna a 1122; o fato de contexto só aparece no recurso da ligação. Nós: sq026_07_judys.scene.json #1122. |
+| b6337b25523a | 1 | sem consequência | Os quatro tópicos sobre os distritos voltam ao nó 1477. A opção de passar ao assunto principal permanece disponível no mesmo menu. Nós: q302_05_bar.scene.json #1477. |
+| c8b3cb407ff1 | 1 | sem consequência | A pergunta sobre confiança retorna a 942 sem escrever fatos. A opção de conceder acesso continua disponível e é a única que avança esse objetivo. Nós: q110_09c_confrontation.scene.json #942. |
+| cc145a78a91f | 1 | sem consequência | As duas respostas que pegam o dispositivo executam a mesma atualização do diário e chegam às mesmas saídas 100 e 1539. O comentário de risco retorna a 481. Nós: q304_02b_car_rental.scene.json #481. |
+| e0ab5225cdc2 | 1 | sem consequência | As perguntas de contexto retornam ao nó 31 sem gravar fatos. Perguntar por Hellman continua disponível e é o caminho que registra a informação. Nós: q104_07_gas_station_chats.scene.json #31. |
+| fc5750325cf2 | 1 | sem consequência | As perguntas voltam a 14. O fato de pergunta permanece no recurso. A opção de terminar a conversa continua disponível e é a que executa a recompensa. Nós: sq018_03c_padre.scene.json #14. |
+| 0523943cffec | 1 | sem consequência | Os cumprimentos e a pergunta sobre o cargo retornam a 48. A opção de ouvir sobre o trabalho permanece disponível e leva a 61 ou 79. Nós: sq012_01a_peralez_car.scene.json #48. |
+| 33a6acd5d6da | 1 | sem consequência | A fala opcional retorna a 3604 sem alterar fatos. A opção que segue a 62 permanece disponível. Nós: q304_03_songbird_meeting.scene.json #3604. |

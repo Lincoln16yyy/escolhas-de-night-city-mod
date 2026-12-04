@@ -1,12 +1,12 @@
 {
-  "marcados": 883,
+  "marcados": 893,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 625,
+    "sem consequência": 635,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 171
+    "família": 181
   },
   "prioridade_original": {
-    "1": 236,
-    "2": 115,
-    "3": 532
+    "1": 243,
+    "2": 117,
+    "3": 533
   },
   "por_prioridade": {
-    "1": 324,
-    "revisado_por_missao": 883,
-    "2": 125,
-    "3": 684
+    "1": 317,
+    "revisado_por_missao": 893,
+    "2": 123,
+    "3": 683
   },
   "missoes": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "missao": "Lucretia My Reflection",
-      "grupos": 31
+      "grupos": 32
     },
     {
       "missao": "Tapeworm",
@@ -55,12 +55,12 @@
       "grupos": 20
     },
     {
-      "missao": "Play It Safe / Search and Destroy",
+      "missao": "I Fought the Law",
       "grupos": 19
     },
     {
-      "missao": "I Fought the Law",
-      "grupos": 18
+      "missao": "Play It Safe / Search and Destroy",
+      "grupos": 19
     },
     {
       "missao": "I Walk the Line / Transmission",
@@ -75,12 +75,16 @@
       "grupos": 16
     },
     {
+      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
+      "grupos": 14
+    },
+    {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
       "grupos": 14
     },
     {
       "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
-      "grupos": 13
+      "grupos": 14
     },
     {
       "missao": "The Hunt",
@@ -91,10 +95,6 @@
       "grupos": 13
     },
     {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
-      "grupos": 12
-    },
-    {
       "missao": "The Damned / You Know My Name",
       "grupos": 11
     },
@@ -103,15 +103,15 @@
       "grupos": 10
     },
     {
+      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
+      "grupos": 10
+    },
+    {
       "missao": "Rádio Growl",
       "grupos": 10
     },
     {
       "missao": "Heaviest of Hearts",
-      "grupos": 9
-    },
-    {
-      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
       "grupos": 9
     },
     {
@@ -135,11 +135,19 @@
       "grupos": 8
     },
     {
+      "missao": "Life During Wartime / Lightning Breaks",
+      "grupos": 8
+    },
+    {
       "missao": "Machine Gun",
       "grupos": 8
     },
     {
       "missao": "Missões de Judy entre Both Sides, Now e Pisces",
+      "grupos": 8
+    },
+    {
+      "missao": "New Dawn Fades",
       "grupos": 8
     },
     {
@@ -151,19 +159,15 @@
       "grupos": 8
     },
     {
+      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
+      "grupos": 7
+    },
+    {
       "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
       "grupos": 7
     },
     {
       "missao": "Cadeia de Brendan",
-      "grupos": 7
-    },
-    {
-      "missao": "Life During Wartime / Lightning Breaks",
-      "grupos": 7
-    },
-    {
-      "missao": "New Dawn Fades",
       "grupos": 7
     },
     {
@@ -179,10 +183,6 @@
       "grupos": 7
     },
     {
-      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
-      "grupos": 6
-    },
-    {
       "missao": "Beat on the Brat",
       "grupos": 6
     },
@@ -192,6 +192,10 @@
     },
     {
       "missao": "Clampdown",
+      "grupos": 6
+    },
+    {
+      "missao": "Heroes",
       "grupos": 6
     },
     {
@@ -232,10 +236,6 @@
     },
     {
       "missao": "Dream On",
-      "grupos": 5
-    },
-    {
-      "missao": "Heroes",
       "grupos": 5
     },
     {

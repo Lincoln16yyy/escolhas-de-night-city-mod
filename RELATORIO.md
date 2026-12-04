@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **883**.
+Grupos com veredito de missão (sem prioridade): **893**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **883** (`revisado_por_missao`).
-- Prioridade 1: **324**; 2: **125**; 3: **684**; revisado_por_missao: **883**.
+- Grupos marcados por veredito de missão: **893** (`revisado_por_missao`).
+- Prioridade 1: **317**; 2: **123**; 3: **683**; revisado_por_missao: **893**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 625 |
+| sem consequência | 635 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -139,44 +139,45 @@ muda depois de descontado o roteamento de mensagens.
 | Cena sem código de missão | 79 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
-| Lucretia My Reflection | 31 |
+| Lucretia My Reflection | 32 |
 | Tapeworm | 22 |
 | Ghost Town | 20 |
+| I Fought the Law | 19 |
 | Play It Safe / Search and Destroy | 19 |
-| I Fought the Law | 18 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 16 |
 | Who Wants to Live Forever | 16 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 14 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
-| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 13 |
+| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 14 |
 | The Hunt | 13 |
 | The Pickup | 13 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 12 |
 | The Damned / You Know My Name | 11 |
 | Following the River | 10 |
+| I Walk the Line / M'ap Tann Pèlen / Transmission | 10 |
 | Rádio Growl | 10 |
 | Heaviest of Hearts | 9 |
-| I Walk the Line / M'ap Tann Pèlen / Transmission | 9 |
 | Love Like Fire / Playing for Time | 9 |
 | The Heist | 9 |
 | The Information | 9 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
+| Life During Wartime / Lightning Breaks | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
+| New Dawn Fades | 8 |
 | Riders on the Storm | 8 |
 | Where is My Mind? | 8 |
+| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 7 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 7 |
 | Cadeia de Brendan | 7 |
-| Life During Wartime / Lightning Breaks | 7 |
-| New Dawn Fades | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 7 |
-| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 6 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
+| Heroes | 6 |
 | Interação de bar | 6 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 6 |
 | Rota de Rogue | 6 |
@@ -187,7 +188,6 @@ muda depois de descontado o roteamento de mensagens.
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Dream On | 5 |
-| Heroes | 5 |
 | Killing In The Name | 5 |
 | Queen of the Highway / With a Little Help from My Friends | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
@@ -392,7 +392,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 81 | 1 | cena | q204_05_buying_guitar.scene.json · `16` | item |
 | 82 | 1 | cena | q204_05_buying_guitar.scene.json · `17` | item |
 | 83 | revisado_por_missao | cena | q204_08_farewell.scene.json · `9` | item |
-| 84 | 1 | cena | q204_09_bus_station.scene.json · `138` | fato lido: q204_02_sad_words |
+| 84 | revisado_por_missao | cena | q204_09_bus_station.scene.json · `138` | fato lido: q204_02_sad_words |
 | 85 | revisado_por_missao | cena | q101_05_after_crash.scene.json · `300` | fato lido: holo_v_calls_delamain_end_activate, holo_v_calls_delamain_start_activate |
 | 86 | 1 | cena | q101_08_takemura_v_room.scene.json · `711` | fato lido: q101_08_takemura_hmm |
 | 87 | revisado_por_missao | cena | q101_08_takemura_v_room.scene.json · `775` | fato lido: tv_on |
@@ -402,7 +402,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 91 | 1 | cena | q103_15_roadhouse_bar.scene.json · `146` | fato lido: q103_kill_quest |
 | 92 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `421` | fato lido: q103_kill_quest |
 | 93 | 1 | cena | q104_01b_calibration.scene.json · `1915` | fato lido: q104_plant_surpressed_safe |
-| 94 | 1 | cena | q104_07_gas_station_chats.scene.json · `31` | fato lido: q104_owner_told_about_anders |
+| 94 | revisado_por_missao | cena | q104_07_gas_station_chats.scene.json · `31` | fato lido: q104_owner_told_about_anders |
 | 95 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1419` | fato lido: sq032_sickness_glitch |
 | 96 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1687` | item |
 | 97 | revisado_por_missao | cena | q105_chicken.scene.json · `100` | fato lido: q105_dollhouse_hostile |
@@ -494,7 +494,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1133 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1123 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -540,3 +540,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 178: 950 famílias restantes, 13 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 183: 905 famílias restantes, 59 grupos fechados nesta rodada, 0 dicas novas.
+
+- Após o lote 188: 855 famílias restantes, 109 grupos fechados nesta rodada, 0 dicas novas.
