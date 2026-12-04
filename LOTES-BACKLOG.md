@@ -4613,3 +4613,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | dc365b784703 | 1 | sem consequência | A opção de serviço abre o painel no nó 25. A ação de beber segue a 430 e altera a apresentação no balcão. As outras opções retomam o menu. Nós: hey_gle_foodshop_02.scene.json #4. |
 | e5ee44b50b48 | 1 | sem consequência | As opções abrem o painel ou conversam com o atendente. As duas escritas registram atendimento e tópico local. Todas voltam a 6. Nós: hey_spr_medicstore_01.scene.json #6. |
 | f26b63be98f9 | 1 | sem consequência | O serviço abre o painel no nó 9 e registra o atendimento. As duas opções retornam a 6. Nós: std_arr_medicstore_01.scene.json #6. |
+
+## Lote 230 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 08cffaf855cf | 1 | sem consequência | As opções abrem a loja no nó 7, o guarda-roupa no nó 208 ou um tópico de conversa. As três retornam a 4. Nós: wbr_hil_clothingshop_01.scene.json #4. |
+| 22ab29247cc1 | 1 | sem consequência | As opções abrem a loja no nó 8, o guarda-roupa no nó 89 ou tópicos de conversa. Todas retornam a 5. Nós: wat_lch_clothingshop_01.scene.json #5. |
+| 382c6f764b5c | 1 | sem consequência | A opção de serviço abre o painel no nó 9. As demais são falas de contexto, e todas retornam a 6. Nós: wat_lch_medicstore_01.scene.json #6. |
+| 3f19366b2014 | 1 | sem consequência | O atendimento abre o painel no nó 8. A conversa não grava fatos, e as duas opções retornam a 5. Nós: wat_kab_junkshop_01.scene.json #5. |
+| 62fd3a9e3cef | 1 | sem consequência | As opções abrem a loja ou o guarda-roupa, nos nós 8 e 40, ou apenas conversam. Todas retornam a 5. Nós: wat_kab_clothingshop_01.scene.json #5. |
+| bc9abf01a1da | 1 | sem consequência | O atendimento abre o painel no nó 8 e grava o marcador de visita. Ambas as opções retornam a 5. Nós: wat_kab_gunsmith_02.scene.json #5. |
+| d68d26ccabdc | 1 | sem consequência | A opção de serviço abre o painel no nó 9 e registra a visita. As duas falas retornam a 6. Nós: bls_ina_se1_gunsmith_01.scene.json #6. |
+| e0b93254a308 | 1 | sem consequência | O serviço abre o painel no nó 8. O serviço e o tópico de conversa retornam a 18. Nós: wat_nid_medicstore_01.scene.json #18. |
+| e9f0b35f0b47 | 1 | sem consequência | O painel da loja e o guarda-roupa são abertos pelos nós 8 e 83. Todas as respostas voltam a 18. Nós: wat_nid_clothingshop_01.scene.json #18. |
+| ec4f75217a40 | 1 | sem consequência | A escolha de serviço abre o painel no nó 8 e registra a visita. As duas respostas retornam a 4. Nós: wat_nid_medicstore_02.scene.json #4. |
