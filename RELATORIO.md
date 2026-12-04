@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **653**.
+Grupos com veredito de missão (sem prioridade): **674**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,23 +120,23 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **653** (`revisado_por_missao`).
-- Prioridade 1: **402**; 2: **156**; 3: **842**; revisado_por_missao: **653**.
+- Grupos marcados por veredito de missão: **674** (`revisado_por_missao`).
+- Prioridade 1: **381**; 2: **156**; 3: **842**; revisado_por_missao: **674**.
 
 | Veredito | Grupos |
 | --- | ---: |
 | sem consequência | 454 |
-| revisado_por_missao | 146 |
+| revisado_por_missao | 151 |
 | convergência | 21 |
+| decisão do jogador | 17 |
 | ação física | 16 |
 | já coberta | 11 |
 | sem escolha de diálogo | 4 |
-| decisão do jogador | 1 |
 
 | Missão | Grupos marcados |
 | --- | ---: |
+| I Really Want to Stay at Your House | 68 |
 | Automatic Love | 52 |
-| I Really Want to Stay at Your House | 52 |
 | Cena sem código de missão | 43 |
 | Lucretia My Reflection | 31 |
 | Tapeworm | 22 |
@@ -158,31 +158,31 @@ muda depois de descontado o roteamento de mensagens.
 | The Information | 8 |
 | Cadeia de Brendan | 7 |
 | Prólogo e treinamento | 7 |
+| Rota dos Aldecaldos | 7 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
 | Following the River | 6 |
 | Missões de Judy entre Both Sides, Now e Pisces | 6 |
 | Rota de Rogue | 6 |
-| Rota dos Aldecaldos | 6 |
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
+| Heroes | 5 |
 | Killing In The Name | 5 |
 | New Dawn Fades | 5 |
+| Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | Where is My Mind? | 5 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
-| Heroes | 4 |
 | Love Like Fire / Playing for Time | 4 |
 | Love Rollercoaster | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
 | Riders on the Storm | 4 |
-| Rota de Songbird em Phantom Liberty | 4 |
 | Run This Town | 4 |
 | Spellbound | 4 |
 | mq009 | 4 |
@@ -195,6 +195,7 @@ muda depois de descontado o roteamento de mensagens.
 | q103 | 3 |
 | A Day In The Life | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
+| Conversa de bar | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
@@ -315,8 +316,8 @@ Primeiros **100** de **2053** grupos, do maior para o menor risco: primeiro reco
 | 39 | 1 | cena | homeless_interactive_template_02.scene.json · `1631` | item |
 | 40 | 1 | cena | homeless_interactive_template_02.scene.json · `1633` | item |
 | 41 | 1 | cena | homeless_interactive_template_02.scene.json · `6` | item |
-| 42 | 1 | cena | aaron_mccarlson_default.scene.json · `10` | fato lido: player_drunk |
-| 43 | 1 | cena | aaron_mccarlson_default.scene.json · `12` | fato lido: player_drunk |
+| 42 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `10` | fato lido: player_drunk |
+| 43 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `12` | fato lido: player_drunk |
 | 44 | 1 | cena | dan_default.scene.json · `6` | fato lido: hil_06_car |
 | 45 | 1 | cena | tiny_mike_default.scene.json · `4` | fato lido: player_drunk |
 | 46 | 1 | cena | sts_bls_ina_06_01_hostage.scene.json · `21` | fato lido: #ina_06_objective_to_pick_up |
@@ -459,7 +460,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1400 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1379 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

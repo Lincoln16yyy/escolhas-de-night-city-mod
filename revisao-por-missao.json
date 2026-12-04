@@ -1,37 +1,38 @@
 {
-  "marcados": 653,
+  "marcados": 674,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
-    "decisão do jogador": 1,
+    "decisão do jogador": 17,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 146,
+    "revisado_por_missao": 151,
     "sem consequência": 454,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 611
+    "grafo de cena": 616,
+    "grafo de SMS": 16
   },
   "prioridade_original": {
-    "1": 189,
+    "1": 210,
     "2": 84,
     "3": 380
   },
   "por_prioridade": {
-    "1": 402,
-    "revisado_por_missao": 653,
+    "1": 381,
+    "revisado_por_missao": 674,
     "2": 156,
     "3": 842
   },
   "missoes": [
     {
-      "missao": "Automatic Love",
-      "grupos": 52
+      "missao": "I Really Want to Stay at Your House",
+      "grupos": 68
     },
     {
-      "missao": "I Really Want to Stay at Your House",
+      "missao": "Automatic Love",
       "grupos": 52
     },
     {
@@ -119,6 +120,10 @@
       "grupos": 7
     },
     {
+      "missao": "Rota dos Aldecaldos",
+      "grupos": 7
+    },
+    {
       "missao": "Beat on the Brat",
       "grupos": 6
     },
@@ -143,10 +148,6 @@
       "grupos": 6
     },
     {
-      "missao": "Rota dos Aldecaldos",
-      "grupos": 6
-    },
-    {
       "missao": "Sacrum Profanum",
       "grupos": 6
     },
@@ -167,11 +168,19 @@
       "grupos": 5
     },
     {
+      "missao": "Heroes",
+      "grupos": 5
+    },
+    {
       "missao": "Killing In The Name",
       "grupos": 5
     },
     {
       "missao": "New Dawn Fades",
+      "grupos": 5
+    },
+    {
+      "missao": "Rota de Songbird em Phantom Liberty",
       "grupos": 5
     },
     {
@@ -188,10 +197,6 @@
     },
     {
       "missao": "Happy Together",
-      "grupos": 4
-    },
-    {
-      "missao": "Heroes",
       "grupos": 4
     },
     {
@@ -212,10 +217,6 @@
     },
     {
       "missao": "Riders on the Storm",
-      "grupos": 4
-    },
-    {
-      "missao": "Rota de Songbird em Phantom Liberty",
       "grupos": 4
     },
     {
@@ -264,6 +265,10 @@
     },
     {
       "missao": "Bring Me the Head of Gustavo Orta",
+      "grupos": 2
+    },
+    {
+      "missao": "Conversa de bar",
       "grupos": 2
     },
     {
