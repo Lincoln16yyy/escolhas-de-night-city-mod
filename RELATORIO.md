@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **461**.
+Grupos com veredito de missão (sem prioridade): **463**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **461** (`revisado_por_missao`).
-- Prioridade 1: **461**; 2: **180**; 3: **951**; revisado_por_missao: **461**.
+- Grupos marcados por veredito de missão: **463** (`revisado_por_missao`).
+- Prioridade 1: **459**; 2: **180**; 3: **951**; revisado_por_missao: **463**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 262 |
+| sem consequência | 264 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -191,6 +191,7 @@ muda depois de descontado o roteamento de mensagens.
 | Never Fade Away (quest) | 2 |
 | On a Tight Leash | 2 |
 | Raymond Chandler Evening | 2 |
+| Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash | 2 |
 | Send in the Clowns | 2 |
 | Shoot To Thrill | 2 |
 | Sweet Dreams | 2 |
@@ -425,7 +426,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1592 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1590 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

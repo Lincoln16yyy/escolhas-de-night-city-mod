@@ -1,27 +1,27 @@
 {
-  "marcados": 461,
+  "marcados": 463,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 262,
+    "sem consequência": 264,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 419
+    "grafo de cena": 421
   },
   "prioridade_original": {
-    "1": 130,
+    "1": 132,
     "2": 60,
     "3": 271
   },
   "por_prioridade": {
-    "1": 461,
-    "revisado_por_missao": 461,
+    "1": 459,
+    "revisado_por_missao": 463,
     "2": 180,
     "3": 951
   },
@@ -248,6 +248,10 @@
     },
     {
       "missao": "Raymond Chandler Evening",
+      "grupos": 2
+    },
+    {
+      "missao": "Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash",
       "grupos": 2
     },
     {
