@@ -2588,3 +2588,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 044af2bf3ce6 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_04d_shard_pickup.scene.json #2071. |
 | 0523943cffec | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq012_01a_peralez_car.scene.json #48. |
 | 06b09c3e1565 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q105_11_judys_evelyn.scene.json #574. |
+
+## Lote 96 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 06d4e573122d | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q302_05_bar.scene.json #1420. |
+| 079ba3b19673 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q303_02_nighthawks.scene.json #5333. |
+| 07a03dbee598 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q003_07a_final_corp.scene.json #194. |
+| 084683ec7bd6 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q112_01_market_02.scene.json #1579. |
+| 08a5f8253ef4 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq027_04_preparations_panam.scene.json #603. |
+| 08b1f4829f80 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: mq055_01_megabuilding.scene.json #3357. |
+| 08fb5e6cc72d | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q305_01_holocalls_to_netrunner.scene.json #758. |
+| 09284324bbbc | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q115_04_plan.scene.json #1612. |
+| 0981337dd1d3 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q303_06_paradise.scene.json #641. |
+| 0981f380898e | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq023_03_call.scene.json #228. |
