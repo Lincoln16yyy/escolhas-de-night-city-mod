@@ -2412,3 +2412,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 08394c58f290 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq017_09_club_inside.scene.json #572, sq017_09_club_inside.scene.json #768. |
 | 09491abea010 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq006_00a_phonecall.scene.json #45, sq006_00a_phonecall.scene.json #70. |
 | 0b0a7d05ce17 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q112_01_market_02.scene.json #1349, q112_01_market_02.scene.json #581. |
+
+## Lote 85 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 0d4f6ab8dbcb | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: mq055_02_northside.scene.json #449, mq055_04_heywood.scene.json #5158. |
+| 0f33393caa55 | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q000_corpo_03a_office_chats.scene.json #54, q000_corpo_03a_office_chats.scene.json #68. |
+| 0fdf7fd3adcb | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_07_deal.scene.json #2965, q304_07_deal.scene.json #470. |
+| 117fffeb017f | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q005_01_plan.scene.json #3402, q005_01_plan.scene.json #3441. |
+| 15a61ee04121 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sts_wat_kab_08_prostitute.scene.json #3, sts_wat_kab_08_prostitute.scene.json #49. |
+| 1c9e20a13444 | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq031_08_movie.scene.json #658, sq031_08_movie.scene.json #950. |
+| 1f3c4f6b5625 | 2 | sem consequência | As opções de bebida de 485 chegam a 289 e as respostas de 515 chegam a 536. Nenhuma delas altera a consequência já definida nessa etapa. Nós: sq027_08_camp_saved.scene.json #485, sq027_08_camp_saved.scene.json #515. |
+| 2050994648fd | 2 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q304_07_deal.scene.json #1302, q304_07_deal.scene.json #1320. |
+| 213e90fe3c1c | 2 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q303_02_nighthawks.scene.json #7134, q303_02_nighthawks.scene.json #7140. |
+| 21a57e45869e | 2 | sem consequência | A pergunta de contexto em 856 leva a 866, onde a mesma saída 1328 permanece disponível. As demais perguntas retornam a 866. Nós: sq023_07_restaurant.scene.json #856, sq023_07_restaurant.scene.json #866. |

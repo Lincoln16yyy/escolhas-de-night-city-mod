@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2017**.
-Grupos com veredito de missão (sem prioridade): **762**.
+Grupos com veredito de missão (sem prioridade): **766**.
 Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **762** (`revisado_por_missao`).
-- Prioridade 1: **344**; 2: **147**; 3: **764**; revisado_por_missao: **762**.
+- Grupos marcados por veredito de missão: **766** (`revisado_por_missao`).
+- Prioridade 1: **344**; 2: **145**; 3: **762**; revisado_por_missao: **766**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 506 |
+| sem consequência | 510 |
 | revisado_por_missao | 181 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -216,10 +216,12 @@ muda depois de descontado o roteamento de mensagens.
 | Monster Hunt | 2 |
 | Never Fade Away (quest) | 2 |
 | On a Tight Leash | 2 |
+| Queen of the Highway / With a Little Help from My Friends | 2 |
 | Raymond Chandler Evening | 2 |
 | Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash | 2 |
 | Send in the Clowns | 2 |
 | Shoot To Thrill | 2 |
+| Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 2 |
 | Sinnerman e missões seguintes | 2 |
 | Sweet Dreams | 2 |
 | The Ballad of Buck Ravers | 2 |
@@ -472,7 +474,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1255 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1251 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -1,12 +1,12 @@
 {
-  "marcados": 762,
+  "marcados": 766,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 181,
-    "sem consequência": 506,
+    "sem consequência": 510,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 50
+    "família": 54
   },
   "prioridade_original": {
     "1": 217,
-    "2": 93,
-    "3": 452
+    "2": 95,
+    "3": 454
   },
   "por_prioridade": {
     "1": 344,
-    "revisado_por_missao": 762,
-    "2": 147,
-    "3": 764
+    "revisado_por_missao": 766,
+    "2": 145,
+    "3": 762
   },
   "missoes": [
     {
@@ -351,6 +351,10 @@
       "grupos": 2
     },
     {
+      "missao": "Queen of the Highway / With a Little Help from My Friends",
+      "grupos": 2
+    },
+    {
       "missao": "Raymond Chandler Evening",
       "grupos": 2
     },
@@ -364,6 +368,10 @@
     },
     {
       "missao": "Shoot To Thrill",
+      "grupos": 2
+    },
+    {
+      "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
       "grupos": 2
     },
     {
