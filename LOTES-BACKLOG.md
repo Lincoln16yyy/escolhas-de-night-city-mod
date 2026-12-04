@@ -3322,3 +3322,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | c4f7993bfca3 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 957: cena:1967, menu:1402, menu:957. Nós: q114_08_morning.scene.json #957. |
 | c548f9e8badb | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 63: menu:22, menu:63. Nós: mq029_01_james.scene.json #63. |
 | c71bf8531e21 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 821: cena:1256, menu:821. Nós: sq031_03_ebunike.scene.json #821. |
+
+## Lote 142 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| c740b65d53e0 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 477: menu:348, menu:515. Nós: q103_06_meet_panam.scene.json #477. |
+| c7d915b114fa | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 879: cena:1362, cena:1364, cena:1425, cena:1427, cena:1481, cena:1603, cena:1605 e outros. Nós: sq027_06_panzer.scene.json #879. |
+| c83bd67dcac8 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4381: cena:1380, menu:2667, menu:4381, menu:4421. Nós: q306_01_ride_to_spaceport.scene.json #4381. |
+| c862eb01e323 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 41: cena:43, cena:838, menu:41, menu:44. Nós: sq023_03_call.scene.json #41. |
+| c88bd5783735 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 39: menu:22, menu:95. Nós: mq014_01_hook.scene.json #39. |
+| c8ab2b6f6e27 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 251: cena:194, cena:592, menu:251. Nós: sq023_02_ride_gloria.scene.json #251. |
+| c8b3cb407ff1 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 942: cena:2, cena:82, menu:942. Nós: q110_09c_confrontation.scene.json #942. |
+| c9aa8f436d5b | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1104: cena:2161, cena:2450, cena:4285, cena:4290, cena:744, menu:3668. Nós: sq027_04_preparations_panam.scene.json #1104. |
+| ca6bdb54f36e | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: cena:2, menu:5. Nós: sq017_17_pachinko.scene.json #5. |
+| cab39b78e640 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 411: cena:1112, menu:670. Nós: sq024_02_santo_domingo_race.scene.json #411. |
