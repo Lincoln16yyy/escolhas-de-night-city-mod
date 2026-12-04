@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **471**.
+Grupos com veredito de missão (sem prioridade): **474**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **471** (`revisado_por_missao`).
-- Prioridade 1: **457**; 2: **179**; 3: **946**; revisado_por_missao: **471**.
+- Grupos marcados por veredito de missão: **474** (`revisado_por_missao`).
+- Prioridade 1: **457**; 2: **179**; 3: **943**; revisado_por_missao: **474**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 272 |
+| sem consequência | 275 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -166,6 +166,7 @@ muda depois de descontado o roteamento de mensagens.
 | Happy Together | 4 |
 | Heroes | 4 |
 | Love Rollercoaster | 4 |
+| Missões de Judy entre Both Sides, Now e Pisces | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
 | Riders on the Storm | 4 |
@@ -209,7 +210,6 @@ muda depois de descontado o roteamento de mensagens.
 | Goodbye, Night City | 1 |
 | Jeopardy | 1 |
 | Life's Work | 1 |
-| Missões de Judy entre Both Sides, Now e Pisces | 1 |
 | Path of Glory | 1 |
 | Rota de Reed em Phantom Liberty | 1 |
 | The Lord Giveth and Taketh Away | 1 |
@@ -429,7 +429,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1582 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1579 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

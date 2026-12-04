@@ -1,29 +1,29 @@
 {
-  "marcados": 471,
+  "marcados": 474,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 272,
+    "sem consequência": 275,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 429
+    "grafo de cena": 432
   },
   "prioridade_original": {
     "1": 134,
     "2": 61,
-    "3": 276
+    "3": 279
   },
   "por_prioridade": {
     "1": 457,
-    "revisado_por_missao": 471,
+    "revisado_por_missao": 474,
     "2": 179,
-    "3": 946
+    "3": 943
   },
   "missoes": [
     {
@@ -148,6 +148,10 @@
     },
     {
       "missao": "Love Rollercoaster",
+      "grupos": 4
+    },
+    {
+      "missao": "Missões de Judy entre Both Sides, Now e Pisces",
       "grupos": 4
     },
     {
@@ -320,10 +324,6 @@
     },
     {
       "missao": "Life's Work",
-      "grupos": 1
-    },
-    {
-      "missao": "Missões de Judy entre Both Sides, Now e Pisces",
       "grupos": 1
     },
     {
