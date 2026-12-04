@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **453**.
+Grupos com veredito de missão (sem prioridade): **455**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **453** (`revisado_por_missao`).
-- Prioridade 1: **464**; 2: **181**; 3: **955**; revisado_por_missao: **453**.
+- Grupos marcados por veredito de missão: **455** (`revisado_por_missao`).
+- Prioridade 1: **462**; 2: **181**; 3: **955**; revisado_por_missao: **455**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 254 |
+| sem consequência | 256 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -193,6 +193,7 @@ muda depois de descontado o roteamento de mensagens.
 | Shoot To Thrill | 2 |
 | Sweet Dreams | 2 |
 | The Ballad of Buck Ravers | 2 |
+| The Damned / You Know My Name | 2 |
 | The Man Who Killed Jason Foreman | 2 |
 | Violence | 2 |
 | Woman of La Mancha | 2 |
@@ -422,7 +423,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1600 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1598 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
