@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1030**.
+Grupos com veredito de missão (sem prioridade): **1035**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1030** (`revisado_por_missao`).
-- Prioridade 1: **300**; 2: **114**; 3: **572**; revisado_por_missao: **1030**.
+- Grupos marcados por veredito de missão: **1035** (`revisado_por_missao`).
+- Prioridade 1: **300**; 2: **114**; 3: **567**; revisado_por_missao: **1035**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 772 |
+| sem consequência | 777 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -146,6 +146,7 @@ muda depois de descontado o roteamento de mensagens.
 | I Fought the Law | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | I Walk the Line / Transmission | 17 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 16 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 16 |
 | Pyramid Song | 16 |
 | Who Wants to Live Forever | 16 |
@@ -157,7 +158,6 @@ muda depois de descontado o roteamento de mensagens.
 | The Damned / You Know My Name | 13 |
 | The Hunt | 13 |
 | The Pickup | 13 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 11 |
 | Following the River | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
 | Life During Wartime / Lightning Breaks | 10 |
@@ -501,7 +501,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 986 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 981 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
