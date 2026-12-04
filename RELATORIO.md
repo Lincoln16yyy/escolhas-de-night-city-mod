@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **873**.
+Grupos com veredito de missão (sem prioridade): **883**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **873** (`revisado_por_missao`).
-- Prioridade 1: **326**; 2: **125**; 3: **692**; revisado_por_missao: **873**.
+- Grupos marcados por veredito de missão: **883** (`revisado_por_missao`).
+- Prioridade 1: **324**; 2: **125**; 3: **684**; revisado_por_missao: **883**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 615 |
+| sem consequência | 625 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -151,33 +151,33 @@ muda depois de descontado o roteamento de mensagens.
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 13 |
 | The Hunt | 13 |
 | The Pickup | 13 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 11 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 12 |
 | The Damned / You Know My Name | 11 |
+| Following the River | 10 |
 | Rádio Growl | 10 |
 | Heaviest of Hearts | 9 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 9 |
 | Love Like Fire / Playing for Time | 9 |
+| The Heist | 9 |
 | The Information | 9 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
-| Following the River | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | Riders on the Storm | 8 |
-| The Heist | 8 |
 | Where is My Mind? | 8 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 7 |
 | Cadeia de Brendan | 7 |
+| Life During Wartime / Lightning Breaks | 7 |
 | New Dawn Fades | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 7 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 6 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 6 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
 | Interação de bar | 6 |
-| Life During Wartime / Lightning Breaks | 6 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
@@ -189,6 +189,7 @@ muda depois de descontado o roteamento de mensagens.
 | Dream On | 5 |
 | Heroes | 5 |
 | Killing In The Name | 5 |
+| Queen of the Highway / With a Little Help from My Friends | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | Dogtown Saints | 4 |
@@ -197,8 +198,8 @@ muda depois de descontado o roteamento de mensagens.
 | Never Fade Away (quest) | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
-| Queen of the Highway / With a Little Help from My Friends | 4 |
 | Run This Town | 4 |
+| Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 4 |
 | Spellbound | 4 |
 | mq009 | 4 |
 | q201 | 4 |
@@ -211,7 +212,6 @@ muda depois de descontado o roteamento de mensagens.
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 3 |
 | KOLD MIRAGE | 3 |
 | Sinnerman | 3 |
-| Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 3 |
 | Things Done Changed / Who Wants to Live Forever | 3 |
 | Violence | 3 |
 | q103 | 3 |
@@ -219,6 +219,7 @@ muda depois de descontado o roteamento de mensagens.
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
+| Dazed and Confused / Get It Together | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 2 |
@@ -249,7 +250,6 @@ muda depois de descontado o roteamento de mensagens.
 | Backs Against the Wall | 1 |
 | Burning Desire | 1 |
 | Cuckoo's Nest | 1 |
-| Dazed and Confused / Get It Together | 1 |
 | Dirty Biz | 1 |
 | Dog Eat Dog / Hole in the Sky / Spider and the Fly | 1 |
 | Dogtown Saints / Gig: Dogtown Saints | 1 |
@@ -258,6 +258,7 @@ muda depois de descontado o roteamento de mensagens.
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 1 |
+| Gig: Occupational Hazard / Occupational Hazard | 1 |
 | Gig: Roads to Redemption / Roads to Redemption | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
 | Goodbye, Night City | 1 |
@@ -352,7 +353,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 42 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `48` | fato lido: sts_wat_kab_08_npc_persuaded |
 | 43 | 1 | cena | sts_wat_lch_03_ricky_wu.scene.json · `15` | fato lido: lch_03_ricky_follow |
 | 44 | revisado_por_missao | cena | sts_wat_nid_01_hal.scene.json · `15` | fato lido: nid_01_lie |
-| 45 | 1 | cena | sts_wat_nid_01_hal.scene.json · `67` | fato lido: nid_01_hal_rescued |
+| 45 | revisado_por_missao | cena | sts_wat_nid_01_hal.scene.json · `67` | fato lido: nid_01_hal_rescued |
 | 46 | 1 | cena | sts_wat_nid_01_lizzie.scene.json · `110` | fato lido: nid_01_weak |
 | 47 | revisado_por_missao | cena | sts_wbr_hil_07.scene.json · `178` | fato lido: hil_07_paid |
 | 48 | 1 | cena | sts_wbr_jpn_01_alex.scene.json · `22` | fato lido: jpn_01_know_alex, jpn_01_trunk_open |
@@ -493,7 +494,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1143 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1133 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

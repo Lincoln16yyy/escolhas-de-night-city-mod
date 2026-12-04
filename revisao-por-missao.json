@@ -1,12 +1,12 @@
 {
-  "marcados": 873,
+  "marcados": 883,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 615,
+    "sem consequência": 625,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 161
+    "família": 171
   },
   "prioridade_original": {
-    "1": 234,
+    "1": 236,
     "2": 115,
-    "3": 524
+    "3": 532
   },
   "por_prioridade": {
-    "1": 326,
-    "revisado_por_missao": 873,
+    "1": 324,
+    "revisado_por_missao": 883,
     "2": 125,
-    "3": 692
+    "3": 684
   },
   "missoes": [
     {
@@ -92,11 +92,15 @@
     },
     {
       "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
-      "grupos": 11
+      "grupos": 12
     },
     {
       "missao": "The Damned / You Know My Name",
       "grupos": 11
+    },
+    {
+      "missao": "Following the River",
+      "grupos": 10
     },
     {
       "missao": "Rádio Growl",
@@ -115,6 +119,10 @@
       "grupos": 9
     },
     {
+      "missao": "The Heist",
+      "grupos": 9
+    },
+    {
       "missao": "The Information",
       "grupos": 9
     },
@@ -124,10 +132,6 @@
     },
     {
       "missao": "Epistrophy e missões da Delamain",
-      "grupos": 8
-    },
-    {
-      "missao": "Following the River",
       "grupos": 8
     },
     {
@@ -143,15 +147,19 @@
       "grupos": 8
     },
     {
-      "missao": "The Heist",
-      "grupos": 8
-    },
-    {
       "missao": "Where is My Mind?",
       "grupos": 8
     },
     {
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "grupos": 7
+    },
+    {
       "missao": "Cadeia de Brendan",
+      "grupos": 7
+    },
+    {
+      "missao": "Life During Wartime / Lightning Breaks",
       "grupos": 7
     },
     {
@@ -175,10 +183,6 @@
       "grupos": 6
     },
     {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
-      "grupos": 6
-    },
-    {
       "missao": "Beat on the Brat",
       "grupos": 6
     },
@@ -192,10 +196,6 @@
     },
     {
       "missao": "Interação de bar",
-      "grupos": 6
-    },
-    {
-      "missao": "Life During Wartime / Lightning Breaks",
       "grupos": 6
     },
     {
@@ -243,6 +243,10 @@
       "grupos": 5
     },
     {
+      "missao": "Queen of the Highway / With a Little Help from My Friends",
+      "grupos": 5
+    },
+    {
       "missao": "Rota de Songbird em Phantom Liberty",
       "grupos": 5
     },
@@ -275,11 +279,11 @@
       "grupos": 4
     },
     {
-      "missao": "Queen of the Highway / With a Little Help from My Friends",
+      "missao": "Run This Town",
       "grupos": 4
     },
     {
-      "missao": "Run This Town",
+      "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
       "grupos": 4
     },
     {
@@ -331,10 +335,6 @@
       "grupos": 3
     },
     {
-      "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
-      "grupos": 3
-    },
-    {
       "missao": "Things Done Changed / Who Wants to Live Forever",
       "grupos": 3
     },
@@ -360,6 +360,10 @@
     },
     {
       "missao": "Conversa de bar",
+      "grupos": 2
+    },
+    {
+      "missao": "Dazed and Confused / Get It Together",
       "grupos": 2
     },
     {
@@ -483,10 +487,6 @@
       "grupos": 1
     },
     {
-      "missao": "Dazed and Confused / Get It Together",
-      "grupos": 1
-    },
-    {
       "missao": "Dirty Biz",
       "grupos": 1
     },
@@ -516,6 +516,10 @@
     },
     {
       "missao": "From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy",
+      "grupos": 1
+    },
+    {
+      "missao": "Gig: Occupational Hazard / Occupational Hazard",
       "grupos": 1
     },
     {

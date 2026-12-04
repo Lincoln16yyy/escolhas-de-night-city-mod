@@ -3977,3 +3977,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | ff235955a37f | 1 | sem consequência | As perguntas secundárias retornam a 2214 sem alterar estado. A chamada continua disponível e leva às saídas 2374 ou 3606. Nós: q201_05_cabin_day_7.scene.json #2214. |
 | 01b5f4fbe39d | 1 | sem consequência | A pergunta de contexto retorna a 1687 sem mexer no inventário. A opção que concede o caco continua disponível e leva ao nó 2475. Nós: q104_08_courier_talks.scene.json #1687. |
 | 09bd092f1653 | 1 | sem consequência | As perguntas de contexto retornam a 700. Uma registra que V perguntou o motivo. A opção que atualiza o objetivo de falar com Judy permanece disponível. Nós: sq030_05_lake_test.scene.json #700. |
+
+## Lote 187 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 95ac283f14ea | 1 | sem consequência | As duas recusas convergem no nó 1556 e na saída 4612. As escritas divergentes estão restritas às variantes dessa cena de entrada. Nós: q005_03_entrance.scene.json #1076. |
+| 98e5b4b9cadc | 1 | sem consequência | As duas avaliações sobre Hellman convergem em 596. O fato divergente está no recurso da conversa no acampamento. Nós: sq027_09_new_camp_wakeup.scene.json #577. |
+| 99c34afe9095 | 1 | sem consequência | As perguntas sobre o arroz ou sobre o interlocutor chegam ao mesmo menu 116. A diferença registra apenas o tópico no recurso da chegada. Nós: sq029_02a_arrival.scene.json #617. |
+| b7ee1ba43878 | 1 | sem consequência | A bebida alcoólica e a alternativa sem álcool chegam ao mesmo menu 424. O fato identifica a bebida no recurso do jantar. Nós: sq029_04a_dinner.scene.json #1201. |
+| b8266acf3116 | 1 | sem consequência | As perguntas retornam a 67. Um desvio registra uma animação de Hal. A opção que registra o resgate permanece disponível e tem as mesmas saídas. Nós: sts_wat_nid_01_hal.scene.json #67. |
+| ba21a37e3744 | 1 | sem consequência | As três falas sobre o estádio voltam ao nó 15. O fato distingue o assunto do briefing na própria cena. Nós: q304_01_briefing.scene.json #15. |
+| bbb8cc3a3e0c | 1 | sem consequência | Os dois tópicos voltam a 1544 durante a calibração. Os fatos são lidos no mesmo recurso da conversa. Nós: q104_01b_calibration.scene.json #1544. |
+| c3630721e0bd | 1 | sem consequência | As perguntas sobre Evelyn retornam a 1226. Um fato comum acelera a conversa, e os demais distinguem os tópicos na própria cena. Nós: q105_02_lizzy_meet_judy.scene.json #1226. |
+| db29826be53f | 1 | sem consequência | Dizer o nome ou pedir que Joshua explique leva ao nó 36. O fato do nome é referenciado somente em variantes dessa conversa. Nós: sq023_11_01a_after_chase.scene.json #33. |
+| 0e7c6b5dfb83 | 1 | sem consequência | O comentário retorna ao menu 206 sem alterar o diário ou inventário. Tirar a foto continua disponível, concede a recompensa e segue a 255. Nós: mq303_04_bdprincess.scene.json #206. |
