@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **639**.
+Grupos com veredito de missão (sem prioridade): **641**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **639** (`revisado_por_missao`).
-- Prioridade 1: **406**; 2: **158**; 3: **850**; revisado_por_missao: **639**.
+- Grupos marcados por veredito de missão: **641** (`revisado_por_missao`).
+- Prioridade 1: **406**; 2: **157**; 3: **849**; revisado_por_missao: **641**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 440 |
+| sem consequência | 442 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -135,8 +135,8 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
+| Automatic Love | 52 |
 | I Really Want to Stay at Your House | 52 |
-| Automatic Love | 51 |
 | Cena sem código de missão | 42 |
 | Lucretia My Reflection | 31 |
 | Tapeworm | 22 |
@@ -145,9 +145,9 @@ muda depois de descontado o roteamento de mensagens.
 | I Fought the Law | 17 |
 | Who Wants to Live Forever | 16 |
 | I Walk the Line / Transmission | 14 |
+| Birds with Broken Wings / Firestarter e missões associadas | 13 |
 | Pyramid Song | 13 |
 | The Pickup | 13 |
-| Birds with Broken Wings / Firestarter e missões associadas | 12 |
 | The Hunt | 12 |
 | Heaviest of Hearts | 9 |
 | The Damned / You Know My Name | 9 |
@@ -458,7 +458,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1414 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1412 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -798,7 +798,7 @@ cena,scenes/ep1/quest/main_quests/q304/scenes/q304_04e_alex_heart_to_heart.scene
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_04e_alex_heart_to_heart.scene.json,3060,2,diário: diario,"[""3711840701293875204"", ""3711841798960009216""]",,
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json,1522,2,diário: diario,"[""3028702049639354368"", ""3028702049639354380"", ""3028702049639354392""]",,
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json,1817,2,diário: diario,"[""3051896884474957824"", ""3051896884491735048"", ""3051896884491735060""]",,
-cena,scenes/ep1/quest/main_quests/q304/scenes/q304_09a_reed_escape.scene.json,307,2,diário: diario,"[""3061995014536384512"", ""3061995014536384524"", ""3283852498086940672""]",,
+cena,scenes/ep1/quest/main_quests/q304/scenes/q304_09a_reed_escape.scene.json,307,revisado_por_missao,diário: diario,"[""3061995014536384512"", ""3061995014536384524"", ""3283852498086940672""]","Birds with Broken Wings / Firestarter e missões associadas: sem consequência (grafo de cena, Lote 69)",2
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_09b_songbird_escape.scene.json,290,revisado_por_missao,diário: diario,"[""3044766884129464320"", ""3044766884129464332"", ""3192617591171796992""]","Birds with Broken Wings / Firestarter e missões associadas: sem consequência (grafo de cena, Lote 68)",2
 cena,scenes/ep1/quest/main_quests/q305/scenes/q305_02d_chang.scene.json,29,2,diário: diario,"[""3065481389814976512"", ""3065480947936661508"", ""3102940282410602496""]",,
 cena,scenes/ep1/quest/main_quests/q305/scenes/q305_02e_sandra.scene.json,35,2,diário: diario,"[""3068503358651109380"", ""3068503456210620416""]",,
@@ -1161,7 +1161,7 @@ cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_04a_judy_holocall.scen
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_04c_braindance_dealer.scene.json,659,3,continuação ou evidência incompleta,"[""1634424583877255172"", ""1641573644337479680"", ""1641573860495130624""]",,
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_05_fingers_enter.scene.json,2618,revisado_por_missao,continuação ou evidência incompleta,"[""1996821937952718848"", ""1996821937969496068"", ""1996821937969496084""]","Automatic Love: sem consequência (grafo de cena, Lote 35)",3
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_05_fingers_enter.scene.json,318,3,continuação ou evidência incompleta,"[""1509898589989134340"", ""1759077729399693312""]",,
-cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_05_fingers_enter.scene.json,360,3,continuação ou evidência incompleta,"[""1604048691886202884"", ""1604050476092792832"", ""1759132717077454848""]",,
+cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_05_fingers_enter.scene.json,360,revisado_por_missao,continuação ou evidência incompleta,"[""1604048691886202884"", ""1604050476092792832"", ""1759132717077454848""]","Automatic Love: sem consequência (grafo de cena, Lote 69)",3
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_05_fingers_enter.scene.json,788,3,continuação ou evidência incompleta,"[""1635818714742611968"", ""1635818714742611984""]",,
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_06a_fingers_escape.scene.json,263,3,continuação ou evidência incompleta,"[""1415097665595531264"", ""1619821294416470016""]",,
 cena,scenes/base/quest/main_quests/part1/q105/scenes/q105_06a_fingers_escape.scene.json,619,3,continuação ou evidência incompleta,"[""1637429601115004928"", ""1637429601115004944""]",,
