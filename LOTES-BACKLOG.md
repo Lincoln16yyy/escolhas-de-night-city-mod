@@ -3847,3 +3847,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 ## Lote 177 — evidência adicional em item de missão
 
 Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 remove Items.q302_president_coin. O ID 3233217399223726080 preserva o item e chega ao mesmo menu 365. A entrega altera o texto do cartão posterior. [Referência da missão](https://cyberpunk.fandom.com/wiki/Unfinished_Sympathy)
+
+## Lote 178 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| e4d4d46e88f6 | 1 | sem consequência | O comentário retorna a 7039; a pergunta que avança fica disponível e segue a 6873. Os fatos controlam a ambientação e a fala de Alex. Nós: q303_02_nighthawks.scene.json #7039. |
+| e8aae50a2179 | 1 | sem consequência | Os dois caminhos de avanço convergem em 375. A pergunta sobre a matriz retorna a 3333, mantendo o avanço disponível. Nós: q303_06_paradise.scene.json #3333. |
+| e9540610c4d8 | 1 | sem consequência | As três respostas de avanço chegam a 224. A pergunta sobre o motivo do convite volta a 217; os fatos registram a pergunta e o gesto na cena. Nós: sq006_01a_apartment_welcome.scene.json #217. |
+| ec322d44f47f | 1 | sem consequência | As duas respostas sobre a corrida levam a 17. O comentário sobre o público retorna a 445 e mantém o briefing disponível. Nós: sq024_03_badlands_race.scene.json #445. |
+| eda7306a85fb | 1 | sem consequência | Pedir mais contexto volta ao nó 2679. Ir falar com Nancy segue para 1491 e atualiza o objetivo. A pergunta não encerra a conversa. Nós: sq011_07a_royce.scene.json #2679. |
+| 08224f4a8ed5 | 1 | sem consequência | As respostas abrem a interface do vendedor ou do guarda-roupa, ou conversam com o atendente. Todas retornam ao mesmo menu. O recorte não tem concessão de item, compra executada pelo diálogo ou alteração de objetivo. Nós 6. Nós: std_arr_clothingshop_01.scene.json #6. |
+| 12d2aa7db1da | 1 | sem consequência | As respostas abrem a interface do vendedor ou do guarda-roupa, ou conversam com o atendente. Todas retornam ao mesmo menu. O recorte não tem concessão de item, compra executada pelo diálogo ou alteração de objetivo. Nós 4. Nós: cct_cpz_cloth_02.scene.json #4. |
+| 451ec53984b0 | 1 | sem consequência | As respostas abrem a interface do vendedor ou do guarda-roupa, ou conversam com o atendente. Todas retornam ao mesmo menu. O recorte não tem concessão de item, compra executada pelo diálogo ou alteração de objetivo. Nós 6. Nós: bls_ina_se1_clothingshop_01.scene.json #6. |
+| 27f3f80ea435 | 2 | sem consequência | As perguntas de contexto retornam a 917 ou 930. As opções de avanço preservam as saídas 921 e 1114, respectivamente. Nós: sq026_08_plan.scene.json #917, sq026_08_plan.scene.json #930. |
+| 1e1968396ab7 | 1 | sem consequência | A pergunta sobre ajuda volta ao nó 1185. Repassar o plano continua disponível e leva a 1372. O fato controla a ambientação de Mitch na própria cena. Nós: q202_05_convoy.scene.json #1185. |
