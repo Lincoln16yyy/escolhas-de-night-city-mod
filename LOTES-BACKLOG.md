@@ -2700,3 +2700,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 2487ae60a08a | 1 | aguardando | A transição precisa ser confirmada na fase de mensagens e no retorno ao diário. Nós: cooked_journal.journal.json #contacts/river_ward/sq029_after_partner_2/13_ch_corpo. |
 | 24bf7357bc62 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: mq304_06_kurts_wake.scene.json #21. |
 | 24c682f4811d | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q105_03b_dollhouse_tom.scene.json #768. |
+
+## Lote 103 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 24f7546d3f2f | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 369 → 395, 913. Nós: sts_ep1_13_v_auction.scene.json #369. |
+| 256250f1e0a9 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 282 → 1125. Nós: sq024_05_big_race.scene.json #282. |
+| 2583fa5ab79d | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 7 → 13, 88. Nós: mq014_05_third.scene.json #7. |
+| 25956f6b9ed3 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 3646 → 752. Nós: q303_03_voodoo_boys.scene.json #3646. |
+| 25ed37472881 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 178 → 172, 178, 621. Nós: q110_08b_truck.scene.json #178. |
+| 2613d853f1b3 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 1585 → 6, 684, 815, 1585, 1915. Nós: q001_03a_jackie_dex_intro.scene.json #1585. |
+| 264d4a51386d | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 110 → 110, 378. Nós: q112_00c_wakako.scene.json #110. |
+| 264fd0309b7a | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 583 → 2, 683, 1200, 2798. Nós: sq017_10_us_crack_intro.scene.json #583. |
+| 265f10d9279a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 222 → 222, 306. Nós: q108_21_finale.scene.json #222. |
+| 26f0f487b3a4 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 154 → 153, 213. Nós: q201_08_cabin_day_30_takemura.scene.json #154. |
