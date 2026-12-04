@@ -4367,3 +4367,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 6f6b75dfe722 | 1 | sem consequência | Os dois tópicos retornam a 1656. O marcador de dúvida é local e não altera o fato que controla a continuação para 748 ou 855. Nós: mq303_01_hook.scene.json #1656. |
 | 7374bce0a7ee | 1 | aguardando | O comentário retorna a 1622, mas o fato associado também é lido por Takemura no nó 1607. Os caminhos compartilham o destino 565 e o diário, com ações distintas de personagem. Falta verificar essas diferenças. Nós: q112_03_reconnaissance.scene.json #1622. |
 | 8e0d2e67ad7b | 1 | sem consequência | As duas falas convergem em 972 ou 987. A escrita de localização no nó 1030 não tem leitura indexada em cenas ou fases. Nós: sts_wat_kab_07_prostitute_group.scene.json #951. |
+
+## Lote 213 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 979fe053cdfd | 1 | aguardando | O tópico escreve o mesmo marcador que o avanço, antes de retornar a 958. O menu também consulta esse marcador. Falta confirmar como sua escrita muda as opções e seus destinos. Nós: sq026_05a_leave.scene.json #958. |
+| c182cd7eab46 | 1 | aguardando | As opções de 523 são controladas por gatilhos. Falta verificar se a volta ao menu preserva a janela de avanço para 518. Nós: sq027_02_panam_and_santiago.scene.json #523. |
+| 72cb4da84921 | 1 | aguardando | As duas leituras do fato ocorrem na fase do encontro. Uma saída restaura o fato, e outra aciona o seletor de cenas. Falta comparar as cenas que continuam disponíveis. Nós: thepassenger.scene.json #1826. |
+| 1b67407c2693 | 1 | sem consequência | O tópico volta a 1487. A condição 451 na cena posterior lê o fato de contexto e, nas duas saídas, chega a 548 sem executar ação de missão no recorte. Nós: sq026_04_maiko.scene.json #1487. |
+| 482cf22d55d3 | 1 | sem consequência | As duas respostas de avanço convergem em 658 e compartilham as atualizações de diário. Na conversa posterior, os fatos de contexto selecionam falas que chegam ao mesmo menu 548. Nós: sq026_04_maiko.scene.json #594. |
+| 6b27f7a6af28 | 1 | aguardando | As quatro opções retornam a 110. Os fatos de localização e fragilidade aparecem na fase do contrato. Falta determinar onde cada um muda objetivos ou combate. Nós: sts_wat_nid_01_lizzie.scene.json #110. |
+| 6b90ed677672 | 1 | aguardando | A fase do contrato lê o fato do e-mail no nó 7 e atualiza o diário e o marcador do escritório. A fase de combate também consulta o fato. Falta distinguir a indicação de rota de um efeito sobre a conclusão ou recompensa. Nós: sts_ep1_13_v_auction.scene.json #2450. |
+| 7374bce0a7ee | 1 | aguardando | A leitura na próxima cena preserva o diário e o destino 565, mas altera a apresentação do local e os nós de aplicação ou remoção do mal-estar. Falta verificar se o efeito persiste após a saída. Nós: q112_03_reconnaissance.scene.json #1622. |
+| 8501b7c5f67b | 1 | aguardando | A fase do encontro lê o diagnóstico para acionar uma etapa do telefone e uma entrada de diário. Falta conferir o destino e o efeito dessa entrada sobre a missão. Nós: q306_01_ride_to_spaceport.scene.json #4515. |
+| 8b43f578939c | 1 | aguardando | A pergunta aumenta o contador no nó 388. Os menus 207, 217 e 224 consultam esse contador. Falta verificar quais opções ficam ocultas ou disponíveis depois. Nós: sq006_01a_apartment_welcome.scene.json #197. |

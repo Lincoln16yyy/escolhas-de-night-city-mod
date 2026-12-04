@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1092**.
+Grupos com veredito de missão (sem prioridade): **1094**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1092** (`revisado_por_missao`).
-- Prioridade 1: **268**; 2: **102**; 3: **554**; revisado_por_missao: **1092**.
+- Grupos marcados por veredito de missão: **1094** (`revisado_por_missao`).
+- Prioridade 1: **268**; 2: **102**; 3: **552**; revisado_por_missao: **1094**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 834 |
+| sem consequência | 836 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -145,9 +145,9 @@ muda depois de descontado o roteamento de mensagens.
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 20 |
 | Ghost Town | 20 |
 | I Fought the Law | 20 |
+| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 19 |
-| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 17 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 16 |
@@ -505,7 +505,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 924 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 922 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -561,3 +561,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 203: 752 famílias restantes, 37 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 208: 721 famílias restantes, 84 grupos fechados nesta rodada, 0 dicas novas.
+
+- Após o lote 213: 689 famílias restantes, 116 grupos fechados nesta rodada, 0 dicas novas.
