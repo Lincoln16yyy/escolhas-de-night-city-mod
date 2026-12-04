@@ -4568,3 +4568,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | eec854369f67 | 1 | 1 | As opções disponíveis no nó 9 definem a estação e a linha e seguem a 19. As escritas são parâmetros de transporte. Nós: ue_metro_02_stations.scene.json #9. |
 | 9c2830c41c23 | 3 | 3 | Os três menus selecionam linhas ou usam a interface de estação. Os nós de avanço 7 e 9 chegam a 19 com os parâmetros da viagem. Nós: ue_metro_02_stations.scene.json #7, ue_metro_02_stations.scene.json #254, ue_metro_02_stations.scene.json #278. |
 | 5bf18275a20e | 1 | aguardando | As duas falas convergem em 8, mas uma escreve a informação da sala, consultada nas fases do contrato. Falta seguir a leitura para verificar a diferença de rota. Nós: sts_std_arr_01_recepctionist_new.scene.json #19. |
+
+## Lote 227 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 904beb52187a | 1 | aguardando | As variantes condicionais gravam a informação de entrada no nó 117. O fato é lido na fase do contrato. Falta verificar se a entrada alternativa muda a recompensa ou só o caminho físico. Nós: sts_wat_kab_01_dirtboys.scene.json #21. |
+| 9d671cbb1227 | 1 | 3 | As duas respostas e o encerramento da conversa alcançam os mesmos quatro nós de veículo. A passagem adicional por 181 não oferece ação de missão. Nós: sts_std_arr_06_scn.scene.json #1005. |
+| b87828496a08 | 1 | aguardando | O tópico de Arasaka abre o menu 255. A outra opção termina a ligação e atualiza o diário. Falta verificar onde as saídas 276 e 319 retomam a ligação ou a missão. Nós: sts_hey_spr_01_padre_fixer_conversation.scene.json #234. |
+| c3f07235373c | 1 | 3 | As respostas passam por 4 ou diretamente por 16, antes da negociação final. As escolhas que aceitam ou recusam o cofre têm avisos bilíngues em 22 e 69. Nós: sts_hey_gle_01_tucker.scene.json #64. |
+| e917bdf01c8d | 1 | 1 | A recusa grava o fim da proposta e sai por 28. Continuar leva a 16 e preserva a negociação. A consequência documentada é o dinheiro do cofre. As decisões finais já têm avisos bilíngues nos nós 22 e 69. Nós: sts_hey_gle_01_tucker.scene.json #4. |
+| f009a0731df3 | 1 | 1 | A opção de esperar passa a 84 e permite retomar o pedido para seguir Ricky. A ordem de seguir registra o fato no nó 62. Nós: sts_wat_lch_03_ricky_wu.scene.json #15. |
+| 15a61ee04121 | 2 | aguardando | O primeiro tópico apresenta a foto e abre a conversa seguinte. As duas opções de 49 levam a menus distintos, 53 e 64. Falta comparar os custos e as pistas das duas rotas. Nós: sts_wat_kab_08_prostitute.scene.json #3, sts_wat_kab_08_prostitute.scene.json #49. |
+| 4ec0fa08e5ad | 2 | aguardando | As opções condicionais de 10 compartilham a saída 2, porém usam nós de movimento e equipamento distintos. O menu 31 volta a 10 ou 6. Falta verificar os efeitos na abordagem do contrato. Nós: sts_std_arr_01_cleaner_new.scene.json #10, sts_std_arr_01_cleaner_new.scene.json #31. |
+| 48f4a6b7512a | 1 | aguardando | O caminho corporativo desloca a recepcionista e grava estados de início e fim, embora as opções retornem a 61. Falta verificar se isso muda o objetivo ou apenas libera uma rota física. Nós: sts_std_rcr_01_scene.scene.json #61. |
+| 4f159ee9e894 | 1 | aguardando | Perguntar por Roh chega à saída 517 por uma condição da cena. A despedida encerra por outro caminho. Falta conferir a reação da fase. Nós: sts_wat_lch_03_dojo_owner.scene.json #503. |

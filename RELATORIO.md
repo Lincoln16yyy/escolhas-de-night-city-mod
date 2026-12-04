@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1229**.
+Grupos com veredito de missão (sem prioridade): **1233**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,13 +120,13 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1229** (`revisado_por_missao`).
-- Prioridade 1: **244**; 2: **87**; 3: **455**; revisado_por_missao: **1229**.
+- Grupos marcados por veredito de missão: **1233** (`revisado_por_missao`).
+- Prioridade 1: **242**; 2: **87**; 3: **453**; revisado_por_missao: **1233**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 950 |
-| revisado_por_missao | 190 |
+| sem consequência | 952 |
+| revisado_por_missao | 192 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -235,6 +235,7 @@ muda depois de descontado o roteamento de mensagens.
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
 | Don't Lose Your Mind / Epistrophy / Epistrophy: Badlands / Epistrophy: Coastview / Epistrophy: North Oak / Epistrophy: Northside / Epistrophy: Rancho Coronado / Epistrophy: The Glen / Epistrophy: Wellsprings / Human Nature / Tune Up | 2 |
+| Eye for an Eye / Gig: Eye for an Eye | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
@@ -262,6 +263,7 @@ muda depois de descontado o roteamento de mensagens.
 | q004 | 2 |
 | sts_wat_nid_01 | 2 |
 | Backs Against the Wall | 1 |
+| Bloodsport / Gig: Bloodsport | 1 |
 | Burning Desire | 1 |
 | Cuckoo's Nest | 1 |
 | Dirty Biz | 1 |
@@ -272,6 +274,7 @@ muda depois de descontado o roteamento de mensagens.
 | Fifth Column / Gig: Fifth Column | 1 |
 | Fixer, Merc, Soldier, Spy / Gig: Fixer, Merc, Soldier, Spy | 1 |
 | Gig: Monster Hunt / Monster Hunt | 1 |
+| Gig: Nasty Hangover / Nasty Hangover | 1 |
 | Gig: No Fixers / No Fixers | 1 |
 | Gig: Olive Branch / Olive Branch | 1 |
 | Gig: On a Tight Leash / On a Tight Leash | 1 |
@@ -345,7 +348,7 @@ Primeiros **100** de **2015** grupos, do maior para o menor risco: primeiro reco
 | 17 | revisado_por_missao | cena | sts_bls_ina_06_01_hostage.scene.json · `21` | fato lido: #ina_06_objective_to_pick_up |
 | 18 | 1 | cena | sts_cct_dtn_03_main_scene.scene.json · `8` | item |
 | 19 | 1 | cena | sts_cct_dtn_04_target_elimination.scene.json · `27` | fato lido: sts_cct_dtn_04_koch_run_away, sts_cct_dtn_04_koch_run_off |
-| 20 | 1 | cena | sts_hey_gle_01_tucker.scene.json · `4` | fato lido: gle_01_tucker_offer_refused |
+| 20 | revisado_por_missao | cena | sts_hey_gle_01_tucker.scene.json · `4` | fato lido: gle_01_tucker_offer_refused |
 | 21 | revisado_por_missao | cena | sts_hey_gle_04_bouncer.scene.json · `6` | fato lido: gle_04_authorized, gle_04_drink_with_bouncer |
 | 22 | revisado_por_missao | cena | sts_hey_rey_01_03_gustavo.scene.json · `122` | fato lido: rey_01_start_combat |
 | 23 | revisado_por_missao | cena | sts_hey_rey_06_receptionist.scene.json · `203` | fato lido: rey_06_go_to_the_morgue |
@@ -368,7 +371,7 @@ Primeiros **100** de **2015** grupos, do maior para o menor risco: primeiro reco
 | 40 | revisado_por_missao | cena | sts_wat_kab_04_give_the_shard.scene.json · `22` | fato lido: holo_v_calls_reggie_end_activate |
 | 41 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `10` | fato lido: sts_wat_kab_08_npc_persuaded |
 | 42 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `48` | fato lido: sts_wat_kab_08_npc_persuaded |
-| 43 | 1 | cena | sts_wat_lch_03_ricky_wu.scene.json · `15` | fato lido: lch_03_ricky_follow |
+| 43 | revisado_por_missao | cena | sts_wat_lch_03_ricky_wu.scene.json · `15` | fato lido: lch_03_ricky_follow |
 | 44 | revisado_por_missao | cena | sts_wat_nid_01_hal.scene.json · `15` | fato lido: nid_01_lie |
 | 45 | revisado_por_missao | cena | sts_wat_nid_01_hal.scene.json · `67` | fato lido: nid_01_hal_rescued |
 | 46 | revisado_por_missao | cena | sts_wat_nid_01_lizzie.scene.json · `110` | fato lido: nid_01_weak |
@@ -511,7 +514,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 786 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 782 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
