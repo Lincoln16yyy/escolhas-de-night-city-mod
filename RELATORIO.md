@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1221**.
+Grupos com veredito de missão (sem prioridade): **1229**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,25 +120,25 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1221** (`revisado_por_missao`).
-- Prioridade 1: **248**; 2: **87**; 3: **459**; revisado_por_missao: **1221**.
+- Grupos marcados por veredito de missão: **1229** (`revisado_por_missao`).
+- Prioridade 1: **244**; 2: **87**; 3: **455**; revisado_por_missao: **1229**.
 
 | Veredito | Grupos |
 | --- | ---: |
 | sem consequência | 950 |
-| revisado_por_missao | 184 |
+| revisado_por_missao | 190 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
 | já coberta | 12 |
-| 3 | 8 |
+| 3 | 10 |
 | descartado | 4 |
 | sem escolha de diálogo | 4 |
 | 1 | 3 |
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 140 |
+| Cena sem código de missão | 148 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -333,10 +333,10 @@ Primeiros **100** de **2015** grupos, do maior para o menor risco: primeiro reco
 | 5 | revisado_por_missao | cena | padre_default.scene.json · `9` | fato lido: holo_v_calls_padre_end_activate |
 | 6 | 1 | cena | reggie_default.scene.json · `61` | recompensa; fato lido: holo_v_calls_reggie_end_activate, mq043_done |
 | 7 | 1 | cena | wakako_okada_default.scene.json · `24` | fato lido: holo_v_calls_wakako_end_activate, q001_wakako_reward_given, q112_wakako_asked (+1) |
-| 8 | 1 | cena | ue_metro_02_station_v3.scene.json · `1` | fato lido: ue_metro_track_reverse |
-| 9 | 1 | cena | ue_metro_02_station_v3.scene.json · `3` | fato lido: ue_metro_enable_line_section_ui, ue_metro_track_reverse, ue_metro_track_selected |
-| 10 | 1 | cena | ue_metro_02_stations.scene.json · `9` | fato lido: ue_metro_active_station, ue_metro_track_selected |
-| 11 | 1 | cena | ue_metro_02_stations_v2.scene.json · `16` | fato lido: ue_metro_track_reverse, ue_metro_track_selected |
+| 8 | revisado_por_missao | cena | ue_metro_02_station_v3.scene.json · `1` | fato lido: ue_metro_track_reverse |
+| 9 | revisado_por_missao | cena | ue_metro_02_station_v3.scene.json · `3` | fato lido: ue_metro_enable_line_section_ui, ue_metro_track_reverse, ue_metro_track_selected |
+| 10 | revisado_por_missao | cena | ue_metro_02_stations.scene.json · `9` | fato lido: ue_metro_active_station, ue_metro_track_selected |
+| 11 | revisado_por_missao | cena | ue_metro_02_stations_v2.scene.json · `16` | fato lido: ue_metro_track_reverse, ue_metro_track_selected |
 | 12 | 1 | cena | thepassenger.scene.json · `1826` | fato lido: passenger_johnnyisaway |
 | 13 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `10` | fato lido: player_drunk |
 | 14 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `12` | fato lido: player_drunk |
@@ -511,7 +511,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 794 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 786 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

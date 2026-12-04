@@ -4553,3 +4553,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 55cca1ec5d8a | 1 | 1 | Os dois caminhos chegam à saída 86. As entradas 3 e 5 da fase do voo são mensagens de Emmerick, sem alteração de objetivo ou recompensa neste recorte. Nós: q203_04_delamain.scene.json #120. |
 | 6b27f7a6af28 | 1 | 1 | A pergunta da Mox libera o objetivo opcional de hackear o dispositivo para enfraquecer Anna. A sobrevivência de Hal depende de neutralizar Anna antes de abrir o contêiner, ação já sinalizada no rastreador. Nós: sts_wat_nid_01_lizzie.scene.json #110. |
 | 8ebe251e543e | 1 | aguardando | A saída para 587 consulta se V já perguntou por Evelyn. A outra resposta alcança o menu principal. Falta verificar quais opções de investigação cada estado permite. Nós: q105_03a_dollhouse_manager.scene.json #1217. |
+
+## Lote 226 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 98af84d77858 | 1 | aguardando | A pergunta escreve um fato local e retorna a 462. Há também uma opção condicional que chega a 503 e uma saída sem destino no recorte. Falta rastrear 503 e a transição da fase. Nós: sts_wat_lch_03_dojo_owner.scene.json #462. |
+| c3f07235373c | 1 | aguardando | O nó 64 pode avançar à negociação ou passar por 4. O texto em inglês coincide com uma regra de outra cena, cuja âncora não está no menu. Falta confirmar a cobertura da sequência do cofre. Nós: sts_hey_gle_01_tucker.scene.json #64. |
+| e917bdf01c8d | 1 | aguardando | O nó 4 oferece continuar a proposta ou recusá-la, com escrita de recusa na segunda saída. A auditoria estática não encontrou uma regra bilateral nesse par. Falta comparar o efeito da recusa sobre o cofre e as marcações no menu seguinte. Nós: sts_hey_gle_01_tucker.scene.json #4. |
+| 22aff06971df | 1 | 1 | As opções de embarque definem linha e direção e seguem ao mesmo fluxo 71. A saída volta à seleção. Os efeitos pertencem à viagem de metrô. Nós: ue_metro_02_station_v3.scene.json #3. |
+| 35e065a87c9a | 1 | 1 | O menu de estação alterna a interface de linhas ou chama a seleção de rota. As diferenças registram a direção e a interface do metrô. Nós: ue_metro_02_station_v3.scene.json #1. |
+| 4de980fcfe64 | 1 | 3 | O nó 5 abre ou repete a interface de estação antes de chegar à seleção 16. O evento pertence à interação de transporte. Nós: ue_metro_02_stations_v2.scene.json #5. |
+| 56508300ea49 | 1 | 1 | As variantes definem linha e direção do metrô antes de embarcar pela saída 78. A opção de voltar leva a 5. Nós: ue_metro_02_stations_v2.scene.json #16. |
+| eec854369f67 | 1 | 1 | As opções disponíveis no nó 9 definem a estação e a linha e seguem a 19. As escritas são parâmetros de transporte. Nós: ue_metro_02_stations.scene.json #9. |
+| 9c2830c41c23 | 3 | 3 | Os três menus selecionam linhas ou usam a interface de estação. Os nós de avanço 7 e 9 chegam a 19 com os parâmetros da viagem. Nós: ue_metro_02_stations.scene.json #7, ue_metro_02_stations.scene.json #254, ue_metro_02_stations.scene.json #278. |
+| 5bf18275a20e | 1 | aguardando | As duas falas convergem em 8, mas uma escreve a informação da sala, consultada nas fases do contrato. Falta seguir a leitura para verificar a diferença de rota. Nós: sts_std_arr_01_recepctionist_new.scene.json #19. |
