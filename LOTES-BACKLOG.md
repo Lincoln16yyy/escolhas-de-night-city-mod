@@ -3697,3 +3697,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | 682587a92a22 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 183: cena:374, menu:413, menu:779. Nós: wat_kab_netrunner_01.scene.json #183. |
 | 6945665ab044 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: std_arr_foodshop_02.scene.json #6. |
 | 696bf9d44771 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: cena:141, cena:143, cena:196, cena:2, cena:211, menu:4. Nós: mitch_default.scene.json #4. |
+
+## Lote 167 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 6ba0af822e76 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: cena:2, cena:582, cena:615, menu:10, menu:33, menu:4, menu:636. Nós: sobchak_default.scene.json #4. |
+| 6c5bebd567d5 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: menu:5. Nós: wbr_jpn_food_02.scene.json #5. |
+| 70e5ff497d2b | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 10: menu:10. Nós: hey_rey_gunsmith_01.scene.json #10. |
+| 72cb4da84921 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1826: menu:1826. Nós: thepassenger.scene.json #1826. |
+| 7306e7f9e547 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 10: cena:132, menu:10, menu:6. Nós: impulse.scene.json #10. |
+| 753a6e5da492 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: cz_monument_av_medical_odel.scene.json #6. |
+| 76c65991e3b8 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: menu:4. Nós: hey_rey_junkshop_01.scene.json #4. |
+| 79b18a9475d1 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: cena:2, cena:210, menu:104, menu:41, menu:76, menu:85. Nós: rogue_default.scene.json #4. |
+| 7aff65fdc135 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: cena:2, cena:24. Nós: sa_ep1_109_vehicle_enter.scene.json #6. |
+| 7b769baa9b92 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: menu:4. Nós: hey_gle_gunsmith_01.scene.json #4. |
