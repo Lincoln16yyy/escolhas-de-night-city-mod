@@ -1,14 +1,16 @@
 {
-  "marcados": 1187,
+  "marcados": 1201,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 929,
-    "já coberta": 11,
-    "descartado": 4
+    "sem consequência": 937,
+    "já coberta": 12,
+    "descartado": 4,
+    "3": 3,
+    "1": 2
   },
   "por_evidencia": {
     "código": 1,
@@ -16,18 +18,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 475
+    "família": 489
   },
   "prioridade_original": {
-    "1": 305,
-    "2": 149,
-    "3": 733
+    "1": 308,
+    "2": 152,
+    "3": 741
   },
   "por_prioridade": {
-    "revisado_por_missao": 1187,
-    "1": 255,
-    "2": 91,
-    "3": 482
+    "revisado_por_missao": 1201,
+    "1": 252,
+    "2": 88,
+    "3": 474
   },
   "missoes": [
     {
@@ -47,20 +49,20 @@
       "grupos": 32
     },
     {
+      "missao": "Tapeworm",
+      "grupos": 25
+    },
+    {
       "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
       "grupos": 24
     },
     {
-      "missao": "Tapeworm",
-      "grupos": 23
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "grupos": 22
     },
     {
       "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
       "grupos": 22
-    },
-    {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
-      "grupos": 21
     },
     {
       "missao": "Ghost Town",
@@ -103,8 +105,16 @@
       "grupos": 16
     },
     {
+      "missao": "Things Done Changed / Who Wants to Live Forever",
+      "grupos": 16
+    },
+    {
       "missao": "Who Wants to Live Forever",
       "grupos": 16
+    },
+    {
+      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
+      "grupos": 15
     },
     {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
@@ -115,12 +125,12 @@
       "grupos": 14
     },
     {
-      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
+      "missao": "The Hunt",
       "grupos": 14
     },
     {
-      "missao": "The Hunt",
-      "grupos": 14
+      "missao": "Down on the Street / Gimme Danger / Play It Safe / Search and Destroy",
+      "grupos": 13
     },
     {
       "missao": "The Information",
@@ -139,15 +149,11 @@
       "grupos": 12
     },
     {
-      "missao": "Things Done Changed / Who Wants to Live Forever",
-      "grupos": 12
-    },
-    {
-      "missao": "Down on the Street / Gimme Danger / Play It Safe / Search and Destroy",
+      "missao": "Following the River",
       "grupos": 11
     },
     {
-      "missao": "Following the River",
+      "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
       "grupos": 11
     },
     {
@@ -160,10 +166,6 @@
     },
     {
       "missao": "Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion",
-      "grupos": 10
-    },
-    {
-      "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
       "grupos": 10
     },
     {
@@ -312,6 +314,10 @@
     },
     {
       "missao": "Dogtown Saints",
+      "grupos": 4
+    },
+    {
+      "missao": "Gig: Talent Academy / Talent Academy",
       "grupos": 4
     },
     {
@@ -576,10 +582,6 @@
     },
     {
       "missao": "Gig: Serial Suicide / Serial Suicide",
-      "grupos": 1
-    },
-    {
-      "missao": "Gig: Talent Academy / Talent Academy",
       "grupos": 1
     },
     {

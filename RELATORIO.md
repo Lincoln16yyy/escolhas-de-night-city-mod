@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1187**.
+Grupos com veredito de missão (sem prioridade): **1201**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,19 +120,21 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1187** (`revisado_por_missao`).
-- Prioridade 1: **255**; 2: **91**; 3: **482**; revisado_por_missao: **1187**.
+- Grupos marcados por veredito de missão: **1201** (`revisado_por_missao`).
+- Prioridade 1: **252**; 2: **88**; 3: **474**; revisado_por_missao: **1201**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 929 |
+| sem consequência | 937 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
-| já coberta | 11 |
+| já coberta | 12 |
 | descartado | 4 |
 | sem escolha de diálogo | 4 |
+| 3 | 3 |
+| 1 | 2 |
 
 | Missão | Grupos marcados |
 | --- | ---: |
@@ -140,10 +142,10 @@ muda depois de descontado o roteamento de mensagens.
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
+| Tapeworm | 25 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 24 |
-| Tapeworm | 23 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 22 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 21 |
 | Ghost Town | 21 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
 | I Fought the Law | 20 |
@@ -154,22 +156,22 @@ muda depois de descontado o roteamento de mensagens.
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
 | The Damned / You Know My Name | 16 |
+| Things Done Changed / Who Wants to Live Forever | 16 |
 | Who Wants to Live Forever | 16 |
+| For Whom the Bell Tolls / Knockin' on Heaven's Door | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | Dream On | 14 |
-| For Whom the Bell Tolls / Knockin' on Heaven's Door | 14 |
 | The Hunt | 14 |
+| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 13 |
 | The Information | 13 |
 | The Pickup | 13 |
 | Never Fade Away (quest) | 12 |
 | Queen of the Highway / With a Little Help from My Friends | 12 |
-| Things Done Changed / Who Wants to Live Forever | 12 |
-| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 11 |
 | Following the River | 11 |
+| I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
 | Love Like Fire / Playing for Time | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
-| I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 10 |
 | New Dawn Fades | 10 |
 | Riders on the Storm | 10 |
 | Rádio Growl | 10 |
@@ -207,6 +209,7 @@ muda depois de descontado o roteamento de mensagens.
 | Shot by Both Sides | 5 |
 | Boat Drinks | 4 |
 | Dogtown Saints | 4 |
+| Gig: Talent Academy / Talent Academy | 4 |
 | Happy Together | 4 |
 | Last Caress / Totalimmortal | 4 |
 | No Easy Way Out | 4 |
@@ -273,7 +276,6 @@ muda depois de descontado o roteamento de mensagens.
 | Gig: Olive Branch / Olive Branch | 1 |
 | Gig: On a Tight Leash / On a Tight Leash | 1 |
 | Gig: Serial Suicide / Serial Suicide | 1 |
-| Gig: Talent Academy / Talent Academy | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
 | Gig: Wakako's Favorite / Wakako's Favorite | 1 |
 | Goodbye, Night City | 1 |
@@ -509,7 +511,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 828 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 814 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -569,3 +571,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 213: 689 famílias restantes, 116 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 218: 646 famílias restantes, 186 grupos fechados nesta rodada, 0 dicas novas.
+
+- Após o lote 223: 615 famílias restantes, 224 grupos fechados nesta rodada, 1 dica nova.

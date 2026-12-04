@@ -4508,3 +4508,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | Família | Grupos | Veredito | Evidência |
 | --- | ---: | --- | --- |
 | 56f89e3223a6 | 1 | dica nova aplicável | A opção 2012683066133192704 abre a confirmação 1256. A âncora 2012682058812366852 identifica o menu 1231 em PT-BR e EN. O realçador complementar mantém suas próprias marcações. |
+
+## Lote 223 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| a1d52561f854 | 1 | 3 | As três respostas passam por 177, 111 ou 212. A continuação executa as mesmas ações de missão e chega às saídas 2 e 734. Nós: sq032_05_fifth_episode.scene.json #78. |
+| cf8b60e9eeaa | 1 | 3 | As duas falas passam por 853 ou 235. As continuações compartilham a ação de personagem 2493 e as ações até a saída 2. Nós: q307_01_pickup.scene.json #189. |
+| ef8f09b435f2 | 1 | 2 | O tópico passa por 812 antes de retomar a continuação. Os caminhos completos compartilham as atualizações de diário e a saída 16. Nós: sq017_06_capitan_caliente.scene.json #1211. |
+| 49b510d9b269 | 3 | 3 | Os tópicos retomam os três menus ou passam pela sequência de apresentação. Os caminhos de avanço compartilham as ações de missão e as saídas 2 e 740. Nós: q307_08_misty.scene.json #9, q307_08_misty.scene.json #542, q307_08_misty.scene.json #572. |
+| db6b5d9e50ff | 3 | 1 | As perguntas passam pelos tópicos de Tommie. Os caminhos de encerramento compartilham a escrita 1061 e convergem em 1119. Nós: sts_ep1_13_fiona.scene.json #1030, sts_ep1_13_fiona.scene.json #1075, sts_ep1_13_fiona.scene.json #1105. |
+| 26fdd48b7964 | 2 | 3 | As variantes de 406 avançam a 426 ou retomam a conversa. As duas opções de 697 compartilham as atualizações de diário e o fato de encerramento. Nós: q112_11_shotgun.scene.json #406, q112_11_shotgun.scene.json #697. |
+| 06b09c3e1565 | 1 | 2 | O caminho por 2405 prolonga a conversa. As duas rotas compartilham as ações de missão e a saída 2. Nós: q105_11_judys_evelyn.scene.json #574. |
+| 1bc3f88e9a2a | 1 | 3 | O realçador complementar marca a opção 2012728567754924036 e deixa a opção 2015365315337134080 sem marca. O par é reconhecido no mesmo grupo em PT-BR e EN. Nós: q115_02b_ripperdoc_roof.scene.json #1256. |
+| 411f69d5aa97 | 1 | 2 | Uma resposta passa pelo tópico 161. Os caminhos completos convergem nas mesmas ações de diário e nas saídas 2 e 795. Nós: sq032_07_finale.scene.json #157. |
+| 7dd0a280c6e2 | 1 | aguardando | Duas respostas passam por 2147 e a terceira abre a conversa principal. O conjunto de ações acessíveis coincide, mas há menus de interrogatório adiante. Falta confirmar as condições que as duas variantes deixam disponíveis. Nós: q302_06_basketball.scene.json #2139. |
