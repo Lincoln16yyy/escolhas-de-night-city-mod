@@ -1,12 +1,12 @@
 {
-  "marcados": 1035,
+  "marcados": 1045,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 777,
+    "sem consequência": 787,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 323
+    "família": 333
   },
   "prioridade_original": {
-    "1": 260,
-    "2": 126,
-    "3": 649
+    "1": 265,
+    "2": 128,
+    "3": 652
   },
   "por_prioridade": {
-    "1": 300,
-    "revisado_por_missao": 1035,
-    "2": 114,
-    "3": 567
+    "1": 295,
+    "revisado_por_missao": 1045,
+    "2": 112,
+    "3": 564
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 114
+      "grupos": 115
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -67,15 +67,19 @@
       "grupos": 19
     },
     {
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "grupos": 18
+    },
+    {
       "missao": "I Walk the Line / Transmission",
       "grupos": 17
     },
     {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
       "grupos": 16
     },
     {
-      "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
+      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
       "grupos": 16
     },
     {
@@ -99,15 +103,11 @@
       "grupos": 14
     },
     {
-      "missao": "Dream On",
-      "grupos": 13
-    },
-    {
-      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
-      "grupos": 13
-    },
-    {
       "missao": "The Damned / You Know My Name",
+      "grupos": 14
+    },
+    {
+      "missao": "Dream On",
       "grupos": 13
     },
     {
@@ -123,11 +123,11 @@
       "grupos": 11
     },
     {
-      "missao": "Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion",
-      "grupos": 10
+      "missao": "Life During Wartime / Lightning Breaks",
+      "grupos": 11
     },
     {
-      "missao": "Life During Wartime / Lightning Breaks",
+      "missao": "Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion",
       "grupos": 10
     },
     {
@@ -231,6 +231,10 @@
       "grupos": 6
     },
     {
+      "missao": "Down on the Street / Gimme Danger / Play It Safe / Search and Destroy",
+      "grupos": 6
+    },
+    {
       "missao": "Heroes",
       "grupos": 6
     },
@@ -260,10 +264,6 @@
     },
     {
       "missao": "Concrete Cage Trap",
-      "grupos": 5
-    },
-    {
-      "missao": "Down on the Street / Gimme Danger / Play It Safe / Search and Destroy",
       "grupos": 5
     },
     {
@@ -372,6 +372,10 @@
     },
     {
       "missao": "Conversa de bar",
+      "grupos": 2
+    },
+    {
+      "missao": "Dogtown Saints / Gig: Dogtown Saints",
       "grupos": 2
     },
     {
@@ -504,10 +508,6 @@
     },
     {
       "missao": "Dog Eat Dog / Hole in the Sky / Spider and the Fly",
-      "grupos": 1
-    },
-    {
-      "missao": "Dogtown Saints / Gig: Dogtown Saints",
       "grupos": 1
     },
     {

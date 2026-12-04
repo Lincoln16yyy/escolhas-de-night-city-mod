@@ -4262,3 +4262,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | b8d005353d68 | 4 | aguardando | Dois menus chegam às mesmas saídas 2 e 4363 e compartilham as ações de missão. Nos outros dois, a resolução precisa ser verificada fora do recorte extraído. Nós: q303_07_finale.scene.json #4081, q303_07_finale.scene.json #4219, q303_07_finale.scene.json #7168, q303_07_finale.scene.json #9185. |
 | c68e9e9dbeac | 4 | aguardando | Os quatro menus convergem no nó 1568 ou permitem retornar. No nó 1462, uma resposta escreve 4056 e 4059, enquanto a outra escreve fatos diferentes. Falta comparar essas escritas com o acesso posterior à loja e às regras existentes. Nós: q105_06b_fingers_interrogation.scene.json #1418, q105_06b_fingers_interrogation.scene.json #1462, q105_06b_fingers_interrogation.scene.json #1545, q105_06b_fingers_interrogation.scene.json #2608. |
 | 06d4e573122d | 1 | aguardando | A sexta resposta alcança a atualização de diário 1046 antes de poder retornar ao menu principal. O fato de habilitação de mensagens é lido na fase de Ronald. Falta identificar o conteúdo que ela libera. Nós: q302_05_bar.scene.json #1420. |
+
+## Lote 206 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| e08aa265bb23 | 1 | sem consequência | As duas opções de avanço executam as mesmas ações 327 e 845 e chegam a 303. A pergunta de contexto retorna a 295. Nós: sts_ep1_01_anderson_saved.scene.json #295. |
+| 115157ec7328 | 1 | sem consequência | As respostas de avanço compartilham os nós 195 e 479 e chegam a 13 ou 572. Os dois tópicos retornam a 87 sem modificar o estado. Nós: sts_04_hasan_default.scene.json #87. |
+| 18b22052859d | 1 | sem consequência | As duas respostas de avanço compartilham o nó 615 e chegam a 566. O tópico opcional retorna a 184. Nós: q112_06b_parade_meeting.scene.json #184. |
+| 24c682f4811d | 1 | sem consequência | O comentário retorna a 768 sem escrever fatos. O avanço permanece disponível e segue a 664 ou 1545. Nós: q105_03b_dollhouse_tom.scene.json #768. |
+| 28d24329b837 | 1 | sem consequência | A pergunta volta a 2475 sem ações de missão. A outra resposta permanece disponível e segue a 1731, onde a cena retoma o andamento. Nós: q104_08_courier_talks.scene.json #2475. |
+| 32226000007a | 1 | sem consequência | Os dois tópicos retornam a 1500 sem modificar o diário. A resposta que atualiza os objetivos permanece disponível. Nós: q105_11_judys_evelyn.scene.json #1500. |
+| 51b92e2100c8 | 1 | sem consequência | A fala opcional retorna a 461. O avanço permanece disponível e passa pelo nó de item 3665 antes de chegar a 242. Nós: q000_corpo_04_lizzies_club.scene.json #461. |
+| 6949fe95a872 | 1 | sem consequência | A pergunta retorna a 103. A opção que passa pela ação de item 1243 e chega a 493 continua disponível. Nós: q000_nomad_05_border_crossing.scene.json #103. |
+| 6c150a70454a | 1 | sem consequência | As duas respostas de avanço compartilham as ações de missão e chegam a 2558. O comentário retorna a 375 sem gravar fatos. Nós: q303_06_paradise.scene.json #375. |
+| 6cd4215b82ba | 1 | sem consequência | A pergunta retorna a 368 sem ações de missão. A opção de avanço permanece disponível e executa as mesmas atualizações de diário. Nós: q000_corpo_03_jenkins.scene.json #368. |

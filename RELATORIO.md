@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1035**.
+Grupos com veredito de missão (sem prioridade): **1045**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1035** (`revisado_por_missao`).
-- Prioridade 1: **300**; 2: **114**; 3: **567**; revisado_por_missao: **1035**.
+- Grupos marcados por veredito de missão: **1045** (`revisado_por_missao`).
+- Prioridade 1: **295**; 2: **112**; 3: **564**; revisado_por_missao: **1045**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 777 |
+| sem consequência | 787 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 114 |
+| Cena sem código de missão | 115 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -145,22 +145,22 @@ muda depois de descontado o roteamento de mensagens.
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 19 |
 | I Fought the Law | 19 |
 | Play It Safe / Search and Destroy | 19 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 18 |
 | I Walk the Line / Transmission | 17 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 16 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 16 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 16 |
 | Pyramid Song | 16 |
 | Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 14 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 14 |
+| The Damned / You Know My Name | 14 |
 | Dream On | 13 |
-| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 13 |
-| The Damned / You Know My Name | 13 |
 | The Hunt | 13 |
 | The Pickup | 13 |
 | Following the River | 11 |
+| Life During Wartime / Lightning Breaks | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
-| Life During Wartime / Lightning Breaks | 10 |
 | Queen of the Highway / With a Little Help from My Friends | 10 |
 | Rádio Growl | 10 |
 | The Heist | 10 |
@@ -186,6 +186,7 @@ muda depois de descontado o roteamento de mensagens.
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
+| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 6 |
 | Heroes | 6 |
 | Interação de bar | 6 |
 | Rota de Rogue | 6 |
@@ -194,7 +195,6 @@ muda depois de descontado o roteamento de mensagens.
 | The Prophet's Song | 6 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
-| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 5 |
 | Killing In The Name | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
@@ -222,6 +222,7 @@ muda depois de descontado o roteamento de mensagens.
 | All Along the Watchtower | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
+| Dogtown Saints / Gig: Dogtown Saints | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
@@ -255,7 +256,6 @@ muda depois de descontado o roteamento de mensagens.
 | Cuckoo's Nest | 1 |
 | Dirty Biz | 1 |
 | Dog Eat Dog / Hole in the Sky / Spider and the Fly | 1 |
-| Dogtown Saints / Gig: Dogtown Saints | 1 |
 | Don't Lose Your Mind / Epistrophy / Epistrophy: Badlands / Epistrophy: Coastview / Epistrophy: North Oak / Epistrophy: Northside / Epistrophy: Rancho Coronado / Epistrophy: The Glen / Epistrophy: Wellsprings / Human Nature / Tune Up | 1 |
 | Double Life | 1 |
 | Every Breath You Take | 1 |
@@ -501,7 +501,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 981 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 971 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
