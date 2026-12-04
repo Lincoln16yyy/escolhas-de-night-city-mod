@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1201**.
+Grupos com veredito de missão (sem prioridade): **1209**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1201** (`revisado_por_missao`).
-- Prioridade 1: **252**; 2: **88**; 3: **474**; revisado_por_missao: **1201**.
+- Grupos marcados por veredito de missão: **1209** (`revisado_por_missao`).
+- Prioridade 1: **252**; 2: **87**; 3: **467**; revisado_por_missao: **1209**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 937 |
+| sem consequência | 945 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -142,9 +142,9 @@ muda depois de descontado o roteamento de mensagens.
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 25 |
 | Tapeworm | 25 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 24 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 22 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
 | Ghost Town | 21 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
@@ -153,12 +153,12 @@ muda depois de descontado o roteamento de mensagens.
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 17 |
+| For Whom the Bell Tolls / Knockin' on Heaven's Door | 17 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
-| The Damned / You Know My Name | 16 |
+| The Damned / You Know My Name | 17 |
 | Things Done Changed / Who Wants to Live Forever | 16 |
 | Who Wants to Live Forever | 16 |
-| For Whom the Bell Tolls / Knockin' on Heaven's Door | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | Dream On | 14 |
 | The Hunt | 14 |
@@ -209,6 +209,7 @@ muda depois de descontado o roteamento de mensagens.
 | Shot by Both Sides | 5 |
 | Boat Drinks | 4 |
 | Dogtown Saints | 4 |
+| From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 4 |
 | Gig: Talent Academy / Talent Academy | 4 |
 | Happy Together | 4 |
 | Last Caress / Totalimmortal | 4 |
@@ -221,8 +222,8 @@ muda depois de descontado o roteamento de mensagens.
 | Big in Japan | 3 |
 | Breaking News / Gig: Breaking News | 3 |
 | Dogtown Saints / Gig: Dogtown Saints | 3 |
-| From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 3 |
 | Gig: Prototype in the Scraper / Prototype in the Scraper | 3 |
+| Gig: Roads to Redemption / Roads to Redemption | 3 |
 | Hippocratic Oath | 3 |
 | I'll Fly Away | 3 |
 | KOLD MIRAGE | 3 |
@@ -238,7 +239,6 @@ muda depois de descontado o roteamento de mensagens.
 | Fortunate Son | 2 |
 | Full Disclosure | 2 |
 | Gig: MIA / MIA | 2 |
-| Gig: Roads to Redemption / Roads to Redemption | 2 |
 | Gig: Serious Side Effects / Serious Side Effects | 2 |
 | Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On | 2 |
 | Gig: The Man Who Killed Jason Foreman / The Man Who Killed Jason Foreman | 2 |
@@ -511,7 +511,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 814 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 806 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -4523,3 +4523,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 1bc3f88e9a2a | 1 | 3 | O realçador complementar marca a opção 2012728567754924036 e deixa a opção 2015365315337134080 sem marca. O par é reconhecido no mesmo grupo em PT-BR e EN. Nós: q115_02b_ripperdoc_roof.scene.json #1256. |
 | 411f69d5aa97 | 1 | 2 | Uma resposta passa pelo tópico 161. Os caminhos completos convergem nas mesmas ações de diário e nas saídas 2 e 795. Nós: sq032_07_finale.scene.json #157. |
 | 7dd0a280c6e2 | 1 | aguardando | Duas respostas passam por 2147 e a terceira abre a conversa principal. O conjunto de ações acessíveis coincide, mas há menus de interrogatório adiante. Falta confirmar as condições que as duas variantes deixam disponíveis. Nós: q302_06_basketball.scene.json #2139. |
+
+## Lote 224 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| b083c6561d0b | 1 | sem consequência | As duas respostas de avanço compartilham as escritas de diário e os destinos 2675 e 14591. As perguntas retornam a 5473 sem escrever fatos. Nós: q303_02_nighthawks.scene.json #5473. |
+| c83bd67dcac8 | 1 | sem consequência | As variantes diretas compartilham as ações de veículo. O caminho por 2667 muda o olhar na conversa, e as continuações mantêm as saídas 1380 e 4162. Nós: q306_01_ride_to_spaceport.scene.json #4381. |
+| f861be3b99af | 1 | aguardando | As leituras 60 e 62 da fase do cruzeiro escrevem o fato da demonstração e atualizam o diário no nó 13. Falta comparar o efeito dessa etapa com a continuação sem demonstração. Nós: sq028_04_destructive_tendencies.scene.json #19. |
+| 58e9d5c9c560 | 3 | sem consequência | Os três menus passam por tópicos intermediários diferentes. Os caminhos completos compartilham as ações de missão e as saídas 764 e 777. Nós: q105_03a_dollhouse_doll_02.scene.json #853, q105_03a_dollhouse_doll_02.scene.json #1019, q105_03a_dollhouse_doll_02.scene.json #1044. |
+| b039d33af6ee | 2 | sem consequência | As opções de avanço de 1331 compartilham os mesmos nós. As variantes de 1892 gravam o mesmo estado de diálogo e preservam as saídas 2074 e 2180. Nós: q115_02_ripperdoc.scene.json #1331, q115_02_ripperdoc.scene.json #1892. |
+| d06fc033f3fc | 2 | aguardando | Em 1192 e 1221, as diferenças entre as escritas alcançáveis desaparecem ao comparar os valores em vez dos números de nó. O acesso a 587 ainda depende da condição de entrada. Nós: q105_03a_dollhouse_manager.scene.json #1192, q105_03a_dollhouse_manager.scene.json #1221. |
+| 55cca1ec5d8a | 1 | aguardando | A leitura na fase do voo passa pelas duas atualizações de diário 3 e 5, separadas por uma espera. Falta confirmar o tipo e o efeito dessas entradas. Nós: q203_04_delamain.scene.json #120. |
+| 673fe20c2dec | 1 | sem consequência | As respostas passam por 92 ou 155 e registram o mesmo gesto de Johnny com nós equivalentes. Ambas preservam as ações de missão e a saída 237. Nós: sts_ep1_07_bomb_interaction.scene.json #37. |
+| 6b27f7a6af28 | 1 | aguardando | A leitura do fato de fraqueza segue para o diário 94 e para o controle de dispositivo 99. Falta confirmar se o objetivo ou o combate muda caso o jogador não pergunte. Nós: sts_wat_nid_01_lizzie.scene.json #110. |
+| 8ebe251e543e | 1 | aguardando | As duas opções compartilham o conjunto de ações alcançáveis após normalizar as escritas equivalentes. Ainda falta comparar quando a condição do caminho de 587 permite cada ação. Nós: q105_03a_dollhouse_manager.scene.json #1217. |

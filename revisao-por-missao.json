@@ -1,12 +1,12 @@
 {
-  "marcados": 1201,
+  "marcados": 1209,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 937,
+    "sem consequência": 945,
     "já coberta": 12,
     "descartado": 4,
     "3": 3,
@@ -18,18 +18,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 489
+    "família": 497
   },
   "prioridade_original": {
     "1": 308,
-    "2": 152,
-    "3": 741
+    "2": 153,
+    "3": 748
   },
   "por_prioridade": {
-    "revisado_por_missao": 1201,
+    "revisado_por_missao": 1209,
     "1": 252,
-    "2": 88,
-    "3": 474
+    "2": 87,
+    "3": 467
   },
   "missoes": [
     {
@@ -49,16 +49,16 @@
       "grupos": 32
     },
     {
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "grupos": 25
+    },
+    {
       "missao": "Tapeworm",
       "grupos": 25
     },
     {
       "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
       "grupos": 24
-    },
-    {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
-      "grupos": 22
     },
     {
       "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
@@ -93,6 +93,10 @@
       "grupos": 17
     },
     {
+      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
+      "grupos": 17
+    },
+    {
       "missao": "I Walk the Line / Transmission",
       "grupos": 17
     },
@@ -102,7 +106,7 @@
     },
     {
       "missao": "The Damned / You Know My Name",
-      "grupos": 16
+      "grupos": 17
     },
     {
       "missao": "Things Done Changed / Who Wants to Live Forever",
@@ -111,10 +115,6 @@
     {
       "missao": "Who Wants to Live Forever",
       "grupos": 16
-    },
-    {
-      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
-      "grupos": 15
     },
     {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
@@ -317,6 +317,10 @@
       "grupos": 4
     },
     {
+      "missao": "From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy",
+      "grupos": 4
+    },
+    {
       "missao": "Gig: Talent Academy / Talent Academy",
       "grupos": 4
     },
@@ -365,11 +369,11 @@
       "grupos": 3
     },
     {
-      "missao": "From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy",
+      "missao": "Gig: Prototype in the Scraper / Prototype in the Scraper",
       "grupos": 3
     },
     {
-      "missao": "Gig: Prototype in the Scraper / Prototype in the Scraper",
+      "missao": "Gig: Roads to Redemption / Roads to Redemption",
       "grupos": 3
     },
     {
@@ -430,10 +434,6 @@
     },
     {
       "missao": "Gig: MIA / MIA",
-      "grupos": 2
-    },
-    {
-      "missao": "Gig: Roads to Redemption / Roads to Redemption",
       "grupos": 2
     },
     {
