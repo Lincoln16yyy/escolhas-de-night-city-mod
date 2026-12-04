@@ -4397,3 +4397,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 87de6007735c | 1 | aguardando | A saída 113 desbloqueia os tokens de conteúdo do bar. A regra existente atua em 115. Falta rastrear 113 até o próximo encontro com Pepe. Nós: mq040_01_bar.scene.json #104. |
 | 8d8d49745cd7 | 1 | aguardando | Há uma dica para a verificação de segurança em outro menu. Neste nó, três alternativas escrevem fatos de falha e atualizam a pontuação. Falta comparar o efeito dessa pontuação sobre o acesso e testar a correspondência de qualquer regra por nó. Nós: q306_02_terminal_recon.scene.json #683. |
 | 8e1ffefb628a | 1 | aguardando | O menu tem temporizador. Uma resposta avança a 103, outra pode voltar a 802 com o fato de falha. Falta rastrear a saída automática e o efeito da falha. Nós: q302_06_basketball.scene.json #802. |
+
+## Lote 215 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| cdc380f95409 | 1 | sem consequência | Uma resposta passa por 40 antes de encerrar. Os dois caminhos completos chegam a 17 e acionam os mesmos fatos de encerramento. Nós: sts_wat_kab_04_give_the_shard.scene.json #22. |
+| e104a3686472 | 1 | sem consequência | Os caminhos de avanço compartilham a atualização de diário 72 e os fatos de encerramento. O tópico retorna a 7 sem escrever fatos. Nós: sq027_03a_holocall_panam_betrayed.scene.json #7. |
+| 2ca69584fc0c | 1 | sem consequência | Os tópicos permanecem na conversa, incluindo o desvio por 40. Os caminhos de encerramento convergem na saída 2 e executam os mesmos fatos de ligação. Nós: delamain_default.scene.json #44. |
+| d7ce5d95736a | 1 | sem consequência | Duas respostas encerram a conversa na saída 2. A terceira passa por 4 e preserva a mesma saída. Os caminhos contêm apenas falas. Nós: dumdum_default.scene.json #9. |
+| dd15c03a45db | 1 | sem consequência | A variante condicional passa por 11 antes de chegar à mesma saída 2. O caminho não contém ação de missão. Nós: royce_default.scene.json #4. |
+| a58adbc70f1b | 3 | sem consequência | Os três menus de conversa passam pelos nós 4, 9 e 22 ou seguem à mesma saída 2. Os caminhos contêm apenas falas. Nós: robert_tanner_default.scene.json #4, robert_tanner_default.scene.json #9, robert_tanner_default.scene.json #22. |
+| 373796f74278 | 2 | sem consequência | Os tópicos retornam aos menus 96 e 99. O avanço leva à saída 2. A comparação dos caminhos completos encontrou apenas variações de fala e animação. Nós: sts_bls_ina_09_benedict.scene.json #96, sts_bls_ina_09_benedict.scene.json #99. |
+| 0d47167a20cc | 1 | sem consequência | Os tópicos passam por 152 e 39. Todos os caminhos de avanço chegam à saída 2 e compartilham a atualização de diário 36. Nós: q204_02_at_steves.scene.json #7. |
+| 691ee8da6119 | 1 | sem consequência | Uma resposta passa por 46 antes de encerrar a ligação. Os caminhos completos compartilham a atualização 112 e chegam à saída 2. Nós: sq017_01_phone_call_1.scene.json #41. |
+| 69e935363dc0 | 1 | sem consequência | Os tópicos passam por 175 e 212 ou retornam a 148. Todos preservam o acesso à saída 172 sem ações de missão. Nós: sts_hey_spr_01_toilet_luis.scene.json #148. |

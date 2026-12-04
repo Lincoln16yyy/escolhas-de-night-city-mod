@@ -1,12 +1,12 @@
 {
-  "marcados": 1097,
+  "marcados": 1110,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 839,
+    "sem consequência": 852,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 385
+    "família": 398
   },
   "prioridade_original": {
-    "1": 293,
-    "2": 139,
-    "3": 665
+    "1": 297,
+    "2": 140,
+    "3": 673
   },
   "por_prioridade": {
-    "revisado_por_missao": 1097,
-    "1": 267,
-    "2": 101,
-    "3": 551
+    "revisado_por_missao": 1110,
+    "1": 263,
+    "2": 100,
+    "3": 543
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 125
+      "grupos": 131
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -123,15 +123,15 @@
       "grupos": 12
     },
     {
+      "missao": "Queen of the Highway / With a Little Help from My Friends",
+      "grupos": 12
+    },
+    {
       "missao": "Following the River",
       "grupos": 11
     },
     {
       "missao": "Life During Wartime / Lightning Breaks",
-      "grupos": 11
-    },
-    {
-      "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 11
     },
     {
@@ -175,6 +175,10 @@
       "grupos": 9
     },
     {
+      "missao": "New Dawn Fades",
+      "grupos": 9
+    },
+    {
       "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
       "grupos": 8
     },
@@ -196,10 +200,6 @@
     },
     {
       "missao": "Missões de Judy entre Both Sides, Now e Pisces",
-      "grupos": 8
-    },
-    {
-      "missao": "New Dawn Fades",
       "grupos": 8
     },
     {
@@ -239,6 +239,10 @@
       "grupos": 6
     },
     {
+      "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
+      "grupos": 6
+    },
+    {
       "missao": "Interação de bar",
       "grupos": 6
     },
@@ -268,10 +272,6 @@
     },
     {
       "missao": "Dazed and Confused / Get It Together",
-      "grupos": 5
-    },
-    {
-      "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
       "grupos": 5
     },
     {
@@ -411,6 +411,10 @@
       "grupos": 2
     },
     {
+      "missao": "Gig: MIA / MIA",
+      "grupos": 2
+    },
+    {
       "missao": "Gig: Roads to Redemption / Roads to Redemption",
       "grupos": 2
     },
@@ -535,6 +539,10 @@
       "grupos": 1
     },
     {
+      "missao": "Fixer, Merc, Soldier, Spy / Gig: Fixer, Merc, Soldier, Spy",
+      "grupos": 1
+    },
+    {
       "missao": "Gig: Monster Hunt / Monster Hunt",
       "grupos": 1
     },
@@ -548,6 +556,10 @@
     },
     {
       "missao": "Gig: Olive Branch / Olive Branch",
+      "grupos": 1
+    },
+    {
+      "missao": "Gig: On a Tight Leash / On a Tight Leash",
       "grupos": 1
     },
     {

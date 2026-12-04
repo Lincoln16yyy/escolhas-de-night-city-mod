@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1097**.
+Grupos com veredito de missão (sem prioridade): **1110**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1097** (`revisado_por_missao`).
-- Prioridade 1: **267**; 2: **101**; 3: **551**; revisado_por_missao: **1097**.
+- Grupos marcados por veredito de missão: **1110** (`revisado_por_missao`).
+- Prioridade 1: **263**; 2: **100**; 3: **543**; revisado_por_missao: **1110**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 839 |
+| sem consequência | 852 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 125 |
+| Cena sem código de missão | 131 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -159,9 +159,9 @@ muda depois de descontado o roteamento de mensagens.
 | Dream On | 13 |
 | The Pickup | 13 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 12 |
+| Queen of the Highway / With a Little Help from My Friends | 12 |
 | Following the River | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
-| Queen of the Highway / With a Little Help from My Friends | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
 | Riders on the Storm | 10 |
 | Rádio Growl | 10 |
@@ -172,13 +172,13 @@ muda depois de descontado o roteamento de mensagens.
 | Heaviest of Hearts | 9 |
 | Love Like Fire / Playing for Time | 9 |
 | Never Fade Away (quest) | 9 |
+| New Dawn Fades | 9 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 8 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 8 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
-| New Dawn Fades | 8 |
 | Where is My Mind? | 8 |
 | Cadeia de Brendan | 7 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 7 |
@@ -188,6 +188,7 @@ muda depois de descontado o roteamento de mensagens.
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
+| I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 6 |
 | Interação de bar | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
@@ -196,7 +197,6 @@ muda depois de descontado o roteamento de mensagens.
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Dazed and Confused / Get It Together | 5 |
-| I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 5 |
 | Killing In The Name | 5 |
 | Love Rollercoaster | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
@@ -231,6 +231,7 @@ muda depois de descontado o roteamento de mensagens.
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
 | Full Disclosure | 2 |
+| Gig: MIA / MIA | 2 |
 | Gig: Roads to Redemption / Roads to Redemption | 2 |
 | Gig: Serious Side Effects / Serious Side Effects | 2 |
 | Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On | 2 |
@@ -262,10 +263,12 @@ muda depois de descontado o roteamento de mensagens.
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
 | Fifth Column / Gig: Fifth Column | 1 |
+| Fixer, Merc, Soldier, Spy / Gig: Fixer, Merc, Soldier, Spy | 1 |
 | Gig: Monster Hunt / Monster Hunt | 1 |
 | Gig: No Fixers / No Fixers | 1 |
 | Gig: Occupational Hazard / Occupational Hazard | 1 |
 | Gig: Olive Branch / Olive Branch | 1 |
+| Gig: On a Tight Leash / On a Tight Leash | 1 |
 | Gig: Prototype in the Scraper / Prototype in the Scraper | 1 |
 | Gig: Serial Suicide / Serial Suicide | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
@@ -359,7 +362,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 37 | revisado_por_missao | cena | sts_wat_kab_01_tiny_mike_ground_floor.scene.json · `431` | fato lido: kab_01_mike_escort, kab_01_mike_follows_v |
 | 38 | revisado_por_missao | cena | sts_wat_kab_02_scene.scene.json · `867` | fato lido: sts_wat_kab_02_patient_dead |
 | 39 | revisado_por_missao | cena | sts_wat_kab_03_scene.scene.json · `727` | fato lido: kab_03_johnny, kab_03_peace |
-| 40 | 1 | cena | sts_wat_kab_04_give_the_shard.scene.json · `22` | fato lido: holo_v_calls_reggie_end_activate |
+| 40 | revisado_por_missao | cena | sts_wat_kab_04_give_the_shard.scene.json · `22` | fato lido: holo_v_calls_reggie_end_activate |
 | 41 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `10` | fato lido: sts_wat_kab_08_npc_persuaded |
 | 42 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `48` | fato lido: sts_wat_kab_08_npc_persuaded |
 | 43 | 1 | cena | sts_wat_lch_03_ricky_wu.scene.json · `15` | fato lido: lch_03_ricky_follow |
@@ -505,7 +508,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 919 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 906 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
