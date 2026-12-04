@@ -1,29 +1,29 @@
 {
-  "marcados": 517,
+  "marcados": 528,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 318,
+    "sem consequência": 329,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 475
+    "grafo de cena": 486
   },
   "prioridade_original": {
-    "1": 135,
+    "1": 137,
     "2": 61,
-    "3": 321
+    "3": 330
   },
   "por_prioridade": {
-    "1": 456,
-    "revisado_por_missao": 517,
+    "1": 454,
+    "revisado_por_missao": 528,
     "2": 179,
-    "3": 901
+    "3": 892
   },
   "missoes": [
     {
@@ -39,16 +39,16 @@
       "grupos": 31
     },
     {
+      "missao": "Cena sem código de missão",
+      "grupos": 24
+    },
+    {
       "missao": "Tapeworm",
       "grupos": 22
     },
     {
       "missao": "Ghost Town",
       "grupos": 20
-    },
-    {
-      "missao": "Cena sem código de missão",
-      "grupos": 16
     },
     {
       "missao": "I Fought the Law",
@@ -227,6 +227,10 @@
       "grupos": 3
     },
     {
+      "missao": "q103",
+      "grupos": 3
+    },
+    {
       "missao": "A Day In The Life",
       "grupos": 2
     },
@@ -327,11 +331,11 @@
       "grupos": 2
     },
     {
-      "missao": "q103",
-      "grupos": 2
+      "missao": "Backs Against the Wall",
+      "grupos": 1
     },
     {
-      "missao": "Backs Against the Wall",
+      "missao": "Burning Desire",
       "grupos": 1
     },
     {
@@ -408,6 +412,10 @@
     },
     {
       "missao": "mq037",
+      "grupos": 1
+    },
+    {
+      "missao": "q202",
       "grupos": 1
     },
     {

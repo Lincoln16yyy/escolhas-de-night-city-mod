@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **517**.
+Grupos com veredito de missão (sem prioridade): **528**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **517** (`revisado_por_missao`).
-- Prioridade 1: **456**; 2: **179**; 3: **901**; revisado_por_missao: **517**.
+- Grupos marcados por veredito de missão: **528** (`revisado_por_missao`).
+- Prioridade 1: **454**; 2: **179**; 3: **892**; revisado_por_missao: **528**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 318 |
+| sem consequência | 329 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -138,9 +138,9 @@ muda depois de descontado o roteamento de mensagens.
 | I Really Want to Stay at Your House | 52 |
 | Automatic Love | 41 |
 | Lucretia My Reflection | 31 |
+| Cena sem código de missão | 24 |
 | Tapeworm | 22 |
 | Ghost Town | 20 |
-| Cena sem código de missão | 16 |
 | I Fought the Law | 16 |
 | Who Wants to Live Forever | 16 |
 | Play It Safe / Search and Destroy | 15 |
@@ -185,6 +185,7 @@ muda depois de descontado o roteamento de mensagens.
 | I Walk the Line / Transmission | 3 |
 | KOLD MIRAGE | 3 |
 | Rota dos Aldecaldos | 3 |
+| q103 | 3 |
 | A Day In The Life | 2 |
 | Boat Drinks | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
@@ -210,8 +211,8 @@ muda depois de descontado o roteamento de mensagens.
 | Who Wants to Live Forever / Things Done Changed | 2 |
 | Woman of La Mancha | 2 |
 | q004 | 2 |
-| q103 | 2 |
 | Backs Against the Wall | 1 |
+| Burning Desire | 1 |
 | Cuckoo's Nest | 1 |
 | Dirty Biz | 1 |
 | Every Breath You Take | 1 |
@@ -231,6 +232,7 @@ muda depois de descontado o roteamento de mensagens.
 | We Have Your Wife | 1 |
 | mq000 | 1 |
 | mq037 | 1 |
+| q202 | 1 |
 | sts_std_rcr_104 | 1 |
 | sts_wat_kab_103 | 1 |
 
@@ -444,7 +446,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1536 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1525 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
