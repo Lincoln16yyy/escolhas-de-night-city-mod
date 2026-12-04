@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **913**.
+Grupos com veredito de missão (sem prioridade): **923**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **913** (`revisado_por_missao`).
-- Prioridade 1: **316**; 2: **123**; 3: **664**; revisado_por_missao: **913**.
+- Grupos marcados por veredito de missão: **923** (`revisado_por_missao`).
+- Prioridade 1: **314**; 2: **123**; 3: **656**; revisado_por_missao: **923**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 655 |
+| sem consequência | 665 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 81 |
+| Cena sem código de missão | 82 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -144,8 +144,8 @@ muda depois de descontado o roteamento de mensagens.
 | Ghost Town | 20 |
 | I Fought the Law | 19 |
 | Play It Safe / Search and Destroy | 19 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 17 |
 | I Walk the Line / Transmission | 17 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 16 |
 | Pyramid Song | 16 |
 | Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
@@ -156,6 +156,7 @@ muda depois de descontado o roteamento de mensagens.
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 11 |
 | The Damned / You Know My Name | 11 |
 | Rádio Growl | 10 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 9 |
 | Heaviest of Hearts | 9 |
 | Life During Wartime / Lightning Breaks | 9 |
 | Love Like Fire / Playing for Time | 9 |
@@ -171,8 +172,8 @@ muda depois de descontado o roteamento de mensagens.
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 8 |
 | Where is My Mind? | 8 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 7 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 7 |
 | Cadeia de Brendan | 7 |
+| Dream On | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | Beat on the Brat | 6 |
@@ -180,6 +181,7 @@ muda depois de descontado o roteamento de mensagens.
 | Clampdown | 6 |
 | Heroes | 6 |
 | Interação de bar | 6 |
+| Queen of the Highway / With a Little Help from My Friends | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
@@ -188,13 +190,13 @@ muda depois de descontado o roteamento de mensagens.
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 5 |
-| Dream On | 5 |
+| For Whom the Bell Tolls / Knockin' on Heaven's Door | 5 |
 | Killing In The Name | 5 |
 | Never Fade Away (quest) | 5 |
-| Queen of the Highway / With a Little Help from My Friends | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 5 |
+| Things Done Changed / Who Wants to Live Forever | 5 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
 | Love Rollercoaster | 4 |
@@ -202,14 +204,12 @@ muda depois de descontado o roteamento de mensagens.
 | Phantom Liberty (quest) | 4 |
 | Run This Town | 4 |
 | Spellbound | 4 |
-| Things Done Changed / Who Wants to Live Forever | 4 |
 | mq009 | 4 |
 | q201 | 4 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 3 |
 | Big in Japan | 3 |
 | Boat Drinks | 3 |
 | Breaking News / Gig: Breaking News | 3 |
-| For Whom the Bell Tolls / Knockin' on Heaven's Door | 3 |
 | Hippocratic Oath | 3 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 3 |
 | KOLD MIRAGE | 3 |
@@ -496,7 +496,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1103 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1093 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

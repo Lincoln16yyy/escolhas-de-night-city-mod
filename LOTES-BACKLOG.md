@@ -4037,3 +4037,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 58549fa77083 | 1 | sem consequência | A pergunta de contexto retorna a 2178 sem ações de missão. A opção que converge em 2229 permanece disponível. Nós: q110_08a_agent.scene.json #2178. |
 | 635595daa481 | 1 | sem consequência | As duas opções executam as mesmas escritas de valor exato para a bebida e a ambientação da mesa. O comentário retorna a 935 e a opção de avanço permanece disponível para seguir a 938. Nós: sq029_02a_arrival.scene.json #935. |
 | 7d1c50d45666 | 1 | sem consequência | As duas respostas de avanço chegam a 1328 e as duas perguntas retornam a 1303. Os caminhos compartilham a condição 1999 e a escrita de ambientação 2001. Nós: q104_01a_roadhouse_meeting.scene.json #1303. |
+
+## Lote 191 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| d37cf23f86c8 | 1 | sem consequência | As duas respostas de avanço chegam a 481 e compartilham a fala do nó 2085. As diferenças de contexto usam fatos locais, e a pergunta opcional volta a 130. Nós: q304_02b_car_rental.scene.json #130. |
+| fb48bdeae5b0 | 1 | sem consequência | As duas respostas de avanço compartilham os nós de equipamento da cena e chegam a 173. A pergunta apenas retorna a 210. Nós: sq006_07a_final_choice.scene.json #210. |
+| 63f5b017be86 | 1 | sem consequência | As duas opções de avanço compartilham os mesmos nós da ligação e chegam a 143. A fala de contexto retorna a 273 sem ações de missão. Nós: sa_ep1_courier_outro_daniels_ambush.scene.json #273. |
+| 09284324bbbc | 1 | sem consequência | As respostas de avanço compartilham as três escritas de preparação da cena e chegam a 1666. A pergunta retorna a 1612 sem executar essas ações. Nós: q115_04_plan.scene.json #1612. |
+| 27ca16d75712 | 1 | sem consequência | As perguntas retornam a 947. Os fatos de contexto sobre Evelyn só aparecem nesta cena. A opção de avançar permanece disponível e chega a 367. Nós: q105_03c_dollhouse_woodman.scene.json #947. |
+| 5f0a9fdd6b03 | 1 | sem consequência | A pergunta retorna a 829 sem alterar fatos ou acionar o veículo. A opção que inicia o avanço ao nó 568 continua disponível. Nós: sq027_06_panzer.scene.json #829. |
+| 6f44fde34db9 | 1 | sem consequência | As duas respostas de avanço compartilham as escritas 2888 e 2970 e chegam a 1103. As duas perguntas usam a mesma supressão de lembrete da cena e retornam a 1620. Nós: q115_04_plan.scene.json #1620. |
+| 7327a1457835 | 1 | sem consequência | As duas respostas de avanço compartilham a ação de sentar Misty e chegam a 237. A pergunta retorna a 221 sem gravar fatos. Nós: q307_08_misty.scene.json #221. |
+| 8127905b13bd | 1 | sem consequência | A pergunta retorna a 81 sem escrever fatos. A opção de encerrar a conversa permanece disponível e segue a 2. Nós: sq006_06a_clandestine.scene.json #81. |
+| 8321f7ee4244 | 1 | sem consequência | Os dois tópicos opcionais retornam a 2154. O fato sobre o estado de Evelyn é local. A resposta de avanço permanece disponível e segue a 1500. Nós: q105_11_judys_evelyn.scene.json #2154. |

@@ -1,12 +1,12 @@
 {
-  "marcados": 913,
+  "marcados": 923,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 655,
+    "sem consequência": 665,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 201
+    "família": 211
   },
   "prioridade_original": {
-    "1": 244,
+    "1": 246,
     "2": 117,
-    "3": 552
+    "3": 560
   },
   "por_prioridade": {
-    "1": 316,
-    "revisado_por_missao": 913,
+    "1": 314,
+    "revisado_por_missao": 923,
     "2": 123,
-    "3": 664
+    "3": 656
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 81
+      "grupos": 82
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -63,12 +63,12 @@
       "grupos": 19
     },
     {
-      "missao": "I Walk the Line / Transmission",
+      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
       "grupos": 17
     },
     {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
-      "grupos": 16
+      "missao": "I Walk the Line / Transmission",
+      "grupos": 17
     },
     {
       "missao": "Pyramid Song",
@@ -109,6 +109,10 @@
     {
       "missao": "Rádio Growl",
       "grupos": 10
+    },
+    {
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "grupos": 9
     },
     {
       "missao": "Heaviest of Hearts",
@@ -171,11 +175,11 @@
       "grupos": 7
     },
     {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "missao": "Cadeia de Brendan",
       "grupos": 7
     },
     {
-      "missao": "Cadeia de Brendan",
+      "missao": "Dream On",
       "grupos": 7
     },
     {
@@ -204,6 +208,10 @@
     },
     {
       "missao": "Interação de bar",
+      "grupos": 6
+    },
+    {
+      "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 6
     },
     {
@@ -239,7 +247,7 @@
       "grupos": 5
     },
     {
-      "missao": "Dream On",
+      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
       "grupos": 5
     },
     {
@@ -248,10 +256,6 @@
     },
     {
       "missao": "Never Fade Away (quest)",
-      "grupos": 5
-    },
-    {
-      "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 5
     },
     {
@@ -264,6 +268,10 @@
     },
     {
       "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
+      "grupos": 5
+    },
+    {
+      "missao": "Things Done Changed / Who Wants to Live Forever",
       "grupos": 5
     },
     {
@@ -295,10 +303,6 @@
       "grupos": 4
     },
     {
-      "missao": "Things Done Changed / Who Wants to Live Forever",
-      "grupos": 4
-    },
-    {
       "missao": "mq009",
       "grupos": 4
     },
@@ -320,10 +324,6 @@
     },
     {
       "missao": "Breaking News / Gig: Breaking News",
-      "grupos": 3
-    },
-    {
-      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
       "grupos": 3
     },
     {
