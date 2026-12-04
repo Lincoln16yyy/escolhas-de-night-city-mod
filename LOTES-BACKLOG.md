@@ -2732,3 +2732,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 28c116370ad4 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 3673 → 3663, 5451. Nós: q306_10_finale.scene.json #3673. |
 | 28c602fe08d9 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 882 → 41. Nós: q112_00b_secret_meeting.scene.json #882. |
 | 28d24329b837 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 2475 → 1731, 2475. Nós: q104_08_courier_talks.scene.json #2475. |
+
+## Lote 105 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 28e2c6047c99 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1915 → 1616. Nós: q104_01b_calibration.scene.json #1915. |
+| 290cdb1079ba | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 347 → 408, 477. Nós: sq030_11_morning.scene.json #347. |
+| 292e097fa829 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 227 → 2, 37, 227, 416. Nós: sq030_01_dam_meetup.scene.json #227. |
+| 295c68ff4fe0 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 206 → 2. Nós: q306_00_holo_reed.scene.json #206. |
+| 2c70137abc98 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 921 → 921. Nós: sq027_09_new_camp_wakeup.scene.json #921. |
+| 2cbe01a4668e | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1481 → 839, 1420, 1477, 1481, 1746. Nós: q302_05_bar.scene.json #1481. |
+| 2da4dbbc332b | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 3357 → 947, 3285. Nós: q105_03c_dollhouse_woodman.scene.json #3357. |
+| 2dfa848ccd20 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 2153 → 4928, 4950. Nós: q303_07_finale.scene.json #2153. |
+| 2e9352875f7a | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 261 → 261, 305. Nós: q000_nomad_03_jackie.scene.json #261. |
+| 2f658f17ef37 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 896 → 901, 976. Nós: q105_03b_dollhouse_tom.scene.json #896. |
