@@ -3084,3 +3084,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 8501b7c5f67b | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 4515 → 4515. Nós: q306_01_ride_to_spaceport.scene.json #4515. |
 | 8502f6212518 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1262 → 2, 1262, 1808, 3604, 4820. Nós: q304_03_songbird_meeting.scene.json #1262. |
 | 85a1e0617735 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 10 → 2, 151. Nós: sq028_05_sex.scene.json #10. |
+
+## Lote 127 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 86b71546ea04 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 31 → 31, 48. Nós: sts_ep1_04_hasan_final.scene.json #31. |
+| 86f4b08beb2f | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 3141 → 3148, 4818. Nós: q305_04_pre_ambush_meeting.scene.json #3141. |
+| 87714ae73d5f | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 760 → 760, 776, 779. Nós: sq031_01d_smack_rogue.scene.json #760. |
+| 87b3fd9a6b32 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 1953 → 1953, 1963. Nós: q306_03_terminal_mood.scene.json #1953. |
+| 87de6007735c | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 104 → 104, 113, 115. Nós: mq040_01_bar.scene.json #104. |
+| 88c1cf6ff575 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 525 → 212, 525. Nós: sts_ep1_07_client_meeting.scene.json #525. |
+| 89ffee78e792 | 1 | aguardando | A transição precisa ser confirmada na fase de mensagens e no retorno ao diário. Nós: cooked_journal.journal.json #contacts/river_ward/sq029_after_partner_2/14_ch_nomad. |
+| 8a9163d0f37c | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1748 → 1748, 1752, 1756, 1760, 1893, 2304. Nós: mq055_03_japantown.scene.json #1748. |
+| 8af332339d5a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 8802 → 5270, 8802. Nós: q303_02_nighthawks.scene.json #8802. |
+| 8b1936c2bdae | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 325 → 169. Nós: mq008_02_shooting_contest.scene.json #325. |
