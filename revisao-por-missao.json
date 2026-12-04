@@ -1,29 +1,29 @@
 {
-  "marcados": 510,
+  "marcados": 517,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 311,
+    "sem consequência": 318,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 468
+    "grafo de cena": 475
   },
   "prioridade_original": {
     "1": 135,
     "2": 61,
-    "3": 314
+    "3": 321
   },
   "por_prioridade": {
     "1": 456,
-    "revisado_por_missao": 510,
+    "revisado_por_missao": 517,
     "2": 179,
-    "3": 908
+    "3": 901
   },
   "missoes": [
     {
@@ -131,8 +131,16 @@
       "grupos": 5
     },
     {
+      "missao": "The Damned / You Know My Name",
+      "grupos": 5
+    },
+    {
       "missao": "Where is My Mind?",
       "grupos": 5
+    },
+    {
+      "missao": "Birds with Broken Wings / Firestarter e missões associadas",
+      "grupos": 4
     },
     {
       "missao": "Dogtown Saints",
@@ -187,10 +195,6 @@
       "grupos": 4
     },
     {
-      "missao": "The Damned / You Know My Name",
-      "grupos": 4
-    },
-    {
       "missao": "The Hunt",
       "grupos": 4
     },
@@ -200,10 +204,6 @@
     },
     {
       "missao": "Big in Japan",
-      "grupos": 3
-    },
-    {
-      "missao": "Birds with Broken Wings / Firestarter e missões associadas",
       "grupos": 3
     },
     {
@@ -287,6 +287,10 @@
       "grupos": 2
     },
     {
+      "missao": "Rota de Songbird em Phantom Liberty",
+      "grupos": 2
+    },
+    {
       "missao": "Send in the Clowns",
       "grupos": 2
     },
@@ -320,6 +324,10 @@
     },
     {
       "missao": "q004",
+      "grupos": 2
+    },
+    {
+      "missao": "q103",
       "grupos": 2
     },
     {
@@ -396,6 +404,10 @@
     },
     {
       "missao": "mq000",
+      "grupos": 1
+    },
+    {
+      "missao": "mq037",
       "grupos": 1
     },
     {

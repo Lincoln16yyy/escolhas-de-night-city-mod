@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **510**.
+Grupos com veredito de missão (sem prioridade): **517**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **510** (`revisado_por_missao`).
-- Prioridade 1: **456**; 2: **179**; 3: **908**; revisado_por_missao: **510**.
+- Grupos marcados por veredito de missão: **517** (`revisado_por_missao`).
+- Prioridade 1: **456**; 2: **179**; 3: **901**; revisado_por_missao: **517**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 311 |
+| sem consequência | 318 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -161,7 +161,9 @@ muda depois de descontado o roteamento de mensagens.
 | New Dawn Fades | 5 |
 | Sacrum Profanum | 5 |
 | Shot by Both Sides | 5 |
+| The Damned / You Know My Name | 5 |
 | Where is My Mind? | 5 |
+| Birds with Broken Wings / Firestarter e missões associadas | 4 |
 | Dogtown Saints | 4 |
 | Following the River | 4 |
 | Happy Together | 4 |
@@ -175,11 +177,9 @@ muda depois de descontado o roteamento de mensagens.
 | Run This Town | 4 |
 | Spellbound | 4 |
 | The Beast in Me | 4 |
-| The Damned / You Know My Name | 4 |
 | The Hunt | 4 |
 | mq009 | 4 |
 | Big in Japan | 3 |
-| Birds with Broken Wings / Firestarter e missões associadas | 3 |
 | Epistrophy e missões da Delamain | 3 |
 | Hippocratic Oath | 3 |
 | I Walk the Line / Transmission | 3 |
@@ -200,6 +200,7 @@ muda depois de descontado o roteamento de mensagens.
 | On a Tight Leash | 2 |
 | Raymond Chandler Evening | 2 |
 | Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash | 2 |
+| Rota de Songbird em Phantom Liberty | 2 |
 | Send in the Clowns | 2 |
 | Shoot To Thrill | 2 |
 | Sweet Dreams | 2 |
@@ -209,6 +210,7 @@ muda depois de descontado o roteamento de mensagens.
 | Who Wants to Live Forever / Things Done Changed | 2 |
 | Woman of La Mancha | 2 |
 | q004 | 2 |
+| q103 | 2 |
 | Backs Against the Wall | 1 |
 | Cuckoo's Nest | 1 |
 | Dirty Biz | 1 |
@@ -228,6 +230,7 @@ muda depois de descontado o roteamento de mensagens.
 | War Pigs | 1 |
 | We Have Your Wife | 1 |
 | mq000 | 1 |
+| mq037 | 1 |
 | sts_std_rcr_104 | 1 |
 | sts_wat_kab_103 | 1 |
 
@@ -441,7 +444,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1543 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1536 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
