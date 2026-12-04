@@ -1,29 +1,29 @@
 {
-  "marcados": 458,
+  "marcados": 459,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 259,
+    "sem consequência": 260,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 416
+    "grafo de cena": 417
   },
   "prioridade_original": {
     "1": 130,
     "2": 59,
-    "3": 269
+    "3": 270
   },
   "por_prioridade": {
     "1": 461,
-    "revisado_por_missao": 458,
+    "revisado_por_missao": 459,
     "2": 181,
-    "3": 953
+    "3": 952
   },
   "missoes": [
     {
@@ -207,6 +207,10 @@
       "grupos": 2
     },
     {
+      "missao": "Birds with Broken Wings / Firestarter e missões associadas",
+      "grupos": 2
+    },
+    {
       "missao": "Bring Me the Head of Gustavo Orta",
       "grupos": 2
     },
@@ -276,10 +280,6 @@
     },
     {
       "missao": "Backs Against the Wall",
-      "grupos": 1
-    },
-    {
-      "missao": "Birds with Broken Wings / Firestarter e missões associadas",
       "grupos": 1
     },
     {
