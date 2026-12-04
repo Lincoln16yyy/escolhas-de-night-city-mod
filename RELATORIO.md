@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2017**.
-Grupos com veredito de missão (sem prioridade): **781**.
+Grupos com veredito de missão (sem prioridade): **782**.
 Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **781** (`revisado_por_missao`).
-- Prioridade 1: **343**; 2: **138**; 3: **755**; revisado_por_missao: **781**.
+- Grupos marcados por veredito de missão: **782** (`revisado_por_missao`).
+- Prioridade 1: **343**; 2: **138**; 3: **754**; revisado_por_missao: **782**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 523 |
+| sem consequência | 524 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -180,6 +180,7 @@ muda depois de descontado o roteamento de mensagens.
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 5 |
 | Killing In The Name | 5 |
 | New Dawn Fades | 5 |
+| Riders on the Storm | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 4 |
@@ -189,7 +190,6 @@ muda depois de descontado o roteamento de mensagens.
 | Love Rollercoaster | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
-| Riders on the Storm | 4 |
 | Run This Town | 4 |
 | Spellbound | 4 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 4 |
@@ -482,7 +482,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1236 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1235 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -514,3 +514,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 143: 966 famílias restantes, 0 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 148: 966 famílias restantes, 0 grupos fechados nesta rodada, 0 dicas novas.
+
+- Após o lote 153: 965 famílias restantes, 1 grupos fechados nesta rodada, 0 dicas novas.

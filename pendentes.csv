@@ -1490,7 +1490,7 @@ cena,scenes/base/quest/side_quests/sq004/scenes/sq004_04_drive.scene.json,524,3,
 cena,scenes/base/quest/side_quests/sq004/scenes/sq004_06_prison_escape.scene.json,426,3,continuação ou evidência incompleta,"[""1380825855372914688"", ""1883915713252237312""]",,
 cena,scenes/base/quest/side_quests/sq004/scenes/sq004_06_prison_escape.scene.json,548,3,continuação ou evidência incompleta,"[""1886664681182797828"", ""1895113178894639104"", ""1886665992959762432"", ""1886667539047325696""]",,
 cena,scenes/base/quest/side_quests/sq004/scenes/sq004_08_farm.scene.json,811,3,continuação ou evidência incompleta,"[""1896559853789392896"", ""1896559853806170120"", ""1896559853806170136"", ""1896559853806170152""]",,
-cena,scenes/base/quest/side_quests/sq004/scenes/sq004_09_morning_after.scene.json,22,3,continuação ou evidência incompleta,"[""1897947471756275712"", ""1897947471756275728"", ""1897947471756275744""]",,
+cena,scenes/base/quest/side_quests/sq004/scenes/sq004_09_morning_after.scene.json,22,revisado_por_missao,continuação ou evidência incompleta,"[""1897947471756275712"", ""1897947471756275728"", ""1897947471756275744""]","Riders on the Storm: sem consequência (Lote 153, família f13ab0b39a31)",3
 cena,scenes/base/quest/side_quests/sq004/scenes/sq004_09_morning_after.scene.json,383,3,continuação ou evidência incompleta,"[""1979196822726189056"", ""1979194220932308996"", ""1979194732570288128""]",,
 cena,scenes/base/quest/side_quests/sq006/scenes/sq006_00a_phonecall.scene.json,45,3,continuação ou evidência incompleta,"[""1792455406216925188"", ""1792455746442088448""]",,
 cena,scenes/base/quest/side_quests/sq006/scenes/sq006_00a_phonecall.scene.json,70,3,continuação ou evidência incompleta,"[""1792461933711577092"", ""1792462227245748224""]",,

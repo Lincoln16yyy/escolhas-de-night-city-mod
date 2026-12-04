@@ -3487,3 +3487,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | ee6e0b4914b1 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 37: menu:143, menu:161, menu:230, menu:306. Nós: q305_02d_chang.scene.json #37. |
 | eeb7c678ba09 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 767: cena:517, cena:531, cena:771, cena:777, menu:767. Nós: q305_01_holocalls_to_netrunner.scene.json #767. |
 | eee8d2686a01 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 249: cena:150, cena:2781, menu:174, menu:2237, menu:2305, menu:286. Nós: q115_02d_misty.scene.json #249. |
+
+## Lote 153 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| ef4f009b3790 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 130: cena:155, cena:156, cena:157, cena:161, cena:222. Nós: q304_09c_songbird_escape_combat.scene.json #130. |
+| ef6c33e4396f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 121: cena:30, cena:601, menu:135. Nós: sq012_00_phonecalls.scene.json #121. |
+| ef8f09b435f2 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1211: cena:16, menu:605, menu:812. Nós: sq017_06_capitan_caliente.scene.json #1211. |
+| efc31a1f1afe | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 367: cena:2378, cena:2476, cena:4345, cena:5076, cena:749, cena:820, cena:828 e outros. Nós: q105_03c_dollhouse_woodman.scene.json #367. |
+| f009a0731df3 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 15: cena:2, menu:84. Nós: sts_wat_lch_03_ricky_wu.scene.json #15. |
+| f088251e7bf7 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1075: cena:782. Nós: q301_01_border.scene.json #1075. |
+| f0b2079dc350 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 2349: cena:3119, cena:3253, cena:3263, cena:4256, menu:1073, menu:1075, menu:1185 e outros. Nós: q306_10_finale.scene.json #2349. |
+| f0ca3aae712e | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1076: cena:1385, menu:1073, menu:1076. Nós: q307_03_hospital.scene.json #1076. |
+| f13ab0b39a31 | 1 | sem consequência | As duas respostas sobre o descanso chegam a 24. Perguntar por Saul volta a 22 e preserva o avanço. Nós: sq004_09_morning_after.scene.json #22. |
+| f1de5f945803 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 319: menu:331, menu:652. Nós: q101_06c_memories_backalley_p1.scene.json #319. |

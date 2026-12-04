@@ -1,12 +1,12 @@
 {
-  "marcados": 781,
+  "marcados": 782,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 523,
+    "sem consequência": 524,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 69
+    "família": 70
   },
   "prioridade_original": {
     "1": 218,
     "2": 102,
-    "3": 461
+    "3": 462
   },
   "por_prioridade": {
     "1": 343,
-    "revisado_por_missao": 781,
+    "revisado_por_missao": 782,
     "2": 138,
-    "3": 755
+    "3": 754
   },
   "missoes": [
     {
@@ -207,6 +207,10 @@
       "grupos": 5
     },
     {
+      "missao": "Riders on the Storm",
+      "grupos": 5
+    },
+    {
       "missao": "Rota de Songbird em Phantom Liberty",
       "grupos": 5
     },
@@ -240,10 +244,6 @@
     },
     {
       "missao": "Phantom Liberty (quest)",
-      "grupos": 4
-    },
-    {
-      "missao": "Riders on the Storm",
       "grupos": 4
     },
     {
