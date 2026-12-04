@@ -2764,3 +2764,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 33bcca90bd4e | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 209 → 209, 210. Nós: q307_03_hospital.scene.json #209. |
 | 33d2dd7e9b28 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 53 → 2. Nós: mq028_03_resolution.scene.json #53. |
 | 33da749e0bd6 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 54 → 46, 61. Nós: mq032_03_epilogue.scene.json #54. |
+
+## Lote 107 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 349505d13de7 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 1545 → 10, 616, 752, 916, 1250, 1545. Nós: q303_03_voodoo_boys.scene.json #1545. |
+| 34ed8ca89d30 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 2675 → 4260. Nós: q303_02_nighthawks.scene.json #2675. |
+| 35f3ebb0c72a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1486 → 1486, 1494. Nós: q105_06b_fingers_interrogation.scene.json #1486. |
+| 361671ddb5bb | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 186 → 18, 186. Nós: mq055_03_japantown.scene.json #186. |
+| 36528f0fbb8d | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 23 → 29, 43. Nós: q305_02e_sandra.scene.json #23. |
+| 36f6aa7801dc | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 98 → 101, 117. Nós: q201_02_operation_room.scene.json #98. |
+| 3768c31e4f86 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 580 → 261, 264, 580, 586, 595. Nós: sq011_08b_denny_henry.scene.json #580. |
+| 38fe82257e35 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 8 → 8, 19. Nós: sts_std_arr_01_recepctionist_new.scene.json #8. |
+| 3978d5fc6fca | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 8 → 22, 28, 34, 40. Nós: sq012_07a_conclusions.scene.json #8. |
+| 398dfe422469 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 439 → 309, 787. Nós: q105_06a_fingers_escape.scene.json #439. |
