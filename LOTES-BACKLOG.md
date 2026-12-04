@@ -3592,3 +3592,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | 22ab29247cc1 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: menu:5. Nós: wat_lch_clothingshop_01.scene.json #5. |
 | 22aff06971df | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 3: cena:312, cena:71, menu:1. Nós: ue_metro_02_station_v3.scene.json #3. |
 | 232f814adaeb | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 24: cena:403, cena:507, cena:525, cena:827, cena:831, menu:24. Nós: wakako_okada_default.scene.json #24. |
+
+## Lote 160 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 2487df562f2f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 240: cena:1405, cena:1418, menu:145, menu:240. Nós: judy_default.scene.json #240. |
+| 2522e6072dc6 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 341: cena:289, menu:341, menu:6. Nós: cz_foodshop_01.scene.json #341. |
+| 25abf9dbebdc | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: menu:5. Nós: pac_wwd_ripdoc_01.scene.json #5. |
+| 26f1ed887708 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 61: cena:2, cena:377, cena:417, menu:5, menu:513, menu:61. Nós: kerry_default.scene.json #61. |
+| 27d4ea939850 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 255: menu:177. Nós: wat_lch_gunsmith_01.scene.json #255. |
+| 28f3cd95e86c | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 7: menu:7. Nós: cz_stadium_medic_01.scene.json #7. |
+| 290a90807110 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 25: cena:23, cena:32. Nós: mq009_01_hook.scene.json #25. |
+| 2a0c0d891899 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 104: cena:3227, cena:3234, menu:143, menu:3052, menu:4. Nós: misty_default.scene.json #104. |
+| 2a97c2184b32 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: menu:17, menu:5. Nós: wbr_jpn_cloth_01.scene.json #5. |
+| 2c8934b11d49 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: std_arr_gunsmith_01.scene.json #6. |
