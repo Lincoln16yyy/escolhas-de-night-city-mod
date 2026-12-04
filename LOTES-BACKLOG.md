@@ -3213,3 +3213,19 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | a6f2d1d24ff9 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 16 → 16, 17, 1679. Nós: q204_05_buying_guitar.scene.json #16. |
 | a716efe68af7 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 762 → 814, 825. Nós: sq023_07_restaurant.scene.json #762. |
 | a71f8371c818 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 31 → 2, 31, 409, 931, 943. Nós: sts_ep1_08_client_meeting.scene.json #31. |
+
+## Lote 135 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| a7590301f87f | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 744 → 744, 949. Nós: sq031_01d_smack_rogue.scene.json #744. |
+| a88891a2e424 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 605 → 605, 659, 666. Nós: q105_04c_braindance_dealer.scene.json #605. |
+| a94f52784c13 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 146 → 143, 146. Nós: q204_04_to_music_store.scene.json #146. |
+| aa04972003cb | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1373 → 1373, 1391. Nós: q112_04_takemura.scene.json #1373. |
+| ab0f37e02599 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 505 → 505. Nós: sq006_02b_investigation.scene.json #505. |
+| abb9731267f2 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 59 → 2, 49, 429. Nós: sq028_07_trashy_beach.scene.json #59. |
+| ac389f3d99f9 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 235 → 235, 245. Nós: q305_06b_bunker_intro.scene.json #235. |
+| ad736b2bf686 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 123 → 123, 262, 270. Nós: sq029_03_argame.scene.json #123. |
+| adeb719e9706 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 191 → 191, 198. Nós: q000_kid_01c_car.scene.json #191. |
+| ae5f505d7f80 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 30 → 2, 30, 579. Nós: sq027_05a_transport_delivered.scene.json #30. |
