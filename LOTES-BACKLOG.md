@@ -3802,3 +3802,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | d714eef29573 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: menu:4. Nós: std_rcr_clothingshop_01.scene.json #4. |
 | d7ce5d95736a | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 9: cena:2, menu:4. Nós: dumdum_default.scene.json #9. |
 | d98cd906e264 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 363: cena:1405, menu:145, menu:147, menu:1543, menu:201, menu:363, menu:518. Nós: judy_default.scene.json #363. |
+
+## Lote 174 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| dad499b0cc25 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: cena:2, menu:6. Nós: dan_default.scene.json #6. |
+| dafe88dbe07b | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: menu:4. Nós: hey_gle_foodshop_01.scene.json #4. |
+| dc365b784703 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: menu:4, menu:430. Nós: hey_gle_foodshop_02.scene.json #4. |
+| dc903c8186fb | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 47: cena:40, cena:68, menu:47. Nós: mq003_03_orbital_pod.scene.json #47. |
+| dce68f0bd047 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: menu:4. Nós: cz_stadium_gunsmith_01.scene.json #4. |
+| dd15c03a45db | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: cena:2, menu:11. Nós: royce_default.scene.json #4. |
+| e0b93254a308 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 18: menu:18. Nós: wat_nid_medicstore_01.scene.json #18. |
+| e240608b1938 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: menu:18, menu:4. Nós: voodoo_queen_default.scene.json #4. |
+| e5bf818895d8 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1246: menu:1125, menu:1246. Nós: mq000_01_apartment.scene.json #1246. |
+| e5ee44b50b48 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: hey_spr_medicstore_01.scene.json #6. |
