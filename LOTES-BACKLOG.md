@@ -3547,3 +3547,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | fcb507919697 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 385: cena:1686, cena:309, menu:1012, menu:385. Nós: sq023_01_hook.scene.json #385. |
 | fcc866e29efe | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 994: menu:1020, menu:994. Nós: q110_14_alt.scene.json #994. |
 | fd17730d6e34 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 757: cena:124, menu:131, menu:757. Nós: sq017_08_club_outside.scene.json #757. |
+
+## Lote 157 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| fd630dad5763 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 383: menu:380. Nós: q112_01_market.scene.json #383. |
+| fe25b561700d | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4348: menu:4348, menu:4406, menu:4414, menu:4416, menu:4418. Nós: mq055_03_japantown.scene.json #4348. |
+| fe2f7014a156 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 340: menu:66. Nós: q000_corpo_03_jenkins.scene.json #340. |
+| fe7565190200 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 758: cena:1050, cena:1220, cena:1790. Nós: q304_09c_songbird_escape_combat.scene.json #758. |
+| fef3360f7c8f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: menu:1401, menu:351, menu:353, menu:354, menu:355, menu:646, menu:647 e outros. Nós: q204_05_buying_guitar.scene.json #5. |
+| ff235955a37f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 2214: cena:2374, cena:3606, menu:2214. Nós: q201_05_cabin_day_7.scene.json #2214. |
+| ff3e3b6f5e55 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 31: cena:41, cena:9. Nós: sq024_03b_badlands_race_end.scene.json #31. |
+| ff97d0b9836b | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 17: menu:16, menu:1679, menu:17. Nós: q204_05_buying_guitar.scene.json #17. |
+| 0088152bc216 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 387: menu:389, menu:391. Nós: nix_default.scene.json #387. |
+| 030f646ad4d0 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 7: menu:7. Nós: wbr_hil_ripdoc_01.scene.json #7. |
