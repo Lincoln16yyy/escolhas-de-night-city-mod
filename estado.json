@@ -27,11 +27,11 @@
   "regras_existentes": 310,
   "regras_existentes_total": 310,
   "pendentes": 2016,
-  "revisado_por_missao": 941,
+  "revisado_por_missao": 951,
   "por_prioridade": {
-    "1": 309,
-    "revisado_por_missao": 941,
-    "2": 122,
-    "3": 644
+    "1": 307,
+    "revisado_por_missao": 951,
+    "2": 118,
+    "3": 640
   }
 }

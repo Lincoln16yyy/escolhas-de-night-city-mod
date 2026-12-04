@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **941**.
+Grupos com veredito de missão (sem prioridade): **951**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **941** (`revisado_por_missao`).
-- Prioridade 1: **309**; 2: **122**; 3: **644**; revisado_por_missao: **941**.
+- Grupos marcados por veredito de missão: **951** (`revisado_por_missao`).
+- Prioridade 1: **307**; 2: **118**; 3: **640**; revisado_por_missao: **951**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 683 |
+| sem consequência | 693 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 88 |
+| Cena sem código de missão | 90 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -152,27 +152,27 @@ muda depois de descontado o roteamento de mensagens.
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | The Hunt | 13 |
 | The Pickup | 13 |
+| I Walk the Line / M'ap Tann Pèlen / Transmission | 12 |
+| The Damned / You Know My Name | 12 |
 | Following the River | 11 |
-| I Walk the Line / M'ap Tann Pèlen / Transmission | 11 |
-| The Damned / You Know My Name | 11 |
 | Life During Wartime / Lightning Breaks | 10 |
 | Rádio Growl | 10 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 9 |
 | Heaviest of Hearts | 9 |
 | Love Like Fire / Playing for Time | 9 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 9 |
 | Riders on the Storm | 9 |
+| The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 9 |
 | The Heist | 9 |
 | The Information | 9 |
+| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 8 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | New Dawn Fades | 8 |
-| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 8 |
 | Queen of the Highway / With a Little Help from My Friends | 8 |
-| The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 8 |
 | Where is My Mind? | 8 |
-| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 7 |
 | Cadeia de Brendan | 7 |
 | Dream On | 7 |
 | Prólogo e treinamento | 7 |
@@ -181,6 +181,7 @@ muda depois de descontado o roteamento de mensagens.
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
+| For Whom the Bell Tolls / Knockin' on Heaven's Door | 6 |
 | Heroes | 6 |
 | Interação de bar | 6 |
 | Rota de Rogue | 6 |
@@ -190,7 +191,6 @@ muda depois de descontado o roteamento de mensagens.
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 5 |
-| For Whom the Bell Tolls / Knockin' on Heaven's Door | 5 |
 | Killing In The Name | 5 |
 | Never Fade Away (quest) | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
@@ -226,6 +226,7 @@ muda depois de descontado o roteamento de mensagens.
 | Fortunate Son | 2 |
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 2 |
 | Full Disclosure | 2 |
+| Gig: Roads to Redemption / Roads to Redemption | 2 |
 | Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On | 2 |
 | Gig: The Man Who Killed Jason Foreman / The Man Who Killed Jason Foreman | 2 |
 | Going-away Party | 2 |
@@ -258,11 +259,11 @@ muda depois de descontado o roteamento de mensagens.
 | Double Life | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
+| Fifth Column / Gig: Fifth Column | 1 |
 | Gig: No Fixers / No Fixers | 1 |
 | Gig: Occupational Hazard / Occupational Hazard | 1 |
 | Gig: Olive Branch / Olive Branch | 1 |
 | Gig: Prototype in the Scraper / Prototype in the Scraper | 1 |
-| Gig: Roads to Redemption / Roads to Redemption | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
 | Gig: Wakako's Favorite / Wakako's Favorite | 1 |
 | Goodbye, Night City | 1 |
@@ -333,7 +334,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 18 | 1 | cena | sts_cct_dtn_03_main_scene.scene.json · `8` | item |
 | 19 | 1 | cena | sts_cct_dtn_04_target_elimination.scene.json · `27` | fato lido: sts_cct_dtn_04_koch_run_away, sts_cct_dtn_04_koch_run_off |
 | 20 | 1 | cena | sts_hey_gle_01_tucker.scene.json · `4` | fato lido: gle_01_tucker_offer_refused |
-| 21 | 1 | cena | sts_hey_gle_04_bouncer.scene.json · `6` | fato lido: gle_04_authorized, gle_04_drink_with_bouncer |
+| 21 | revisado_por_missao | cena | sts_hey_gle_04_bouncer.scene.json · `6` | fato lido: gle_04_authorized, gle_04_drink_with_bouncer |
 | 22 | revisado_por_missao | cena | sts_hey_rey_01_03_gustavo.scene.json · `122` | fato lido: rey_01_start_combat |
 | 23 | revisado_por_missao | cena | sts_hey_rey_06_receptionist.scene.json · `203` | fato lido: rey_06_go_to_the_morgue |
 | 24 | 1 | cena | sts_hey_spr_01_padre_fixer_conversation.scene.json · `234` | fato lido: holo_v_calls_padre_end_activate |
@@ -498,7 +499,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1075 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1065 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

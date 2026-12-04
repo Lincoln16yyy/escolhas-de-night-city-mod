@@ -4082,3 +4082,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 627be615c920 | 1 | sem consequência | As três respostas de contexto retornam a 1379. Os fatos de origem de V são lidos na própria cena. A opção de avanço permanece disponível e segue a 5211 ou 5285. Nós: q304_03_songbird_meeting.scene.json #1379. |
 | 76ec3d4aa3cd | 1 | sem consequência | As duas opções de avanço são alternativas para os estados complementares do mesmo fato e chegam a 108 ou 378. Os tópicos voltam a 278 e não escrevem o fato que controla o avanço. Nós: sq026_01b_roof.scene.json #278. |
 | 7a4f3e9dab27 | 1 | aguardando | A pergunta volta a 610 e escreve um fato lido na cena seguinte de Panam. Falta conferir a consequência dessa leitura antes de fechar o grupo. Nós: sq027_04_preparations_carol.scene.json #610. |
+
+## Lote 194 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| b8b7db27445c | 1 | sem consequência | Os três tópicos retornam a 869, e a despedida segue a 4. Os caminhos contêm apenas apresentação. Nós: panam_default.scene.json #869. |
+| e240608b1938 | 1 | sem consequência | Os dois tópicos retornam a 4, e a saída segue a 18. O recorte contém apenas falas e animações. Nós: voodoo_queen_default.scene.json #4. |
+| 6fdc8117388a | 1 | sem consequência | As duas falas de contexto retornam a 6 sem escrever fatos. A opção que registra a autorização e segue a 259 continua disponível. Nós: sts_hey_gle_04_bouncer.scene.json #6. |
+| 7b4bf05928e1 | 1 | sem consequência | As duas variantes de avanço cobrem os estados do fato sobre a reação de Kerry e executam os mesmos nós de diário. A pergunta retorna a 1721. Nós: sq011_01_kerry_mansion.scene.json #1721. |
+| 8237e89ba025 | 1 | sem consequência | As duas respostas de avanço compartilham os nós de preparação da corrida e chegam a 2. A fala opcional retorna a 431 sem alterar o diário. Nós: sq024_02_santo_domingo_race.scene.json #431. |
+| 824015ace963 | 1 | sem consequência | A pergunta retorna a 322. As duas opções podem fechar o mesmo tutorial, e a opção que atualiza o diário e segue a 19 ou 944 continua disponível. Nós: q000_nomad_01_garage.scene.json #322. |
+| 83a0a3175467 | 1 | sem consequência | Os dois tópicos retornam a 389 sem alterar estado. A opção que segue à próxima etapa e executa as ações do diário continua disponível. Nós: q110_02_placide.scene.json #389. |
+| 88c1cf6ff575 | 1 | sem consequência | As duas respostas de avanço compartilham os nós 784 e 914 e chegam a 212. Os três tópicos retornam a 525. A escrita de contexto do nó 765 é local. Nós: sts_ep1_07_client_meeting.scene.json #525. |
+| 8af332339d5a | 1 | sem consequência | A opção de contexto volta a 8802 e escreve o marcador de olhar no nó 13157. A opção que avança a 5270 permanece disponível. Nós: q303_02_nighthawks.scene.json #8802. |
+| 8b9dc2ced6e2 | 1 | sem consequência | As duas respostas de avanço compartilham as atualizações de diário e chegam a 309 ou 456. A pergunta retorna a 455 sem gravar fatos. Nós: q115_00b_hanako.scene.json #455. |

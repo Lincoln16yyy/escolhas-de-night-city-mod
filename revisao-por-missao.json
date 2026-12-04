@@ -1,12 +1,12 @@
 {
-  "marcados": 941,
+  "marcados": 951,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 683,
+    "sem consequência": 693,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 229
+    "família": 239
   },
   "prioridade_original": {
-    "1": 251,
-    "2": 118,
-    "3": 572
+    "1": 253,
+    "2": 122,
+    "3": 576
   },
   "por_prioridade": {
-    "1": 309,
-    "revisado_por_missao": 941,
-    "2": 122,
-    "3": 644
+    "1": 307,
+    "revisado_por_missao": 951,
+    "2": 118,
+    "3": 640
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 88
+      "grupos": 90
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -95,15 +95,15 @@
       "grupos": 13
     },
     {
-      "missao": "Following the River",
-      "grupos": 11
-    },
-    {
       "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
-      "grupos": 11
+      "grupos": 12
     },
     {
       "missao": "The Damned / You Know My Name",
+      "grupos": 12
+    },
+    {
+      "missao": "Following the River",
       "grupos": 11
     },
     {
@@ -127,7 +127,15 @@
       "grupos": 9
     },
     {
+      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
+      "grupos": 9
+    },
+    {
       "missao": "Riders on the Storm",
+      "grupos": 9
+    },
+    {
+      "missao": "The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race",
       "grupos": 9
     },
     {
@@ -137,6 +145,10 @@
     {
       "missao": "The Information",
       "grupos": 9
+    },
+    {
+      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
+      "grupos": 8
     },
     {
       "missao": "Desperate Measures",
@@ -159,24 +171,12 @@
       "grupos": 8
     },
     {
-      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
-      "grupos": 8
-    },
-    {
       "missao": "Queen of the Highway / With a Little Help from My Friends",
-      "grupos": 8
-    },
-    {
-      "missao": "The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race",
       "grupos": 8
     },
     {
       "missao": "Where is My Mind?",
       "grupos": 8
-    },
-    {
-      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
-      "grupos": 7
     },
     {
       "missao": "Cadeia de Brendan",
@@ -208,6 +208,10 @@
     },
     {
       "missao": "Clampdown",
+      "grupos": 6
+    },
+    {
+      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
       "grupos": 6
     },
     {
@@ -244,10 +248,6 @@
     },
     {
       "missao": "Down on the Street / Gimme Danger / Play It Safe / Search and Destroy",
-      "grupos": 5
-    },
-    {
-      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
       "grupos": 5
     },
     {
@@ -391,6 +391,10 @@
       "grupos": 2
     },
     {
+      "missao": "Gig: Roads to Redemption / Roads to Redemption",
+      "grupos": 2
+    },
+    {
       "missao": "Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On",
       "grupos": 2
     },
@@ -519,6 +523,10 @@
       "grupos": 1
     },
     {
+      "missao": "Fifth Column / Gig: Fifth Column",
+      "grupos": 1
+    },
+    {
       "missao": "Gig: No Fixers / No Fixers",
       "grupos": 1
     },
@@ -532,10 +540,6 @@
     },
     {
       "missao": "Gig: Prototype in the Scraper / Prototype in the Scraper",
-      "grupos": 1
-    },
-    {
-      "missao": "Gig: Roads to Redemption / Roads to Redemption",
       "grupos": 1
     },
     {
