@@ -4007,3 +4007,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | fc5750325cf2 | 1 | sem consequência | As perguntas voltam a 14. O fato de pergunta permanece no recurso. A opção de terminar a conversa continua disponível e é a que executa a recompensa. Nós: sq018_03c_padre.scene.json #14. |
 | 0523943cffec | 1 | sem consequência | Os cumprimentos e a pergunta sobre o cargo retornam a 48. A opção de ouvir sobre o trabalho permanece disponível e leva a 61 ou 79. Nós: sq012_01a_peralez_car.scene.json #48. |
 | 33a6acd5d6da | 1 | sem consequência | A fala opcional retorna a 3604 sem alterar fatos. A opção que segue a 62 permanece disponível. Nós: q304_03_songbird_meeting.scene.json #3604. |
+
+## Lote 189 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| a0f6e5c35c2d | 1 | sem consequência | As duas respostas passam pela condição 523 e chegam a 1434 ou 2101. Os fatos distintos registram reações de Wakako e Takemura dentro da cena. Nós: q112_00c_wakako.scene.json #398. |
+| aa04972003cb | 1 | sem consequência | As três respostas de avanço chegam a 1391. A pergunta retorna a 1373. O fato gravado pela pergunta é lido dentro do mesmo recurso. Nós: q112_04_takemura.scene.json #1373. |
+| e89f842e003d | 1 | sem consequência | As duas respostas seguem a 2071 e compartilham os mesmos nós de continuidade. O fato adicional do nó 2083 é lido somente dentro da cena. Nós: q304_04d_shard_pickup.scene.json #3568. |
+| 3ce2efcd8078 | 1 | sem consequência | A fala opcional volta a 157 sem executar ações de missão. A saída de avanço permanece disponível e é a que atualiza o diário. Nós: q108_13_atlantis_memory.scene.json #157. |
+| 74c0a4708da8 | 1 | sem consequência | As duas respostas de avanço chegam a 212. O comentário retorna a 124. Os caminhos até esses nós só executam falas e animações. Nós: sts_wbr_jpn_05_ren_cheng.scene.json #124. |
+| 7971c2254866 | 1 | sem consequência | A saída de avanço segue para 269 e permanece disponível. A fala de contexto retorna a 140 sem escrever fatos ou mudar o diário. Nós: q000_kid_01b_meet_your_fixer.scene.json #140. |
+| 7aee9b62367d | 1 | sem consequência | As três respostas de avanço chegam a 49. A resposta de contexto volta a 22, com variações de fala e animação. Nós: sq023_02_ride_gloria.scene.json #22. |
+| 84de2975eb04 | 1 | sem consequência | As três respostas de avanço compartilham as mesmas ações e chegam a 3568. A opção de contexto retorna a 3556. Os marcadores de olhar são locais. Nós: q304_04d_shard_pickup.scene.json #3556. |
+| 86b71546ea04 | 1 | sem consequência | As duas respostas de avanço chegam a 48. As duas opções de contexto retornam a 31. Os caminhos diferem na apresentação da cena. Nós: sts_ep1_04_hasan_final.scene.json #31. |
+| 8bef6b334f91 | 1 | sem consequência | As duas respostas de avanço usam a mesma condição 315 e chegam a 321 ou 352. A pergunta passa pela condição 507 e retorna a 311. Nós: q115_03a_alt.scene.json #311. |

@@ -1,12 +1,12 @@
 {
-  "marcados": 893,
+  "marcados": 903,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 635,
+    "sem consequência": 645,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 181
+    "família": 191
   },
   "prioridade_original": {
-    "1": 243,
+    "1": 244,
     "2": 117,
-    "3": 533
+    "3": 542
   },
   "por_prioridade": {
-    "1": 317,
-    "revisado_por_missao": 893,
+    "1": 316,
+    "revisado_por_missao": 903,
     "2": 123,
-    "3": 683
+    "3": 674
   },
   "missoes": [
     {
@@ -67,16 +67,16 @@
       "grupos": 17
     },
     {
+      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
+      "grupos": 16
+    },
+    {
       "missao": "Pyramid Song",
       "grupos": 16
     },
     {
       "missao": "Who Wants to Live Forever",
       "grupos": 16
-    },
-    {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
-      "grupos": 14
     },
     {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
@@ -171,6 +171,10 @@
       "grupos": 7
     },
     {
+      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
+      "grupos": 7
+    },
+    {
       "missao": "Prólogo e treinamento",
       "grupos": 7
     },
@@ -203,10 +207,6 @@
       "grupos": 6
     },
     {
-      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
-      "grupos": 6
-    },
-    {
       "missao": "Rota de Rogue",
       "grupos": 6
     },
@@ -235,11 +235,19 @@
       "grupos": 5
     },
     {
+      "missao": "Down on the Street / Gimme Danger / Play It Safe / Search and Destroy",
+      "grupos": 5
+    },
+    {
       "missao": "Dream On",
       "grupos": 5
     },
     {
       "missao": "Killing In The Name",
+      "grupos": 5
+    },
+    {
+      "missao": "Never Fade Away (quest)",
       "grupos": 5
     },
     {
@@ -255,6 +263,10 @@
       "grupos": 5
     },
     {
+      "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
+      "grupos": 5
+    },
+    {
       "missao": "Dogtown Saints",
       "grupos": 4
     },
@@ -267,10 +279,6 @@
       "grupos": 4
     },
     {
-      "missao": "Never Fade Away (quest)",
-      "grupos": 4
-    },
-    {
       "missao": "No Easy Way Out",
       "grupos": 4
     },
@@ -280,10 +288,6 @@
     },
     {
       "missao": "Run This Town",
-      "grupos": 4
-    },
-    {
-      "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
       "grupos": 4
     },
     {
@@ -315,7 +319,7 @@
       "grupos": 3
     },
     {
-      "missao": "Down on the Street / Gimme Danger / Play It Safe / Search and Destroy",
+      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
       "grupos": 3
     },
     {
@@ -372,10 +376,6 @@
     },
     {
       "missao": "Fool on the Hill e missões associadas",
-      "grupos": 2
-    },
-    {
-      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
       "grupos": 2
     },
     {
@@ -523,11 +523,19 @@
       "grupos": 1
     },
     {
+      "missao": "Gig: Prototype in the Scraper / Prototype in the Scraper",
+      "grupos": 1
+    },
+    {
       "missao": "Gig: Roads to Redemption / Roads to Redemption",
       "grupos": 1
     },
     {
       "missao": "Gig: Tyger and Vulture / Tyger and Vulture",
+      "grupos": 1
+    },
+    {
+      "missao": "Gig: Wakako's Favorite / Wakako's Favorite",
       "grupos": 1
     },
     {
