@@ -3757,3 +3757,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | a6772cd099b2 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 16: menu:16, menu:708, menu:725. Nós: sa_ep1_introduction_scene_muamar.scene.json #16. |
 | a6f4aa5777eb | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 3: cena:537, menu:3, menu:66. Nós: wat_lch_melee_01.scene.json #3. |
 | a735262e2aac | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 34: cena:12, cena:184, cena:186, cena:189, cena:711, menu:239, menu:34 e outros. Nós: wat_lch_foodshop_02.scene.json #34. |
+
+## Lote 171 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| a90c6014c9fe | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 51: menu:262, menu:51. Nós: cct_dtn_food_02.scene.json #51. |
+| aaa5d1965b5f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 177: menu:177. Nós: wat_lch_gunsmith_01.scene.json #177. |
+| acba2e99cb42 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1543: cena:1331, cena:1346, cena:1480, cena:2. Nós: judy_default.scene.json #1543. |
+| ae2ba03b0a3a | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 28: cena:472, cena:494, cena:588, cena:591, cena:594, cena:597, menu:28. Nós: hey_gle_prostitute_male.scene.json #28. |
+| aee4d9fd51fe | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 19: menu:19. Nós: wat_kab_ripperdoc_02.scene.json #19. |
+| b19b7d246b05 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: cena:320, cena:322, menu:387, menu:389, menu:391, menu:6. Nós: nix_default.scene.json #6. |
+| b291b5fb5c10 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 211: cena:2, menu:211. Nós: sts_10_bill_default.scene.json #211. |
+| b2a65c7f77dc | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: wat_kab_ripperdoc_01.scene.json #6. |
+| b43c68920d44 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 28: cena:521, cena:612, cena:655. Nós: jackie_default.scene.json #28. |
+| b480736a80de | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: menu:5. Nós: wat_kab_foodshop_01.scene.json #5. |
