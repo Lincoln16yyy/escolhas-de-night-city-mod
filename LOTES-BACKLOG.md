@@ -2572,3 +2572,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 01b5f4fbe39d | 1 | aguardando | A ação sobre item exige distinguir concessão ou perda permanente de uso temporário ou processamento. Nós: q104_08_courier_talks.scene.json #1687. |
 | 01d485139210 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q304_04e_alex_heart_to_heart.scene.json #2017. |
 | 024f0222211d | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q303_08_reed_conversation.scene.json #4111. |
+
+## Lote 95 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 026ab24111ab | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q105_03a_dollhouse_doll_02.scene.json #806. |
+| 033b74075892 | 1 | aguardando | A transição precisa ser confirmada na fase de mensagens e no retorno ao diário. Nós: cooked_journal.journal.json #contacts/devilery/mq055_gifts/02_car_model_ch. |
+| 0380a0f9765a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q104_05_av_debris.scene.json #1697. |
+| 038522eee413 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq023_11_01a_after_chase.scene.json #26. |
+| 039334b1796f | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: mq014_01_hook.scene.json #10. |
+| 03d929fe0b43 | 1 | aguardando | Há tabela de recompensa no recorte. Falta demonstrar que a opção altera a concessão e não só o momento de recebê-la. Nós: sq012_08a_peralez_apartment.scene.json #58. |
+| 042e4ba436d1 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q000_corpo_01_security_gate.scene.json #258. |
+| 044af2bf3ce6 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_04d_shard_pickup.scene.json #2071. |
+| 0523943cffec | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq012_01a_peralez_car.scene.json #48. |
+| 06b09c3e1565 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q105_11_judys_evelyn.scene.json #574. |
