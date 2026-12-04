@@ -3116,3 +3116,20 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 8e0d2e67ad7b | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 951 → 972, 987. Nós: sts_wat_kab_07_prostitute_group.scene.json #951. |
 | 8e1ffefb628a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 802 → 103, 802. Nós: q302_06_basketball.scene.json #802. |
 | 8ebe251e543e | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1217 → 185, 216, 571, 587, 693, 925, 940, 1192, 1217, 1219 e outros. Nós: q105_03a_dollhouse_manager.scene.json #1217. |
+
+## Lote 129 — famílias de consequência
+
+Reordenação após ler a qualidade e as tags do TweakDB já instalado. A variante icônica e uma arma comum foram usadas como controles. Alterações só de tags da missão não viraram candidatas a concessão ou perda.
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 8edf3668b913 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 55 → 2253, 2266. Nós: q201_03_cabin_day_1.scene.json #55. |
+| 8f8b6a22fca0 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 81 → 2, 16, 81. Nós: sq029_01a_phonecall.scene.json #81. |
+| 9018fa60055f | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 1215 → 1071, 1195, 1226, 1235, 1675, 1695, 2469. Nós: q105_02_lizzy_meet_judy.scene.json #1215. |
+| 904beb52187a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 21 → 2, 21, 120. Nós: sts_wat_kab_01_dirtboys.scene.json #21. |
+| 916893a7fd54 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 63 → 10, 63, 388, 421, 634, 636, 640, 644. Nós: q103_15_roadhouse_bar.scene.json #63. |
+| 92bbeadbf359 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 1032 → 1030, 1032, 1075. Nós: sts_ep1_13_fiona.scene.json #1032. |
+| 92eb6c3b1bde | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 1475 → 1477, 1485. Nós: q304_02c_car_rental_kids.scene.json #1475. |
+| 92f7feb14652 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 899 → 431, 1435. Nós: sq018_02_storage.scene.json #899. |
+| 932eb83d237a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q306_03_terminal_mood.scene.json #1994. |
+| 93d4d088311d | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 731 → 2, 27, 460, 731, 739, 902, 904, 958, 1020, 1160 e outros. Nós: sq026_05a_leave.scene.json #731. |
