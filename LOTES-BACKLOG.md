@@ -2492,3 +2492,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 957b47725b1b | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq017_09_club_inside.scene.json #113, sq017_09_club_inside.scene.json #134. |
 | 96a6e89764f2 | 2 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q304_07_deal.scene.json #1522, q304_07_deal.scene.json #1817. |
 | 99e64572543a | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q101_07_ripperdoc.scene.json #1343, q101_07_ripperdoc.scene.json #1357. |
+
+## Lote 90 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 9c72b0232c7c | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq023_03_call.scene.json #44, sq023_03_call.scene.json #54. |
+| 9e82964a3ff5 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q105_06c_finding_studio.scene.json #12, q105_06c_finding_studio.scene.json #250. |
+| a2909df73af0 | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q105_06a_fingers_escape.scene.json #263, q105_06a_fingers_escape.scene.json #619. |
+| a57ded69c8d0 | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q307_03_hospital.scene.json #1204, q307_03_hospital.scene.json #806. |
+| a5954a872ed6 | 2 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q202_01_motel.scene.json #2428, q202_01_motel.scene.json #2859. |
+| a5ad1e25111c | 2 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q115_02c_holocalls.scene.json #236, q115_02c_holocalls.scene.json #237. |
+| a89fe95cec29 | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sts_ep1_03_wagner_standoff.scene.json #704, sts_ep1_03_wagner_standoff.scene.json #740. |
+| afcdbaf2ca66 | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q108_04_exit.scene.json #161, q108_04_exit.scene.json #204. |
+| b039d33af6ee | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q115_02_ripperdoc.scene.json #1331, q115_02_ripperdoc.scene.json #1892. |
+| b2344b90a3f6 | 2 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q000_nomad_03_jackie.scene.json #305, q000_nomad_03_jackie.scene.json #355. |
