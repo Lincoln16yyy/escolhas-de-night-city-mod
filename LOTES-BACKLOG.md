@@ -4067,3 +4067,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 7b52e31a1b08 | 1 | sem consequência | As duas perguntas retornam a 8 sem alterar estado da missão. A opção que segue a 205 e abre a garagem permanece disponível. Nós: sts_wbr_jpn_01_meeting_sergei.scene.json #8. |
 | 82fb693c35c1 | 1 | sem consequência | As duas perguntas retornam a 1328 e compartilham o mesmo controle de olhar. A resposta que executa as atualizações de diário e segue a 1296 ou 2357 continua disponível. Nós: q104_01a_roadhouse_meeting.scene.json #1328. |
 | 8502f6212518 | 1 | sem consequência | Os três tópicos opcionais retornam a 1262. O fato adicional de tópico é local. A resposta que segue para a continuação da cena permanece disponível. Nós: q304_03_songbird_meeting.scene.json #1262. |
+
+## Lote 193 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 9d86215bb2da | 1 | aguardando | A condição da opção de pagamento confirma débito ao passar. Ambas as opções de avanço executam os mesmos nós de mapa. Falta comprovar a equivalência do efeito após a saída e eventual elegibilidade da alternativa gratuita. Nós: q303_03_voodoo_boys.scene.json #916. |
+| 2d653f94eff7 | 1 | sem consequência | Os tópicos retornam a 8. A despedida segue a 2 e aciona os fatos de encerramento da ligação. Nós: elizabeth_peralez_default.scene.json #8. |
+| 39fdbbfd2116 | 1 | sem consequência | As perguntas retornam a 9 sem gravar fatos. A opção de terminar a chamada, quando oferecida, segue a 2 e grava os fatos de encerramento. Nós: dyno_default.scene.json #9. |
+| 51ba3fb7c333 | 1 | sem consequência | Uma opção abre a personalização no espelho e retorna a 1508. A outra sai para 1125. O recorte não altera itens, objetivos ou fatos de missão. Nós: dlc6_apart_wat_nid_interactions.scene.json #1508. |
+| b6026fe54fd2 | 1 | sem consequência | As opções selecionam as faixas de áudio do apartamento e retornam a 1420. A saída segue a 1401. Os fatos registrados indicam as faixas que já tocaram. Nós: dlc6_apart_wbr_jpn_interactions.scene.json #1420. |
+| 2c70137abc98 | 1 | sem consequência | As duas opções retornam a 921. A única escrita diferencial, no nó 1518, é lida no mesmo recurso da conversa. Nós: sq027_09_new_camp_wakeup.scene.json #921. |
+| 4439e80c9abe | 1 | sem consequência | As duas respostas de avanço executam os mesmos nós 307 e 372 e chegam a 12. A pergunta volta ao nó 6 sem gravar fatos. Nós: sq027_03_saul_whistleblowing.scene.json #6. |
+| 627be615c920 | 1 | sem consequência | As três respostas de contexto retornam a 1379. Os fatos de origem de V são lidos na própria cena. A opção de avanço permanece disponível e segue a 5211 ou 5285. Nós: q304_03_songbird_meeting.scene.json #1379. |
+| 76ec3d4aa3cd | 1 | sem consequência | As duas opções de avanço são alternativas para os estados complementares do mesmo fato e chegam a 108 ou 378. Os tópicos voltam a 278 e não escrevem o fato que controla o avanço. Nós: sq026_01b_roof.scene.json #278. |
+| 7a4f3e9dab27 | 1 | aguardando | A pergunta volta a 610 e escreve um fato lido na cena seguinte de Panam. Falta conferir a consequência dessa leitura antes de fechar o grupo. Nós: sq027_04_preparations_carol.scene.json #610. |

@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **933**.
+Grupos com veredito de missão (sem prioridade): **941**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **933** (`revisado_por_missao`).
-- Prioridade 1: **311**; 2: **122**; 3: **650**; revisado_por_missao: **933**.
+- Grupos marcados por veredito de missão: **941** (`revisado_por_missao`).
+- Prioridade 1: **309**; 2: **122**; 3: **644**; revisado_por_missao: **941**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 675 |
+| sem consequência | 683 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,19 +136,19 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 84 |
+| Cena sem código de missão | 88 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
 | Tapeworm | 22 |
 | Ghost Town | 20 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 19 |
 | I Fought the Law | 19 |
 | Play It Safe / Search and Destroy | 19 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 18 |
 | I Walk the Line / Transmission | 17 |
+| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 16 |
 | Pyramid Song | 16 |
 | Who Wants to Live Forever | 16 |
-| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | The Hunt | 13 |
 | The Pickup | 13 |
@@ -169,6 +169,7 @@ muda depois de descontado o roteamento de mensagens.
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | New Dawn Fades | 8 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 8 |
+| Queen of the Highway / With a Little Help from My Friends | 8 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 8 |
 | Where is My Mind? | 8 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 7 |
@@ -182,7 +183,6 @@ muda depois de descontado o roteamento de mensagens.
 | Clampdown | 6 |
 | Heroes | 6 |
 | Interação de bar | 6 |
-| Queen of the Highway / With a Little Help from My Friends | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
@@ -314,7 +314,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
 | 1 | 1 | cena | dakota_smith_defaut.scene.json · `22` | fato lido: holo_v_calls_dakota_end_activate |
-| 2 | 1 | cena | dyno_default.scene.json · `9` | fato lido: holo_v_calls_dino_end_activate |
+| 2 | revisado_por_missao | cena | dyno_default.scene.json · `9` | fato lido: holo_v_calls_dino_end_activate |
 | 3 | 1 | cena | muamar_reyes_default.scene.json · `10` | fato lido: holo_v_calls_muamar_end_activate |
 | 4 | revisado_por_missao | cena | mr_hands_default.scene.json · `9` | fato lido: holo_v_calls_mr_hands_end_activate, holo_v_calls_mr_hands_end_done |
 | 5 | 1 | cena | padre_default.scene.json · `9` | fato lido: holo_v_calls_padre_end_activate |
@@ -498,7 +498,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1083 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1075 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -546,3 +546,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 183: 905 famílias restantes, 59 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 188: 855 famílias restantes, 109 grupos fechados nesta rodada, 0 dicas novas.
+
+- Após o lote 193: 807 famílias restantes, 157 grupos fechados nesta rodada, 0 dicas novas.
