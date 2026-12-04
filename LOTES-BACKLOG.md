@@ -2924,3 +2924,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 5fa84f941a9c | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 134 → 73, 134. Nós: mq006_01_intro.scene.json #134. |
 | 6074443c77d1 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 5101 → 5101, 6372, 6797, 9973. Nós: q303_02_nighthawks.scene.json #5101. |
 | 60932bb43e48 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 3004 → 1627, 2374, 3094, 3107. Nós: q303_04_mr_hands.scene.json #3004. |
+
+## Lote 117 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 61b118362380 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 1020 → 462, 1020. Nós: q110_14_alt.scene.json #1020. |
+| 61db528cfb53 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1959 → 1868, 1959. Nós: q114_02_saul_sitrep.scene.json #1959. |
+| 61f8a68b3d04 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 332 → 332, 359. Nós: sq011_07b_thugs.scene.json #332. |
+| 627be615c920 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1379 → 1379, 5211, 5285. Nós: q304_03_songbird_meeting.scene.json #1379. |
+| 62d0e69c612e | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1915 → 1915. Nós: q114_03a_panzer.scene.json #1915. |
+| 6328f2208496 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 3497 → 3209, 3458, 3497. Nós: sq030_06_lake_exploration.scene.json #3497. |
+| 633b9bc1f649 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 28 → 28, 214. Nós: sq026_01b_roof.scene.json #28. |
+| 635595daa481 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 935 → 935, 938. Nós: sq029_02a_arrival.scene.json #935. |
+| 63d0845a2289 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 429 → 414, 429. Nós: sq026_13_hiromi.scene.json #429. |
+| 661841bc523f | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 7 → 114. Nós: mq015_02_seller_holocall.scene.json #7. |
