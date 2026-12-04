@@ -3367,3 +3367,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | d0629c1e7c5d | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. O índice não forneceu um limite verificável neste recorte. Nós: q105_02_lizzy_meet_judy.scene.json #1235. |
 | d0f4e16b368b | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 85: menu:266, menu:81, menu:85. Nós: q005_05_hotel_fluff.scene.json #85. |
 | d10fff1f9a20 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 415: cena:1682, cena:2, cena:201, menu:415. Nós: q000_corpo_03_jenkins.scene.json #415. |
+
+## Lote 145 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| d11b93933c21 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1287: cena:1482, cena:1575, cena:1577, cena:2252, menu:1287, menu:1311, menu:1493 e outros. Nós: sq030_09_pier.scene.json #1287. |
+| d168a6214bd6 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 12: menu:12, menu:61, menu:674. Nós: q000_corpo_02_to_elevators.scene.json #12. |
+| d1cbefb5ba01 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 30: menu:26, menu:33. Nós: sq023_11_01a_after_chase.scene.json #30. |
+| d2464a488562 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 53: cena:417, menu:53, menu:540, menu:68. Nós: q305_02b_nix.scene.json #53. |
+| d3078eebdca2 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 2245: menu:574. Nós: q105_11_judys_evelyn.scene.json #2245. |
+| d37cf23f86c8 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 130: menu:130, menu:481. Nós: q304_02b_car_rental.scene.json #130. |
+| d41635e78d6e | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 210: cena:1153, cena:1155, cena:1719, menu:210, menu:74. Nós: q307_03_hospital.scene.json #210. |
+| d47389198f93 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 201: cena:1931, cena:3165, cena:3240, cena:3258, cena:3272, cena:3286, cena:3748 e outros. Nós: q115_02b_ripperdoc_roof.scene.json #201. |
+| d4f7147e15ee | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 383: menu:383. Nós: sq004_09_morning_after.scene.json #383. |
+| d5088261cfc4 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 835: menu:1716, menu:4149, menu:835. Nós: q104_05_av_debris.scene.json #835. |
