@@ -2540,3 +2540,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | e7b7a22da492 | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_03_songbird_meeting.scene.json #16, q304_03_songbird_meeting.scene.json #5225. |
 | e9e91af22146 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq012_05b_market_interview.scene.json #118, sq012_05b_market_interview.scene.json #131. |
 | eec8d9947703 | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_07b_lab.scene.json #365, q304_07b_lab.scene.json #832. |
+
+## Lote 93 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| f0b116114b32 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sts_ep1_04_hasan.scene.json #1224, sts_ep1_04_hasan.scene.json #19. |
+| f2f108a893db | 2 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sts_ep1_12_final_scene.scene.json #15, sts_ep1_12_final_scene.scene.json #536. |
+| f4b9ff8adba0 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q115_03_rogue.scene.json #1170, q115_03_rogue.scene.json #582. |
+| f50a53e954b2 | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq023_04_glorias_house.scene.json #467, sq023_04_glorias_house.scene.json #498. |
+| f5ceb6169346 | 2 | aguardando | A transição precisa ser confirmada na fase de mensagens e no retorno ao diário. Nós: cooked_journal.journal.json #contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_followup, cooked_journal.journal.json #contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_negotiate. |
+| 22a238d16f9d | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: wbr_hil_foodshop_02.scene.json #248, wbr_hil_foodshop_02.scene.json #7. |
+| 25da14424e48 | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: bls_ina_se1_foodshop_01.scene.json #121, hey_gle_foodshop_02.scene.json #430. |
+| 362ab8651d21 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sobchak_default.scene.json #10, sobchak_default.scene.json #636. |
+| 4420077bc0e5 | 2 | aguardando | Há tabela de recompensa no recorte. Falta demonstrar que a opção altera a concessão e não só o momento de recebê-la. Nós: sa_ep1_courier_outro_end.scene.json #129, sa_ep1_courier_outro_end.scene.json #296. |
+| 60be6bda3539 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: mq009_03_execution.scene.json #33, mq009_03_execution.scene.json #72. |
