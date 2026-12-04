@@ -2380,3 +2380,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | abebbae5c949 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q108_04_exit.scene.json #137, q108_04_exit.scene.json #146, q108_04_exit.scene.json #167. |
 | b5f9b047844d | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_05_garage.scene.json #1892, q304_05_garage.scene.json #2551, q304_05_garage.scene.json #2559. |
 | b9a37e5c2bb6 | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q307_04_cabride.scene.json #744, q307_04_cabride.scene.json #782, q307_04_cabride.scene.json #832. |
+
+## Lote 83 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| bcc63acb5306 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q004_02_meeting_evelyn.scene.json #1182, q004_02_meeting_evelyn.scene.json #1888, q004_02_meeting_evelyn.scene.json #848. |
+| c27f50400a76 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q114_05_quiet_place.scene.json #359, q114_05_quiet_place.scene.json #450, q114_05_quiet_place.scene.json #491. |
+| d5b9fc2d9d0c | 3 | aguardando | A transição precisa ser confirmada na fase de mensagens e no retorno ao diário. Nós: cooked_journal.journal.json #contacts/judy/q301_rom_after_crash/09a_ch_immortality, cooked_journal.journal.json #contacts/judy/q301_rom_after_crash/09b_ch_sane, cooked_journal.journal.json #contacts/judy/q301_rom_after_crash/17_ch_got_it. |
+| db6b5d9e50ff | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sts_ep1_13_fiona.scene.json #1030, sts_ep1_13_fiona.scene.json #1075, sts_ep1_13_fiona.scene.json #1105. |
+| e5b3fcfcad97 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq027_04_preparations_cassidy_teddy.scene.json #509, sq027_04_preparations_cassidy_teddy.scene.json #513, sq027_04_preparations_cassidy_teddy.scene.json #535. |
+| f41c277146b4 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q108_14_rogue.scene.json #116, q108_14_rogue.scene.json #130, q108_14_rogue.scene.json #143. |
+| 0914a13c95a9 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: mq009_02_second_meeting.scene.json #27, mq009_02_second_meeting.scene.json #75, mq009_02_second_meeting.scene.json #83. |
+| 3bfc4ea152eb | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: dlc6_apart_wbr_jpn_interactions.scene.json #1644, dlc6_apart_wbr_jpn_interactions.scene.json #1801, dlc6_apart_wbr_jpn_interactions.scene.json #658. |
+| 4e286f83b744 | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: joss_default.scene.json #249, joss_default.scene.json #354, joss_default.scene.json #6. |
+| 645647213483 | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: hey_rey_foodshop_02.scene.json #483, hey_rey_foodshop_02.scene.json #557, hey_rey_foodshop_02.scene.json #560. |

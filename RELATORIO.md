@@ -475,3 +475,5 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
+
+- Após o lote 83: 985 famílias restantes, 23 grupos fechados nesta rodada, 0 dicas novas.
