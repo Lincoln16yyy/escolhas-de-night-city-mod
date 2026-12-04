@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1243**.
+Grupos com veredito de missão (sem prioridade): **1253**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1243** (`revisado_por_missao`).
-- Prioridade 1: **242**; 2: **87**; 3: **443**; revisado_por_missao: **1243**.
+- Grupos marcados por veredito de missão: **1253** (`revisado_por_missao`).
+- Prioridade 1: **242**; 2: **87**; 3: **433**; revisado_por_missao: **1253**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 962 |
+| sem consequência | 972 |
 | revisado_por_missao | 192 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -138,7 +138,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 158 |
+| Cena sem código de missão | 168 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -514,7 +514,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 772 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 762 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

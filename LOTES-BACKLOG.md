@@ -4598,3 +4598,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | ceddb299060e | 1 | sem consequência | A opção de serviço abre o painel no nó 46 e grava o marcador de uso. Ambas retornam a 4. Nós: pac_cvi_techstore_01.scene.json #4. |
 | dafe88dbe07b | 1 | sem consequência | A opção de serviço abre a loja no nó 7 e grava o marcador de atendimento. Os caminhos retornam a 4. Nós: hey_gle_foodshop_01.scene.json #4. |
 | f258fbe890fb | 1 | sem consequência | O serviço e o guarda-roupa abrem interfaces distintas e retornam a 3. O comentário retorna diretamente ao menu. Nós: hey_spr_clothingshop_01.scene.json #3. |
+
+## Lote 229 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 0b4536700487 | 1 | sem consequência | A fala de serviço abre o painel no nó 7 e pode registrar o atendimento. Ambas voltam a 4. Nós: std_rcr_foodshop_01.scene.json #4. |
+| 19c06e832168 | 1 | sem consequência | O painel abre no nó 9 e retorna a 6. A opção de beber vai a 232 e controla apenas a sessão do balcão. Nós: std_arr_foodshop_01.scene.json #6. |
+| 2c8934b11d49 | 1 | sem consequência | O serviço abre o painel no nó 9. A pergunta consulta a condição 36 e volta a 6 sem gravar fatos. Nós: std_arr_gunsmith_01.scene.json #6. |
+| 48a6db3d96ae | 1 | sem consequência | A loja abre no nó 9 e retorna a 6. A opção de beber passa a 483 e grava um marcador de sessão. Nós: hey_rey_foodshop_02.scene.json #6. |
+| 6945665ab044 | 1 | sem consequência | O serviço abre o painel no nó 9 e registra o atendimento. O comentário e o painel retornam a 6. Nós: std_arr_foodshop_02.scene.json #6. |
+| 8050fe33ae4a | 1 | sem consequência | As quatro opções retornam a 4. A primeira abre a loja no nó 7. As demais são tópicos de conversa ou estabelecem o marcador local de apresentação. Nós: hey_rey_netrunner_01.scene.json #4. |
+| d714eef29573 | 1 | sem consequência | As opções abrem a loja ou o guarda-roupa nos nós 7 e 167. Os caminhos retornam a 4 sem efetuar compra pela fala. Nós: std_rcr_clothingshop_01.scene.json #4. |
+| dc365b784703 | 1 | sem consequência | A opção de serviço abre o painel no nó 25. A ação de beber segue a 430 e altera a apresentação no balcão. As outras opções retomam o menu. Nós: hey_gle_foodshop_02.scene.json #4. |
+| e5ee44b50b48 | 1 | sem consequência | As opções abrem o painel ou conversam com o atendente. As duas escritas registram atendimento e tópico local. Todas voltam a 6. Nós: hey_spr_medicstore_01.scene.json #6. |
+| f26b63be98f9 | 1 | sem consequência | O serviço abre o painel no nó 9 e registra o atendimento. As duas opções retornam a 6. Nós: std_arr_medicstore_01.scene.json #6. |
