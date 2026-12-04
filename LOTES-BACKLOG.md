@@ -3843,3 +3843,7 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | f96bd20fe640 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 31: menu:21, menu:31. Nós: wat_kab_medicstore_01.scene.json #31. |
 | ff6b0b63e1ef | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 24: menu:180, menu:24. Nós: cct_cpz_food_01.scene.json #24. |
 | ff6fa240266e | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: std_arr_ripperdoc_01.scene.json #6. |
+
+## Lote 177 — evidência adicional em item de missão
+
+Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 remove Items.q302_president_coin. O ID 3233217399223726080 preserva o item e chega ao mesmo menu 365. A entrega altera o texto do cartão posterior. [Referência da missão](https://cyberpunk.fandom.com/wiki/Unfinished_Sympathy)

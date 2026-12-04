@@ -22,6 +22,16 @@ private func HasChoice(choices: array<String>, captionId: Uint64) -> Bool {
 
 private func EDNC_KeepUniqueItem(choices: array<String>, text: String) -> String {
   switch TDBID.ToNumber(TDBID.Create(text)) {
+    case 56446578116ul:
+      if HasChoice(choices, 164890645185ul) {
+        return "  ·  Keep the unique item";
+      }
+      break;
+    case 53396133884ul:
+      if HasChoice(choices, 186424485237ul) {
+        return "  ·  Preserva o item único";
+      }
+      break;
     case 91051126493ul:
       if HasChoice(choices, 158733516041ul) {
         return "  ·  Keep the unique item";

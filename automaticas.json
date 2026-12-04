@@ -682,5 +682,20 @@
     ],
     "testado_em_jogo": false,
     "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_13_epilogue.scene.json",
+    "grupo": 618,
+    "missao": "Unfinished Sympathy",
+    "nivel": 2,
+    "id_opcao": "3233217399223726080",
+    "id_ancora": "3556541737126502400",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 177
   }
 ]

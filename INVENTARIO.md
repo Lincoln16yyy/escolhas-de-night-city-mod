@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **46**.
+Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **2017**.
+Grupos em `pendentes.csv`: **2016**.
 Grupos com veredito de missão (sem prioridade): **786**.
-Conferência: **2373 = 46 + 310 + 2017** (fecha).
+Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
 A unidade é um grupo no recurso exportado. O diário exportado contém
