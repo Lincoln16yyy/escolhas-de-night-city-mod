@@ -2940,3 +2940,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 635595daa481 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 935 → 935, 938. Nós: sq029_02a_arrival.scene.json #935. |
 | 63d0845a2289 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 429 → 414, 429. Nós: sq026_13_hiromi.scene.json #429. |
 | 661841bc523f | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 7 → 114. Nós: mq015_02_seller_holocall.scene.json #7. |
+
+## Lote 118 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 6698d76c7c3e | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 98 → 2, 98, 147. Nós: sts_ep1_13_informer_deal.scene.json #98. |
+| 66b11eae7710 | 1 | aguardando | A transição precisa ser confirmada na fase de mensagens e no retorno ao diário. Nós: cooked_journal.journal.json #contacts/marianne/mq058_00_hook/04a_v1. |
+| 673fe20c2dec | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 37 → 92, 155. Nós: sts_ep1_07_bomb_interaction.scene.json #37. |
+| 6740474ce854 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 331 → 331, 333. Nós: sq027_04a_camping.scene.json #331. |
+| 6795febf9471 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 63 → 154, 257. Nós: q113_07_mikoshi.scene.json #63. |
+| 683dc3c294d0 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 163 → 170, 529. Nós: q112_11_shotgun.scene.json #163. |
+| 6847bee69b80 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 365 → 365, 386, 456, 458. Nós: q301_05a_crashsite.scene.json #365. |
+| 684891ffcbc8 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 7 → 13, 80. Nós: mq014_07_fourth.scene.json #7. |
+| 688822b27ea2 | 1 | aguardando | A ação sobre item exige distinguir concessão ou perda permanente de uso temporário ou processamento. Próximos nós: 2328 → 4475, 4487, 6853, 7168. Nós: q303_07_finale.scene.json #2328. |
+| 68f4b81c238a | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 17 → 17, 36. Nós: sq012_05a_sex_shop.scene.json #17. |
