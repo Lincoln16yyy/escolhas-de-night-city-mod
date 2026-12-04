@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **951**.
+Grupos com veredito de missão (sem prioridade): **960**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **951** (`revisado_por_missao`).
-- Prioridade 1: **307**; 2: **118**; 3: **640**; revisado_por_missao: **951**.
+- Grupos marcados por veredito de missão: **960** (`revisado_por_missao`).
+- Prioridade 1: **305**; 2: **118**; 3: **633**; revisado_por_missao: **960**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 693 |
+| sem consequência | 702 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 90 |
+| Cena sem código de missão | 94 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -155,9 +155,9 @@ muda depois de descontado o roteamento de mensagens.
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 12 |
 | The Damned / You Know My Name | 12 |
 | Following the River | 11 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 10 |
 | Life During Wartime / Lightning Breaks | 10 |
 | Rádio Growl | 10 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 9 |
 | Heaviest of Hearts | 9 |
 | Love Like Fire / Playing for Time | 9 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 9 |
@@ -167,6 +167,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Information | 9 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 8 |
 | Desperate Measures | 8 |
+| Dream On | 8 |
 | Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
@@ -174,7 +175,6 @@ muda depois de descontado o roteamento de mensagens.
 | Queen of the Highway / With a Little Help from My Friends | 8 |
 | Where is My Mind? | 8 |
 | Cadeia de Brendan | 7 |
-| Dream On | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 6 |
@@ -197,6 +197,7 @@ muda depois de descontado o roteamento de mensagens.
 | Shot by Both Sides | 5 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 5 |
 | Things Done Changed / Who Wants to Live Forever | 5 |
+| Belly of the Beast / Forward to Death / We Gotta Live Together | 4 |
 | Dazed and Confused / Get It Together | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
@@ -207,7 +208,6 @@ muda depois de descontado o roteamento de mensagens.
 | Spellbound | 4 |
 | mq009 | 4 |
 | q201 | 4 |
-| Belly of the Beast / Forward to Death / We Gotta Live Together | 3 |
 | Big in Japan | 3 |
 | Boat Drinks | 3 |
 | Breaking News / Gig: Breaking News | 3 |
@@ -227,6 +227,7 @@ muda depois de descontado o roteamento de mensagens.
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 2 |
 | Full Disclosure | 2 |
 | Gig: Roads to Redemption / Roads to Redemption | 2 |
+| Gig: Serious Side Effects / Serious Side Effects | 2 |
 | Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On | 2 |
 | Gig: The Man Who Killed Jason Foreman / The Man Who Killed Jason Foreman | 2 |
 | Going-away Party | 2 |
@@ -339,7 +340,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 23 | revisado_por_missao | cena | sts_hey_rey_06_receptionist.scene.json · `203` | fato lido: rey_06_go_to_the_morgue |
 | 24 | 1 | cena | sts_hey_spr_01_padre_fixer_conversation.scene.json · `234` | fato lido: holo_v_calls_padre_end_activate |
 | 25 | 1 | cena | sts_pac_wwd_05_bouncer.scene.json · `6` | fato lido: wwd_05_logan_located |
-| 26 | 1 | cena | sts_std_arr_01_cleaner_new.scene.json · `6` | fato lido: arr_01_techie_fixer_room_talk |
+| 26 | revisado_por_missao | cena | sts_std_arr_01_cleaner_new.scene.json · `6` | fato lido: arr_01_techie_fixer_room_talk |
 | 27 | 1 | cena | sts_std_arr_01_recepctionist_new.scene.json · `19` | fato lido: arr_01_talk_room |
 | 28 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `478` | fato lido: arr_05_tracking_device |
 | 29 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `73` | fato lido: arr_05_tracking_device |
@@ -499,7 +500,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1065 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1056 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

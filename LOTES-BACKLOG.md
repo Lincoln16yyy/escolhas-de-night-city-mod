@@ -4097,3 +4097,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 88c1cf6ff575 | 1 | sem consequência | As duas respostas de avanço compartilham os nós 784 e 914 e chegam a 212. Os três tópicos retornam a 525. A escrita de contexto do nó 765 é local. Nós: sts_ep1_07_client_meeting.scene.json #525. |
 | 8af332339d5a | 1 | sem consequência | A opção de contexto volta a 8802 e escreve o marcador de olhar no nó 13157. A opção que avança a 5270 permanece disponível. Nós: q303_02_nighthawks.scene.json #8802. |
 | 8b9dc2ced6e2 | 1 | sem consequência | As duas respostas de avanço compartilham as atualizações de diário e chegam a 309 ou 456. A pergunta retorna a 455 sem gravar fatos. Nós: q115_00b_hanako.scene.json #455. |
+
+## Lote 195 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| a44c90bd9a28 | 1 | sem consequência | A pergunta volta a 18 sem alterar estado. A saída para 37 depende de uma pista examinada, e a pergunta não modifica essa condição. Nós: sq006_02c_conclusion.scene.json #18. |
+| fc06d6d2f68f | 1 | sem consequência | A pergunta retorna a 6 sem escrever fatos. A conversa que leva a 31 continua disponível enquanto a condição sobre Booker estiver satisfeita. Nós: sts_std_arr_01_cleaner_new.scene.json #6. |
+| 06671f9a44e4 | 1 | sem consequência | As variantes de avanço cobrem os dois estados do fato de missão e compartilham a escrita 351 e a condição 1404. A pergunta retorna a 345. Nós: judy_default.scene.json #345. |
+| 9a66d907fbb9 | 1 | sem consequência | O nó 9 abre o painel do vendedor e retorna a 1049. A outra opção depende da condição técnica de ocultação do menu e não tem ação de missão. Nós: audio_custom_store.scene.json #1049. |
+| d98cd906e264 | 1 | sem consequência | As duas opções de avanço usam a mesma escrita 366 e a condição 1404. O comentário opcional retorna a 363 sem gravar fatos. Nós: judy_default.scene.json #363. |
+| f96bd20fe640 | 1 | sem consequência | A pergunta retorna a 31, e a opção de seguir leva a 21. Os caminhos do menu contêm falas e animações. Nós: wat_kab_medicstore_01.scene.json #31. |
+| 38fe82257e35 | 1 | sem consequência | As duas perguntas voltam a 8. O fato escrito pela pergunta sobre Updike é local e não é usado pela condição que libera a saída para 19. Nós: sts_std_arr_01_recepctionist_new.scene.json #8. |
+| 39efb7901a07 | 1 | sem consequência | Os dois comentários retornam a 144. A escrita diferencial sinaliza o início e o fim da fala, com valor final igual ao do avanço. Nós: q105_02c_to_dollhouse.scene.json #144. |
+| 3a1f7d1b5353 | 1 | aguardando | As opções retornam a 6, mas uma ativa o marcador do alvo e grava que sua localização foi descoberta. Falta comparar os caminhos posteriores e seu efeito no objetivo do contrato. Nós: sts_pac_wwd_05_bouncer.scene.json #6. |
+| 61db528cfb53 | 1 | sem consequência | O comentário retorna a 1959. A opção de avanço permanece disponível e registra uma entrada de glossário antes de seguir para 1868. Nós: q114_02_saul_sitrep.scene.json #1959. |
