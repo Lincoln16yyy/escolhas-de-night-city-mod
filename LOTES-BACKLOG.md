@@ -2636,3 +2636,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 1221bee06bd8 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q110_10_voodoo_queen_phonecall.scene.json #17. |
 | 1272afe23739 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq027_02_panam_and_santiago.scene.json #518. |
 | 13548addb46d | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq011_01_kerry_mansion.scene.json #1590. |
+
+## Lote 99 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 1370e0ee2cf9 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq029_05_morning_after.scene.json #138. |
+| 13a510f00a33 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq018_01_mama_welles.scene.json #29. |
+| 142f19f5014a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q303_07_finale.scene.json #4534. |
+| 1474113aa861 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q301_00_holocall_hook.scene.json #2515. |
+| 1613f454fd57 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq025_03_reception.scene.json #30. |
+| 16d653b575e9 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq027_09_new_camp_wakeup.scene.json #556. |
+| 17b9cbc55cf4 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: mq303_02_linas_mansion.scene.json #214. |
+| 185994599bb1 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq030_09_pier.scene.json #841. |
+| 18b22052859d | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q112_06b_parade_meeting.scene.json #184. |
+| 19e38d8e1600 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q302_07_oath.scene.json #5464. |
