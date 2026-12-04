@@ -1629,8 +1629,8 @@ cena,scenes/base/quest/side_quests/sq023/scenes/sq023_11_01a_after_chase.scene.j
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_00_claire_hook.scene.json,67,3,continuação ou evidência incompleta,"[""1734407057317044224"", ""1734407057333821440""]",,
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_01a_claire_garage.scene.json,170,3,continuação ou evidência incompleta,"[""1854862729740947460"", ""1962022230448676864"", ""1854862854680875008""]",,
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end.scene.json,244,3,continuação ou evidência incompleta,"[""1859247069853782016"", ""1859248904727564288""]",,
-cena,scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end.scene.json,257,3,continuação ou evidência incompleta,"[""1859264770538082308"", ""1859264870228299776""]",,
-cena,scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end.scene.json,276,3,continuação ou evidência incompleta,"[""1862163389003993092"", ""1862163587226800128""]",,
+cena,scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end.scene.json,257,revisado_por_missao,continuação ou evidência incompleta,"[""1859264770538082308"", ""1859264870228299776""]","The Beast in Me: sem consequência (grafo de cena, Lote 55)",3
+cena,scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end.scene.json,276,revisado_por_missao,continuação ou evidência incompleta,"[""1862163389003993092"", ""1862163587226800128""]","The Beast in Me: sem consequência (grafo de cena, Lote 55)",3
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end.scene.json,296,3,continuação ou evidência incompleta,"[""1936082886882103300"", ""1936083028280479744""]",,
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end.scene.json,761,3,continuação ou evidência incompleta,"[""1859247069853782016"", ""1859248904727564288""]",,
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end.scene.json,763,3,continuação ou evidência incompleta,"[""1859247069853782016"", ""1859248904727564288""]",,
@@ -1638,10 +1638,10 @@ cena,scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_03_badlands_race.scene.json,445,3,continuação ou evidência incompleta,"[""1856291920441118724"", ""1856292632164175872"", ""1856292676858679296""]",,
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_03b_badlands_race_end.scene.json,133,3,continuação ou evidência incompleta,"[""1857651099735035908"", ""1857651246535675904""]",,
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_03b_badlands_race_end.scene.json,31,3,continuação ou evidência incompleta,"[""1782456050609299456"", ""1782456050609299472""]",,
-cena,scenes/base/quest/side_quests/sq024/scenes/sq024_03b_badlands_race_end.scene.json,34,3,continuação ou evidência incompleta,"[""1782456050693185536"", ""1857451799813951488""]",,
+cena,scenes/base/quest/side_quests/sq024/scenes/sq024_03b_badlands_race_end.scene.json,34,revisado_por_missao,continuação ou evidência incompleta,"[""1782456050693185536"", ""1857451799813951488""]","The Beast in Me: sem consequência (grafo de cena, Lote 55)",3
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_04_city_race.scene.json,408,3,continuação ou evidência incompleta,"[""1855991730698063876"", ""1855991834817466368"", ""1855996647730974720""]",,
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_04b_docks_scene.scene.json,130,3,continuação ou evidência incompleta,"[""1783773749796937728"", ""1856206701260312576""]",,
-cena,scenes/base/quest/side_quests/sq024/scenes/sq024_06_bar_ending.scene.json,159,3,continuação ou evidência incompleta,"[""1862095873326059524"", ""1862096402244571136""]",,
+cena,scenes/base/quest/side_quests/sq024/scenes/sq024_06_bar_ending.scene.json,159,revisado_por_missao,continuação ou evidência incompleta,"[""1862095873326059524"", ""1862096402244571136""]","The Beast in Me: sem consequência (grafo de cena, Lote 55)",3
 cena,scenes/base/quest/side_quests/sq025/scenes/sq025_04_briefing.scene.json,227,3,continuação ou evidência incompleta,"[""1925657080312127492"", ""1925657402485006336""]",,
 cena,scenes/base/quest/side_quests/sq025/scenes/sq025_05_scan.scene.json,1500,3,continuação ou evidência incompleta,"[""2005321995620212740"", ""2005322543161434112""]",,
 cena,scenes/base/quest/side_quests/sq026/scenes/sq026_01b_roof.scene.json,278,3,continuação ou evidência incompleta,"[""1906876133319622656"", ""1833118183086317572"", ""1833120464502480896"", ""1833125265470611456""]",,

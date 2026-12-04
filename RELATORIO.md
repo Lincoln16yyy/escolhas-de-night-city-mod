@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **463**.
+Grupos com veredito de missão (sem prioridade): **467**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **463** (`revisado_por_missao`).
-- Prioridade 1: **459**; 2: **180**; 3: **951**; revisado_por_missao: **463**.
+- Grupos marcados por veredito de missão: **467** (`revisado_por_missao`).
+- Prioridade 1: **459**; 2: **180**; 3: **947**; revisado_por_missao: **467**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 264 |
+| sem consequência | 268 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -172,6 +172,7 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Rogue | 4 |
 | Run This Town | 4 |
 | Spellbound | 4 |
+| The Beast in Me | 4 |
 | The Damned / You Know My Name | 4 |
 | Big in Japan | 3 |
 | Birds with Broken Wings / Firestarter e missões associadas | 3 |
@@ -426,7 +427,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1590 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1586 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
