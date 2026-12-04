@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 40 | 7883 | 2380 | 12392 |
 
-Grupos com nova dica automática: **17**.
+Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **2053**.
+Grupos em `pendentes.csv`: **2024**.
 Grupos com veredito de missão (sem prioridade): **712**.
-Conferência: **2380 = 17 + 310 + 2053** (fecha).
+Conferência: **2380 = 46 + 310 + 2024** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **712** (`revisado_por_missao`).
-- Prioridade 1: **378**; 2: **155**; 3: **808**; revisado_por_missao: **712**.
+- Prioridade 1: **349**; 2: **155**; 3: **808**; revisado_por_missao: **712**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -274,7 +274,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **2053** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **2024** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -290,94 +290,94 @@ Primeiros **100** de **2053** grupos, do maior para o menor risco: primeiro reco
 | 10 | 1 | cena | ue_metro_02_stations.scene.json · `9` | fato lido: ue_metro_active_station, ue_metro_track_selected |
 | 11 | 1 | cena | ue_metro_02_stations_v2.scene.json · `16` | fato lido: ue_metro_track_reverse, ue_metro_track_selected |
 | 12 | 1 | cena | thepassenger.scene.json · `1826` | fato lido: passenger_johnnyisaway |
-| 13 | 1 | cena | homeless_interactive_template_02.scene.json · `1074` | item |
-| 14 | 1 | cena | homeless_interactive_template_02.scene.json · `1075` | item |
-| 15 | 1 | cena | homeless_interactive_template_02.scene.json · `1076` | item |
-| 16 | 1 | cena | homeless_interactive_template_02.scene.json · `1077` | item |
-| 17 | 1 | cena | homeless_interactive_template_02.scene.json · `1078` | item |
-| 18 | 1 | cena | homeless_interactive_template_02.scene.json · `1157` | item |
-| 19 | 1 | cena | homeless_interactive_template_02.scene.json · `1159` | item |
-| 20 | 1 | cena | homeless_interactive_template_02.scene.json · `1196` | item |
-| 21 | 1 | cena | homeless_interactive_template_02.scene.json · `1336` | item |
-| 22 | 1 | cena | homeless_interactive_template_02.scene.json · `1338` | item |
-| 23 | 1 | cena | homeless_interactive_template_02.scene.json · `1340` | item |
-| 24 | 1 | cena | homeless_interactive_template_02.scene.json · `1402` | item |
-| 25 | 1 | cena | homeless_interactive_template_02.scene.json · `1436` | item |
-| 26 | 1 | cena | homeless_interactive_template_02.scene.json · `1438` | item |
-| 27 | 1 | cena | homeless_interactive_template_02.scene.json · `1440` | item |
-| 28 | 1 | cena | homeless_interactive_template_02.scene.json · `1480` | item |
-| 29 | 1 | cena | homeless_interactive_template_02.scene.json · `1482` | item |
-| 30 | 1 | cena | homeless_interactive_template_02.scene.json · `1515` | item |
-| 31 | 1 | cena | homeless_interactive_template_02.scene.json · `1517` | item |
-| 32 | 1 | cena | homeless_interactive_template_02.scene.json · `1519` | item |
-| 33 | 1 | cena | homeless_interactive_template_02.scene.json · `1521` | item |
-| 34 | 1 | cena | homeless_interactive_template_02.scene.json · `1523` | item |
-| 35 | 1 | cena | homeless_interactive_template_02.scene.json · `1623` | item |
-| 36 | 1 | cena | homeless_interactive_template_02.scene.json · `1625` | item |
-| 37 | 1 | cena | homeless_interactive_template_02.scene.json · `1627` | item |
-| 38 | 1 | cena | homeless_interactive_template_02.scene.json · `1629` | item |
-| 39 | 1 | cena | homeless_interactive_template_02.scene.json · `1631` | item |
-| 40 | 1 | cena | homeless_interactive_template_02.scene.json · `1633` | item |
-| 41 | 1 | cena | homeless_interactive_template_02.scene.json · `6` | item |
-| 42 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `10` | fato lido: player_drunk |
-| 43 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `12` | fato lido: player_drunk |
-| 44 | 1 | cena | dan_default.scene.json · `6` | fato lido: hil_06_car |
-| 45 | 1 | cena | tiny_mike_default.scene.json · `4` | fato lido: player_drunk |
-| 46 | 1 | cena | sts_bls_ina_06_01_hostage.scene.json · `21` | fato lido: #ina_06_objective_to_pick_up |
-| 47 | 1 | cena | sts_cct_dtn_03_main_scene.scene.json · `8` | item |
-| 48 | 1 | cena | sts_cct_dtn_04_target_elimination.scene.json · `27` | fato lido: sts_cct_dtn_04_koch_run_away, sts_cct_dtn_04_koch_run_off |
-| 49 | 1 | cena | sts_hey_gle_01_tucker.scene.json · `4` | fato lido: gle_01_tucker_offer_refused |
-| 50 | 1 | cena | sts_hey_gle_04_bouncer.scene.json · `6` | fato lido: gle_04_authorized, gle_04_drink_with_bouncer |
-| 51 | revisado_por_missao | cena | sts_hey_rey_01_03_gustavo.scene.json · `122` | fato lido: rey_01_start_combat |
-| 52 | revisado_por_missao | cena | sts_hey_rey_06_receptionist.scene.json · `203` | fato lido: rey_06_go_to_the_morgue |
-| 53 | 1 | cena | sts_hey_spr_01_padre_fixer_conversation.scene.json · `234` | fato lido: holo_v_calls_padre_end_activate |
-| 54 | 1 | cena | sts_pac_wwd_05_bouncer.scene.json · `6` | fato lido: wwd_05_logan_located |
-| 55 | 1 | cena | sts_std_arr_01_cleaner_new.scene.json · `6` | fato lido: arr_01_techie_fixer_room_talk |
-| 56 | 1 | cena | sts_std_arr_01_recepctionist_new.scene.json · `19` | fato lido: arr_01_talk_room |
-| 57 | 1 | cena | sts_std_arr_05_fox_talk.scene.json · `478` | fato lido: arr_05_tracking_device |
-| 58 | 1 | cena | sts_std_arr_05_fox_talk.scene.json · `73` | fato lido: arr_05_tracking_device |
-| 59 | 1 | cena | sts_std_arr_05_fox_talk.scene.json · `81` | fato lido: arr_05_tracking_device |
-| 60 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `313` | fato lido: arr_12_pickup_shard |
-| 61 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `318` | fato lido: arr_12_pickup_shard |
-| 62 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `323` | fato lido: arr_12_pickup_shard |
-| 63 | revisado_por_missao | cena | sts_std_rcr_03_meeting_hayashi.scene.json · `240` | fato lido: #rcr_03_to_car |
-| 64 | 1 | cena | sts_wat_kab_01_dirtboys.scene.json · `21` | fato lido: kab_01_entry_hinted |
-| 65 | revisado_por_missao | cena | sts_wat_kab_01_tiny_mike.scene.json · `307` | fato lido: kab_01_fixer_ride_arrived, kab_01_tiny_mike_follow, sts_wat_kab_01_tiny_interrupted_by_combat |
-| 66 | revisado_por_missao | cena | sts_wat_kab_01_tiny_mike_ground_floor.scene.json · `431` | fato lido: kab_01_mike_escort, kab_01_mike_follows_v |
-| 67 | revisado_por_missao | cena | sts_wat_kab_02_scene.scene.json · `867` | fato lido: sts_wat_kab_02_patient_dead |
-| 68 | revisado_por_missao | cena | sts_wat_kab_03_scene.scene.json · `727` | fato lido: kab_03_johnny, kab_03_peace |
-| 69 | 1 | cena | sts_wat_kab_04_give_the_shard.scene.json · `22` | fato lido: holo_v_calls_reggie_end_activate |
-| 70 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `10` | fato lido: sts_wat_kab_08_npc_persuaded |
-| 71 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `48` | fato lido: sts_wat_kab_08_npc_persuaded |
-| 72 | 1 | cena | sts_wat_lch_03_ricky_wu.scene.json · `15` | fato lido: lch_03_ricky_follow |
-| 73 | revisado_por_missao | cena | sts_wat_nid_01_hal.scene.json · `15` | fato lido: nid_01_lie |
-| 74 | 1 | cena | sts_wat_nid_01_hal.scene.json · `67` | fato lido: nid_01_hal_rescued |
-| 75 | 1 | cena | sts_wat_nid_01_lizzie.scene.json · `110` | fato lido: nid_01_weak |
-| 76 | 1 | cena | sts_wbr_hil_07.scene.json · `178` | fato lido: hil_07_paid |
-| 77 | 1 | cena | sts_wbr_jpn_01_alex.scene.json · `22` | fato lido: jpn_01_know_alex, jpn_01_trunk_open |
-| 78 | 1 | cena | sts_wbr_jpn_01_meeting_sergei.scene.json · `8` | fato lido: jpn_01_garage_open, jpn_01_sergei_moves |
-| 79 | revisado_por_missao | cena | sts_wbr_jpn_05_ren_cheng.scene.json · `212` | fato lido: jpn_05_nam_endings |
-| 80 | revisado_por_missao | cena | sts_wbr_jpn_09_netrunner.scene.json · `152` | fato lido: jpn_09_leave_car |
-| 81 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `82` | fato lido: jpn_09_situation_known |
-| 82 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `89` | fato lido: jpn_09_procedure_started, jpn_09_redirection_implemented |
-| 83 | 1 | cena | cct_dtn_food_02.scene.json · `51` | fato lido: dtn_02_find |
-| 84 | 1 | cena | elcoyote_barman_default.scene.json · `7` | fato lido: holo_v_calls_pepe_end_activate |
-| 85 | 1 | cena | wat_kab_foodshop_02.scene.json · `21` | fato lido: q004_meet_evelyn_scene |
-| 86 | 1 | cena | wat_kab_foodshop_02.scene.json · `76` | recompensa |
-| 87 | 1 | cena | wat_kab_foodshop_04.scene.json · `20` | fato lido: wat_kab_04_drinking_active |
-| 88 | 1 | cena | wat_kab_foodshop_04.scene.json · `394` | fato lido: wat_kab_04_drinking_active |
-| 89 | 1 | cena | wat_kab_foodshop_04.scene.json · `5` | fato lido: wat_kab_04_drinking_active |
-| 90 | 1 | cena | wat_kab_foodshop_04.scene.json · `532` | fato lido: wat_kab_04_drinking_active |
-| 91 | 1 | cena | wat_kab_netrunner_01.scene.json · `183` | fato lido: q305_yoko_despawn_block |
-| 92 | revisado_por_missao | cena | wat_kab_netrunner_01.scene.json · `44` | fato lido: codex_yoko, q001_vendor_tbug_line_active |
-| 93 | 1 | cena | wat_kab_netrunner_01.scene.json · `779` | item; fato lido: q305_yoko_despawn_block |
-| 94 | 1 | cena | wat_kab_ripperdoc_02.scene.json · `19` | fato lido: kab_ripperdoc_02_ripperdoc_exposed, wat_kab_ripperdoc_02_default_on |
-| 95 | 1 | cena | wat_kab_ripperdoc_03_ok.scene.json · `5` | fato lido: sts_wat_kab_08_dave_located, sts_wat_kab_08_npc_persuaded |
-| 96 | 1 | cena | wat_lch_foodshop_02.scene.json · `34` | item; fato lido: lch_05_alarm, lch_05_blackmaill, lch_05_have_eye (+1) |
-| 97 | 1 | cena | wat_lch_gunsmith_01.scene.json · `177` | item; fato lido: q001_wilson_shop_tutorial_seen |
-| 98 | 1 | cena | wat_lch_gunsmith_01.scene.json · `255` | item; fato lido: q001_wilson_shop_tutorial_seen |
-| 99 | 1 | cena | wat_lch_melee_01.scene.json · `3` | fato lido: mq025_quest_started |
-| 100 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `1245` | fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done, q201_judy_call |
+| 13 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `10` | fato lido: player_drunk |
+| 14 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `12` | fato lido: player_drunk |
+| 15 | 1 | cena | dan_default.scene.json · `6` | fato lido: hil_06_car |
+| 16 | 1 | cena | tiny_mike_default.scene.json · `4` | fato lido: player_drunk |
+| 17 | 1 | cena | sts_bls_ina_06_01_hostage.scene.json · `21` | fato lido: #ina_06_objective_to_pick_up |
+| 18 | 1 | cena | sts_cct_dtn_03_main_scene.scene.json · `8` | item |
+| 19 | 1 | cena | sts_cct_dtn_04_target_elimination.scene.json · `27` | fato lido: sts_cct_dtn_04_koch_run_away, sts_cct_dtn_04_koch_run_off |
+| 20 | 1 | cena | sts_hey_gle_01_tucker.scene.json · `4` | fato lido: gle_01_tucker_offer_refused |
+| 21 | 1 | cena | sts_hey_gle_04_bouncer.scene.json · `6` | fato lido: gle_04_authorized, gle_04_drink_with_bouncer |
+| 22 | revisado_por_missao | cena | sts_hey_rey_01_03_gustavo.scene.json · `122` | fato lido: rey_01_start_combat |
+| 23 | revisado_por_missao | cena | sts_hey_rey_06_receptionist.scene.json · `203` | fato lido: rey_06_go_to_the_morgue |
+| 24 | 1 | cena | sts_hey_spr_01_padre_fixer_conversation.scene.json · `234` | fato lido: holo_v_calls_padre_end_activate |
+| 25 | 1 | cena | sts_pac_wwd_05_bouncer.scene.json · `6` | fato lido: wwd_05_logan_located |
+| 26 | 1 | cena | sts_std_arr_01_cleaner_new.scene.json · `6` | fato lido: arr_01_techie_fixer_room_talk |
+| 27 | 1 | cena | sts_std_arr_01_recepctionist_new.scene.json · `19` | fato lido: arr_01_talk_room |
+| 28 | 1 | cena | sts_std_arr_05_fox_talk.scene.json · `478` | fato lido: arr_05_tracking_device |
+| 29 | 1 | cena | sts_std_arr_05_fox_talk.scene.json · `73` | fato lido: arr_05_tracking_device |
+| 30 | 1 | cena | sts_std_arr_05_fox_talk.scene.json · `81` | fato lido: arr_05_tracking_device |
+| 31 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `313` | fato lido: arr_12_pickup_shard |
+| 32 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `318` | fato lido: arr_12_pickup_shard |
+| 33 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `323` | fato lido: arr_12_pickup_shard |
+| 34 | revisado_por_missao | cena | sts_std_rcr_03_meeting_hayashi.scene.json · `240` | fato lido: #rcr_03_to_car |
+| 35 | 1 | cena | sts_wat_kab_01_dirtboys.scene.json · `21` | fato lido: kab_01_entry_hinted |
+| 36 | revisado_por_missao | cena | sts_wat_kab_01_tiny_mike.scene.json · `307` | fato lido: kab_01_fixer_ride_arrived, kab_01_tiny_mike_follow, sts_wat_kab_01_tiny_interrupted_by_combat |
+| 37 | revisado_por_missao | cena | sts_wat_kab_01_tiny_mike_ground_floor.scene.json · `431` | fato lido: kab_01_mike_escort, kab_01_mike_follows_v |
+| 38 | revisado_por_missao | cena | sts_wat_kab_02_scene.scene.json · `867` | fato lido: sts_wat_kab_02_patient_dead |
+| 39 | revisado_por_missao | cena | sts_wat_kab_03_scene.scene.json · `727` | fato lido: kab_03_johnny, kab_03_peace |
+| 40 | 1 | cena | sts_wat_kab_04_give_the_shard.scene.json · `22` | fato lido: holo_v_calls_reggie_end_activate |
+| 41 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `10` | fato lido: sts_wat_kab_08_npc_persuaded |
+| 42 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `48` | fato lido: sts_wat_kab_08_npc_persuaded |
+| 43 | 1 | cena | sts_wat_lch_03_ricky_wu.scene.json · `15` | fato lido: lch_03_ricky_follow |
+| 44 | revisado_por_missao | cena | sts_wat_nid_01_hal.scene.json · `15` | fato lido: nid_01_lie |
+| 45 | 1 | cena | sts_wat_nid_01_hal.scene.json · `67` | fato lido: nid_01_hal_rescued |
+| 46 | 1 | cena | sts_wat_nid_01_lizzie.scene.json · `110` | fato lido: nid_01_weak |
+| 47 | 1 | cena | sts_wbr_hil_07.scene.json · `178` | fato lido: hil_07_paid |
+| 48 | 1 | cena | sts_wbr_jpn_01_alex.scene.json · `22` | fato lido: jpn_01_know_alex, jpn_01_trunk_open |
+| 49 | 1 | cena | sts_wbr_jpn_01_meeting_sergei.scene.json · `8` | fato lido: jpn_01_garage_open, jpn_01_sergei_moves |
+| 50 | revisado_por_missao | cena | sts_wbr_jpn_05_ren_cheng.scene.json · `212` | fato lido: jpn_05_nam_endings |
+| 51 | revisado_por_missao | cena | sts_wbr_jpn_09_netrunner.scene.json · `152` | fato lido: jpn_09_leave_car |
+| 52 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `82` | fato lido: jpn_09_situation_known |
+| 53 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `89` | fato lido: jpn_09_procedure_started, jpn_09_redirection_implemented |
+| 54 | 1 | cena | cct_dtn_food_02.scene.json · `51` | fato lido: dtn_02_find |
+| 55 | 1 | cena | elcoyote_barman_default.scene.json · `7` | fato lido: holo_v_calls_pepe_end_activate |
+| 56 | 1 | cena | wat_kab_foodshop_02.scene.json · `21` | fato lido: q004_meet_evelyn_scene |
+| 57 | 1 | cena | wat_kab_foodshop_02.scene.json · `76` | recompensa |
+| 58 | 1 | cena | wat_kab_foodshop_04.scene.json · `20` | fato lido: wat_kab_04_drinking_active |
+| 59 | 1 | cena | wat_kab_foodshop_04.scene.json · `394` | fato lido: wat_kab_04_drinking_active |
+| 60 | 1 | cena | wat_kab_foodshop_04.scene.json · `5` | fato lido: wat_kab_04_drinking_active |
+| 61 | 1 | cena | wat_kab_foodshop_04.scene.json · `532` | fato lido: wat_kab_04_drinking_active |
+| 62 | 1 | cena | wat_kab_netrunner_01.scene.json · `183` | fato lido: q305_yoko_despawn_block |
+| 63 | revisado_por_missao | cena | wat_kab_netrunner_01.scene.json · `44` | fato lido: codex_yoko, q001_vendor_tbug_line_active |
+| 64 | 1 | cena | wat_kab_netrunner_01.scene.json · `779` | item; fato lido: q305_yoko_despawn_block |
+| 65 | 1 | cena | wat_kab_ripperdoc_02.scene.json · `19` | fato lido: kab_ripperdoc_02_ripperdoc_exposed, wat_kab_ripperdoc_02_default_on |
+| 66 | 1 | cena | wat_kab_ripperdoc_03_ok.scene.json · `5` | fato lido: sts_wat_kab_08_dave_located, sts_wat_kab_08_npc_persuaded |
+| 67 | 1 | cena | wat_lch_foodshop_02.scene.json · `34` | item; fato lido: lch_05_alarm, lch_05_blackmaill, lch_05_have_eye (+1) |
+| 68 | 1 | cena | wat_lch_gunsmith_01.scene.json · `177` | item; fato lido: q001_wilson_shop_tutorial_seen |
+| 69 | 1 | cena | wat_lch_gunsmith_01.scene.json · `255` | item; fato lido: q001_wilson_shop_tutorial_seen |
+| 70 | 1 | cena | wat_lch_melee_01.scene.json · `3` | fato lido: mq025_quest_started |
+| 71 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `1245` | fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done, q201_judy_call |
+| 72 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2190` | fato lido: holo_v_calls_river_end_activate, q201_river_call |
+| 73 | 1 | cena | q201_05_cabin_day_7.scene.json · `2214` | fato lido: holo_v_calls_kerry_end_activate, q201_kerry_call |
+| 74 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2234` | fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done, q201_panam_call |
+| 75 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2264` | fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done, q201_panam_call |
+| 76 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2273` | fato lido: holo_v_calls_victor_end_activate, q201_victor_call |
+| 77 | 1 | cena | q201_06_cabin_day_8_to_29.scene.json · `2407` | fato lido: q201_mirror_on |
+| 78 | 1 | cena | q201_08_cabin_day_30_takemura.scene.json · `154` | fato lido: q201_earth |
+| 79 | 1 | cena | q203_04_delamain.scene.json · `120` | fato lido: q203_fact_begin_emmerick_texting |
+| 80 | 1 | cena | q203_04_delamain.scene.json · `44` | fato lido: q203_v_departs_with_delamain |
+| 81 | 1 | cena | q204_05_buying_guitar.scene.json · `16` | item |
+| 82 | 1 | cena | q204_05_buying_guitar.scene.json · `17` | item |
+| 83 | revisado_por_missao | cena | q204_08_farewell.scene.json · `9` | item |
+| 84 | 1 | cena | q204_09_bus_station.scene.json · `138` | fato lido: q204_02_sad_words |
+| 85 | revisado_por_missao | cena | q101_05_after_crash.scene.json · `300` | fato lido: holo_v_calls_delamain_end_activate, holo_v_calls_delamain_start_activate |
+| 86 | 1 | cena | q101_08_takemura_v_room.scene.json · `711` | fato lido: q101_08_takemura_hmm |
+| 87 | 1 | cena | q101_08_takemura_v_room.scene.json · `775` | fato lido: tv_on |
+| 88 | revisado_por_missao | cena | q103_05_panam_call.scene.json · `24` | fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done |
+| 89 | revisado_por_missao | cena | q103_06_meet_panam.scene.json · `360` | fato lido: q103_panam_met |
+| 90 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `10` | fato lido: q103_kill_quest |
+| 91 | 1 | cena | q103_15_roadhouse_bar.scene.json · `146` | fato lido: q103_kill_quest |
+| 92 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `421` | fato lido: q103_kill_quest |
+| 93 | 1 | cena | q104_01b_calibration.scene.json · `1915` | fato lido: q104_plant_surpressed_safe |
+| 94 | 1 | cena | q104_07_gas_station_chats.scene.json · `31` | fato lido: q104_owner_told_about_anders |
+| 95 | 1 | cena | q104_08_courier_talks.scene.json · `1419` | fato lido: sq032_sickness_glitch |
+| 96 | 1 | cena | q104_08_courier_talks.scene.json · `1687` | item |
+| 97 | revisado_por_missao | cena | q105_chicken.scene.json · `100` | fato lido: q105_dollhouse_hostile |
+| 98 | revisado_por_missao | cena | q105_chicken.scene.json · `179` | fato lido: q105_dollhouse_hostile |
+| 99 | revisado_por_missao | cena | q105_chicken.scene.json · `267` | fato lido: q105_03_knows_about_tom, q105_dollhouse_tom |
+| 100 | revisado_por_missao | cena | q105_chicken.scene.json · `296` | item |
 <!-- pendentes:fim -->
 
 ## Auditoria dos DESCARTADO
@@ -463,7 +463,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1341 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1312 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

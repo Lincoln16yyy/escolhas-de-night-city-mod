@@ -247,5 +247,440 @@
     ],
     "testado_em_jogo": false,
     "lote": 31
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1074,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444925756753448960",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1075,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444926906126962688",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1076,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444927452661551104",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1077,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444932501982810112",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1078,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444946329495801856",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1157,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444842312082001924",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1159,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444842312082001924",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1196,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444842312082001924",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1336,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444925756753448960",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1338,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444926906126962688",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1340,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444927452661551104",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1402,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444946329495801856",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1436,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444842312082001924",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1438,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444925756753448960",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1440,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444926906126962688",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1480,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444927452661551104",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1482,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444932501982810112",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1515,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444842312082001924",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1517,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444925756753448960",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1519,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444926906126962688",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1521,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444927452661551104",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1523,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444932501982810112",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1623,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444842312082001924",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1625,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444925756753448960",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1627,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444926906126962688",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1629,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444927452661551104",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1631,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444932501982810112",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 1633,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444946329495801856",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/scenes/homeless/homeless_interactive_template_02.scene.json",
+    "grupo": 6,
+    "missao": "Leave in Silence",
+    "nivel": 2,
+    "id_opcao": "2444842312082001924",
+    "id_ancora": "3485414980683960320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "lote": 76
   }
 ]

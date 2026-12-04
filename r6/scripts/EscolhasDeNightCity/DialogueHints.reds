@@ -9,6 +9,83 @@ private func HasChoice(choices: array<String>, text: String) -> Bool {
   return false;
 }
 
+// TweakDBID stores the UTF-8 caption CRC32 and byte length. Keep literal
+// captions in the local index and verify every hash against indexed menus.
+private func HasChoice(choices: array<String>, captionId: Uint64) -> Bool {
+  for choice in choices {
+    if Equals(TDBID.ToNumber(TDBID.Create(choice)), captionId) {
+      return true;
+    }
+  }
+  return false;
+}
+
+private func EDNC_KeepUniqueItem(choices: array<String>, text: String) -> String {
+  switch TDBID.ToNumber(TDBID.Create(text)) {
+    case 91051126493ul:
+      if HasChoice(choices, 158733516041ul) {
+        return "  ·  Keep the unique item";
+      }
+      break;
+    case 112775434127ul:
+      if HasChoice(choices, 158733516041ul) {
+        return "  ·  Keep the unique item";
+      }
+      break;
+    case 86042190257ul:
+      if HasChoice(choices, 153487119147ul) {
+        return "  ·  Preserva o item único";
+      }
+      break;
+    case 69342406263ul:
+      if HasChoice(choices, 153487119147ul) {
+        return "  ·  Preserva o item único";
+      }
+      break;
+    case 70523107562ul:
+      if HasChoice(choices, 158733516041ul) {
+        return "  ·  Keep the unique item";
+      }
+      break;
+    case 115003861087ul:
+      if HasChoice(choices, 158733516041ul) {
+        return "  ·  Keep the unique item";
+      }
+      break;
+    case 164502410595ul:
+      if HasChoice(choices, 153487119147ul) {
+        return "  ·  Preserva o item único";
+      }
+      break;
+    case 115449368047ul:
+      if HasChoice(choices, 158733516041ul) {
+        return "  ·  Keep the unique item";
+      }
+      break;
+    case 68282586533ul:
+      if HasChoice(choices, 153487119147ul) {
+        return "  ·  Preserva o item único";
+      }
+      break;
+    case 62361921566ul:
+      if HasChoice(choices, 158733516041ul) {
+        return "  ·  Keep the unique item";
+      }
+      break;
+    case 142398107887ul:
+      if HasChoice(choices, 153487119147ul) {
+        return "  ·  Preserva o item único";
+      }
+      break;
+    case 99665232647ul:
+      if HasChoice(choices, 153487119147ul) {
+        return "  ·  Preserva o item único";
+      }
+      break;
+  }
+  return "";
+}
+
 private func DialogueRecommendation(choices: array<String>, text: String) -> String {
   switch text {
     // The Beast in Me: ask about the races if the initial invitation was declined.
@@ -3176,6 +3253,9 @@ private func UpdateDialogHubData() {
   let i = 0;
   for text in choices {
     let match = DialogueRecommendation(choices, text);
+    if Equals(match, "") {
+      match = EDNC_KeepUniqueItem(choices, text);
+    }
     if Equals(match, "") {
       match = this.EDNC_RouletteAnswer(choices, text);
     }

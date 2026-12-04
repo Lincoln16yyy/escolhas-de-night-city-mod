@@ -2239,3 +2239,39 @@ Cada linha registra uma decisão, com os identificadores do índice local.
 | Play It Safe | `q112_000_setup.scene.json` · `11` | 1651925268530479104, 1651925268530479120, 2138632237616283648 | descartado | Cena interna de teste ou configuração. A busca pelo caminho da cena nas fases, no diário e nas cenas extraídas encontrou somente referências dentro do próprio recurso e de sua variante arquivada. |
 | Sinnerman | `sq023_00_chicken.scene.json` · `48` | 1905522620214775808, 1905522620214775824, 1905522620214775840 | descartado | Cena interna de teste ou configuração. A busca pelo caminho da cena nas fases, no diário e nas cenas extraídas encontrou somente referências dentro do próprio recurso e de sua variante arquivada. |
 | Sinnerman | `sq023_00_chicken.scene.json` · `69` | 1969277430218592260, 1969278015122673664 | descartado | Cena interna de teste ou configuração. A busca pelo caminho da cena nas fases, no diário e nas cenas extraídas encontrou somente referências dentro do próprio recurso e de sua variante arquivada. |
+
+## Lote 76 — preservação de item único
+
+As variantes abaixo usam o mesmo recurso de diálogo. O caminho alternativo remove `Items.Q305_nusa_medal`. A dica aponta a resposta que mantém o item e só aparece quando a opção de entregar a medalha está no mesmo menu. [NUSA distinction](https://cyberpunk.fandom.com/wiki/NUSA_distinction) · [Leave in Silence](https://www.gamepressure.com/cyberpunk-2077/leave-in-silence/z710f88)
+
+| Nó | Opção recomendada | Âncora | Idiomas |
+| ---: | --- | --- | --- |
+| 1074 | 2444925756753448960 | 3485414980683960320 | PT-BR e EN |
+| 1075 | 2444926906126962688 | 3485414980683960320 | PT-BR e EN |
+| 1076 | 2444927452661551104 | 3485414980683960320 | PT-BR e EN |
+| 1077 | 2444932501982810112 | 3485414980683960320 | PT-BR e EN |
+| 1078 | 2444946329495801856 | 3485414980683960320 | PT-BR e EN |
+| 1157 | 2444842312082001924 | 3485414980683960320 | PT-BR e EN |
+| 1159 | 2444842312082001924 | 3485414980683960320 | PT-BR e EN |
+| 1196 | 2444842312082001924 | 3485414980683960320 | PT-BR e EN |
+| 1336 | 2444925756753448960 | 3485414980683960320 | PT-BR e EN |
+| 1338 | 2444926906126962688 | 3485414980683960320 | PT-BR e EN |
+| 1340 | 2444927452661551104 | 3485414980683960320 | PT-BR e EN |
+| 1402 | 2444946329495801856 | 3485414980683960320 | PT-BR e EN |
+| 1436 | 2444842312082001924 | 3485414980683960320 | PT-BR e EN |
+| 1438 | 2444925756753448960 | 3485414980683960320 | PT-BR e EN |
+| 1440 | 2444926906126962688 | 3485414980683960320 | PT-BR e EN |
+| 1480 | 2444927452661551104 | 3485414980683960320 | PT-BR e EN |
+| 1482 | 2444932501982810112 | 3485414980683960320 | PT-BR e EN |
+| 1515 | 2444842312082001924 | 3485414980683960320 | PT-BR e EN |
+| 1517 | 2444925756753448960 | 3485414980683960320 | PT-BR e EN |
+| 1519 | 2444926906126962688 | 3485414980683960320 | PT-BR e EN |
+| 1521 | 2444927452661551104 | 3485414980683960320 | PT-BR e EN |
+| 1523 | 2444932501982810112 | 3485414980683960320 | PT-BR e EN |
+| 1623 | 2444842312082001924 | 3485414980683960320 | PT-BR e EN |
+| 1625 | 2444925756753448960 | 3485414980683960320 | PT-BR e EN |
+| 1627 | 2444926906126962688 | 3485414980683960320 | PT-BR e EN |
+| 1629 | 2444927452661551104 | 3485414980683960320 | PT-BR e EN |
+| 1631 | 2444932501982810112 | 3485414980683960320 | PT-BR e EN |
+| 1633 | 2444946329495801856 | 3485414980683960320 | PT-BR e EN |
+| 6 | 2444842312082001924 | 3485414980683960320 | PT-BR e EN |
