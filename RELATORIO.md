@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2017**.
-Grupos com veredito de missão (sem prioridade): **773**.
+Grupos com veredito de missão (sem prioridade): **777**.
 Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **773** (`revisado_por_missao`).
-- Prioridade 1: **343**; 2: **144**; 3: **757**; revisado_por_missao: **773**.
+- Grupos marcados por veredito de missão: **777** (`revisado_por_missao`).
+- Prioridade 1: **343**; 2: **141**; 3: **756**; revisado_por_missao: **777**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 515 |
+| sem consequência | 519 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -173,6 +173,7 @@ muda depois de descontado o roteamento de mensagens.
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
+| Where is My Mind? | 6 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Heroes | 5 |
@@ -181,9 +182,9 @@ muda depois de descontado o roteamento de mensagens.
 | New Dawn Fades | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
-| Where is My Mind? | 5 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 4 |
 | Dogtown Saints | 4 |
+| Dream On | 4 |
 | Happy Together | 4 |
 | Love Rollercoaster | 4 |
 | No Easy Way Out | 4 |
@@ -197,7 +198,6 @@ muda depois de descontado o roteamento de mensagens.
 | Big in Japan | 3 |
 | Boat Drinks | 3 |
 | Breaking News / Gig: Breaking News | 3 |
-| Dream On | 3 |
 | Hippocratic Oath | 3 |
 | KOLD MIRAGE | 3 |
 | Sinnerman | 3 |
@@ -247,12 +247,14 @@ muda depois de descontado o roteamento de mensagens.
 | Goodbye, Night City | 1 |
 | Jeopardy | 1 |
 | Last Caress / Totalimmortal | 1 |
+| Life During Wartime / Lightning Breaks | 1 |
 | Life's Work | 1 |
 | Path of Glory | 1 |
 | Play It Safe | 1 |
 | Rota de Reed em Phantom Liberty | 1 |
 | The Highwayman | 1 |
 | The Lord Giveth and Taketh Away | 1 |
+| The Pickup / Venus in Furs | 1 |
 | Upgrade U | 1 |
 | Waiting for Dodger | 1 |
 | Wakako's Favorite | 1 |
@@ -478,7 +480,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1244 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1240 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

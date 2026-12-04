@@ -1,12 +1,12 @@
 {
-  "marcados": 773,
+  "marcados": 777,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 515,
+    "sem consequência": 519,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 61
+    "família": 65
   },
   "prioridade_original": {
     "1": 218,
-    "2": 96,
-    "3": 459
+    "2": 99,
+    "3": 460
   },
   "por_prioridade": {
     "1": 343,
-    "revisado_por_missao": 773,
-    "2": 144,
-    "3": 757
+    "revisado_por_missao": 777,
+    "2": 141,
+    "3": 756
   },
   "missoes": [
     {
@@ -179,6 +179,10 @@
       "grupos": 6
     },
     {
+      "missao": "Where is My Mind?",
+      "grupos": 6
+    },
+    {
       "missao": "Balls to the Wall",
       "grupos": 5
     },
@@ -211,15 +215,15 @@
       "grupos": 5
     },
     {
-      "missao": "Where is My Mind?",
-      "grupos": 5
-    },
-    {
       "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
       "grupos": 4
     },
     {
       "missao": "Dogtown Saints",
+      "grupos": 4
+    },
+    {
+      "missao": "Dream On",
       "grupos": 4
     },
     {
@@ -272,10 +276,6 @@
     },
     {
       "missao": "Breaking News / Gig: Breaking News",
-      "grupos": 3
-    },
-    {
-      "missao": "Dream On",
       "grupos": 3
     },
     {
@@ -475,6 +475,10 @@
       "grupos": 1
     },
     {
+      "missao": "Life During Wartime / Lightning Breaks",
+      "grupos": 1
+    },
+    {
       "missao": "Life's Work",
       "grupos": 1
     },
@@ -496,6 +500,10 @@
     },
     {
       "missao": "The Lord Giveth and Taketh Away",
+      "grupos": 1
+    },
+    {
+      "missao": "The Pickup / Venus in Furs",
       "grupos": 1
     },
     {

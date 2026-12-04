@@ -2828,3 +2828,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 457e9f82f17e | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 797 → 921, 1211. Nós: sq017_06_capitan_caliente.scene.json #797. |
 | 46a7b1ae1664 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 1103 → 1083, 1103, 1869. Nós: q115_04_plan.scene.json #1103. |
 | 481c86f36bb4 | 1 | sem consequência | Perguntar pelo objeto retorna a 567. A opção que avança e atualiza o objetivo continua disponível. Nós: sq031_02b_rogue_afterlife.scene.json #567. |
+
+## Lote 111 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 482cf22d55d3 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 594 → 594, 658. Nós: sq026_04_maiko.scene.json #594. |
+| 4834f8a087d2 | 1 | sem consequência | As duas despedidas terminam na saída 183. Perguntar pelos próximos passos volta a 897. Nós: q104_07c_nomads_arrive.scene.json #897. |
+| 489fe419912b | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 109 → 2582, 3492, 3671. Nós: q112_00b_secret_meeting.scene.json #109. |
+| 48ec7b59669b | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 479 → 1892, 2054, 2067, 2551, 2559, 3134, 3169, 3182, 3421. Nós: q304_05_garage.scene.json #479. |
+| 48f4a6b7512a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 61 → 61. Nós: sts_std_rcr_01_scene.scene.json #61. |
+| 494720f0e40e | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 1120 → 1120, 1131, 1145. Nós: q001_03a_meet_jackie_downstairs.scene.json #1120. |
+| 4980d5983e5c | 1 | sem consequência | A pergunta sobre Royce volta a 3951; declarar o objetivo do encontro continua disponível e avança para o restante da negociação. Nós: q003_03_deal.scene.json #3951. |
+| 49c9b0841485 | 1 | sem consequência | As perguntas opcionais voltam ao nó 224. Ir inspecionar o apartamento leva ao mesmo objetivo da investigação. Nós: sq006_01a_apartment_welcome.scene.json #224. |
+| 4a7322d4128c | 1 | sem consequência | As perguntas sobre os testes retornam a 2305. Iniciar a avaliação continua disponível e leva a 2327. Nós: q201_04_cabin_day_2.scene.json #2305. |
+| 4abdeee93798 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 4179 → 2718, 4179. Nós: q301_00_holocall_hook.scene.json #4179. |
