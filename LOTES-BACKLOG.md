@@ -3917,3 +3917,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | a07a55d3b979 | 1 | sem consequência | As duas perguntas retornam ao nó 658. A opção que continua a investigação permanece disponível e leva a 1981 ou 768. Nós: q105_03b_dollhouse_tom.scene.json #658. |
 | a12e9263d643 | 1 | sem consequência | A pergunta opcional retorna a 80. A instrução que avança permanece disponível e converge na saída 2. Nós: q114_08_morning.scene.json #80. |
 | a71f8371c818 | 1 | sem consequência | As perguntas sobre o contrato voltam ao nó 31. A opção de avançar continua disponível e leva ao mesmo conjunto de saídas. Nós: sts_ep1_08_client_meeting.scene.json #31. |
+
+## Lote 183 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| aef24c7c0eff | 1 | sem consequência | Os dois comentários retornam a 1558. A fala que segue a 1656 continua disponível. O fato divergente registra a história contada. Nós: q104_08_courier_talks.scene.json #1558. |
+| af13511aaf2e | 1 | sem consequência | A pergunta opcional retorna a 457. A resposta que inicia a movimentação de Thompson e chega aos próximos menus permanece disponível. Nós: q108_11_thompson.scene.json #457. |
+| b052af01d9ca | 1 | sem consequência | Os comentários retornam a 34. Um registra o verbete de Odel. A resposta de avanço permanece disponível e chega às saídas da mesma investigação. Nós: sts_ep1_01_odel.scene.json #34. |
+| b1169d48d672 | 1 | sem consequência | As perguntas de contexto retornam a 175. Mencionar os patrocinadores só registra o tópico; a opção que segue a 327 permanece disponível. Nós: sq012_05b_market_interview.scene.json #175. |
+| b591e04f1991 | 1 | sem consequência | O comentário retorna a 4820. A opção de avanço permanece disponível e leva ao nó 62. Nós: q304_03_songbird_meeting.scene.json #4820. |
+| b9eaa08cefdb | 1 | sem consequência | A pergunta opcional retorna a 5 e mantém a ambientação de Mitch. A opção que avança o objetivo permanece disponível. Nós: sq027_04_preparations_mitch_bob.scene.json #5. |
+| bb3ba9bba163 | 1 | sem consequência | A opção de contexto retorna a 130. A opção de avanço para 230 permanece disponível. Nós: sq024_04b_docks_scene.scene.json #130. |
+| bbff867bd5f7 | 1 | sem consequência | A pergunta retorna ao nó 87. A opção de seguir o briefing permanece disponível e atualiza os objetivos de falar e pegar o scanner. Nós: sq025_04_briefing.scene.json #87. |
+| be46bb65bb54 | 1 | sem consequência | A fala de contexto retorna a 419. A opção de avanço preserva a atualização do objetivo e leva a 340. Nós: sq024_04_city_race.scene.json #419. |
+| c548f9e8badb | 1 | sem consequência | A pergunta secundária retorna a 63; a opção que registra as direções e segue a 22 permanece disponível. Nós: mq029_01_james.scene.json #63. |

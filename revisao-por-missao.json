@@ -1,12 +1,12 @@
 {
-  "marcados": 833,
+  "marcados": 843,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 575,
+    "sem consequência": 585,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 121
+    "família": 131
   },
   "prioridade_original": {
-    "1": 219,
-    "2": 108,
-    "3": 506
+    "1": 220,
+    "2": 111,
+    "3": 512
   },
   "por_prioridade": {
-    "1": 341,
-    "revisado_por_missao": 833,
-    "2": 132,
-    "3": 710
+    "1": 340,
+    "revisado_por_missao": 843,
+    "2": 129,
+    "3": 704
   },
   "missoes": [
     {
@@ -60,7 +60,7 @@
     },
     {
       "missao": "I Fought the Law",
-      "grupos": 17
+      "grupos": 18
     },
     {
       "missao": "I Walk the Line / Transmission",
@@ -91,12 +91,12 @@
       "grupos": 12
     },
     {
-      "missao": "The Damned / You Know My Name",
+      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
       "grupos": 11
     },
     {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
-      "grupos": 10
+      "missao": "The Damned / You Know My Name",
+      "grupos": 11
     },
     {
       "missao": "Rádio Growl",
@@ -156,6 +156,10 @@
     },
     {
       "missao": "Rota dos Aldecaldos",
+      "grupos": 7
+    },
+    {
+      "missao": "The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race",
       "grupos": 7
     },
     {
@@ -235,10 +239,6 @@
       "grupos": 5
     },
     {
-      "missao": "The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race",
-      "grupos": 5
-    },
-    {
       "missao": "Dogtown Saints",
       "grupos": 4
     },
@@ -247,7 +247,15 @@
       "grupos": 4
     },
     {
+      "missao": "Life During Wartime / Lightning Breaks",
+      "grupos": 4
+    },
+    {
       "missao": "Love Rollercoaster",
+      "grupos": 4
+    },
+    {
+      "missao": "Never Fade Away (quest)",
       "grupos": 4
     },
     {
@@ -307,15 +315,11 @@
       "grupos": 3
     },
     {
-      "missao": "Life During Wartime / Lightning Breaks",
-      "grupos": 3
-    },
-    {
-      "missao": "Never Fade Away (quest)",
-      "grupos": 3
-    },
-    {
       "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
+      "grupos": 3
+    },
+    {
+      "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 3
     },
     {
@@ -387,10 +391,6 @@
       "grupos": 2
     },
     {
-      "missao": "Queen of the Highway / With a Little Help from My Friends",
-      "grupos": 2
-    },
-    {
       "missao": "Raymond Chandler Evening",
       "grupos": 2
     },
@@ -420,6 +420,10 @@
     },
     {
       "missao": "The Ballad of Buck Ravers",
+      "grupos": 2
+    },
+    {
+      "missao": "The Highwayman",
       "grupos": 2
     },
     {
@@ -475,6 +479,14 @@
       "grupos": 1
     },
     {
+      "missao": "Dogtown Saints / Gig: Dogtown Saints",
+      "grupos": 1
+    },
+    {
+      "missao": "Don't Lose Your Mind / Epistrophy / Epistrophy: Badlands / Epistrophy: Coastview / Epistrophy: North Oak / Epistrophy: Northside / Epistrophy: Rancho Coronado / Epistrophy: The Glen / Epistrophy: Wellsprings / Human Nature / Tune Up",
+      "grupos": 1
+    },
+    {
       "missao": "Double Life",
       "grupos": 1
     },
@@ -516,10 +528,6 @@
     },
     {
       "missao": "Rota de Reed em Phantom Liberty",
-      "grupos": 1
-    },
-    {
-      "missao": "The Highwayman",
       "grupos": 1
     },
     {

@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **833**.
+Grupos com veredito de missão (sem prioridade): **843**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **833** (`revisado_por_missao`).
-- Prioridade 1: **341**; 2: **132**; 3: **710**; revisado_por_missao: **833**.
+- Grupos marcados por veredito de missão: **843** (`revisado_por_missao`).
+- Prioridade 1: **340**; 2: **129**; 3: **704**; revisado_por_missao: **843**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 575 |
+| sem consequência | 585 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -143,7 +143,7 @@ muda depois de descontado o roteamento de mensagens.
 | Tapeworm | 22 |
 | Ghost Town | 20 |
 | Play It Safe / Search and Destroy | 19 |
-| I Fought the Law | 17 |
+| I Fought the Law | 18 |
 | I Walk the Line / Transmission | 17 |
 | Who Wants to Live Forever | 16 |
 | Pyramid Song | 15 |
@@ -151,8 +151,8 @@ muda depois de descontado o roteamento de mensagens.
 | The Hunt | 13 |
 | The Pickup | 13 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 12 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 11 |
 | The Damned / You Know My Name | 11 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 10 |
 | Rádio Growl | 10 |
 | Heaviest of Hearts | 9 |
 | Love Like Fire / Playing for Time | 9 |
@@ -168,6 +168,7 @@ muda depois de descontado o roteamento de mensagens.
 | Prólogo e treinamento | 7 |
 | Riders on the Storm | 7 |
 | Rota dos Aldecaldos | 7 |
+| The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 7 |
 | Where is My Mind? | 7 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
@@ -187,10 +188,11 @@ muda depois de descontado o roteamento de mensagens.
 | Killing In The Name | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
-| The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 5 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
+| Life During Wartime / Lightning Breaks | 4 |
 | Love Rollercoaster | 4 |
+| Never Fade Away (quest) | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
 | Run This Town | 4 |
@@ -205,9 +207,8 @@ muda depois de descontado o roteamento de mensagens.
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 3 |
 | Hippocratic Oath | 3 |
 | KOLD MIRAGE | 3 |
-| Life During Wartime / Lightning Breaks | 3 |
-| Never Fade Away (quest) | 3 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 3 |
+| Queen of the Highway / With a Little Help from My Friends | 3 |
 | Sinnerman | 3 |
 | Violence | 3 |
 | q103 | 3 |
@@ -225,7 +226,6 @@ muda depois de descontado o roteamento de mensagens.
 | Monster Hunt | 2 |
 | On a Tight Leash | 2 |
 | Path of Glory | 2 |
-| Queen of the Highway / With a Little Help from My Friends | 2 |
 | Raymond Chandler Evening | 2 |
 | Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash | 2 |
 | Send in the Clowns | 2 |
@@ -234,6 +234,7 @@ muda depois de descontado o roteamento de mensagens.
 | Sinnerman e missões seguintes | 2 |
 | Sweet Dreams | 2 |
 | The Ballad of Buck Ravers | 2 |
+| The Highwayman | 2 |
 | The Man Who Killed Jason Foreman | 2 |
 | Who Wants to Live Forever / Things Done Changed | 2 |
 | Woman of La Mancha | 2 |
@@ -247,6 +248,8 @@ muda depois de descontado o roteamento de mensagens.
 | Dazed and Confused / Get It Together | 1 |
 | Dirty Biz | 1 |
 | Dog Eat Dog / Hole in the Sky / Spider and the Fly | 1 |
+| Dogtown Saints / Gig: Dogtown Saints | 1 |
+| Don't Lose Your Mind / Epistrophy / Epistrophy: Badlands / Epistrophy: Coastview / Epistrophy: North Oak / Epistrophy: Northside / Epistrophy: Rancho Coronado / Epistrophy: The Glen / Epistrophy: Wellsprings / Human Nature / Tune Up | 1 |
 | Double Life | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
@@ -258,7 +261,6 @@ muda depois de descontado o roteamento de mensagens.
 | Life's Work | 1 |
 | Play It Safe | 1 |
 | Rota de Reed em Phantom Liberty | 1 |
-| The Highwayman | 1 |
 | The Lord Giveth and Taketh Away | 1 |
 | The Pickup / Venus in Furs | 1 |
 | Things Done Changed / Who Wants to Live Forever | 1 |
@@ -487,7 +489,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1183 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1173 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -531,3 +533,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 173: 961 famílias restantes, 1 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 178: 950 famílias restantes, 13 grupos fechados nesta rodada, 0 dicas novas.
+
+- Após o lote 183: 905 famílias restantes, 59 grupos fechados nesta rodada, 0 dicas novas.
