@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1233**.
+Grupos com veredito de missão (sem prioridade): **1243**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1233** (`revisado_por_missao`).
-- Prioridade 1: **242**; 2: **87**; 3: **453**; revisado_por_missao: **1233**.
+- Grupos marcados por veredito de missão: **1243** (`revisado_por_missao`).
+- Prioridade 1: **242**; 2: **87**; 3: **443**; revisado_por_missao: **1243**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 952 |
+| sem consequência | 962 |
 | revisado_por_missao | 192 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -138,7 +138,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 148 |
+| Cena sem código de missão | 158 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -514,7 +514,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 782 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 772 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -576,3 +576,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 218: 646 famílias restantes, 186 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 223: 615 famílias restantes, 224 grupos fechados nesta rodada, 1 dica nova.
+
+- Após o lote 228: 584 famílias restantes, 266 grupos fechados nesta rodada, 1 dica nova.

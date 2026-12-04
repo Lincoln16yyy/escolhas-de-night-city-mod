@@ -4583,3 +4583,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 4ec0fa08e5ad | 2 | aguardando | As opções condicionais de 10 compartilham a saída 2, porém usam nós de movimento e equipamento distintos. O menu 31 volta a 10 ou 6. Falta verificar os efeitos na abordagem do contrato. Nós: sts_std_arr_01_cleaner_new.scene.json #10, sts_std_arr_01_cleaner_new.scene.json #31. |
 | 48f4a6b7512a | 1 | aguardando | O caminho corporativo desloca a recepcionista e grava estados de início e fim, embora as opções retornem a 61. Falta verificar se isso muda o objetivo ou apenas libera uma rota física. Nós: sts_std_rcr_01_scene.scene.json #61. |
 | 4f159ee9e894 | 1 | aguardando | Perguntar por Roh chega à saída 517 por uma condição da cena. A despedida encerra por outro caminho. Falta conferir a reação da fase. Nós: sts_wat_lch_03_dojo_owner.scene.json #503. |
+
+## Lote 228 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 03765c60c7d7 | 1 | sem consequência | As opções abrem o painel de compras no nó 9 ou o guarda-roupa no nó 188. As três retornam a 6 sem executar compra pelo diálogo. Nós: cct_dtn_cloth_01.scene.json #6. |
+| 35102df91947 | 1 | sem consequência | O nó 7 abre o painel. A outra resposta é de contexto, e as duas retornam a 4. Nós: pac_cvi_medicstore_01.scene.json #4. |
+| 3cb6a2f4ad4f | 1 | sem consequência | A opção de serviço abre o painel no nó 11 e registra o primeiro atendimento. Ambas as respostas retornam a 7. Nós: cct_cpz_food_02.scene.json #7. |
+| 446c5669e838 | 1 | sem consequência | A opção de serviço abre o painel no nó 9 e registra o atendimento. A outra é conversa. As duas retornam a 6. Nós: hey_spr_gunsmith_01.scene.json #6. |
+| 70e5ff497d2b | 1 | sem consequência | A opção abre o painel no nó 13 e registra o atendimento. Ambas retornam ao mesmo menu 10. Nós: hey_rey_gunsmith_01.scene.json #10. |
+| 76c65991e3b8 | 1 | sem consequência | O painel de compras e a fala opcional retornam a 4. As escritas se limitam ao marcador de primeiro atendimento. Nós: hey_rey_junkshop_01.scene.json #4. |
+| 7b769baa9b92 | 1 | sem consequência | O serviço abre o painel no nó 7. As falas e o painel retornam a 4, com o marcador de uso restrito à interação. Nós: hey_gle_gunsmith_01.scene.json #4. |
+| ceddb299060e | 1 | sem consequência | A opção de serviço abre o painel no nó 46 e grava o marcador de uso. Ambas retornam a 4. Nós: pac_cvi_techstore_01.scene.json #4. |
+| dafe88dbe07b | 1 | sem consequência | A opção de serviço abre a loja no nó 7 e grava o marcador de atendimento. Os caminhos retornam a 4. Nós: hey_gle_foodshop_01.scene.json #4. |
+| f258fbe890fb | 1 | sem consequência | O serviço e o guarda-roupa abrem interfaces distintas e retornam a 3. O comentário retorna diretamente ao menu. Nós: hey_spr_clothingshop_01.scene.json #3. |
