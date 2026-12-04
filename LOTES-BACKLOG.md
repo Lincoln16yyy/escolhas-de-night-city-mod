@@ -4277,3 +4277,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 6949fe95a872 | 1 | sem consequência | A pergunta retorna a 103. A opção que passa pela ação de item 1243 e chega a 493 continua disponível. Nós: q000_nomad_05_border_crossing.scene.json #103. |
 | 6c150a70454a | 1 | sem consequência | As duas respostas de avanço compartilham as ações de missão e chegam a 2558. O comentário retorna a 375 sem gravar fatos. Nós: q303_06_paradise.scene.json #375. |
 | 6cd4215b82ba | 1 | sem consequência | A pergunta retorna a 368 sem ações de missão. A opção de avanço permanece disponível e executa as mesmas atualizações de diário. Nós: q000_corpo_03_jenkins.scene.json #368. |
+
+## Lote 207 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 3f7a0d8d5f25 | 1 | sem consequência | Os três tópicos voltam a 5. A opção condicional de despedida chega a 521 e só encerra a ligação. Nós: jackie_default.scene.json #5. |
+| 276f998ae060 | 1 | sem consequência | O tópico retorna a 178 sem escrever fatos. O caminho que atualiza o diário e chega a 239 continua disponível. Nós: sq021_03_trailer_park.scene.json #178. |
+| 280dbb00c2f3 | 1 | sem consequência | A pergunta retorna a 448 sem alterar o diário. O avanço para 1435 continua disponível. Nós: sq018_02_storage.scene.json #448. |
+| 292e097fa829 | 1 | sem consequência | Os dois tópicos retornam a 227 sem alterar o diário. O caminho que executa as atualizações 512 e 516 permanece disponível. Nós: sq030_01_dam_meetup.scene.json #227. |
+| 4d59f55b3771 | 1 | sem consequência | Os dois tópicos retornam a 18. A opção de avanço registra o encontro e segue para 24 ou 230. Nós: sq024_01a_claire_garage.scene.json #18. |
+| 51f608533aeb | 1 | sem consequência | A pergunta retorna a 58 sem escrever fatos. A opção que segue a 65 e atualiza o diário continua disponível. Nós: mq001_03_cliff.scene.json #58. |
+| 56f45b8b9e84 | 1 | sem consequência | O tópico retorna a 53 sem gravar fatos. A opção de avanço para 10 permanece disponível. Nós: mq014_01_hook.scene.json #53. |
+| 6a0251a139dc | 1 | sem consequência | As duas falas de avanço compartilham as ações da fuga e chegam a 391 ou 513. Os dois tópicos retornam a 548. Nós: sq004_06_prison_escape.scene.json #548. |
+| 6fcbd4b30004 | 1 | sem consequência | As duas respostas de avanço compartilham as ações de veículo e diário. O tópico opcional retorna a 325 sem gravar fatos. Nós: sq031_07_cinema.scene.json #325. |
+| 7a2b6d386497 | 1 | sem consequência | O comentário retorna a 369 sem ações de missão. O avanço para 41 permanece disponível. Nós: sq017_09_club_inside.scene.json #369. |
