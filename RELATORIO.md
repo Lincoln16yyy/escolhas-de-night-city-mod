@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **449**.
+Grupos com veredito de missão (sem prioridade): **450**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **449** (`revisado_por_missao`).
-- Prioridade 1: **465**; 2: **181**; 3: **958**; revisado_por_missao: **449**.
+- Grupos marcados por veredito de missão: **450** (`revisado_por_missao`).
+- Prioridade 1: **464**; 2: **181**; 3: **958**; revisado_por_missao: **450**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 250 |
+| sem consequência | 251 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -204,6 +204,7 @@ muda depois de descontado o roteamento de mensagens.
 | Jeopardy | 1 |
 | Life's Work | 1 |
 | Path of Glory | 1 |
+| Rota de Rogue | 1 |
 | The Lord Giveth and Taketh Away | 1 |
 | Upgrade U | 1 |
 | Waiting for Dodger | 1 |
@@ -421,7 +422,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1604 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1603 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
