@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **459**.
+Grupos com veredito de missão (sem prioridade): **461**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **459** (`revisado_por_missao`).
-- Prioridade 1: **461**; 2: **181**; 3: **952**; revisado_por_missao: **459**.
+- Grupos marcados por veredito de missão: **461** (`revisado_por_missao`).
+- Prioridade 1: **461**; 2: **180**; 3: **951**; revisado_por_missao: **461**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 260 |
+| sem consequência | 262 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -174,13 +174,13 @@ muda depois de descontado o roteamento de mensagens.
 | Spellbound | 4 |
 | The Damned / You Know My Name | 4 |
 | Big in Japan | 3 |
+| Birds with Broken Wings / Firestarter e missões associadas | 3 |
 | Hippocratic Oath | 3 |
 | I Walk the Line / Transmission | 3 |
 | KOLD MIRAGE | 3 |
 | Rota dos Aldecaldos | 3 |
 | The Hunt | 3 |
 | A Day In The Life | 2 |
-| Birds with Broken Wings / Firestarter e missões associadas | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fortunate Son | 2 |
@@ -207,6 +207,7 @@ muda depois de descontado o roteamento de mensagens.
 | Jeopardy | 1 |
 | Life's Work | 1 |
 | Path of Glory | 1 |
+| Rota de Reed em Phantom Liberty | 1 |
 | The Lord Giveth and Taketh Away | 1 |
 | Upgrade U | 1 |
 | Waiting for Dodger | 1 |
@@ -424,7 +425,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1594 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1592 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

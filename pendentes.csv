@@ -808,7 +808,7 @@ cena,scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.j
 cena,scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json,4241,2,diário: diario,"[""3456633426872758276"", ""3456634898939244544""]",,
 cena,scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json,5551,2,diário: diario,"[""3547429725217681412"", ""3547430136007815168""]",,
 cena,scenes/ep1/quest/main_quests/q305/scenes/q305_06b_bunker_intro.scene.json,372,2,diário: diario,"[""3278277556150603776"", ""3278277556150603792"", ""3303881642871025664"", ""3278277556150603808""]",,
-cena,scenes/ep1/quest/main_quests/q305/scenes/q305_11_border_crossing.scene.json,155,2,diário: diario,"[""2910159816452853760"", ""3498244575787675648"", ""2910157257373765636""]",,
+cena,scenes/ep1/quest/main_quests/q305/scenes/q305_11_border_crossing.scene.json,155,revisado_por_missao,diário: diario,"[""2910159816452853760"", ""3498244575787675648"", ""2910157257373765636""]","Rota de Reed em Phantom Liberty: sem consequência (grafo de cena, Lote 51)",2
 cena,scenes/ep1/quest/main_quests/q306/scenes/q306_02_terminal_recon.scene.json,683,2,diário: diario,"[""3231998258797707280"", ""3231998258797707264"", ""3231998258814484488"", ""3292702127545835520""]",,
 cena,scenes/ep1/quest/main_quests/q306/scenes/q306_07_somi_duty_free.scene.json,2018,2,diário: diario,"[""3549316235015282692"", ""3549330718987182080""]",,
 cena,scenes/ep1/quest/main_quests/q306/scenes/q306_13_epilogue.scene.json,630,2,diário: diario,"[""3236237199269146624"", ""3233222184035397632"", ""3598516962168578048"", ""3308230473084809216""]",,
@@ -1953,7 +1953,7 @@ cena,scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json,5452,3,con
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json,5462,3,continuação ou evidência incompleta,"[""3353710776241115136"", ""3353710776241115148"", ""3353710776241115160""]",,
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_07b_lab.scene.json,365,3,continuação ou evidência incompleta,"[""3127537666128789508"", ""3127537820160409600""]",,
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_07b_lab.scene.json,832,3,continuação ou evidência incompleta,"[""3273911662666600448"", ""3273911662666600464""]",,
-cena,scenes/ep1/quest/main_quests/q304/scenes/q304_09a_reed_escape.scene.json,299,3,continuação ou evidência incompleta,"[""3061995010308526080"", ""3061995010325303304""]",,
+cena,scenes/ep1/quest/main_quests/q304/scenes/q304_09a_reed_escape.scene.json,299,revisado_por_missao,continuação ou evidência incompleta,"[""3061995010308526080"", ""3061995010325303304""]","Birds with Broken Wings / Firestarter e missões associadas: sem consequência (grafo de cena, Lote 51)",3
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_09c_songbird_escape_combat.scene.json,130,3,continuação ou evidência incompleta,"[""3152145841574137856"", ""3152145841574137868""]",,
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_09c_songbird_escape_combat.scene.json,38,3,continuação ou evidência incompleta,"[""3144760357914955780"", ""3144762798983106560""]",,
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_09c_songbird_escape_combat.scene.json,758,3,continuação ou evidência incompleta,"[""3315658541091540996"", ""3315659488601591808""]",,
