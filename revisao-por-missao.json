@@ -1,12 +1,12 @@
 {
-  "marcados": 966,
+  "marcados": 976,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 708,
+    "sem consequência": 718,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 254
+    "família": 264
   },
   "prioridade_original": {
     "1": 255,
     "2": 124,
-    "3": 587
+    "3": 597
   },
   "por_prioridade": {
     "1": 305,
-    "revisado_por_missao": 966,
+    "revisado_por_missao": 976,
     "2": 116,
-    "3": 629
+    "3": 619
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 97
+      "grupos": 103
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -88,7 +88,7 @@
     },
     {
       "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
-      "grupos": 13
+      "grupos": 14
     },
     {
       "missao": "The Hunt",
@@ -119,6 +119,14 @@
       "grupos": 10
     },
     {
+      "missao": "The Heist",
+      "grupos": 10
+    },
+    {
+      "missao": "The Information",
+      "grupos": 10
+    },
+    {
       "missao": "Heaviest of Hearts",
       "grupos": 9
     },
@@ -131,19 +139,15 @@
       "grupos": 9
     },
     {
+      "missao": "Queen of the Highway / With a Little Help from My Friends",
+      "grupos": 9
+    },
+    {
       "missao": "Riders on the Storm",
       "grupos": 9
     },
     {
       "missao": "The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race",
-      "grupos": 9
-    },
-    {
-      "missao": "The Heist",
-      "grupos": 9
-    },
-    {
-      "missao": "The Information",
       "grupos": 9
     },
     {
@@ -172,10 +176,6 @@
     },
     {
       "missao": "New Dawn Fades",
-      "grupos": 8
-    },
-    {
-      "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 8
     },
     {

@@ -4127,3 +4127,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 27de6b1d7f92 | 1 | aguardando | O menu da vendedora tem ramificações que removem o componente e atualizam o diário. Os lembretes existentes tratam da coleta anterior. Falta confirmar quais variantes do menu mantêm a fabricação disponível. Nós: wat_kab_netrunner_01.scene.json #779. |
 | 25ed37472881 | 1 | sem consequência | As duas respostas de avanço compartilham as ações de missão e chegam a 172 ou 621. A pergunta retorna a 178 sem gravar fatos. Nós: q110_08b_truck.scene.json #178. |
 | 46a7b1ae1664 | 1 | sem consequência | As duas respostas de avanço compartilham as ações de diário e seguem a 1083 ou 1869. A pergunta volta a 1103 sem alterar estado. Nós: q115_04_plan.scene.json #1103. |
+
+## Lote 197 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| a0f9ab968a9f | 1 | sem consequência | As perguntas retornam a 2726. A leitura do fato sobre a porcentagem ocorre no nó 1610 da conversa no carro. Seus dois caminhos chegam a 1621 e compartilham a mesma escrita 3223, sem pagamento. Nós: q005_01_plan.scene.json #2726. |
+| a5f78745de5c | 1 | sem consequência | As duas opções retornam a 1178. O fato extra libera opções de contexto nos nós 906 e 909 da conversa com Alt. Essas opções retornam aos próprios menus sem ações de missão. Nós: q110_13_alt_intro.scene.json #1178. |
+| 2522e6072dc6 | 1 | sem consequência | As opções de conversa e bebida retornam a 341. A saída segue a 6 e encerra a interação. Os fatos controlam a animação da bebida. Nós: cz_foodshop_01.scene.json #341. |
+| 351105efe665 | 1 | sem consequência | A conversa e a animação de beber retornam a 232. A saída segue a 6 e desativa a interação do balcão. Nós: std_arr_foodshop_01.scene.json #232. |
+| 39233b16f6dd | 1 | sem consequência | A opção de beber e o comentário retornam a 225. A saída segue a 6. As escritas controlam a sessão de bebida do balcão. Nós: wbr_hil_foodshop_01.scene.json #225. |
+| 3d0ab4b645c0 | 1 | sem consequência | O comentário e o gole retornam a 91. Encerrar a interação leva a 18. Os fatos controlam a bebida e o encerramento da sessão. Nós: wat_nid_foodshop_02.scene.json #91. |
+| 7e3ca4cff14c | 1 | sem consequência | O comentário e a animação de beber retornam a 359. A saída segue a 19. Os fatos executam o controle de apresentação da bebida. Nós: cct_dtn_food_01.scene.json #359. |
+| 8f78a37b2eba | 1 | sem consequência | A conversa e a animação de beber retornam a 41. A saída segue a 11 e encerra a sessão. Nós: cz_con_foodshop_01.scene.json #41. |
+| 6f198c29100d | 1 | sem consequência | A pergunta retorna a 1234. O fato de contexto libera variantes no nó 77 da conversa no caminhão. Ambas retornam a 77 sem ações de missão. Nós: q004_02_meeting_evelyn.scene.json #1234. |
+| 7a4f3e9dab27 | 1 | sem consequência | A pergunta volta a 610 e a saída 541 permanece disponível. Na conversa de Panam, o nó 1352 lê o fato da pergunta. As duas saídas dessa condição têm as mesmas ações de missão e chegam aos mesmos destinos. Nós: sq027_04_preparations_carol.scene.json #610. |
