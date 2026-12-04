@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2017**.
-Grupos com veredito de missão (sem prioridade): **757**.
+Grupos com veredito de missão (sem prioridade): **762**.
 Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
@@ -120,13 +120,13 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **757** (`revisado_por_missao`).
-- Prioridade 1: **344**; 2: **147**; 3: **769**; revisado_por_missao: **757**.
+- Grupos marcados por veredito de missão: **762** (`revisado_por_missao`).
+- Prioridade 1: **344**; 2: **147**; 3: **764**; revisado_por_missao: **762**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 504 |
-| revisado_por_missao | 178 |
+| sem consequência | 506 |
+| revisado_por_missao | 181 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 70 |
+| Cena sem código de missão | 73 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 31 |
@@ -205,6 +205,7 @@ muda depois de descontado o roteamento de mensagens.
 | A Day In The Life | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
+| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
@@ -471,7 +472,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1260 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1255 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

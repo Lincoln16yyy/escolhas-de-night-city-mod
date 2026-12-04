@@ -2396,3 +2396,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 3bfc4ea152eb | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: dlc6_apart_wbr_jpn_interactions.scene.json #1644, dlc6_apart_wbr_jpn_interactions.scene.json #1801, dlc6_apart_wbr_jpn_interactions.scene.json #658. |
 | 4e286f83b744 | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: joss_default.scene.json #249, joss_default.scene.json #354, joss_default.scene.json #6. |
 | 645647213483 | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: hey_rey_foodshop_02.scene.json #483, hey_rey_foodshop_02.scene.json #557, hey_rey_foodshop_02.scene.json #560. |
+
+## Lote 84 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 7b8416854bfc | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: judy_default.scene.json #128, judy_default.scene.json #596, judy_default.scene.json #607. |
+| 81a8509ef12c | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: hey_spr_ripperdoc_01.scene.json #19, hey_spr_ripperdoc_01.scene.json #24, hey_spr_ripperdoc_01.scene.json #6. |
+| 9c2830c41c23 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: ue_metro_02_stations.scene.json #254, ue_metro_02_stations.scene.json #278, ue_metro_02_stations.scene.json #7. |
+| a58adbc70f1b | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: robert_tanner_default.scene.json #22, robert_tanner_default.scene.json #4, robert_tanner_default.scene.json #9. |
+| a5fc72ea5703 | 3 | revisado_por_missao | Os nós 1439, 1747 e 658 pertencem a interações do apartamento: aparência ou expressão, gesto de fumar e canais da TV. O recorte não mostra alteração de objetivo, prêmio ou item. Nós: dlc6_apart_cct_dtn_interactions.scene.json #1439, dlc6_apart_cct_dtn_interactions.scene.json #1747, dlc6_apart_cct_dtn_interactions.scene.json #658. |
+| 01df194dfe0e | 2 | sem consequência | As alternativas dos nós 2582 e 3671 avançam para 1234 ou retomam o próprio assunto. A decisão da reunião com Oda já ocorreu e o encaminhamento seguinte permanece disponível. Nós: q112_00b_secret_meeting.scene.json #2582, q112_00b_secret_meeting.scene.json #3671. |
+| 04524375a531 | 2 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q202_01_motel.scene.json #2352, q202_01_motel.scene.json #2406. |
+| 08394c58f290 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq017_09_club_inside.scene.json #572, sq017_09_club_inside.scene.json #768. |
+| 09491abea010 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq006_00a_phonecall.scene.json #45, sq006_00a_phonecall.scene.json #70. |
+| 0b0a7d05ce17 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q112_01_market_02.scene.json #1349, q112_01_market_02.scene.json #581. |
