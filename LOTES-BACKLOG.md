@@ -2796,3 +2796,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 3ce2efcd8078 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 157 → 157. Nós: q108_13_atlantis_memory.scene.json #157. |
 | 3d3cd470efa9 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 108 → 2, 80. Nós: sq012_00_phonecalls.scene.json #108. |
 | 3e453c512687 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 101 → 94, 261, 573, 719. Nós: q203_03_sobchak.scene.json #101. |
+
+## Lote 109 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 405df75bee6a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 13 → 2, 13. Nós: q304_02b_car_rental.scene.json #13. |
+| 4083f63972f3 | 1 | sem consequência | As perguntas de contexto de Lizzy retornam a 32. A opção de continuar o briefing preserva a saída 71. Nós: mq019_01_notell_motel.scene.json #32. |
+| 40d3e7d83c8d | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 144 → 144, 4628, 5533. Nós: q305_04_pre_ambush_meeting.scene.json #144. |
+| 40d51c96c217 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 1377 → 158, 385, 1377. Nós: q305_01_holocalls_to_netrunner.scene.json #1377. |
+| 40e205d8f986 | 1 | sem consequência | A fala sobre a situação de V retorna a 576. A opção de avanço continua disponível e leva ao nó 489. Nós: q000_corpo_04_lizzies_club.scene.json #576. |
+| 411f69d5aa97 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 157 → 161, 385. Nós: sq032_07_finale.scene.json #157. |
+| 428932419479 | 1 | sem consequência | A pergunta ao fixer retorna a 13. O pedido de ajuda continua disponível e leva a 129. Nós: q000_nomad_02_fixer.scene.json #13. |
+| 42bf495f961a | 1 | aguardando | A transição precisa ser confirmada na fase de mensagens e no retorno ao diário. Nós: cooked_journal.journal.json #contacts/kerry_eurodyne/sq028_after_partner_3/sq028_07_ch_real_puzzle. |
+| 43e9114a1759 | 1 | sem consequência | Os comentários sobre pistas retornam a 22. A fala que informa James e avança para 57 permanece disponível. Nós: mq029_01_james.scene.json #22. |
+| 44295a65ec8b | 1 | revisado_por_missao | As duas reações a Songbird chegam a 1262. A diferença registra o gesto na conversa; o menu que avança continua o mesmo. Nós: q304_03_songbird_meeting.scene.json #4814. |

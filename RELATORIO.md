@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2017**.
-Grupos com veredito de missão (sem prioridade): **766**.
+Grupos com veredito de missão (sem prioridade): **771**.
 Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
@@ -120,13 +120,13 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **766** (`revisado_por_missao`).
-- Prioridade 1: **344**; 2: **145**; 3: **762**; revisado_por_missao: **766**.
+- Grupos marcados por veredito de missão: **771** (`revisado_por_missao`).
+- Prioridade 1: **344**; 2: **145**; 3: **757**; revisado_por_missao: **771**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 510 |
-| revisado_por_missao | 181 |
+| sem consequência | 514 |
+| revisado_por_missao | 182 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -201,6 +201,7 @@ muda depois de descontado o roteamento de mensagens.
 | Hippocratic Oath | 3 |
 | KOLD MIRAGE | 3 |
 | Sinnerman | 3 |
+| Violence | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
@@ -216,6 +217,7 @@ muda depois de descontado o roteamento de mensagens.
 | Monster Hunt | 2 |
 | Never Fade Away (quest) | 2 |
 | On a Tight Leash | 2 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 2 |
 | Queen of the Highway / With a Little Help from My Friends | 2 |
 | Raymond Chandler Evening | 2 |
 | Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash | 2 |
@@ -226,13 +228,13 @@ muda depois de descontado o roteamento de mensagens.
 | Sweet Dreams | 2 |
 | The Ballad of Buck Ravers | 2 |
 | The Man Who Killed Jason Foreman | 2 |
-| Violence | 2 |
 | Who Wants to Live Forever / Things Done Changed | 2 |
 | Woman of La Mancha | 2 |
 | q004 | 2 |
 | sts_wat_nid_01 | 2 |
 | Backs Against the Wall | 1 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 1 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 1 |
 | Burning Desire | 1 |
 | Cuckoo's Nest | 1 |
 | Dazed and Confused / Get It Together | 1 |
@@ -248,6 +250,7 @@ muda depois de descontado o roteamento de mensagens.
 | Path of Glory | 1 |
 | Play It Safe | 1 |
 | Rota de Reed em Phantom Liberty | 1 |
+| The Highwayman | 1 |
 | The Lord Giveth and Taketh Away | 1 |
 | Upgrade U | 1 |
 | Waiting for Dodger | 1 |
@@ -474,7 +477,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1251 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1246 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
