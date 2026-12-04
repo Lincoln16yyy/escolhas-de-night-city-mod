@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2017**.
-Grupos com veredito de missão (sem prioridade): **742**.
+Grupos com veredito de missão (sem prioridade): **757**.
 Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
@@ -120,13 +120,13 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **742** (`revisado_por_missao`).
-- Prioridade 1: **347**; 2: **155**; 3: **773**; revisado_por_missao: **742**.
+- Grupos marcados por veredito de missão: **757** (`revisado_por_missao`).
+- Prioridade 1: **344**; 2: **147**; 3: **769**; revisado_por_missao: **757**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 496 |
-| revisado_por_missao | 171 |
+| sem consequência | 504 |
+| revisado_por_missao | 178 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -153,6 +153,7 @@ muda depois de descontado o roteamento de mensagens.
 | Rádio Growl | 10 |
 | Heaviest of Hearts | 9 |
 | The Damned / You Know My Name | 9 |
+| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 8 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
 | Love Like Fire / Playing for Time | 8 |
@@ -190,10 +191,12 @@ muda depois de descontado o roteamento de mensagens.
 | Riders on the Storm | 4 |
 | Run This Town | 4 |
 | Spellbound | 4 |
+| The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 4 |
 | mq009 | 4 |
 | q201 | 4 |
 | Big in Japan | 3 |
 | Boat Drinks | 3 |
+| Breaking News / Gig: Breaking News | 3 |
 | Dream On | 3 |
 | Hippocratic Oath | 3 |
 | KOLD MIRAGE | 3 |
@@ -310,9 +313,9 @@ Primeiros **100** de **2017** grupos, do maior para o menor risco: primeiro reco
 | 25 | 1 | cena | sts_pac_wwd_05_bouncer.scene.json · `6` | fato lido: wwd_05_logan_located |
 | 26 | 1 | cena | sts_std_arr_01_cleaner_new.scene.json · `6` | fato lido: arr_01_techie_fixer_room_talk |
 | 27 | 1 | cena | sts_std_arr_01_recepctionist_new.scene.json · `19` | fato lido: arr_01_talk_room |
-| 28 | 1 | cena | sts_std_arr_05_fox_talk.scene.json · `478` | fato lido: arr_05_tracking_device |
-| 29 | 1 | cena | sts_std_arr_05_fox_talk.scene.json · `73` | fato lido: arr_05_tracking_device |
-| 30 | 1 | cena | sts_std_arr_05_fox_talk.scene.json · `81` | fato lido: arr_05_tracking_device |
+| 28 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `478` | fato lido: arr_05_tracking_device |
+| 29 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `73` | fato lido: arr_05_tracking_device |
+| 30 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `81` | fato lido: arr_05_tracking_device |
 | 31 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `313` | fato lido: arr_12_pickup_shard |
 | 32 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `318` | fato lido: arr_12_pickup_shard |
 | 33 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `323` | fato lido: arr_12_pickup_shard |
@@ -468,7 +471,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1275 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1260 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
