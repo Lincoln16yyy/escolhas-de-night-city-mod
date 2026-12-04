@@ -3292,3 +3292,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | bd720750f2fa | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 8: menu:8. Nós: sts_cct_dtn_03_main_scene.scene.json #8. |
 | be46bb65bb54 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 419: menu:340, menu:419. Nós: sq024_04_city_race.scene.json #419. |
 | beb848f316b5 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 153: cena:136, menu:153. Nós: q110_06_the_mall_intro.scene.json #153. |
+
+## Lote 140 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| bf0abbc39c9f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 618: menu:365. Nós: q306_13_epilogue.scene.json #618. |
+| bfd4781450e5 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 16: cena:1931, cena:3165, cena:3748, cena:3751, cena:3773, cena:3833, menu:1231 e outros. Nós: q115_02b_ripperdoc_roof.scene.json #16. |
+| c027854544cf | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 9: menu:162, menu:58. Nós: sq012_08a_peralez_apartment.scene.json #9. |
+| c04db1cb82e8 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 556: cena:1372, cena:1591, cena:2353, cena:2967, cena:3619, cena:3623, cena:748 e outros. Nós: mq303_01_hook.scene.json #556. |
+| c1130c8b7486 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 198: cena:160, menu:225. Nós: sq021_04_randys_room.scene.json #198. |
+| c182cd7eab46 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 523: menu:518, menu:523. Nós: sq027_02_panam_and_santiago.scene.json #523. |
+| c1d8f6386659 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 711: menu:727. Nós: q101_08_takemura_v_room.scene.json #711. |
+| c20fbe66a839 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 7201: menu:7124, menu:7134, menu:7140, menu:7152, menu:7201. Nós: q303_02_nighthawks.scene.json #7201. |
+| c2554cbf8100 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 104: menu:191, menu:81. Nós: q005_05_hotel_fluff.scene.json #104. |
+| c28b49559e36 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 420: menu:1051, menu:1712, menu:466, menu:548, menu:603, menu:606. Nós: sq026_13_hiromi.scene.json #420. |
