@@ -1,29 +1,29 @@
 {
-  "marcados": 450,
+  "marcados": 453,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 251,
+    "sem consequência": 254,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 408
+    "grafo de cena": 411
   },
   "prioridade_original": {
     "1": 127,
     "2": 59,
-    "3": 264
+    "3": 267
   },
   "por_prioridade": {
     "1": 464,
-    "revisado_por_missao": 450,
+    "revisado_por_missao": 453,
     "2": 181,
-    "3": 958
+    "3": 955
   },
   "missoes": [
     {
@@ -160,6 +160,10 @@
     },
     {
       "missao": "Riders on the Storm",
+      "grupos": 4
+    },
+    {
+      "missao": "Rota de Rogue",
       "grupos": 4
     },
     {
@@ -300,10 +304,6 @@
     },
     {
       "missao": "Path of Glory",
-      "grupos": 1
-    },
-    {
-      "missao": "Rota de Rogue",
       "grupos": 1
     },
     {
