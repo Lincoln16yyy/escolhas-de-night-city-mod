@@ -3817,3 +3817,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | e240608b1938 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: menu:18, menu:4. Nós: voodoo_queen_default.scene.json #4. |
 | e5bf818895d8 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1246: menu:1125, menu:1246. Nós: mq000_01_apartment.scene.json #1246. |
 | e5ee44b50b48 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: hey_spr_medicstore_01.scene.json #6. |
+
+## Lote 175 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| e60c9939c9c9 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 145: menu:177. Nós: wat_lch_gunsmith_01.scene.json #145. |
+| e9f0b35f0b47 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 18: menu:18. Nós: wat_nid_clothingshop_01.scene.json #18. |
+| eb5c58cde927 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 36: cena:1405, cena:1431, menu:145, menu:36. Nós: judy_default.scene.json #36. |
+| eb7a8ce319fe | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: menu:5. Nós: wbr_jpn_food_01.scene.json #5. |
+| ebfb9a8ed729 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: cena:240, menu:225, menu:6. Nós: wbr_hil_foodshop_01.scene.json #6. |
+| ec4f75217a40 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: menu:4. Nós: wat_nid_medicstore_02.scene.json #4. |
+| ec6bc0aee997 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 76: menu:82. Nós: wat_kab_foodshop_02.scene.json #76. |
+| eec854369f67 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 9: cena:19. Nós: ue_metro_02_stations.scene.json #9. |
+| ef06f963aa23 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 195: cena:413, cena:5, cena:573, menu:201, menu:354. Nós: joss_default.scene.json #195. |
+| f09aa3d3a543 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 9: cena:180, cena:2, cena:225, cena:292, menu:9. Nós: padre_default.scene.json #9. |
