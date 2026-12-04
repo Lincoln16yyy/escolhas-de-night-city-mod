@@ -4322,3 +4322,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 264d4a51386d | 1 | sem consequência | Os tópicos de contexto retornam a 110. A opção que atualiza o diário e segue até 378 continua disponível. Nós: q112_00c_wakako.scene.json #110. |
 | 3768c31e4f86 | 1 | sem consequência | O tópico opcional retorna a 580 e registra a repetição da conversa. A opção de continuar até a decisão permanece disponível. Nós: sq011_08b_denny_henry.scene.json #580. |
 | 633b9bc1f649 | 1 | sem consequência | Os dois tópicos retornam a 28 com a mesma escrita de apresentação. A opção de avanço para 214 permanece disponível. Nós: sq026_01b_roof.scene.json #28. |
+
+## Lote 210 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 8f36daf7a883 | 1 | aguardando | Os tópicos retornam a 305. Uma escrita diferencial também aparece na fase de correções da missão. Falta verificar a finalidade da leitura nessa fase. Nós: mq017_streetkid_03_confront_thugs.scene.json #305. |
+| 079ba3b19673 | 1 | sem consequência | As perguntas retornam a 5333 e variam os tópicos sobre Slider nessa cena. A opção de avanço não depende desses fatos. Nós: q303_02_nighthawks.scene.json #5333. |
+| 2425739ecf8c | 1 | sem consequência | A pergunta retorna a 44 sem alterar fatos. O caminho de avanço depende do equipamento reunido, condição que a pergunta preserva. Nós: q203_04_delamain.scene.json #44. |
+| 31bae9d079b0 | 1 | aguardando | As perguntas retornam a 58. Uma grava o fato sobre Rick, que também aparece na cena da ligação. Falta conferir o efeito dessa leitura. Nós: q000_kid_01b_meet_your_fixer.scene.json #58. |
+| 53b4a8797b27 | 1 | sem consequência | Os dois tópicos retornam a 434 e compartilham o controle de gestos. A opção que atualiza o diário continua disponível. Nós: q202_05_convoy.scene.json #434. |
+| 5f559cf67321 | 1 | aguardando | Os dois avanços chegam aos mesmos destinos. Um tópico que retorna a 1409 escreve o fato de ajuda de Fingers. Falta conferir se as leituras na própria cena alteram o acesso a opções posteriores. Nós: q105_06b_fingers_interrogation.scene.json #1409. |
+| 61b118362380 | 1 | aguardando | A opção de contexto retorna a 1020, mas escreve um fato também presente em duas conversas posteriores com Alt. Falta comparar as leituras nesses recursos. Nós: q110_14_alt.scene.json #1020. |
+| 61f8a68b3d04 | 1 | sem consequência | As três variantes que avançam compartilham as ações de diário e chegam a 359. O tópico opcional retorna a 332 sem gravar fatos. Nós: sq011_07b_thugs.scene.json #332. |
+| 68f4b81c238a | 1 | sem consequência | A pergunta retorna a 17 e grava fatos usados na própria conversa. A opção que segue a 36 continua disponível. Nós: sq012_05a_sex_shop.scene.json #17. |
+| 6b11fff6752b | 1 | sem consequência | As perguntas retornam a 1000 e gravam apenas os tópicos da conversa. A saída que atualiza o diário e segue a 7522 permanece disponível. Nós: sq025_05_scan.scene.json #1000. |

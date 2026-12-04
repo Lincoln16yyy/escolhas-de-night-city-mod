@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1072**.
+Grupos com veredito de missão (sem prioridade): **1078**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1072** (`revisado_por_missao`).
-- Prioridade 1: **279**; 2: **108**; 3: **557**; revisado_por_missao: **1072**.
+- Grupos marcados por veredito de missão: **1078** (`revisado_por_missao`).
+- Prioridade 1: **274**; 2: **107**; 3: **557**; revisado_por_missao: **1078**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 814 |
+| sem consequência | 820 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -142,23 +142,23 @@ muda depois de descontado o roteamento de mensagens.
 | Lucretia My Reflection | 32 |
 | Tapeworm | 23 |
 | Ghost Town | 20 |
+| I Fought the Law | 20 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 19 |
-| I Fought the Law | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 18 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 18 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 17 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
+| The Damned / You Know My Name | 16 |
 | Who Wants to Live Forever | 16 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 15 |
-| The Damned / You Know My Name | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 14 |
 | The Hunt | 14 |
 | Dream On | 13 |
 | The Pickup | 13 |
-| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 11 |
+| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 12 |
 | Following the River | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
@@ -210,6 +210,7 @@ muda depois de descontado o roteamento de mensagens.
 | Spellbound | 4 |
 | mq009 | 4 |
 | q201 | 4 |
+| All Along the Watchtower | 3 |
 | Big in Japan | 3 |
 | Boat Drinks | 3 |
 | Breaking News / Gig: Breaking News | 3 |
@@ -217,13 +218,14 @@ muda depois de descontado o roteamento de mensagens.
 | Hippocratic Oath | 3 |
 | I'll Fly Away | 3 |
 | KOLD MIRAGE | 3 |
+| Path of Glory | 3 |
 | Sinnerman | 3 |
 | Violence | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
-| All Along the Watchtower | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
+| Don't Lose Your Mind / Epistrophy / Epistrophy: Badlands / Epistrophy: Coastview / Epistrophy: North Oak / Epistrophy: Northside / Epistrophy: Rancho Coronado / Epistrophy: The Glen / Epistrophy: Wellsprings / Human Nature / Tune Up | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
@@ -237,7 +239,6 @@ muda depois de descontado o roteamento de mensagens.
 | Lightning Breaks / Life During Wartime | 2 |
 | Monster Hunt | 2 |
 | On a Tight Leash | 2 |
-| Path of Glory | 2 |
 | Raymond Chandler Evening | 2 |
 | Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash | 2 |
 | Send in the Clowns | 2 |
@@ -256,7 +257,6 @@ muda depois de descontado o roteamento de mensagens.
 | Cuckoo's Nest | 1 |
 | Dirty Biz | 1 |
 | Dog Eat Dog / Hole in the Sky / Spider and the Fly | 1 |
-| Don't Lose Your Mind / Epistrophy / Epistrophy: Badlands / Epistrophy: Coastview / Epistrophy: North Oak / Epistrophy: Northside / Epistrophy: Rancho Coronado / Epistrophy: The Glen / Epistrophy: Wellsprings / Human Nature / Tune Up | 1 |
 | Double Life | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
@@ -396,7 +396,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 77 | 1 | cena | q201_06_cabin_day_8_to_29.scene.json · `2407` | fato lido: q201_mirror_on |
 | 78 | 1 | cena | q201_08_cabin_day_30_takemura.scene.json · `154` | fato lido: q201_earth |
 | 79 | 1 | cena | q203_04_delamain.scene.json · `120` | fato lido: q203_fact_begin_emmerick_texting |
-| 80 | 1 | cena | q203_04_delamain.scene.json · `44` | fato lido: q203_v_departs_with_delamain |
+| 80 | revisado_por_missao | cena | q203_04_delamain.scene.json · `44` | fato lido: q203_v_departs_with_delamain |
 | 81 | 1 | cena | q204_05_buying_guitar.scene.json · `16` | item |
 | 82 | 1 | cena | q204_05_buying_guitar.scene.json · `17` | item |
 | 83 | revisado_por_missao | cena | q204_08_farewell.scene.json · `9` | item |
@@ -502,7 +502,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 944 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 938 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
