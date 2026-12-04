@@ -2668,3 +2668,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 1cba8da75765 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq026_08_plan.scene.json #1128. |
 | 1cfdf62f5444 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq030_05_lake_test.scene.json #51. |
 | 1d5654219edf | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_09c_songbird_escape_combat.scene.json #38. |
+
+## Lote 101 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 1debcd9a72b6 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: mq055_03_japantown.scene.json #126. |
+| 1e1968396ab7 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q202_05_convoy.scene.json #1185. |
+| 1e1fb9ee8c77 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq018_03d_barman.scene.json #7. |
+| 1e5aeb95f972 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_01_briefing.scene.json #13. |
+| 1ea005aa1646 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sts_ep1_13_fiona.scene.json #24. |
+| 1f9469847e55 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq012_08a_peralez_apartment.scene.json #66. |
+| 1fdf14a74835 | 1 | aguardando | A ação sobre item exige distinguir concessão ou perda permanente de uso temporário ou processamento. Nós: sq017_08_club_outside.scene.json #414. |
+| 2006ec5037c3 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q204_05_buying_guitar.scene.json #1679. |
+| 204bee22fae8 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_04e_alex_heart_to_heart.scene.json #2007. |
+| 20ab544aee79 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q105_06a_fingers_escape.scene.json #787. |
