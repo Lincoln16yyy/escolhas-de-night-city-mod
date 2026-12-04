@@ -1,12 +1,12 @@
 {
-  "marcados": 843,
+  "marcados": 853,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 585,
+    "sem consequência": 595,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 131
+    "família": 141
   },
   "prioridade_original": {
-    "1": 220,
-    "2": 111,
-    "3": 512
+    "1": 224,
+    "2": 112,
+    "3": 517
   },
   "por_prioridade": {
-    "1": 340,
-    "revisado_por_missao": 843,
-    "2": 129,
-    "3": 704
+    "1": 336,
+    "revisado_por_missao": 853,
+    "2": 128,
+    "3": 699
   },
   "missoes": [
     {
@@ -107,6 +107,10 @@
       "grupos": 9
     },
     {
+      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
+      "grupos": 9
+    },
+    {
       "missao": "Love Like Fire / Playing for Time",
       "grupos": 9
     },
@@ -143,10 +147,6 @@
       "grupos": 7
     },
     {
-      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
-      "grupos": 7
-    },
-    {
       "missao": "Prólogo e treinamento",
       "grupos": 7
     },
@@ -165,6 +165,10 @@
     {
       "missao": "Where is My Mind?",
       "grupos": 7
+    },
+    {
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "grupos": 6
     },
     {
       "missao": "Beat on the Brat",
@@ -204,10 +208,6 @@
     },
     {
       "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
-      "grupos": 5
-    },
-    {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
       "grupos": 5
     },
     {
@@ -339,6 +339,10 @@
       "grupos": 2
     },
     {
+      "missao": "Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion",
+      "grupos": 2
+    },
+    {
       "missao": "Bring Me the Head of Gustavo Orta",
       "grupos": 2
     },
@@ -364,6 +368,10 @@
     },
     {
       "missao": "Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On",
+      "grupos": 2
+    },
+    {
+      "missao": "Gig: The Man Who Killed Jason Foreman / The Man Who Killed Jason Foreman",
       "grupos": 2
     },
     {
@@ -431,6 +439,10 @@
       "grupos": 2
     },
     {
+      "missao": "Things Done Changed / Who Wants to Live Forever",
+      "grupos": 2
+    },
+    {
       "missao": "Who Wants to Live Forever / Things Done Changed",
       "grupos": 2
     },
@@ -452,10 +464,6 @@
     },
     {
       "missao": "Backs Against the Wall",
-      "grupos": 1
-    },
-    {
-      "missao": "Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion",
       "grupos": 1
     },
     {
@@ -499,6 +507,10 @@
       "grupos": 1
     },
     {
+      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
+      "grupos": 1
+    },
+    {
       "missao": "From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy",
       "grupos": 1
     },
@@ -507,7 +519,15 @@
       "grupos": 1
     },
     {
+      "missao": "Gig: Tyger and Vulture / Tyger and Vulture",
+      "grupos": 1
+    },
+    {
       "missao": "Goodbye, Night City",
+      "grupos": 1
+    },
+    {
+      "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
       "grupos": 1
     },
     {
@@ -536,10 +556,6 @@
     },
     {
       "missao": "The Pickup / Venus in Furs",
-      "grupos": 1
-    },
-    {
-      "missao": "Things Done Changed / Who Wants to Live Forever",
       "grupos": 1
     },
     {

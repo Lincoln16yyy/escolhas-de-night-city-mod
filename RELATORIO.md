@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **843**.
+Grupos com veredito de missão (sem prioridade): **853**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **843** (`revisado_por_missao`).
-- Prioridade 1: **340**; 2: **129**; 3: **704**; revisado_por_missao: **843**.
+- Grupos marcados por veredito de missão: **853** (`revisado_por_missao`).
+- Prioridade 1: **336**; 2: **128**; 3: **699**; revisado_por_missao: **853**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 585 |
+| sem consequência | 595 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -155,6 +155,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Damned / You Know My Name | 11 |
 | Rádio Growl | 10 |
 | Heaviest of Hearts | 9 |
+| I Walk the Line / M'ap Tann Pèlen / Transmission | 9 |
 | Love Like Fire / Playing for Time | 9 |
 | The Information | 9 |
 | Desperate Measures | 8 |
@@ -164,12 +165,12 @@ muda depois de descontado o roteamento de mensagens.
 | The Heist | 8 |
 | Cadeia de Brendan | 7 |
 | Following the River | 7 |
-| I Walk the Line / M'ap Tann Pèlen / Transmission | 7 |
 | Prólogo e treinamento | 7 |
 | Riders on the Storm | 7 |
 | Rota dos Aldecaldos | 7 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 7 |
 | Where is My Mind? | 7 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 6 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
@@ -180,7 +181,6 @@ muda depois de descontado o roteamento de mensagens.
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 5 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 5 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Dream On | 5 |
@@ -213,6 +213,7 @@ muda depois de descontado o roteamento de mensagens.
 | Violence | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
+| Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
@@ -220,6 +221,7 @@ muda depois de descontado o roteamento de mensagens.
 | Fortunate Son | 2 |
 | Full Disclosure | 2 |
 | Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On | 2 |
+| Gig: The Man Who Killed Jason Foreman / The Man Who Killed Jason Foreman | 2 |
 | Going-away Party | 2 |
 | I'll Fly Away | 2 |
 | Lightning Breaks / Life During Wartime | 2 |
@@ -236,13 +238,13 @@ muda depois de descontado o roteamento de mensagens.
 | The Ballad of Buck Ravers | 2 |
 | The Highwayman | 2 |
 | The Man Who Killed Jason Foreman | 2 |
+| Things Done Changed / Who Wants to Live Forever | 2 |
 | Who Wants to Live Forever / Things Done Changed | 2 |
 | Woman of La Mancha | 2 |
 | q004 | 2 |
 | sts_wat_nid_01 | 2 |
 | All Along the Watchtower | 1 |
 | Backs Against the Wall | 1 |
-| Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 1 |
 | Burning Desire | 1 |
 | Cuckoo's Nest | 1 |
 | Dazed and Confused / Get It Together | 1 |
@@ -253,9 +255,12 @@ muda depois de descontado o roteamento de mensagens.
 | Double Life | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
+| For Whom the Bell Tolls / Knockin' on Heaven's Door | 1 |
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 1 |
 | Gig: Roads to Redemption / Roads to Redemption | 1 |
+| Gig: Tyger and Vulture / Tyger and Vulture | 1 |
 | Goodbye, Night City | 1 |
+| I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 1 |
 | Jeopardy | 1 |
 | Last Caress / Totalimmortal | 1 |
 | Life's Work | 1 |
@@ -263,7 +268,6 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Reed em Phantom Liberty | 1 |
 | The Lord Giveth and Taketh Away | 1 |
 | The Pickup / Venus in Furs | 1 |
-| Things Done Changed / Who Wants to Live Forever | 1 |
 | Upgrade U | 1 |
 | Waiting for Dodger | 1 |
 | Wakako's Favorite | 1 |
@@ -350,7 +354,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 44 | revisado_por_missao | cena | sts_wat_nid_01_hal.scene.json · `15` | fato lido: nid_01_lie |
 | 45 | 1 | cena | sts_wat_nid_01_hal.scene.json · `67` | fato lido: nid_01_hal_rescued |
 | 46 | 1 | cena | sts_wat_nid_01_lizzie.scene.json · `110` | fato lido: nid_01_weak |
-| 47 | 1 | cena | sts_wbr_hil_07.scene.json · `178` | fato lido: hil_07_paid |
+| 47 | revisado_por_missao | cena | sts_wbr_hil_07.scene.json · `178` | fato lido: hil_07_paid |
 | 48 | 1 | cena | sts_wbr_jpn_01_alex.scene.json · `22` | fato lido: jpn_01_know_alex, jpn_01_trunk_open |
 | 49 | 1 | cena | sts_wbr_jpn_01_meeting_sergei.scene.json · `8` | fato lido: jpn_01_garage_open, jpn_01_sergei_moves |
 | 50 | revisado_por_missao | cena | sts_wbr_jpn_05_ren_cheng.scene.json · `212` | fato lido: jpn_05_nam_endings |
@@ -489,7 +493,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1173 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1163 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

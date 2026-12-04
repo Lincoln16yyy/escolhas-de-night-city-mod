@@ -3932,3 +3932,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | bbff867bd5f7 | 1 | sem consequência | A pergunta retorna ao nó 87. A opção de seguir o briefing permanece disponível e atualiza os objetivos de falar e pegar o scanner. Nós: sq025_04_briefing.scene.json #87. |
 | be46bb65bb54 | 1 | sem consequência | A fala de contexto retorna a 419. A opção de avanço preserva a atualização do objetivo e leva a 340. Nós: sq024_04_city_race.scene.json #419. |
 | c548f9e8badb | 1 | sem consequência | A pergunta secundária retorna a 63; a opção que registra as direções e segue a 22 permanece disponível. Nós: mq029_01_james.scene.json #63. |
+
+## Lote 184 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 9bcfb6be3691 | 1 | sem consequência | As opções de contexto retornam ao menu sem gravação de fato, alteração de objetivo ou concessão de item. As opções de avanço continuam disponíveis e têm as mesmas ações e destinos no recorte. Nós: 178 → cena:187. Nós: sts_wbr_hil_07.scene.json #178. |
+| ac389f3d99f9 | 1 | sem consequência | As três respostas executam o mesmo conjunto de ações de diário e fatos. Duas podem avançar ao nó 245, e a opção de contexto volta ao nó 235, onde o avanço continua disponível. Nós: q305_06b_bunker_intro.scene.json #235. |
+| b36908034044 | 1 | sem consequência | Os comentários retornam ao nó 77 sem alterar fatos. A opção disponível que avança segue a 178 e registra que o agente foi notado. Nós: q110_08b_truck.scene.json #77. |
+| beb848f316b5 | 1 | sem consequência | A pergunta opcional retorna ao nó 153 sem alterar fatos. A instrução que avança permanece disponível e segue para a saída 136. Nós: q110_06_the_mall_intro.scene.json #153. |
+| dc252d7a7180 | 1 | sem consequência | As opções de contexto retornam ao menu sem gravação de fato, alteração de objetivo ou concessão de item. As opções de avanço continuam disponíveis e têm as mesmas ações e destinos no recorte. Nós: 812 → menu:146, menu:2618. Nós: q105_05_fingers_enter.scene.json #812. |
+| ea223b55a3c2 | 1 | sem consequência | A pergunta opcional volta ao nó 7. A opção de avanço para 19 permanece disponível e não há diferença de ação de missão neste recorte. Nós: sq017_03_freeway_drive.scene.json #7. |
+| 0f99da98b040 | 1 | sem consequência | As opções de contexto retornam ao menu sem gravação de fato, alteração de objetivo ou concessão de item. As opções de avanço continuam disponíveis e têm as mesmas ações e destinos no recorte. Nós: 459 → menu:479. Nós: sts_ep1_03_mourner.scene.json #459. |
+| 27704cdc4f72 | 1 | sem consequência | As opções de contexto retornam ao menu sem gravação de fato, alteração de objetivo ou concessão de item. As opções de avanço continuam disponíveis e têm as mesmas ações e destinos no recorte. Nós: 479 → menu:663. Nós: sts_ep1_03_mourner.scene.json #479. |
+| 4af0dbec816e | 1 | sem consequência | As opções de contexto retornam ao menu sem gravação de fato, alteração de objetivo ou concessão de item. As opções de avanço continuam disponíveis e têm as mesmas ações e destinos no recorte. Nós: 132 → cena:2, cena:471. Nós: q115_02c_holocalls.scene.json #132. |
+| 8c1b74faf414 | 1 | sem consequência | As opções de contexto retornam ao menu sem gravação de fato, alteração de objetivo ou concessão de item. As opções de avanço continuam disponíveis e têm as mesmas ações e destinos no recorte. Nós: 1097 → menu:1101. Nós: q307_06_viktor.scene.json #1097. |
