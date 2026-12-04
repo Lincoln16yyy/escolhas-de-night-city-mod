@@ -1,12 +1,12 @@
 {
-  "marcados": 986,
+  "marcados": 993,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 728,
+    "sem consequência": 735,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 274
+    "família": 281
   },
   "prioridade_original": {
-    "1": 256,
-    "2": 124,
-    "3": 606
+    "1": 260,
+    "2": 125,
+    "3": 608
   },
   "por_prioridade": {
-    "1": 304,
-    "revisado_por_missao": 986,
-    "2": 116,
-    "3": 610
+    "1": 300,
+    "revisado_por_missao": 993,
+    "2": 115,
+    "3": 608
   },
   "missoes": [
     {
@@ -91,6 +91,10 @@
       "grupos": 14
     },
     {
+      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
+      "grupos": 13
+    },
+    {
       "missao": "The Damned / You Know My Name",
       "grupos": 13
     },
@@ -139,10 +143,6 @@
       "grupos": 9
     },
     {
-      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
-      "grupos": 9
-    },
-    {
       "missao": "Riders on the Storm",
       "grupos": 9
     },
@@ -187,6 +187,10 @@
       "grupos": 8
     },
     {
+      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
+      "grupos": 7
+    },
+    {
       "missao": "Cadeia de Brendan",
       "grupos": 7
     },
@@ -197,10 +201,6 @@
     {
       "missao": "Rota dos Aldecaldos",
       "grupos": 7
-    },
-    {
-      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
-      "grupos": 6
     },
     {
       "missao": "Beat on the Brat",
@@ -276,6 +276,10 @@
     },
     {
       "missao": "Belly of the Beast / Forward to Death / We Gotta Live Together",
+      "grupos": 4
+    },
+    {
+      "missao": "Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion",
       "grupos": 4
     },
     {
@@ -356,10 +360,6 @@
     },
     {
       "missao": "A Day In The Life",
-      "grupos": 2
-    },
-    {
-      "missao": "Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion",
       "grupos": 2
     },
     {

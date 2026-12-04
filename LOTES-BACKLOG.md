@@ -4187,3 +4187,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 06d4e573122d | 1 | aguardando | Cinco tópicos retornam a 1420. A sexta opção pode sair para 839, 1481 ou 1746, e a assinatura inclui um fato sobre mensagens de Ronald. Falta seguir as leituras nas saídas. Nós: q302_05_bar.scene.json #1420. |
 | 3a3fb42dcea3 | 1 | aguardando | O fato de contexto do voo só aparece na própria cena. O efeito de embriaguez também é lido pela fase persistente. Falta fechar a duração e o alcance dessa alteração. Nós: q113_05_av_flight.scene.json #38. |
 | 8501b7c5f67b | 1 | aguardando | As duas opções retornam a 4515. Uma aciona o diagnóstico e o fato também aparece na fase do encontro. Falta verificar se a leitura da fase serve apenas à apresentação. Nós: q306_01_ride_to_spaceport.scene.json #4515. |
+
+## Lote 201 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 6f42bd95fed9 | 1 | aguardando | Os dois caminhos de avanço chegam aos mesmos nós de concessão 1624 e 2980. Os dois tópicos retornam ao próprio menu. As ações de diário anteriores à concessão diferem e ainda precisam ser comparadas. Nós: sq011_07a_royce.scene.json #427. |
+| 27de6b1d7f92 | 1 | aguardando | As opções 3437637037442600960 e 3945128037917265920 chegam ao nó 1201 em fases diferentes da decodificação. A primeira exige o componente pronto para conversa. A segunda exige a decodificação em andamento. Falta confirmar o efeito das demais saídas. Nós: wat_kab_netrunner_01.scene.json #779. |
+| 9821700143ec | 4 | sem consequência | Os quatro menus do tutorial têm os mesmos destinos por opção. A escrita diferencial controla o bloqueio de salvamento durante o tutorial, e as fases de saída zeram o fato. Nós: q000_vr_tutorial.scene.json #10383, q000_vr_tutorial.scene.json #10682, q000_vr_tutorial.scene.json #10792, q000_vr_tutorial.scene.json #142. |
+| 83a74df7485d | 1 | sem consequência | As duas opções chegam ao final 2 com a mesma escrita de missão 4868. Os nós diferentes alternam a iluminação da cena e encerram animações específicas. Nós: q305_07_brain_hack.scene.json #2302. |
+| 84b26ceea70f | 1 | aguardando | Uma opção abre o nó 1062. A outra executa a atualização de diário 1497 e pode encerrar a cena. Falta rastrear a saída de 1062 para confirmar a equivalência. Nós: q202_05_convoy.scene.json #1047. |
+| 86f4b08beb2f | 1 | sem consequência | Uma opção passa antes pelo menu 3148. As duas saídas desse menu executam as mesmas ações do diário que a resposta direta e chegam a 4818. Nós: q305_04_pre_ambush_meeting.scene.json #3141. |
+| 87714ae73d5f | 1 | sem consequência | As opções de avanço passam pelos menus 776 e 779. As quatro continuações compartilham o nó 438 e chegam a 311 ou 850. A pergunta retorna a 760. Nós: sq031_01d_smack_rogue.scene.json #760. |
+| 8a9163d0f37c | 1 | aguardando | Uma opção retorna a 1748 sem escrita. A outra alcança cinco menus e atualiza fatos de tópicos da visita. Falta verificar se algum desses destinos altera o conteúdo da visita. Nós: mq055_03_japantown.scene.json #1748. |
+| 8e0d2e67ad7b | 1 | aguardando | As duas falas convergem em 972 ou 987. Somente uma grava a localização do alvo no nó 1030. Falta verificar como a fase do gig consome esse fato. Nós: sts_wat_kab_07_prostitute_group.scene.json #951. |
+| 8ebe251e543e | 1 | aguardando | O caminho condicional segue a 587. A outra opção pode alcançar dez menus, incluindo o de origem, e escreve fatos de avanço. Falta comparar as etapas disponíveis nas duas rotas. Nós: q105_03a_dollhouse_manager.scene.json #1217. |

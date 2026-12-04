@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **986**.
+Grupos com veredito de missão (sem prioridade): **993**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **986** (`revisado_por_missao`).
-- Prioridade 1: **304**; 2: **116**; 3: **610**; revisado_por_missao: **986**.
+- Grupos marcados por veredito de missão: **993** (`revisado_por_missao`).
+- Prioridade 1: **300**; 2: **115**; 3: **608**; revisado_por_missao: **993**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 728 |
+| sem consequência | 735 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -151,6 +151,7 @@ muda depois de descontado o roteamento de mensagens.
 | Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 14 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 13 |
 | The Damned / You Know My Name | 13 |
 | The Hunt | 13 |
 | The Pickup | 13 |
@@ -163,7 +164,6 @@ muda depois de descontado o roteamento de mensagens.
 | The Information | 10 |
 | Heaviest of Hearts | 9 |
 | Love Like Fire / Playing for Time | 9 |
-| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 9 |
 | Riders on the Storm | 9 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 9 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 8 |
@@ -175,10 +175,10 @@ muda depois de descontado o roteamento de mensagens.
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | New Dawn Fades | 8 |
 | Where is My Mind? | 8 |
+| A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 7 |
 | Cadeia de Brendan | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
-| A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 6 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
@@ -198,6 +198,7 @@ muda depois de descontado o roteamento de mensagens.
 | Shot by Both Sides | 5 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 5 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 4 |
+| Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 4 |
 | Dazed and Confused / Get It Together | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
@@ -218,7 +219,6 @@ muda depois de descontado o roteamento de mensagens.
 | Violence | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
-| Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
@@ -501,7 +501,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1030 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1023 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
