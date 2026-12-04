@@ -519,3 +519,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 153: 965 famílias restantes, 1 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 158: 962 famílias restantes, 4 grupos fechados nesta rodada, 0 dicas novas.
+
+- Após o lote 163: 962 famílias restantes, 4 grupos fechados nesta rodada, 0 dicas novas.
