@@ -1,12 +1,12 @@
 {
-  "marcados": 1085,
+  "marcados": 1092,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 827,
+    "sem consequência": 834,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 373
+    "família": 380
   },
   "prioridade_original": {
-    "1": 289,
-    "2": 136,
-    "3": 660
+    "1": 292,
+    "2": 138,
+    "3": 662
   },
   "por_prioridade": {
-    "revisado_por_missao": 1085,
-    "1": 271,
-    "2": 104,
-    "3": 556
+    "revisado_por_missao": 1092,
+    "1": 268,
+    "2": 102,
+    "3": 554
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 124
+      "grupos": 125
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -51,20 +51,20 @@
       "grupos": 23
     },
     {
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "grupos": 20
+    },
+    {
+      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
+      "grupos": 20
+    },
+    {
       "missao": "Ghost Town",
       "grupos": 20
     },
     {
       "missao": "I Fought the Law",
       "grupos": 20
-    },
-    {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
-      "grupos": 19
-    },
-    {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
-      "grupos": 19
     },
     {
       "missao": "Play It Safe / Search and Destroy",
@@ -267,6 +267,10 @@
       "grupos": 5
     },
     {
+      "missao": "Dazed and Confused / Get It Together",
+      "grupos": 5
+    },
+    {
       "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
       "grupos": 5
     },
@@ -283,16 +287,16 @@
       "grupos": 5
     },
     {
+      "missao": "Run This Town",
+      "grupos": 5
+    },
+    {
       "missao": "Shot by Both Sides",
       "grupos": 5
     },
     {
       "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
       "grupos": 5
-    },
-    {
-      "missao": "Dazed and Confused / Get It Together",
-      "grupos": 4
     },
     {
       "missao": "Dogtown Saints",
@@ -308,10 +312,6 @@
     },
     {
       "missao": "Phantom Liberty (quest)",
-      "grupos": 4
-    },
-    {
-      "missao": "Run This Town",
       "grupos": 4
     },
     {
@@ -503,6 +503,10 @@
       "grupos": 1
     },
     {
+      "missao": "Changes",
+      "grupos": 1
+    },
+    {
       "missao": "Cuckoo's Nest",
       "grupos": 1
     },
@@ -528,6 +532,10 @@
     },
     {
       "missao": "Fifth Column / Gig: Fifth Column",
+      "grupos": 1
+    },
+    {
+      "missao": "Gig: Monster Hunt / Monster Hunt",
       "grupos": 1
     },
     {

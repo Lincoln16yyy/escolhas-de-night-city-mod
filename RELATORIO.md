@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1085**.
+Grupos com veredito de missão (sem prioridade): **1092**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1085** (`revisado_por_missao`).
-- Prioridade 1: **271**; 2: **104**; 3: **556**; revisado_por_missao: **1085**.
+- Grupos marcados por veredito de missão: **1092** (`revisado_por_missao`).
+- Prioridade 1: **268**; 2: **102**; 3: **554**; revisado_por_missao: **1092**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 827 |
+| sem consequência | 834 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,15 +136,15 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 124 |
+| Cena sem código de missão | 125 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
 | Tapeworm | 23 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 20 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 20 |
 | Ghost Town | 20 |
 | I Fought the Law | 20 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 19 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 19 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 17 |
@@ -195,18 +195,18 @@ muda depois de descontado o roteamento de mensagens.
 | The Prophet's Song | 6 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
+| Dazed and Confused / Get It Together | 5 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 5 |
 | Killing In The Name | 5 |
 | Love Rollercoaster | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
+| Run This Town | 5 |
 | Shot by Both Sides | 5 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 5 |
-| Dazed and Confused / Get It Together | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
-| Run This Town | 4 |
 | Spellbound | 4 |
 | mq009 | 4 |
 | q201 | 4 |
@@ -254,6 +254,7 @@ muda depois de descontado o roteamento de mensagens.
 | sts_wat_nid_01 | 2 |
 | Backs Against the Wall | 1 |
 | Burning Desire | 1 |
+| Changes | 1 |
 | Cuckoo's Nest | 1 |
 | Dirty Biz | 1 |
 | Dog Eat Dog / Hole in the Sky / Spider and the Fly | 1 |
@@ -261,6 +262,7 @@ muda depois de descontado o roteamento de mensagens.
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
 | Fifth Column / Gig: Fifth Column | 1 |
+| Gig: Monster Hunt / Monster Hunt | 1 |
 | Gig: No Fixers / No Fixers | 1 |
 | Gig: Occupational Hazard / Occupational Hazard | 1 |
 | Gig: Olive Branch / Olive Branch | 1 |
@@ -376,7 +378,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 56 | 1 | cena | wat_kab_foodshop_02.scene.json · `21` | fato lido: q004_meet_evelyn_scene |
 | 57 | 1 | cena | wat_kab_foodshop_02.scene.json · `76` | recompensa |
 | 58 | 1 | cena | wat_kab_foodshop_04.scene.json · `20` | fato lido: wat_kab_04_drinking_active |
-| 59 | 1 | cena | wat_kab_foodshop_04.scene.json · `394` | fato lido: wat_kab_04_drinking_active |
+| 59 | revisado_por_missao | cena | wat_kab_foodshop_04.scene.json · `394` | fato lido: wat_kab_04_drinking_active |
 | 60 | 1 | cena | wat_kab_foodshop_04.scene.json · `5` | fato lido: wat_kab_04_drinking_active |
 | 61 | 1 | cena | wat_kab_foodshop_04.scene.json · `532` | fato lido: wat_kab_04_drinking_active |
 | 62 | 1 | cena | wat_kab_netrunner_01.scene.json · `183` | fato lido: q305_yoko_despawn_block |
@@ -503,7 +505,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 931 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 924 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

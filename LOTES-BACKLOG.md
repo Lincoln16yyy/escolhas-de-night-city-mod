@@ -4352,3 +4352,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 5fa84f941a9c | 1 | sem consequência | A pergunta retorna a 134 e escreve o marcador local de olhar. A opção de ajudar permanece disponível e avança a 73. Nós: mq006_01_intro.scene.json #134. |
 | 61b118362380 | 1 | sem consequência | Os tópicos retornam a 1020. A escrita do controle de fala é restaurada na mesma opção. As leituras nas cenas posteriores controlam a apresentação e não alcançam ações de missão. Nós: q110_14_alt.scene.json #1020. |
 | 6a45ee0d4500 | 1 | sem consequência | Os três tópicos retornam a 61 e compartilham a escrita 1101. A opção que atualiza o diário também executa 1101 e continua disponível. Nós: q000_corpo_02_to_elevators.scene.json #61. |
+
+## Lote 212 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| a88891a2e424 | 1 | sem consequência | Os três tópicos retornam a 605. A única escrita dos tópicos registra a conversa e não modifica as condições que liberam a obtenção do item. Nós: q105_04c_braindance_dealer.scene.json #605. |
+| e5096a0e0315 | 1 | sem consequência | As duas respostas de avanço compartilham as ações de missão. O comentário retorna a 1228. A leitura no nó 1259 muda a movimentação, mas preserva o diário e o destino 2013. Nós: q304_04d_shard_pickup.scene.json #1228. |
+| f2ef00cf919c | 1 | sem consequência | As três falas de contexto retornam a 514 e os dois fatos controlam tópicos do mesmo menu. A opção que segue a 412 permanece disponível. Nós: q116_05_mikoshi.scene.json #514. |
+| 9c0727602baf | 1 | sem consequência | As opções de contexto e bebida retornam a 394. O fato sobre o atendente só aparece nesse recurso. A opção que encerra a sessão segue a 20. Nós: wat_kab_foodshop_04.scene.json #394. |
+| d6cee4940245 | 1 | aguardando | A pergunta retorna a 57. O fato extra é consultado no menu 33 de uma cena posterior, que alcança 24 ou 72. Falta verificar a continuação desses nós. Nós: mq009_01_hook.scene.json #57. |
+| 24bf7357bc62 | 1 | sem consequência | A pergunta retorna a 21 e apenas consulta uma condição. A opção que atualiza o diário e segue a 40 continua disponível. Nós: mq304_06_kurts_wake.scene.json #21. |
+| 6b90ed677672 | 1 | aguardando | As opções de avanço compartilham os mesmos destinos. A pergunta especial volta a 2450 e escreve o fato do e-mail de Fiona, também presente em duas fases do contrato. Falta rastrear as condições dessas fases. Nós: sts_ep1_13_v_auction.scene.json #2450. |
+| 6f6b75dfe722 | 1 | sem consequência | Os dois tópicos retornam a 1656. O marcador de dúvida é local e não altera o fato que controla a continuação para 748 ou 855. Nós: mq303_01_hook.scene.json #1656. |
+| 7374bce0a7ee | 1 | aguardando | O comentário retorna a 1622, mas o fato associado também é lido por Takemura no nó 1607. Os caminhos compartilham o destino 565 e o diário, com ações distintas de personagem. Falta verificar essas diferenças. Nós: q112_03_reconnaissance.scene.json #1622. |
+| 8e0d2e67ad7b | 1 | sem consequência | As duas falas convergem em 972 ou 987. A escrita de localização no nó 1030 não tem leitura indexada em cenas ou fases. Nós: sts_wat_kab_07_prostitute_group.scene.json #951. |
