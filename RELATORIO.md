@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **978**.
+Grupos com veredito de missão (sem prioridade): **983**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **978** (`revisado_por_missao`).
-- Prioridade 1: **304**; 2: **116**; 3: **618**; revisado_por_missao: **978**.
+- Grupos marcados por veredito de missão: **983** (`revisado_por_missao`).
+- Prioridade 1: **304**; 2: **116**; 3: **613**; revisado_por_missao: **983**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 720 |
+| sem consequência | 725 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,11 +136,11 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 103 |
+| Cena sem código de missão | 106 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
-| Tapeworm | 22 |
+| Tapeworm | 23 |
 | Ghost Town | 20 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 19 |
 | I Fought the Law | 19 |
@@ -189,6 +189,7 @@ muda depois de descontado o roteamento de mensagens.
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
+| Things Done Changed / Who Wants to Live Forever | 6 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 5 |
@@ -196,7 +197,6 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 5 |
-| Things Done Changed / Who Wants to Live Forever | 5 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 4 |
 | Dazed and Confused / Get It Together | 4 |
 | Dogtown Saints | 4 |
@@ -501,7 +501,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1038 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1033 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

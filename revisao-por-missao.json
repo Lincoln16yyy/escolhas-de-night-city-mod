@@ -1,12 +1,12 @@
 {
-  "marcados": 978,
+  "marcados": 983,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 720,
+    "sem consequência": 725,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 266
+    "família": 271
   },
   "prioridade_original": {
     "1": 256,
     "2": 124,
-    "3": 598
+    "3": 603
   },
   "por_prioridade": {
     "1": 304,
-    "revisado_por_missao": 978,
+    "revisado_por_missao": 983,
     "2": 116,
-    "3": 618
+    "3": 613
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 103
+      "grupos": 106
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -48,7 +48,7 @@
     },
     {
       "missao": "Tapeworm",
-      "grupos": 22
+      "grupos": 23
     },
     {
       "missao": "Ghost Town",
@@ -243,6 +243,10 @@
       "grupos": 6
     },
     {
+      "missao": "Things Done Changed / Who Wants to Live Forever",
+      "grupos": 6
+    },
+    {
       "missao": "Balls to the Wall",
       "grupos": 5
     },
@@ -268,10 +272,6 @@
     },
     {
       "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
-      "grupos": 5
-    },
-    {
-      "missao": "Things Done Changed / Who Wants to Live Forever",
       "grupos": 5
     },
     {

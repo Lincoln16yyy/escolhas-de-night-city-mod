@@ -4157,3 +4157,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 528cc3087555 | 1 | aguardando | A pergunta retorna a 149, e a conclusão avança a 182. O fato da conclusão também aparece em outra cena. Falta confirmar a consequência dessa referência. Nós: sq032_07_finale.scene.json #149. |
 | 74872e30465d | 1 | aguardando | As duas respostas disparam a mesma transição, mas apenas uma escreve o fato no nó 748. Uma cena posterior lê esse fato. Falta comparar o resultado das duas entradas cinematográficas. Nós: q307_08_misty.scene.json #18. |
 | 8d7733f167d4 | 1 | sem consequência | As duas respostas de avanço chegam a 258 e compartilham a escrita de continuidade 628. O fato adicional só ocorre no mesmo recurso. A pergunta retorna a 244. Nós: q108_21_finale.scene.json #244. |
+
+## Lote 199 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| c3d9d4009f73 | 1 | aguardando | As saídas 283 e 1428 têm os mesmos próximos menus, mas a primeira escreve um fato adicional no nó 297. Falta verificar onde a escrita sobre Judy e Maiko é lida. Nós: q105_06c_finding_studio.scene.json #313. |
+| 2487df562f2f | 1 | sem consequência | As perguntas retornam a 240 e a saída segue a 145. O fato diferencial é escrito também nos recursos dos encontros, sem leitura indexada que conceda a arma. Nós: judy_default.scene.json #240. |
+| 37b54f291fc2 | 1 | sem consequência | Os tópicos retornam a 226. O avanço segue a 145. As referências dos encontros ao fato diferencial de braindance são escritas, sem leitura indexada de objetivo ou recompensa. Nós: judy_default.scene.json #226. |
+| 8691e15ab498 | 1 | aguardando | O fato de início é zerado pelo próprio caminho de saída. Há comparações desse fato nas condições da conversa. Falta provar que nenhuma delas modifica a entrada na cena do churrasco. Nós: joss_default.scene.json #255. |
+| eb5c58cde927 | 1 | sem consequência | Os tópicos retornam a 36. A saída segue a 145. As ocorrências do fato diferencial nos encontros são escritas, sem leitura indexada de desbloqueio. Nós: judy_default.scene.json #36. |
+| 27de6b1d7f92 | 1 | aguardando | A regra do diário cobre a fabricação posterior. O menu 779 contém as etapas anteriores de decodificação. Falta verificar se alguma opção encerra a etapa de forma irreversível. Nós: wat_kab_netrunner_01.scene.json #779. |
+| 3a1f7d1b5353 | 1 | aguardando | O fato de localização aparece na fase específica do contrato. Falta comparar a ativação do marcador no nó 54 com os demais caminhos até o objetivo. Nós: sts_pac_wwd_05_bouncer.scene.json #6. |
+| 3a3fb42dcea3 | 1 | aguardando | O fato exclusivo de contexto do voo é local. A opção de bebida também escreve um fato lido na fase persistente. Falta seguir a leitura para delimitar seu efeito. Nós: q113_05_av_flight.scene.json #38. |
+| 528cc3087555 | 1 | sem consequência | A pergunta retorna a 149. A conclusão avança a 182. As três opções que consultam o fato na conversa da quadra usam os mesmos nós de missão e chegam aos mesmos destinos. Nós: sq032_07_finale.scene.json #149. |
+| 74872e30465d | 1 | sem consequência | Na cena seguinte, a leitura no nó 240 altera o áudio entre 1481 e 3818. As duas variantes chegam ao mesmo nó final 2 e compartilham as ações de missão. Nós: q307_08_misty.scene.json #18. |
