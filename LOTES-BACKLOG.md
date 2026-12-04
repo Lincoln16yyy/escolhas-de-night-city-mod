@@ -2652,3 +2652,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 185994599bb1 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq030_09_pier.scene.json #841. |
 | 18b22052859d | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q112_06b_parade_meeting.scene.json #184. |
 | 19e38d8e1600 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q302_07_oath.scene.json #5464. |
+
+## Lote 100 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 1a5edd07837c | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: mq025_03_arroyo.scene.json #137. |
+| 1acddfe7f84a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: mq006_01_intro.scene.json #44. |
+| 1b2d8bb5f7c2 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q202_05_convoy.scene.json #1203. |
+| 1b67407c2693 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq026_04_maiko.scene.json #1487. |
+| 1ba84b2bb6a8 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q302_06_basketball.scene.json #103. |
+| 1bc3f88e9a2a | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q115_02b_ripperdoc_roof.scene.json #1256. |
+| 1c60a2d1790a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: mq304_05_bennett.scene.json #65. |
+| 1cba8da75765 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq026_08_plan.scene.json #1128. |
+| 1cfdf62f5444 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq030_05_lake_test.scene.json #51. |
+| 1d5654219edf | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_09c_songbird_escape_combat.scene.json #38. |
