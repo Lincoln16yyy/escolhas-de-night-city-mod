@@ -4022,3 +4022,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 84de2975eb04 | 1 | sem consequência | As três respostas de avanço compartilham as mesmas ações e chegam a 3568. A opção de contexto retorna a 3556. Os marcadores de olhar são locais. Nós: q304_04d_shard_pickup.scene.json #3556. |
 | 86b71546ea04 | 1 | sem consequência | As duas respostas de avanço chegam a 48. As duas opções de contexto retornam a 31. Os caminhos diferem na apresentação da cena. Nós: sts_ep1_04_hasan_final.scene.json #31. |
 | 8bef6b334f91 | 1 | sem consequência | As duas respostas de avanço usam a mesma condição 315 e chegam a 321 ou 352. A pergunta passa pela condição 507 e retorna a 311. Nós: q115_03a_alt.scene.json #311. |
+
+## Lote 190 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 992916660ba2 | 1 | sem consequência | As duas perguntas de contexto voltam ao nó 126. A opção de avançar segue a 145 ou 195 e permanece disponível. Nós: sts_08_steven_default_new_biomonitor_not_destroyed.scene.json #126. |
+| dc903c8186fb | 1 | sem consequência | A fala de contexto retorna a 47 sem gravar fatos. A opção de continuar permanece disponível e segue a 40 ou 68. Nós: mq003_03_orbital_pod.scene.json #47. |
+| 0ec9924d5043 | 1 | sem consequência | As duas respostas que avançam convergem em 419. A fala opcional retorna a 408. As diferenças até esses destinos são de apresentação. Nós: sq024_04_city_race.scene.json #408. |
+| 2e9352875f7a | 1 | sem consequência | O comentário retorna a 261. A opção que avança a 305 continua disponível. O retorno contém falas e animações. Nós: q000_nomad_03_jackie.scene.json #261. |
+| 2f9c5b5fe0a2 | 1 | sem consequência | A pergunta volta a 852 com mudanças de fala e animação. A opção de seguir para 843 continua disponível. Nós: sq004_02_intro.scene.json #852. |
+| 33bcca90bd4e | 1 | sem consequência | As duas perguntas retornam a 209 sem escrever fatos. A opção de avanço permanece disponível e passa pela condição 956 antes de chegar a 210. Nós: q307_03_hospital.scene.json #209. |
+| 56a3dfcacdbb | 1 | sem consequência | As duas respostas de avanço seguem a 815. As duas perguntas retornam a 12. Os quatro caminhos usam os mesmos nós de controle do olhar, 1430 e 1433. Nós: q306_13b_epilogue_reed.scene.json #12. |
+| 58549fa77083 | 1 | sem consequência | A pergunta de contexto retorna a 2178 sem ações de missão. A opção que converge em 2229 permanece disponível. Nós: q110_08a_agent.scene.json #2178. |
+| 635595daa481 | 1 | sem consequência | As duas opções executam as mesmas escritas de valor exato para a bebida e a ambientação da mesa. O comentário retorna a 935 e a opção de avanço permanece disponível para seguir a 938. Nós: sq029_02a_arrival.scene.json #935. |
+| 7d1c50d45666 | 1 | sem consequência | As duas respostas de avanço chegam a 1328 e as duas perguntas retornam a 1303. Os caminhos compartilham a condição 1999 e a escrita de ambientação 2001. Nós: q104_01a_roadhouse_meeting.scene.json #1303. |

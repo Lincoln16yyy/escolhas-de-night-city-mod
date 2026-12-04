@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **903**.
+Grupos com veredito de missão (sem prioridade): **913**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **903** (`revisado_por_missao`).
-- Prioridade 1: **316**; 2: **123**; 3: **674**; revisado_por_missao: **903**.
+- Grupos marcados por veredito de missão: **913** (`revisado_por_missao`).
+- Prioridade 1: **316**; 2: **123**; 3: **664**; revisado_por_missao: **913**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 645 |
+| sem consequência | 655 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 79 |
+| Cena sem código de missão | 81 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -152,29 +152,29 @@ muda depois de descontado o roteamento de mensagens.
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 14 |
 | The Hunt | 13 |
 | The Pickup | 13 |
+| Following the River | 11 |
+| I Walk the Line / M'ap Tann Pèlen / Transmission | 11 |
 | The Damned / You Know My Name | 11 |
-| Following the River | 10 |
-| I Walk the Line / M'ap Tann Pèlen / Transmission | 10 |
 | Rádio Growl | 10 |
 | Heaviest of Hearts | 9 |
+| Life During Wartime / Lightning Breaks | 9 |
 | Love Like Fire / Playing for Time | 9 |
+| Riders on the Storm | 9 |
 | The Heist | 9 |
 | The Information | 9 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
-| Life During Wartime / Lightning Breaks | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | New Dawn Fades | 8 |
-| Riders on the Storm | 8 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 8 |
+| The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 8 |
 | Where is My Mind? | 8 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 7 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 7 |
 | Cadeia de Brendan | 7 |
-| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
-| The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 7 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
@@ -202,6 +202,7 @@ muda depois de descontado o roteamento de mensagens.
 | Phantom Liberty (quest) | 4 |
 | Run This Town | 4 |
 | Spellbound | 4 |
+| Things Done Changed / Who Wants to Live Forever | 4 |
 | mq009 | 4 |
 | q201 | 4 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 3 |
@@ -213,7 +214,6 @@ muda depois de descontado o roteamento de mensagens.
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 3 |
 | KOLD MIRAGE | 3 |
 | Sinnerman | 3 |
-| Things Done Changed / Who Wants to Live Forever | 3 |
 | Violence | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
@@ -224,6 +224,7 @@ muda depois de descontado o roteamento de mensagens.
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
+| From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 2 |
 | Full Disclosure | 2 |
 | Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On | 2 |
 | Gig: The Man Who Killed Jason Foreman / The Man Who Killed Jason Foreman | 2 |
@@ -257,7 +258,6 @@ muda depois de descontado o roteamento de mensagens.
 | Double Life | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
-| From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 1 |
 | Gig: Occupational Hazard / Occupational Hazard | 1 |
 | Gig: Prototype in the Scraper / Prototype in the Scraper | 1 |
 | Gig: Roads to Redemption / Roads to Redemption | 1 |
@@ -496,7 +496,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1113 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1103 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
