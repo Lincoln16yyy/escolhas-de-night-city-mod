@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1062**.
+Grupos com veredito de missão (sem prioridade): **1072**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1062** (`revisado_por_missao`).
-- Prioridade 1: **284**; 2: **109**; 3: **561**; revisado_por_missao: **1062**.
+- Grupos marcados por veredito de missão: **1072** (`revisado_por_missao`).
+- Prioridade 1: **279**; 2: **108**; 3: **557**; revisado_por_missao: **1072**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 804 |
+| sem consequência | 814 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 117 |
+| Cena sem código de missão | 122 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -147,9 +147,9 @@ muda depois de descontado o roteamento de mensagens.
 | Play It Safe / Search and Destroy | 19 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 18 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 18 |
+| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 17 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
-| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 16 |
 | Who Wants to Live Forever | 16 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 15 |
 | The Damned / You Know My Name | 15 |
@@ -158,6 +158,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Hunt | 14 |
 | Dream On | 13 |
 | The Pickup | 13 |
+| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 11 |
 | Following the River | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
@@ -172,7 +173,6 @@ muda depois de descontado o roteamento de mensagens.
 | Love Like Fire / Playing for Time | 9 |
 | Never Fade Away (quest) | 9 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 8 |
-| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 8 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 8 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
@@ -181,13 +181,13 @@ muda depois de descontado o roteamento de mensagens.
 | New Dawn Fades | 8 |
 | Where is My Mind? | 8 |
 | Cadeia de Brendan | 7 |
+| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 7 |
 | Heroes | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
-| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 6 |
 | Interação de bar | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
@@ -317,11 +317,11 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
-| 1 | 1 | cena | dakota_smith_defaut.scene.json · `22` | fato lido: holo_v_calls_dakota_end_activate |
+| 1 | revisado_por_missao | cena | dakota_smith_defaut.scene.json · `22` | fato lido: holo_v_calls_dakota_end_activate |
 | 2 | revisado_por_missao | cena | dyno_default.scene.json · `9` | fato lido: holo_v_calls_dino_end_activate |
-| 3 | 1 | cena | muamar_reyes_default.scene.json · `10` | fato lido: holo_v_calls_muamar_end_activate |
+| 3 | revisado_por_missao | cena | muamar_reyes_default.scene.json · `10` | fato lido: holo_v_calls_muamar_end_activate |
 | 4 | revisado_por_missao | cena | mr_hands_default.scene.json · `9` | fato lido: holo_v_calls_mr_hands_end_activate, holo_v_calls_mr_hands_end_done |
-| 5 | 1 | cena | padre_default.scene.json · `9` | fato lido: holo_v_calls_padre_end_activate |
+| 5 | revisado_por_missao | cena | padre_default.scene.json · `9` | fato lido: holo_v_calls_padre_end_activate |
 | 6 | 1 | cena | reggie_default.scene.json · `61` | recompensa; fato lido: holo_v_calls_reggie_end_activate, mq043_done |
 | 7 | 1 | cena | wakako_okada_default.scene.json · `24` | fato lido: holo_v_calls_wakako_end_activate, q001_wakako_reward_given, q112_wakako_asked (+1) |
 | 8 | 1 | cena | ue_metro_02_station_v3.scene.json · `1` | fato lido: ue_metro_track_reverse |
@@ -502,7 +502,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 954 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 944 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -4307,3 +4307,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 6074443c77d1 | 1 | sem consequência | As duas respostas de avanço compartilham as ações de missão e chegam aos mesmos três destinos. O comentário retorna a 5101. Nós: q303_02_nighthawks.scene.json #5101. |
 | 694693917c93 | 1 | sem consequência | O comentário retorna a 36 sem alterar a condição de entrada do tutorial. A outra opção segue a 30 quando o comando de entrada é recebido. Nós: q000_vr_tutorial.scene.json #36. |
 | 8b37b051d0f0 | 1 | aguardando | As duas opções voltam a 607. A primeira atualiza o diário e a segunda abre uma interface. Falta confirmar se a condição de compra ou a disponibilidade da missão muda após retornar. Nós: q105_04c_braindance_dealer.scene.json #607. |
+
+## Lote 209 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| fb4a913a2023 | 1 | sem consequência | O tópico retorna a 523 sem escrever fatos. A opção que atualiza o diário e avança a 1590 continua disponível. Nós: sq011_01_kerry_mansion.scene.json #523. |
+| 19a51fb6cefb | 1 | sem consequência | O comentário e a bebida retornam a 754. A saída segue a 34. As escritas controlam a animação da bebida no balcão. Nós: wat_lch_foodshop_02.scene.json #754. |
+| a3058ff9a868 | 1 | sem consequência | A conversa e o gole retornam a 60. A opção de sair segue a 36 e encerra a interação com o balcão. Nós: cz_stadium_food_03.scene.json #60. |
+| a5ad504e9b6d | 1 | sem consequência | Os dois tópicos retomam o nó 22. A despedida condicional segue a 2 e só escreve os fatos de encerramento da ligação. Nós: dakota_smith_defaut.scene.json #22. |
+| cafa846e2779 | 1 | sem consequência | Os cinco tópicos retornam a 10. A opção de encerrar a chamada segue a 2 e registra apenas o encerramento. Nós: muamar_reyes_default.scene.json #10. |
+| f09aa3d3a543 | 1 | sem consequência | As quatro respostas de contexto retornam a 9. A despedida leva a 2 e aciona os fatos de encerramento da ligação. Nós: padre_default.scene.json #9. |
+| 23a824793a95 | 1 | sem consequência | As duas variantes de avanço compartilham as ações do concerto. O tópico retorna a 536 e atualiza os marcadores de fala dos participantes. Nós: sq011_10_concert.scene.json #536. |
+| 264d4a51386d | 1 | sem consequência | Os tópicos de contexto retornam a 110. A opção que atualiza o diário e segue até 378 continua disponível. Nós: q112_00c_wakako.scene.json #110. |
+| 3768c31e4f86 | 1 | sem consequência | O tópico opcional retorna a 580 e registra a repetição da conversa. A opção de continuar até a decisão permanece disponível. Nós: sq011_08b_denny_henry.scene.json #580. |
+| 633b9bc1f649 | 1 | sem consequência | Os dois tópicos retornam a 28 com a mesma escrita de apresentação. A opção de avanço para 214 permanece disponível. Nós: sq026_01b_roof.scene.json #28. |
