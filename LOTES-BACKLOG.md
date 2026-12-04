@@ -2275,3 +2275,28 @@ As variantes abaixo usam o mesmo recurso de diálogo. O caminho alternativo remo
 | 1631 | 2444932501982810112 | 3485414980683960320 | PT-BR e EN |
 | 1633 | 2444946329495801856 | 3485414980683960320 | PT-BR e EN |
 | 6 | 2444842312082001924 | 3485414980683960320 | PT-BR e EN |
+
+## Lote 77 — famílias de consequência
+
+Lista negra aplicada à assinatura ou ao recurso exato. Tatuagem, presente cosmético, decoração, personalização, depuração, teste e conteúdo cortado. Presentes utilitários e objetivos exigem triagem comum.
+A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local está em formato binário e a propriedade Iconic não foi verificada automaticamente.
+- Família 0e650447ed02: **COSMÉTICO** pela lista negra (tatuagem).
+- Família 1d67898def34: **COSMÉTICO** pela lista negra (personalização no espelho).
+- Família 2423755f4738: **COSMÉTICO** pela lista negra (personalização no espelho).
+- Família 3970d2f29cb2: **COSMÉTICO** pela lista negra (personalização no espelho).
+- Família 6ecd08b41e7c: **COSMÉTICO** pela lista negra (personalização no espelho).
+- Família ac78376fc5ae: **COSMÉTICO** pela lista negra (personalização no espelho).
+- Família c5176d0ea8db: **COSMÉTICO** pela lista negra (personalização no espelho).
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| d0d5d539a397 | 1 | aguardando | O traje temporário é removido também nas continuações 357 e 371. A última tem um fato adicional cuja repercussão ainda precisa ser verificada. Nós: q115_03a_alt.scene.json #352. |
+| e1c900e9ad0d | 1 | sem consequência | As duas saídas de avanço removem o mesmo traje temporário e vão à saída 2. A pergunta retorna ao nó 113. Nós: q114_03d_alt_meeting.scene.json #113. |
+| 27de6b1d7f92 | 1 | aguardando | É processamento de componente. As opções 3437637037442600960 e 3945128037917265920 são etapas condicionais; falta provar uma âncora simultânea e comparar o resultado final. Nós: wat_kab_netrunner_01.scene.json #779. |
+| adc29b5ad0e0 | 9 | aguardando | Há caminhos de contexto, pagamento e alteração do ponto de encontro. A igualdade inicial de ações não comprova custo ou acesso final. Nós: sq012_06b_rqr_investigation.scene.json #201, sq012_06b_rqr_investigation.scene.json #203, sq012_06b_rqr_investigation.scene.json #249, sq012_06b_rqr_investigation.scene.json #257, sq012_06b_rqr_investigation.scene.json #69, sq012_06b_rqr_investigation.scene.json #796, sq012_06b_rqr_investigation.scene.json #798, sq012_06b_rqr_investigation.scene.json #806, sq012_06b_rqr_investigation.scene.json #808. |
+| a3ba61f949f6 | 8 | aguardando | A assinatura agrupa espera, brinde e respostas de disfarce. Falta conferir os leitores após os menus seguintes. Nós: q304_07_deal.scene.json #2149, q304_07_deal.scene.json #2163, q304_07_deal.scene.json #2333, q304_07_deal.scene.json #288, q304_07_deal.scene.json #5286, q304_07_deal.scene.json #5334, q304_07_deal.scene.json #5397, q304_07_deal.scene.json #5452. |
+| f06e2492e54d | 7 | aguardando | O fato de reação aparece no mesmo recurso e nas variantes. Falta provar convergência local antes da escolha de rota. Nós: q115_00b_hanako.scene.json #2118, q115_00b_hanako.scene.json #2129, q115_00b_hanako.scene.json #2147, q115_00b_hanako.scene.json #309, q115_00b_hanako.scene.json #341, q115_00b_hanako.scene.json #456, q115_00b_hanako.scene.json #461. |
+| 0dc179ca2a07 | 6 | aguardando | Os menus de Reed precisam ser ligados às saídas da fase para separar perguntas e confirmação de conteúdo futuro. Nós: q305_13_reed_epilogue.scene.json #14, q305_13_reed_epilogue.scene.json #299, q305_13_reed_epilogue.scene.json #318, q305_13_reed_epilogue.scene.json #357, q305_13_reed_epilogue.scene.json #409, q305_13_reed_epilogue.scene.json #496. |
+| 71891a2f76ed | 6 | aguardando | A transição até a decisão final de Mikoshi exige seguir as continuações distintas. Nós: q116_05_mikoshi.scene.json #315, q116_05_mikoshi.scene.json #4548, q116_05_mikoshi.scene.json #4613, q116_05_mikoshi.scene.json #464, q116_05_mikoshi.scene.json #552, q116_05_mikoshi.scene.json #581. |
+| 7e175719ff96 | 6 | aguardando | A saída comum no primeiro recorte ainda precisa ser correlacionada com a rota que a fase lê depois. Nós: q115_00_johnny.scene.json #1871, q115_00_johnny.scene.json #1872, q115_00_johnny.scene.json #1921, q115_00_johnny.scene.json #2154, q115_00_johnny.scene.json #2160, q115_00_johnny.scene.json #2166. |
+| 4863c0db380c | 6 | revisado_por_missao | O marcador de consumo é lido em três cenas de bar. Perguntar retorna ao menu e sair continua disponível. A diferença é beber, sem prêmio de missão. Nós: cct_cpz_food_01.scene.json #180, cct_cpz_food_01.scene.json #316, cct_cpz_food_01.scene.json #322, cct_dtn_food_02.scene.json #262, cct_dtn_food_02.scene.json #288, cct_dtn_food_02.scene.json #290. |

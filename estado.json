@@ -1,16 +1,16 @@
 {
   "classes": {
     "LIVRE": 2089,
-    "COSMÉTICO": 40,
+    "COSMÉTICO": 47,
     "DESCARTADO": 7883,
-    "REVISAR": 2380
+    "REVISAR": 2373
   },
   "por_tipo": {
     "cena": {
       "LIVRE": 1559,
-      "COSMÉTICO": 37,
+      "COSMÉTICO": 44,
       "DESCARTADO": 7704,
-      "REVISAR": 2299
+      "REVISAR": 2292
     },
     "sms": {
       "LIVRE": 530,
@@ -26,12 +26,12 @@
   "automaticas": 46,
   "regras_existentes": 310,
   "regras_existentes_total": 310,
-  "pendentes": 2024,
-  "revisado_por_missao": 712,
+  "pendentes": 2017,
+  "revisado_por_missao": 719,
   "por_prioridade": {
-    "1": 349,
-    "revisado_por_missao": 712,
+    "1": 347,
+    "revisado_por_missao": 719,
     "2": 155,
-    "3": 808
+    "3": 796
   }
 }

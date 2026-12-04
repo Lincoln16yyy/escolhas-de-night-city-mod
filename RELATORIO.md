@@ -3,15 +3,15 @@
 <!-- estado:inicio -->
 | Origem | LIVRE | COSMÉTICO | DESCARTADO | REVISAR | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| cena | 1559 | 37 | 7704 | 2299 | 11599 |
+| cena | 1559 | 44 | 7704 | 2292 | 11599 |
 | sms | 530 | 3 | 179 | 81 | 793 |
-| Total | 2089 | 40 | 7883 | 2380 | 12392 |
+| Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **2024**.
-Grupos com veredito de missão (sem prioridade): **712**.
-Conferência: **2380 = 46 + 310 + 2024** (fecha).
+Grupos em `pendentes.csv`: **2017**.
+Grupos com veredito de missão (sem prioridade): **719**.
+Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -120,13 +120,13 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **712** (`revisado_por_missao`).
-- Prioridade 1: **349**; 2: **155**; 3: **808**; revisado_por_missao: **712**.
+- Grupos marcados por veredito de missão: **719** (`revisado_por_missao`).
+- Prioridade 1: **347**; 2: **155**; 3: **796**; revisado_por_missao: **719**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 486 |
-| revisado_por_missao | 151 |
+| sem consequência | 487 |
+| revisado_por_missao | 157 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -165,6 +165,7 @@ muda depois de descontado o roteamento de mensagens.
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
 | Following the River | 6 |
+| Interação de bar | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
@@ -222,6 +223,7 @@ muda depois de descontado o roteamento de mensagens.
 | q004 | 2 |
 | sts_wat_nid_01 | 2 |
 | Backs Against the Wall | 1 |
+| Belly of the Beast / Forward to Death / We Gotta Live Together | 1 |
 | Burning Desire | 1 |
 | Cuckoo's Nest | 1 |
 | Dazed and Confused / Get It Together | 1 |
@@ -274,7 +276,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **2024** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **2017** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -463,7 +465,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1312 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1298 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
