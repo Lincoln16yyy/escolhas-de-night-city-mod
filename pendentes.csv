@@ -398,7 +398,7 @@ cena,scenes/base/quest/side_quests/sq030/scenes/sq030_11_morning.scene.json,115,
 cena,scenes/base/quest/side_quests/sq031/scenes/sq031_00_johnny.scene.json,92,1,"fato lido: air_traffic_off, sq031_cool_metal_fire_start","[""1792413729379651584"", ""1792413057754140676"", ""1896676131049590784""]",,
 cena,scenes/base/quest/side_quests/sq031/scenes/sq031_01b_smack_tatto.scene.json,262,1,item,"[""1777742520647376900"", ""1777743247335710720""]",,
 cena,scenes/base/quest/side_quests/sq031/scenes/sq031_01d_smack_rogue.scene.json,744,1,fato lido: rogue_default_on,"[""1795509543467552772"", ""1795510389609664512""]",,
-cena,scenes/base/quest/side_quests/sq031/scenes/sq031_02a_rogue_call.scene.json,61,1,"fato lido: holo_rogue_calls_v_end_activate, holo_v_calls_rogue_end_activate","[""2238816356512907264"", ""2238804504399659012""]",,
+cena,scenes/base/quest/side_quests/sq031/scenes/sq031_02a_rogue_call.scene.json,61,revisado_por_missao,"fato lido: holo_rogue_calls_v_end_activate, holo_v_calls_rogue_end_activate","[""2238816356512907264"", ""2238804504399659012""]","Chippin’ In / Blistering Love: sem consequência (grafo de cena, Lote 59)",1
 cena,scenes/base/quest/side_quests/sq031/scenes/sq031_05_grave.scene.json,624,1,fato lido: sq032_johnny_friend,"[""1898402574339166208"", ""1898404193206292480""]",,
 cena,scenes/base/quest/side_quests/sq031/scenes/sq031_07_cinema.scene.json,325,1,recompensa,"[""1760910851189727236"", ""1760911134741454848"", ""1822918847761813504""]",,
 cena,scenes/base/quest/side_quests/sq032/scenes/sq032_03_third_episode.scene.json,145,revisado_por_missao,fato lido: glossary_mikoshi,"[""1863716674343559172"", ""1863716875905032192"", ""1863718324919623680""]","Tapeworm: sem consequência. Evidência em LOTES-BACKLOG.md, lote 3.",1

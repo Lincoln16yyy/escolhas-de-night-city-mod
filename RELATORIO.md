@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **474**.
+Grupos com veredito de missão (sem prioridade): **475**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **474** (`revisado_por_missao`).
-- Prioridade 1: **457**; 2: **179**; 3: **943**; revisado_por_missao: **474**.
+- Grupos marcados por veredito de missão: **475** (`revisado_por_missao`).
+- Prioridade 1: **456**; 2: **179**; 3: **943**; revisado_por_missao: **475**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 275 |
+| sem consequência | 276 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -203,6 +203,7 @@ muda depois de descontado o roteamento de mensagens.
 | Violence | 2 |
 | Woman of La Mancha | 2 |
 | Backs Against the Wall | 1 |
+| Chippin’ In / Blistering Love | 1 |
 | Cuckoo's Nest | 1 |
 | Dirty Biz | 1 |
 | Every Breath You Take | 1 |
@@ -429,7 +430,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1579 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1578 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -1,27 +1,27 @@
 {
-  "marcados": 474,
+  "marcados": 475,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 275,
+    "sem consequência": 276,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 432
+    "grafo de cena": 433
   },
   "prioridade_original": {
-    "1": 134,
+    "1": 135,
     "2": 61,
     "3": 279
   },
   "por_prioridade": {
-    "1": 457,
-    "revisado_por_missao": 474,
+    "1": 456,
+    "revisado_por_missao": 475,
     "2": 179,
     "3": 943
   },
@@ -296,6 +296,10 @@
     },
     {
       "missao": "Backs Against the Wall",
+      "grupos": 1
+    },
+    {
+      "missao": "Chippin’ In / Blistering Love",
       "grupos": 1
     },
     {
