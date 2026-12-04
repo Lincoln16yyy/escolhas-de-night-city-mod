@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1055**.
+Grupos com veredito de missão (sem prioridade): **1062**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1055** (`revisado_por_missao`).
-- Prioridade 1: **291**; 2: **109**; 3: **561**; revisado_por_missao: **1055**.
+- Grupos marcados por veredito de missão: **1062** (`revisado_por_missao`).
+- Prioridade 1: **284**; 2: **109**; 3: **561**; revisado_por_missao: **1062**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 797 |
+| sem consequência | 804 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 116 |
+| Cena sem código de missão | 117 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -146,15 +146,15 @@ muda depois de descontado o roteamento de mensagens.
 | I Fought the Law | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 18 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 18 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 16 |
-| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 16 |
 | Who Wants to Live Forever | 16 |
+| I Walk the Line / M'ap Tann Pèlen / Transmission | 15 |
+| The Damned / You Know My Name | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 14 |
-| I Walk the Line / M'ap Tann Pèlen / Transmission | 14 |
-| The Damned / You Know My Name | 14 |
 | The Hunt | 14 |
 | Dream On | 13 |
 | The Pickup | 13 |
@@ -195,6 +195,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Prophet's Song | 6 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
+| I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 5 |
 | Killing In The Name | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
@@ -202,7 +203,6 @@ muda depois de descontado o roteamento de mensagens.
 | Dazed and Confused / Get It Together | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
-| I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 4 |
 | Love Rollercoaster | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
@@ -213,6 +213,7 @@ muda depois de descontado o roteamento de mensagens.
 | Big in Japan | 3 |
 | Boat Drinks | 3 |
 | Breaking News / Gig: Breaking News | 3 |
+| Dogtown Saints / Gig: Dogtown Saints | 3 |
 | Hippocratic Oath | 3 |
 | I'll Fly Away | 3 |
 | KOLD MIRAGE | 3 |
@@ -223,7 +224,6 @@ muda depois de descontado o roteamento de mensagens.
 | All Along the Watchtower | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
-| Dogtown Saints / Gig: Dogtown Saints | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
@@ -502,7 +502,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 961 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 954 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -556,3 +556,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 198: 770 famílias restantes, 194 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 203: 752 famílias restantes, 37 grupos fechados nesta rodada, 0 dicas novas.
+
+- Após o lote 208: 721 famílias restantes, 84 grupos fechados nesta rodada, 0 dicas novas.

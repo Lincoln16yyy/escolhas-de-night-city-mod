@@ -4292,3 +4292,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 6a0251a139dc | 1 | sem consequência | As duas falas de avanço compartilham as ações da fuga e chegam a 391 ou 513. Os dois tópicos retornam a 548. Nós: sq004_06_prison_escape.scene.json #548. |
 | 6fcbd4b30004 | 1 | sem consequência | As duas respostas de avanço compartilham as ações de veículo e diário. O tópico opcional retorna a 325 sem gravar fatos. Nós: sq031_07_cinema.scene.json #325. |
 | 7a2b6d386497 | 1 | sem consequência | O comentário retorna a 369 sem ações de missão. O avanço para 41 permanece disponível. Nós: sq017_09_club_inside.scene.json #369. |
+
+## Lote 208 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 9d2a19f42d6f | 1 | aguardando | A pergunta retorna a 8 sem ações de missão. As duas falas usam condições de gatilho. Falta verificar se a janela de avanço permanece aberta após a pergunta. Nós: q000_kid_01c_car.scene.json #8. |
+| d10fff1f9a20 | 1 | sem consequência | A pergunta retorna a 415 sem alterar o diário. O caminho que conclui o briefing permanece disponível. Nós: q000_corpo_03_jenkins.scene.json #415. |
+| e1e29eb42942 | 1 | sem consequência | As duas opções de avanço compartilham as ações de diário e recompensa. As perguntas condicionais retornam a 335 sem executar essas ações. Nós: q110_02_placide.scene.json #335. |
+| b291b5fb5c10 | 1 | sem consequência | A pergunta retorna a 211 sem escrever fatos. A opção que abre o atendimento de Bill continua disponível. Nós: sts_10_bill_default.scene.json #211. |
+| 1fdf14a74835 | 1 | sem consequência | Os dois tópicos voltam a 414 sem modificar as condições. A opção de avanço permanece disponível quando a condição de entrada do clube está satisfeita. Nós: sq017_08_club_outside.scene.json #414. |
+| 51ee1d593763 | 1 | aguardando | Uma opção retorna a 318, e a outra chega a uma seção sem destino indexado. Falta determinar como a fase retoma o controle após essa seção. Nós: q105_05_fingers_enter.scene.json #318. |
+| 5af3ffffb023 | 1 | sem consequência | As variantes de avanço compartilham as ações de diário e chegam a 2, 72 ou 476. Os dois tópicos condicionais retornam a 34. Nós: sts_ep1_01_anderson_saved.scene.json #34. |
+| 6074443c77d1 | 1 | sem consequência | As duas respostas de avanço compartilham as ações de missão e chegam aos mesmos três destinos. O comentário retorna a 5101. Nós: q303_02_nighthawks.scene.json #5101. |
+| 694693917c93 | 1 | sem consequência | O comentário retorna a 36 sem alterar a condição de entrada do tutorial. A outra opção segue a 30 quando o comando de entrada é recebido. Nós: q000_vr_tutorial.scene.json #36. |
+| 8b37b051d0f0 | 1 | aguardando | As duas opções voltam a 607. A primeira atualiza o diário e a segunda abre uma interface. Falta confirmar se a condição de compra ou a disponibilidade da missão muda após retornar. Nós: q105_04c_braindance_dealer.scene.json #607. |

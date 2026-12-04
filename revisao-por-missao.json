@@ -1,12 +1,12 @@
 {
-  "marcados": 1055,
+  "marcados": 1062,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 797,
+    "sem consequência": 804,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 343
+    "família": 350
   },
   "prioridade_original": {
-    "1": 269,
+    "1": 276,
     "2": 131,
     "3": 655
   },
   "por_prioridade": {
-    "1": 291,
-    "revisado_por_missao": 1055,
+    "1": 284,
+    "revisado_por_missao": 1062,
     "2": 109,
     "3": 561
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 116
+      "grupos": 117
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -71,6 +71,10 @@
       "grupos": 18
     },
     {
+      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
+      "grupos": 18
+    },
+    {
       "missao": "I Walk the Line / Transmission",
       "grupos": 17
     },
@@ -83,12 +87,16 @@
       "grupos": 16
     },
     {
-      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
+      "missao": "Who Wants to Live Forever",
       "grupos": 16
     },
     {
-      "missao": "Who Wants to Live Forever",
-      "grupos": 16
+      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
+      "grupos": 15
+    },
+    {
+      "missao": "The Damned / You Know My Name",
+      "grupos": 15
     },
     {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
@@ -96,14 +104,6 @@
     },
     {
       "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
-      "grupos": 14
-    },
-    {
-      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
-      "grupos": 14
-    },
-    {
-      "missao": "The Damned / You Know My Name",
       "grupos": 14
     },
     {
@@ -267,6 +267,10 @@
       "grupos": 5
     },
     {
+      "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
+      "grupos": 5
+    },
+    {
       "missao": "Killing In The Name",
       "grupos": 5
     },
@@ -292,10 +296,6 @@
     },
     {
       "missao": "Happy Together",
-      "grupos": 4
-    },
-    {
-      "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
       "grupos": 4
     },
     {
@@ -339,6 +339,10 @@
       "grupos": 3
     },
     {
+      "missao": "Dogtown Saints / Gig: Dogtown Saints",
+      "grupos": 3
+    },
+    {
       "missao": "Hippocratic Oath",
       "grupos": 3
     },
@@ -376,10 +380,6 @@
     },
     {
       "missao": "Conversa de bar",
-      "grupos": 2
-    },
-    {
-      "missao": "Dogtown Saints / Gig: Dogtown Saints",
       "grupos": 2
     },
     {
