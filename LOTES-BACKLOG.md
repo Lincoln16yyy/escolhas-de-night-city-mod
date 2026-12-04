@@ -3307,3 +3307,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | c20fbe66a839 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 7201: menu:7124, menu:7134, menu:7140, menu:7152, menu:7201. Nós: q303_02_nighthawks.scene.json #7201. |
 | c2554cbf8100 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 104: menu:191, menu:81. Nós: q005_05_hotel_fluff.scene.json #104. |
 | c28b49559e36 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 420: menu:1051, menu:1712, menu:466, menu:548, menu:603, menu:606. Nós: sq026_13_hiromi.scene.json #420. |
+
+## Lote 141 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| c3630721e0bd | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1226: menu:1226. Nós: q105_02_lizzy_meet_judy.scene.json #1226. |
+| c3adceffeadc | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1905: menu:5551. Nós: q305_04_pre_ambush_meeting.scene.json #1905. |
+| c3d9d4009f73 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 313: menu:250, menu:313. Nós: q105_06c_finding_studio.scene.json #313. |
+| c3f07235373c | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 64: menu:16, menu:4. Nós: sts_hey_gle_01_tucker.scene.json #64. |
+| c411490393b4 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 24: menu:24, menu:241. Nós: q004_06_see_you_later_evelyn.scene.json #24. |
+| c4b4a552d4ee | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1420: cena:1439, cena:1445, menu:1369. Nós: q305_01_holocalls_to_netrunner.scene.json #1420. |
+| c4df647f2125 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1419: menu:1147, menu:1419. Nós: q104_08_courier_talks.scene.json #1419. |
+| c4f7993bfca3 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 957: cena:1967, menu:1402, menu:957. Nós: q114_08_morning.scene.json #957. |
+| c548f9e8badb | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 63: menu:22, menu:63. Nós: mq029_01_james.scene.json #63. |
+| c71bf8531e21 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 821: cena:1256, menu:821. Nós: sq031_03_ebunike.scene.json #821. |
