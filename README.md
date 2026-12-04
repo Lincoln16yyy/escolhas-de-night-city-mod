@@ -25,7 +25,7 @@ O mod só acrescenta indicações à interface. Você continua escolhendo cada r
 
 ## Cobertura e suporte
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1023 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> Veja o
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1012 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> Veja o
 [relatório de cobertura](RELATORIO.md) e o [roteiro de teste em jogo](TESTES-EM-JOGO.md).
 
 O [mapa de cobertura](COBERTURA.md) contém spoilers e registra o escopo auditado. Consulte também o [critério das dicas](CRITERIO.md), o [inventário](INVENTARIO.md) e a [fila de revisão](FILA-DE-COBERTURA.md).

@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **993**.
+Grupos com veredito de missão (sem prioridade): **1004**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **993** (`revisado_por_missao`).
-- Prioridade 1: **300**; 2: **115**; 3: **608**; revisado_por_missao: **993**.
+- Grupos marcados por veredito de missão: **1004** (`revisado_por_missao`).
+- Prioridade 1: **300**; 2: **115**; 3: **597**; revisado_por_missao: **1004**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 735 |
+| sem consequência | 746 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 106 |
+| Cena sem código de missão | 110 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -162,8 +162,10 @@ muda depois de descontado o roteamento de mensagens.
 | Rádio Growl | 10 |
 | The Heist | 10 |
 | The Information | 10 |
+| Things Done Changed / Who Wants to Live Forever | 10 |
 | Heaviest of Hearts | 9 |
 | Love Like Fire / Playing for Time | 9 |
+| Never Fade Away (quest) | 9 |
 | Riders on the Storm | 9 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 9 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 8 |
@@ -184,12 +186,10 @@ muda depois de descontado o roteamento de mensagens.
 | Clampdown | 6 |
 | Heroes | 6 |
 | Interação de bar | 6 |
-| Never Fade Away (quest) | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
-| Things Done Changed / Who Wants to Live Forever | 6 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 5 |
@@ -501,7 +501,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1023 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1012 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

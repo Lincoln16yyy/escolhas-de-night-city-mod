@@ -1,12 +1,12 @@
 {
-  "marcados": 993,
+  "marcados": 1004,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 735,
+    "sem consequência": 746,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 281
+    "família": 292
   },
   "prioridade_original": {
     "1": 260,
     "2": 125,
-    "3": 608
+    "3": 619
   },
   "por_prioridade": {
     "1": 300,
-    "revisado_por_missao": 993,
+    "revisado_por_missao": 1004,
     "2": 115,
-    "3": 608
+    "3": 597
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 106
+      "grupos": 110
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -135,11 +135,19 @@
       "grupos": 10
     },
     {
+      "missao": "Things Done Changed / Who Wants to Live Forever",
+      "grupos": 10
+    },
+    {
       "missao": "Heaviest of Hearts",
       "grupos": 9
     },
     {
       "missao": "Love Like Fire / Playing for Time",
+      "grupos": 9
+    },
+    {
+      "missao": "Never Fade Away (quest)",
       "grupos": 9
     },
     {
@@ -223,10 +231,6 @@
       "grupos": 6
     },
     {
-      "missao": "Never Fade Away (quest)",
-      "grupos": 6
-    },
-    {
       "missao": "Rota de Rogue",
       "grupos": 6
     },
@@ -240,10 +244,6 @@
     },
     {
       "missao": "The Prophet's Song",
-      "grupos": 6
-    },
-    {
-      "missao": "Things Done Changed / Who Wants to Live Forever",
       "grupos": 6
     },
     {
