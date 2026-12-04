@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2017**.
-Grupos com veredito de missão (sem prioridade): **719**.
+Grupos com veredito de missão (sem prioridade): **734**.
 Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
@@ -120,13 +120,13 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **719** (`revisado_por_missao`).
-- Prioridade 1: **347**; 2: **155**; 3: **796**; revisado_por_missao: **719**.
+- Grupos marcados por veredito de missão: **734** (`revisado_por_missao`).
+- Prioridade 1: **347**; 2: **155**; 3: **781**; revisado_por_missao: **734**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 487 |
-| revisado_por_missao | 157 |
+| sem consequência | 492 |
+| revisado_por_missao | 167 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -150,6 +150,7 @@ muda depois de descontado o roteamento de mensagens.
 | Pyramid Song | 14 |
 | The Hunt | 13 |
 | The Pickup | 13 |
+| Rádio Growl | 10 |
 | Heaviest of Hearts | 9 |
 | The Damned / You Know My Name | 9 |
 | Desperate Measures | 8 |
@@ -173,6 +174,7 @@ muda depois de descontado o roteamento de mensagens.
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Heroes | 5 |
+| I Walk the Line / M'ap Tann Pèlen / Transmission | 5 |
 | Killing In The Name | 5 |
 | New Dawn Fades | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
@@ -465,7 +467,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1298 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1283 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

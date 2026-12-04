@@ -1,12 +1,12 @@
 {
-  "marcados": 719,
+  "marcados": 734,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 157,
-    "sem consequência": 487,
+    "revisado_por_missao": 167,
+    "sem consequência": 492,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 7
+    "família": 22
   },
   "prioridade_original": {
     "1": 214,
     "2": 85,
-    "3": 420
+    "3": 435
   },
   "por_prioridade": {
     "1": 347,
-    "revisado_por_missao": 719,
+    "revisado_por_missao": 734,
     "2": 155,
-    "3": 796
+    "3": 781
   },
   "missoes": [
     {
@@ -85,6 +85,10 @@
     {
       "missao": "The Pickup",
       "grupos": 13
+    },
+    {
+      "missao": "Rádio Growl",
+      "grupos": 10
     },
     {
       "missao": "Heaviest of Hearts",
@@ -176,6 +180,10 @@
     },
     {
       "missao": "Heroes",
+      "grupos": 5
+    },
+    {
+      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
       "grupos": 5
     },
     {
