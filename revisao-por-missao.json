@@ -1,9 +1,9 @@
 {
-  "marcados": 674,
+  "marcados": 676,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
-    "decisão do jogador": 17,
+    "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 151,
     "sem consequência": 454,
@@ -13,23 +13,23 @@
     "código": 1,
     "lote": 41,
     "grafo de cena": 616,
-    "grafo de SMS": 16
+    "grafo de SMS": 18
   },
   "prioridade_original": {
-    "1": 210,
+    "1": 212,
     "2": 84,
     "3": 380
   },
   "por_prioridade": {
-    "1": 381,
-    "revisado_por_missao": 674,
+    "1": 379,
+    "revisado_por_missao": 676,
     "2": 156,
     "3": 842
   },
   "missoes": [
     {
       "missao": "I Really Want to Stay at Your House",
-      "grupos": 68
+      "grupos": 70
     },
     {
       "missao": "Automatic Love",
