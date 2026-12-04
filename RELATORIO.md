@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **983**.
+Grupos com veredito de missão (sem prioridade): **986**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **983** (`revisado_por_missao`).
-- Prioridade 1: **304**; 2: **116**; 3: **613**; revisado_por_missao: **983**.
+- Grupos marcados por veredito de missão: **986** (`revisado_por_missao`).
+- Prioridade 1: **304**; 2: **116**; 3: **610**; revisado_por_missao: **986**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 725 |
+| sem consequência | 728 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -151,19 +151,19 @@ muda depois de descontado o roteamento de mensagens.
 | Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 14 |
+| The Damned / You Know My Name | 13 |
 | The Hunt | 13 |
 | The Pickup | 13 |
-| The Damned / You Know My Name | 12 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 11 |
 | Following the River | 11 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 10 |
 | Life During Wartime / Lightning Breaks | 10 |
+| Queen of the Highway / With a Little Help from My Friends | 10 |
 | Rádio Growl | 10 |
 | The Heist | 10 |
 | The Information | 10 |
 | Heaviest of Hearts | 9 |
 | Love Like Fire / Playing for Time | 9 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 9 |
-| Queen of the Highway / With a Little Help from My Friends | 9 |
 | Riders on the Storm | 9 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 9 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 8 |
@@ -501,7 +501,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1033 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1030 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -4172,3 +4172,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 3a3fb42dcea3 | 1 | aguardando | O fato exclusivo de contexto do voo é local. A opção de bebida também escreve um fato lido na fase persistente. Falta seguir a leitura para delimitar seu efeito. Nós: q113_05_av_flight.scene.json #38. |
 | 528cc3087555 | 1 | sem consequência | A pergunta retorna a 149. A conclusão avança a 182. As três opções que consultam o fato na conversa da quadra usam os mesmos nós de missão e chegam aos mesmos destinos. Nós: sq032_07_finale.scene.json #149. |
 | 74872e30465d | 1 | sem consequência | Na cena seguinte, a leitura no nó 240 altera o áudio entre 1481 e 3818. As duas variantes chegam ao mesmo nó final 2 e compartilham as ações de missão. Nós: q307_08_misty.scene.json #18. |
+
+## Lote 200 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 9d86215bb2da | 1 | aguardando | O avanço pago e o de origem compartilham exatamente os mesmos nós de mapa 2925 e 2927. A condição paga debita edinhos e a opção de origem é restrita. Falta comprovar uma alternativa gratuita disponível sem essa origem e se há efeito de nível 1 ou 2. Nós: q303_03_voodoo_boys.scene.json #916. |
+| a6832569b45f | 1 | sem consequência | As duas opções de avanço executam a mesma escrita 13503 e a transição 13574 até 6926. A pergunta retorna a 5270 e usa os lembretes locais da cena. Nós: q303_02_nighthawks.scene.json #5270. |
+| c182cd7eab46 | 1 | aguardando | O caminho de avanço chega a 518 e o de contexto volta a 523, ambos condicionais. Falta comparar as condições de entrada e os efeitos dos pares de escritas antes de fechar. Nós: sq027_02_panam_and_santiago.scene.json #523. |
+| c3d9d4009f73 | 1 | sem consequência | As saídas 283 e 1428 executam as mesmas ações de missão e chegam aos mesmos menus. A diferença é a escrita 297 sobre a conversa de Judy, sem leitura indexada do fato. Nós: q105_06c_finding_studio.scene.json #313. |
+| e1ef36dd31bc | 1 | sem consequência | A pergunta retorna a 505 e grava os dois marcadores de olhar usados na mesma conversa. O avanço segue a 523 e a pergunta não grava o fato que controla a disponibilidade das falas. Nós: sq027_02_panam_and_santiago.scene.json #505. |
+| 72cb4da84921 | 1 | aguardando | O comentário retorna a 1826. A outra opção escreve o fato de ausência de Johnny no nó 1486. A fase do encontro também contém esse fato. Falta verificar o alcance da transição. Nós: thepassenger.scene.json #1826. |
+| 6f42bd95fed9 | 1 | aguardando | As duas opções de avanço, IDs 1546146895910100996 e 1546147467442741248, alcançam a concessão do revólver. As demais retornam a 427. O guia da cadeia de Kerry localiza a condição da rota no destino de Royce e Dum Dum em The Pickup. Falta localizar a concessão exata e comparar os caminhos até ela. Nós: sq011_07a_royce.scene.json #427. |
+| 06d4e573122d | 1 | aguardando | Cinco tópicos retornam a 1420. A sexta opção pode sair para 839, 1481 ou 1746, e a assinatura inclui um fato sobre mensagens de Ronald. Falta seguir as leituras nas saídas. Nós: q302_05_bar.scene.json #1420. |
+| 3a3fb42dcea3 | 1 | aguardando | O fato de contexto do voo só aparece na própria cena. O efeito de embriaguez também é lido pela fase persistente. Falta fechar a duração e o alcance dessa alteração. Nós: q113_05_av_flight.scene.json #38. |
+| 8501b7c5f67b | 1 | aguardando | As duas opções retornam a 4515. Uma aciona o diagnóstico e o fato também aparece na fase do encontro. Falta verificar se a leitura da fase serve apenas à apresentação. Nós: q306_01_ride_to_spaceport.scene.json #4515. |

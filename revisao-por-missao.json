@@ -1,12 +1,12 @@
 {
-  "marcados": 983,
+  "marcados": 986,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 725,
+    "sem consequência": 728,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 271
+    "família": 274
   },
   "prioridade_original": {
     "1": 256,
     "2": 124,
-    "3": 603
+    "3": 606
   },
   "por_prioridade": {
     "1": 304,
-    "revisado_por_missao": 983,
+    "revisado_por_missao": 986,
     "2": 116,
-    "3": 613
+    "3": 610
   },
   "missoes": [
     {
@@ -91,6 +91,10 @@
       "grupos": 14
     },
     {
+      "missao": "The Damned / You Know My Name",
+      "grupos": 13
+    },
+    {
       "missao": "The Hunt",
       "grupos": 13
     },
@@ -99,19 +103,19 @@
       "grupos": 13
     },
     {
-      "missao": "The Damned / You Know My Name",
-      "grupos": 12
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "grupos": 11
     },
     {
       "missao": "Following the River",
       "grupos": 11
     },
     {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "missao": "Life During Wartime / Lightning Breaks",
       "grupos": 10
     },
     {
-      "missao": "Life During Wartime / Lightning Breaks",
+      "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 10
     },
     {
@@ -136,10 +140,6 @@
     },
     {
       "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
-      "grupos": 9
-    },
-    {
-      "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 9
     },
     {
