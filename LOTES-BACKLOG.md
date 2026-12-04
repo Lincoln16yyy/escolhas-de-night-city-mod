@@ -4112,3 +4112,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 39efb7901a07 | 1 | sem consequência | Os dois comentários retornam a 144. A escrita diferencial sinaliza o início e o fim da fala, com valor final igual ao do avanço. Nós: q105_02c_to_dollhouse.scene.json #144. |
 | 3a1f7d1b5353 | 1 | aguardando | As opções retornam a 6, mas uma ativa o marcador do alvo e grava que sua localização foi descoberta. Falta comparar os caminhos posteriores e seu efeito no objetivo do contrato. Nós: sts_pac_wwd_05_bouncer.scene.json #6. |
 | 61db528cfb53 | 1 | sem consequência | O comentário retorna a 1959. A opção de avanço permanece disponível e registra uma entrada de glossário antes de seguir para 1868. Nós: q114_02_saul_sitrep.scene.json #1959. |
+
+## Lote 196 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| a0f9ab968a9f | 1 | aguardando | As perguntas retornam a 2726, mas uma escreve um fato ligado à divisão do pagamento. Falta confirmar onde ele é lido e se altera uma recompensa efetiva. Nós: q005_01_plan.scene.json #2726. |
+| dd0207285eab | 1 | sem consequência | A pergunta volta a 49 sem ação de missão. A opção de avanço permanece disponível e alcança os nós 89 e 215, que iniciam a movimentação do prisioneiro. Nós: sts_cct_cpz_01_prisoner_chat.scene.json #49. |
+| 6174bbf718fd | 1 | sem consequência | A opção de serviço abre o painel da loja e pode gravar o marcador de atendimento no nó 41. Ambas as opções retornam a 6. O painel não executa compra pelo diálogo. Nós: std_arr_foodshop_03.scene.json #6. |
+| 753a6e5da492 | 1 | sem consequência | A opção de serviço abre o painel no nó 99 e pode gravar o fato de atendimento no nó 14. As três respostas retornam a 6. Nós: cz_monument_av_medical_odel.scene.json #6. |
+| b480736a80de | 1 | sem consequência | A opção de serviço abre o painel da loja no nó 8 e pode registrar o primeiro atendimento. Ambas as opções retornam a 5. Nós: wat_kab_foodshop_01.scene.json #5. |
+| 6f42bd95fed9 | 1 | aguardando | Os caminhos de avanço divergem nos objetivos e destinos. A assinatura inclui a concessão do revólver icônico. Falta confirmar em qual caminho o item fica disponível e se já há dica para este menu. Nós: sq011_07a_royce.scene.json #427. |
+| d0d5d539a397 | 1 | aguardando | Duas opções convergem em 637 e fazem a mesma transição que remove o traje do ciberespaço. A terceira passa pela condição 354 e chega a 357 ou 371. Falta seguir essas saídas antes de fechar o grupo. Nós: q115_03a_alt.scene.json #352. |
+| 27de6b1d7f92 | 1 | aguardando | O menu da vendedora tem ramificações que removem o componente e atualizam o diário. Os lembretes existentes tratam da coleta anterior. Falta confirmar quais variantes do menu mantêm a fabricação disponível. Nós: wat_kab_netrunner_01.scene.json #779. |
+| 25ed37472881 | 1 | sem consequência | As duas respostas de avanço compartilham as ações de missão e chegam a 172 ou 621. A pergunta retorna a 178 sem gravar fatos. Nós: q110_08b_truck.scene.json #178. |
+| 46a7b1ae1664 | 1 | sem consequência | As duas respostas de avanço compartilham as ações de diário e seguem a 1083 ou 1869. A pergunta volta a 1103 sem alterar estado. Nós: q115_04_plan.scene.json #1103. |

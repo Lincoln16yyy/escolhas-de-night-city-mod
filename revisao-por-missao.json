@@ -1,12 +1,12 @@
 {
-  "marcados": 960,
+  "marcados": 966,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 702,
+    "sem consequência": 708,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 248
+    "família": 254
   },
   "prioridade_original": {
     "1": 255,
-    "2": 122,
-    "3": 583
+    "2": 124,
+    "3": 587
   },
   "por_prioridade": {
     "1": 305,
-    "revisado_por_missao": 960,
-    "2": 118,
-    "3": 633
+    "revisado_por_missao": 966,
+    "2": 116,
+    "3": 629
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 94
+      "grupos": 97
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -87,16 +87,16 @@
       "grupos": 14
     },
     {
+      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
+      "grupos": 13
+    },
+    {
       "missao": "The Hunt",
       "grupos": 13
     },
     {
       "missao": "The Pickup",
       "grupos": 13
-    },
-    {
-      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
-      "grupos": 12
     },
     {
       "missao": "The Damned / You Know My Name",
@@ -187,6 +187,10 @@
       "grupos": 7
     },
     {
+      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
+      "grupos": 7
+    },
+    {
       "missao": "Prólogo e treinamento",
       "grupos": 7
     },
@@ -208,10 +212,6 @@
     },
     {
       "missao": "Clampdown",
-      "grupos": 6
-    },
-    {
-      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
       "grupos": 6
     },
     {
@@ -544,6 +544,10 @@
     },
     {
       "missao": "Gig: Prototype in the Scraper / Prototype in the Scraper",
+      "grupos": 1
+    },
+    {
+      "missao": "Gig: Serial Suicide / Serial Suicide",
       "grupos": 1
     },
     {

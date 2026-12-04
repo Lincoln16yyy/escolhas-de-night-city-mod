@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **960**.
+Grupos com veredito de missão (sem prioridade): **966**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **960** (`revisado_por_missao`).
-- Prioridade 1: **305**; 2: **118**; 3: **633**; revisado_por_missao: **960**.
+- Grupos marcados por veredito de missão: **966** (`revisado_por_missao`).
+- Prioridade 1: **305**; 2: **116**; 3: **629**; revisado_por_missao: **966**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 702 |
+| sem consequência | 708 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 94 |
+| Cena sem código de missão | 97 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -150,9 +150,9 @@ muda depois de descontado o roteamento de mensagens.
 | Pyramid Song | 16 |
 | Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
+| I Walk the Line / M'ap Tann Pèlen / Transmission | 13 |
 | The Hunt | 13 |
 | The Pickup | 13 |
-| I Walk the Line / M'ap Tann Pèlen / Transmission | 12 |
 | The Damned / You Know My Name | 12 |
 | Following the River | 11 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 10 |
@@ -175,13 +175,13 @@ muda depois de descontado o roteamento de mensagens.
 | Queen of the Highway / With a Little Help from My Friends | 8 |
 | Where is My Mind? | 8 |
 | Cadeia de Brendan | 7 |
+| For Whom the Bell Tolls / Knockin' on Heaven's Door | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 6 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
-| For Whom the Bell Tolls / Knockin' on Heaven's Door | 6 |
 | Heroes | 6 |
 | Interação de bar | 6 |
 | Rota de Rogue | 6 |
@@ -265,6 +265,7 @@ muda depois de descontado o roteamento de mensagens.
 | Gig: Occupational Hazard / Occupational Hazard | 1 |
 | Gig: Olive Branch / Olive Branch | 1 |
 | Gig: Prototype in the Scraper / Prototype in the Scraper | 1 |
+| Gig: Serial Suicide / Serial Suicide | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
 | Gig: Wakako's Favorite / Wakako's Favorite | 1 |
 | Goodbye, Night City | 1 |
@@ -500,7 +501,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1056 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1050 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
