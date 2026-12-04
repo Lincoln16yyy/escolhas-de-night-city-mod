@@ -1,12 +1,12 @@
 {
-  "marcados": 823,
+  "marcados": 833,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 565,
+    "sem consequência": 575,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 111
+    "família": 121
   },
   "prioridade_original": {
-    "1": 218,
-    "2": 106,
-    "3": 499
+    "1": 219,
+    "2": 108,
+    "3": 506
   },
   "por_prioridade": {
-    "1": 342,
-    "revisado_por_missao": 823,
-    "2": 134,
-    "3": 717
+    "1": 341,
+    "revisado_por_missao": 833,
+    "2": 132,
+    "3": 710
   },
   "missoes": [
     {
@@ -107,6 +107,10 @@
       "grupos": 9
     },
     {
+      "missao": "Love Like Fire / Playing for Time",
+      "grupos": 9
+    },
+    {
       "missao": "The Information",
       "grupos": 9
     },
@@ -116,10 +120,6 @@
     },
     {
       "missao": "Epistrophy e missões da Delamain",
-      "grupos": 8
-    },
-    {
-      "missao": "Love Like Fire / Playing for Time",
       "grupos": 8
     },
     {
@@ -139,7 +139,19 @@
       "grupos": 7
     },
     {
+      "missao": "Following the River",
+      "grupos": 7
+    },
+    {
+      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
+      "grupos": 7
+    },
+    {
       "missao": "Prólogo e treinamento",
+      "grupos": 7
+    },
+    {
+      "missao": "Riders on the Storm",
       "grupos": 7
     },
     {
@@ -163,23 +175,11 @@
       "grupos": 6
     },
     {
-      "missao": "Following the River",
-      "grupos": 6
-    },
-    {
-      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
-      "grupos": 6
-    },
-    {
       "missao": "Interação de bar",
       "grupos": 6
     },
     {
       "missao": "New Dawn Fades",
-      "grupos": 6
-    },
-    {
-      "missao": "Riders on the Storm",
       "grupos": 6
     },
     {
@@ -200,6 +200,10 @@
     },
     {
       "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
+      "grupos": 5
+    },
+    {
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
       "grupos": 5
     },
     {
@@ -271,7 +275,11 @@
       "grupos": 4
     },
     {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
+      "grupos": 3
+    },
+    {
+      "missao": "Belly of the Beast / Forward to Death / We Gotta Live Together",
       "grupos": 3
     },
     {
@@ -323,15 +331,7 @@
       "grupos": 3
     },
     {
-      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
-      "grupos": 2
-    },
-    {
       "missao": "A Day In The Life",
-      "grupos": 2
-    },
-    {
-      "missao": "Belly of the Beast / Forward to Death / We Gotta Live Together",
       "grupos": 2
     },
     {
@@ -359,6 +359,10 @@
       "grupos": 2
     },
     {
+      "missao": "Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On",
+      "grupos": 2
+    },
+    {
       "missao": "Going-away Party",
       "grupos": 2
     },
@@ -376,6 +380,10 @@
     },
     {
       "missao": "On a Tight Leash",
+      "grupos": 2
+    },
+    {
+      "missao": "Path of Glory",
       "grupos": 2
     },
     {
@@ -487,10 +495,6 @@
       "grupos": 1
     },
     {
-      "missao": "Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On",
-      "grupos": 1
-    },
-    {
       "missao": "Goodbye, Night City",
       "grupos": 1
     },
@@ -504,10 +508,6 @@
     },
     {
       "missao": "Life's Work",
-      "grupos": 1
-    },
-    {
-      "missao": "Path of Glory",
       "grupos": 1
     },
     {

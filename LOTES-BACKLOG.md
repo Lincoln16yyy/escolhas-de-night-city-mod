@@ -3902,3 +3902,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | cd568bba395a | 1 | sem consequência | As três perguntas de contexto retornam a 1168 sem gravar estado. A opção de avanço continua disponível e leva a 2820. Nós: q110_13_alt_intro.scene.json #1168. |
 | d02d63ff6c2e | 1 | sem consequência | O comentário opcional retorna a 1600 e registra a posição de Johnny. A opção de avanço permanece disponível e segue a 1687. Nós: q104_08_courier_talks.scene.json #1600. |
 | d41635e78d6e | 1 | sem consequência | As duas respostas de avanço chegam aos mesmos destinos, 74 ou 1719. As três perguntas voltam a 210 e no máximo registram a pergunta feita no hospital. Nós: q307_03_hospital.scene.json #210. |
+
+## Lote 182 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 979db25103b1 | 1 | sem consequência | As perguntas voltam ao nó 223. A opção de avanço para 101 permanece disponível; o fato diferencia o tópico perguntado. Nós: q110_04_netrunners_den.scene.json #223. |
+| 9b76f05f6e8b | 1 | sem consequência | As três falas opcionais retornam ao nó 477. A opção de avanço para 1037 ou 1243 continua disponível no mesmo menu. Nós: sq029_02a_arrival.scene.json #477. |
+| 9bfd0f828202 | 1 | sem consequência | A fala opcional retorna a 775. A opção que continua a conversa e chega ao nó 675 permanece disponível. Nós: q101_08_takemura_v_room.scene.json #775. |
+| 9d8511835bf4 | 1 | sem consequência | A pergunta retorna a 1494. A opção de avanço continua disponível e segue a 2608; a referência a Wakako é registrada no andamento dessa conversa. Nós: q105_06b_fingers_interrogation.scene.json #1494. |
+| 9e560ebd5ebf | 1 | sem consequência | O comentário retorna a 344. As duas alternativas que avançam alcançam as mesmas saídas 596, 782 e 8; o objetivo de café permanece acessível. Nós: q203_03_sobchak.scene.json #344. |
+| 9e91cda89983 | 1 | sem consequência | A resposta de contexto volta ao nó 734. A opção de avanço continua disponível e segue a 744. Nós: sq031_01d_smack_rogue.scene.json #734. |
+| 9f7110215485 | 1 | sem consequência | A pergunta volta ao nó 922. A opção de continuar o briefing permanece disponível e conduz às mesmas saídas 2452 ou 310. Nós: sq004_02_intro.scene.json #922. |
+| a07a55d3b979 | 1 | sem consequência | As duas perguntas retornam ao nó 658. A opção que continua a investigação permanece disponível e leva a 1981 ou 768. Nós: q105_03b_dollhouse_tom.scene.json #658. |
+| a12e9263d643 | 1 | sem consequência | A pergunta opcional retorna a 80. A instrução que avança permanece disponível e converge na saída 2. Nós: q114_08_morning.scene.json #80. |
+| a71f8371c818 | 1 | sem consequência | As perguntas sobre o contrato voltam ao nó 31. A opção de avançar continua disponível e leva ao mesmo conjunto de saídas. Nós: sts_ep1_08_client_meeting.scene.json #31. |
