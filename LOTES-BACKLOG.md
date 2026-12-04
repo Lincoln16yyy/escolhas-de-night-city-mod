@@ -2684,3 +2684,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 2006ec5037c3 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q204_05_buying_guitar.scene.json #1679. |
 | 204bee22fae8 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_04e_alex_heart_to_heart.scene.json #2007. |
 | 20ab544aee79 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q105_06a_fingers_escape.scene.json #787. |
+
+## Lote 102 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 2104c26a1896 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q105_03a_dollhouse_manager.scene.json #1219. |
+| 218529b0b559 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq028_07_trashy_beach.scene.json #49. |
+| 21d90719d578 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: mq303_01_hook.scene.json #248. |
+| 22a103c3d39a | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq026_05a_leave.scene.json #739. |
+| 2345d326338b | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_02b_car_rental.scene.json #1762. |
+| 23a824793a95 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq011_10_concert.scene.json #536. |
+| 2425739ecf8c | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q203_04_delamain.scene.json #44. |
+| 2487ae60a08a | 1 | aguardando | A transição precisa ser confirmada na fase de mensagens e no retorno ao diário. Nós: cooked_journal.journal.json #contacts/river_ward/sq029_after_partner_2/13_ch_corpo. |
+| 24bf7357bc62 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: mq304_06_kurts_wake.scene.json #21. |
+| 24c682f4811d | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q105_03b_dollhouse_tom.scene.json #768. |
