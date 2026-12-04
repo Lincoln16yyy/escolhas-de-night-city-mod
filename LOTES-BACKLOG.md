@@ -3149,3 +3149,19 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | 98af84d77858 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 462 → 462, 503. Nós: sts_wat_lch_03_dojo_owner.scene.json #462. |
 | 98e5b4b9cadc | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 577 → 596. Nós: sq027_09_new_camp_wakeup.scene.json #577. |
 | 99c34afe9095 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 617 → 116. Nós: sq029_02a_arrival.scene.json #617. |
+
+## Lote 131 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 99da223f5dcd | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 73 → 73, 379, 534. Nós: sq026_15_end.scene.json #73. |
+| 9aa71812cc53 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 3764 → 5776, 10113. Nós: q303_07_finale.scene.json #3764. |
+| 9ac464dd758f | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q204_03b_after_dad.scene.json #177. |
+| 9b14245cf9f8 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 359 → 2, 359, 2323. Nós: sq011_07b_thugs.scene.json #359. |
+| 9b76f05f6e8b | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 477 → 477, 1037, 1243. Nós: sq029_02a_arrival.scene.json #477. |
+| 9b7f61226f54 | 1 | aguardando | A transição precisa ser confirmada na fase de mensagens e no retorno ao diário. Nós: cooked_journal.journal.json #contacts/lizzy_wizzy/mq019_01_took_job/02_ch_no_trouble. |
+| 9bcfb6be3691 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 178 → 178, 187. Nós: sts_wbr_hil_07.scene.json #178. |
+| 9bfd0f828202 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 775 → 675, 775. Nós: q101_08_takemura_v_room.scene.json #775. |
+| 9d2a19f42d6f | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 8 → 8, 801. Nós: q000_kid_01c_car.scene.json #8. |
+| 9d3c1036346f | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 323 → 323, 350, 527, 529, 564. Nós: q115_04_preparations_final.scene.json #323. |
