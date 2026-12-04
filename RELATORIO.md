@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **646**.
+Grupos com veredito de missão (sem prioridade): **653**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **646** (`revisado_por_missao`).
-- Prioridade 1: **405**; 2: **156**; 3: **846**; revisado_por_missao: **646**.
+- Grupos marcados por veredito de missão: **653** (`revisado_por_missao`).
+- Prioridade 1: **402**; 2: **156**; 3: **842**; revisado_por_missao: **653**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 447 |
+| sem consequência | 454 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -143,12 +143,12 @@ muda depois de descontado o roteamento de mensagens.
 | Ghost Town | 20 |
 | Play It Safe / Search and Destroy | 19 |
 | I Fought the Law | 17 |
+| I Walk the Line / Transmission | 17 |
 | Who Wants to Live Forever | 16 |
-| I Walk the Line / Transmission | 14 |
 | Birds with Broken Wings / Firestarter e missões associadas | 13 |
 | Pyramid Song | 13 |
+| The Hunt | 13 |
 | The Pickup | 13 |
-| The Hunt | 12 |
 | Heaviest of Hearts | 9 |
 | The Damned / You Know My Name | 9 |
 | Desperate Measures | 8 |
@@ -157,6 +157,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Heist | 8 |
 | The Information | 8 |
 | Cadeia de Brendan | 7 |
+| Prólogo e treinamento | 7 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
@@ -164,14 +165,13 @@ muda depois de descontado o roteamento de mensagens.
 | Missões de Judy entre Both Sides, Now e Pisces | 6 |
 | Rota de Rogue | 6 |
 | Rota dos Aldecaldos | 6 |
+| Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Killing In The Name | 5 |
 | New Dawn Fades | 5 |
-| Prólogo e treinamento | 5 |
-| Sacrum Profanum | 5 |
 | Shot by Both Sides | 5 |
 | Where is My Mind? | 5 |
 | Dogtown Saints | 4 |
@@ -459,7 +459,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1407 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1400 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -1,29 +1,29 @@
 {
-  "marcados": 646,
+  "marcados": 653,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 447,
+    "sem consequência": 454,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 604
+    "grafo de cena": 611
   },
   "prioridade_original": {
-    "1": 186,
+    "1": 189,
     "2": 84,
-    "3": 376
+    "3": 380
   },
   "por_prioridade": {
-    "1": 405,
-    "revisado_por_missao": 646,
+    "1": 402,
+    "revisado_por_missao": 653,
     "2": 156,
-    "3": 846
+    "3": 842
   },
   "missoes": [
     {
@@ -59,12 +59,12 @@
       "grupos": 17
     },
     {
-      "missao": "Who Wants to Live Forever",
-      "grupos": 16
+      "missao": "I Walk the Line / Transmission",
+      "grupos": 17
     },
     {
-      "missao": "I Walk the Line / Transmission",
-      "grupos": 14
+      "missao": "Who Wants to Live Forever",
+      "grupos": 16
     },
     {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
@@ -75,12 +75,12 @@
       "grupos": 13
     },
     {
-      "missao": "The Pickup",
+      "missao": "The Hunt",
       "grupos": 13
     },
     {
-      "missao": "The Hunt",
-      "grupos": 12
+      "missao": "The Pickup",
+      "grupos": 13
     },
     {
       "missao": "Heaviest of Hearts",
@@ -115,6 +115,10 @@
       "grupos": 7
     },
     {
+      "missao": "Prólogo e treinamento",
+      "grupos": 7
+    },
+    {
       "missao": "Beat on the Brat",
       "grupos": 6
     },
@@ -143,6 +147,10 @@
       "grupos": 6
     },
     {
+      "missao": "Sacrum Profanum",
+      "grupos": 6
+    },
+    {
       "missao": "The Beast in Me",
       "grupos": 6
     },
@@ -164,14 +172,6 @@
     },
     {
       "missao": "New Dawn Fades",
-      "grupos": 5
-    },
-    {
-      "missao": "Prólogo e treinamento",
-      "grupos": 5
-    },
-    {
-      "missao": "Sacrum Profanum",
       "grupos": 5
     },
     {
