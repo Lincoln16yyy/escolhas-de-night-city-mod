@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1110**.
+Grupos com veredito de missão (sem prioridade): **1133**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1110** (`revisado_por_missao`).
-- Prioridade 1: **263**; 2: **100**; 3: **543**; revisado_por_missao: **1110**.
+- Grupos marcados por veredito de missão: **1133** (`revisado_por_missao`).
+- Prioridade 1: **263**; 2: **100**; 3: **520**; revisado_por_missao: **1133**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 852 |
+| sem consequência | 875 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -148,9 +148,10 @@ muda depois de descontado o roteamento de mensagens.
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 20 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 19 |
 | Play It Safe / Search and Destroy | 19 |
+| Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
+| I Walk the Line / M'ap Tann Pèlen / Transmission | 18 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
-| I Walk the Line / M'ap Tann Pèlen / Transmission | 16 |
 | The Damned / You Know My Name | 16 |
 | Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
@@ -159,36 +160,35 @@ muda depois de descontado o roteamento de mensagens.
 | Dream On | 13 |
 | The Pickup | 13 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 12 |
+| Never Fade Away (quest) | 12 |
 | Queen of the Highway / With a Little Help from My Friends | 12 |
 | Following the River | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
+| Love Like Fire / Playing for Time | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
+| I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 10 |
 | Riders on the Storm | 10 |
 | Rádio Growl | 10 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 10 |
 | The Heist | 10 |
 | The Information | 10 |
 | Things Done Changed / Who Wants to Live Forever | 10 |
+| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 9 |
 | Heaviest of Hearts | 9 |
-| Love Like Fire / Playing for Time | 9 |
-| Never Fade Away (quest) | 9 |
 | New Dawn Fades | 9 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 8 |
-| Belly of the Beast / Forward to Death / We Gotta Live Together | 8 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | Where is My Mind? | 8 |
 | Cadeia de Brendan | 7 |
-| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 7 |
 | Heroes | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
-| I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 6 |
 | Interação de bar | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
@@ -508,7 +508,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 906 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 883 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -4412,3 +4412,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 0d47167a20cc | 1 | sem consequência | Os tópicos passam por 152 e 39. Todos os caminhos de avanço chegam à saída 2 e compartilham a atualização de diário 36. Nós: q204_02_at_steves.scene.json #7. |
 | 691ee8da6119 | 1 | sem consequência | Uma resposta passa por 46 antes de encerrar a ligação. Os caminhos completos compartilham a atualização 112 e chegam à saída 2. Nós: sq017_01_phone_call_1.scene.json #41. |
 | 69e935363dc0 | 1 | sem consequência | Os tópicos passam por 175 e 212 ou retornam a 148. Todos preservam o acesso à saída 172 sem ações de missão. Nós: sts_hey_spr_01_toilet_luis.scene.json #148. |
+
+## Lote 216 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 76c7b007b799 | 3 | sem consequência | Os três menus variam os tópicos da conversa com Alt, com retornos para as perguntas e a mesma saída de avanço. Os caminhos completos compartilham as ações de missão. Nós: q114_03d_alt_meeting.scene.json #190, q114_03d_alt_meeting.scene.json #195, q114_03d_alt_meeting.scene.json #223. |
+| c27f50400a76 | 3 | sem consequência | A conversa passa por 450 ou 491. As opções de avanço nesses menus executam os mesmos nós de áudio e interface e chegam a 95 ou 671. Nós: q114_05_quiet_place.scene.json #359, q114_05_quiet_place.scene.json #450, q114_05_quiet_place.scene.json #491. |
+| f41c277146b4 | 3 | sem consequência | As opções passam pelos menus 130 ou 143, ou repetem o tópico. As duas respostas de avanço de 143 compartilham as ações de personagem e convergem em 552. Nós: q108_14_rogue.scene.json #116, q108_14_rogue.scene.json #130, q108_14_rogue.scene.json #143. |
+| 08394c58f290 | 2 | sem consequência | As respostas de 572 passam por menus intermediários diferentes e compartilham as ações até 41. O comentário de 768 retorna ao menu, com avanço disponível para 772. Nós: sq017_09_club_inside.scene.json #572, sq017_09_club_inside.scene.json #768. |
+| 4feca0040c18 | 2 | sem consequência | Os tópicos de 909 retornam ao menu. Nas duas conversas, os caminhos por 891 e 947 compartilham as ações de missão e chegam a 462. Nós: q110_14_alt.scene.json #889, q110_14_alt.scene.json #909. |
+| 7d5f9d3da6ee | 2 | sem consequência | As duas variantes de avanço de 1428 chegam a 1090. Nesse menu, as duas respostas que avançam compartilham as ações de personagem e seguem a 53. Os tópicos adicionais retornam. Nós: q112_04_takemura.scene.json #1090, q112_04_takemura.scene.json #1428. |
+| 879bc4ca26d5 | 2 | sem consequência | As variantes do exercício passam pelos menus 992, 1009 ou 1023. Os caminhos completos compartilham as ações do treinamento e convergem em 817. Nós: q114_03b_training.scene.json #983, q114_03b_training.scene.json #997. |
+| 957b47725b1b | 2 | sem consequência | As perguntas retornam a 113 ou 134. As opções de avanço compartilham o registro da credencial e as ações que levam à mesma saída 41. Nós: sq017_09_club_inside.scene.json #113, sq017_09_club_inside.scene.json #134. |
+| 99e64572543a | 2 | sem consequência | Os dois menus variam o caminho da conversa antes de sair por 488. As opções de contexto de 1357 retornam ao próprio menu, e os caminhos completos compartilham as ações de missão. Nós: q101_07_ripperdoc.scene.json #1343, q101_07_ripperdoc.scene.json #1357. |
+| bf9ee5879f1e | 2 | sem consequência | Os tópicos retornam a 1868. As duas opções de avanço chegam a 2098. Os caminhos por 2105 e 2127 compartilham as ações de missão até 2053. Nós: q114_02_saul_sitrep.scene.json #1868, q114_02_saul_sitrep.scene.json #2098. |
