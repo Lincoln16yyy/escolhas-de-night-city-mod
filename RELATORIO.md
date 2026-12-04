@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1181**.
+Grupos com veredito de missão (sem prioridade): **1187**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1181** (`revisado_por_missao`).
-- Prioridade 1: **255**; 2: **92**; 3: **488**; revisado_por_missao: **1181**.
+- Grupos marcados por veredito de missão: **1187** (`revisado_por_missao`).
+- Prioridade 1: **255**; 2: **91**; 3: **483**; revisado_por_missao: **1187**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 923 |
+| sem consequência | 929 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -150,9 +150,9 @@ muda depois de descontado o roteamento de mensagens.
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
+| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 17 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
-| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 16 |
 | The Damned / You Know My Name | 16 |
 | Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
@@ -196,6 +196,7 @@ muda depois de descontado o roteamento de mensagens.
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
+| The Rescue / The Ride / The Ripperdoc | 6 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Dazed and Confused / Get It Together | 5 |
@@ -211,7 +212,6 @@ muda depois de descontado o roteamento de mensagens.
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
 | Spellbound | 4 |
-| The Rescue / The Ride / The Ripperdoc | 4 |
 | mq009 | 4 |
 | q201 | 4 |
 | All Along the Watchtower | 3 |
@@ -219,6 +219,7 @@ muda depois de descontado o roteamento de mensagens.
 | Breaking News / Gig: Breaking News | 3 |
 | Dogtown Saints / Gig: Dogtown Saints | 3 |
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 3 |
+| Gig: Prototype in the Scraper / Prototype in the Scraper | 3 |
 | Hippocratic Oath | 3 |
 | I'll Fly Away | 3 |
 | KOLD MIRAGE | 3 |
@@ -271,8 +272,8 @@ muda depois de descontado o roteamento de mensagens.
 | Gig: Occupational Hazard / Occupational Hazard | 1 |
 | Gig: Olive Branch / Olive Branch | 1 |
 | Gig: On a Tight Leash / On a Tight Leash | 1 |
-| Gig: Prototype in the Scraper / Prototype in the Scraper | 1 |
 | Gig: Serial Suicide / Serial Suicide | 1 |
+| Gig: Talent Academy / Talent Academy | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
 | Gig: Wakako's Favorite / Wakako's Favorite | 1 |
 | Goodbye, Night City | 1 |
@@ -508,7 +509,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 835 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 829 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

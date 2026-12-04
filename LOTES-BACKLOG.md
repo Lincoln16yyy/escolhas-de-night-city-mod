@@ -4487,3 +4487,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 55cca1ec5d8a | 1 | aguardando | Os caminhos de avanço terminam na mesma saída, mas a escrita no nó 461 habilita uma troca de mensagens na fase do voo. Falta verificar se a troca altera conteúdo além do diálogo. Nós: q203_04_delamain.scene.json #120. |
 | 6dd125487b50 | 1 | sem consequência | Os tópicos passam por 318, 483 ou 490. Os caminhos completos compartilham as mesmas ações de missão antes das saídas da cena. Nós: sq023_10_bd_studio.scene.json #311. |
 | 8268c2086703 | 1 | sem consequência | Os tópicos retornam a 1194 ou passam por 1460. Os caminhos completos compartilham as ações de missão e chegam à mesma saída 2. Nós: sq011_07a_royce.scene.json #1194. |
+
+## Lote 221 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 92bbeadbf359 | 1 | sem consequência | Os tópicos passam por 1030, 1075 ou retornam a 1032. As continuações compartilham as mesmas ações até 1119. Nós: sts_ep1_13_fiona.scene.json #1032. |
+| efc31a1f1afe | 1 | aguardando | Há convergência no inventário de ações, mas o caminho direto pode escrever o fato de confronto com Woodman e a alternativa chega primeiro a 1178. Falta comparar a execução em estados concretos. Nós: q105_03c_dollhouse_woodman.scene.json #367. |
+| f861be3b99af | 1 | aguardando | Só uma resposta escreve o fato da demonstração no nó 174. A fase do cruzeiro também referencia o fato. Falta rastrear a leitura para verificar a repercussão posterior. Nós: sq028_04_destructive_tendencies.scene.json #19. |
+| 8e24a4e0e5d9 | 2 | sem consequência | As respostas de avanço de 684 compartilham a ação de ligação 1769. Os tópicos retornam ao próprio menu, e o avanço de 891 segue a 1663. Os caminhos completos preservam a saída 6. Nós: q001_03a_jackie_dex_intro.scene.json #684, q001_03a_jackie_dex_intro.scene.json #891. |
+| d06fc033f3fc | 2 | aguardando | Os dois menus compartilham a saída 2 ao considerar todas as ramificações. A leitura de condições antes de 587 difere. Falta verificar os estados de entrada para separar os caminhos efetivamente acessíveis. Nós: q105_03a_dollhouse_manager.scene.json #1192, q105_03a_dollhouse_manager.scene.json #1221. |
+| f0b116114b32 | 2 | sem consequência | As duas variantes de avanço de 19 convergem em 1224, e as de 1224 convergem em 133. Os tópicos retornam ao menu e preservam as ações até a saída 2. Nós: sts_ep1_04_hasan.scene.json #19, sts_ep1_04_hasan.scene.json #1224. |
+| 4c23e00459ea | 1 | sem consequência | Os tópicos retornam a 424 ou passam por 705. Os caminhos de avanço executam as mesmas ações de veículo e diário e alcançam as saídas 84 e 745. Nós: sq011_00_intro.scene.json #424. |
+| 55cca1ec5d8a | 1 | aguardando | As duas rotas compartilham o marcador de pergunta. Só uma alcança a escrita 461 no primeiro recorte. A fase do voo consome esse fato. Falta identificar quais mensagens e ações resultam dele. Nós: q203_04_delamain.scene.json #120. |
+| 56f89e3223a6 | 1 | aguardando | A opção 2012683066133192704 alcança a escrita do final solo no nó 1238. A tabela local do realçador de final secreto reconhece as duas opções em ambos os idiomas, mas atribui zero a ambas. Falta verificar se há marcação equivalente do mod e decidir a recomendação nesta bifurcação. Nós: q115_02b_ripperdoc_roof.scene.json #1231. |
+| 6b90ed677672 | 1 | aguardando | O guia do contrato coloca a descoberta do escritório antes da negociação, e o grafo confirma que o fato ajusta o objetivo de localizar o escritório. Falta verificar se a leitura da fase de combate pode afetar outro resultado antes de fechar. Nós: sts_ep1_13_v_auction.scene.json #2450. |
