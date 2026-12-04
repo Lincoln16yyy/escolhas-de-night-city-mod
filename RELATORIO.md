@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1078**.
+Grupos com veredito de missão (sem prioridade): **1085**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1078** (`revisado_por_missao`).
-- Prioridade 1: **274**; 2: **107**; 3: **557**; revisado_por_missao: **1078**.
+- Grupos marcados por veredito de missão: **1085** (`revisado_por_missao`).
+- Prioridade 1: **271**; 2: **104**; 3: **556**; revisado_por_missao: **1085**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 820 |
+| sem consequência | 827 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,23 +136,23 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 122 |
+| Cena sem código de missão | 124 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
 | Tapeworm | 23 |
 | Ghost Town | 20 |
 | I Fought the Law | 20 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 19 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 19 |
 | Play It Safe / Search and Destroy | 19 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 18 |
-| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 18 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 19 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 17 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
+| I Walk the Line / M'ap Tann Pèlen / Transmission | 16 |
 | The Damned / You Know My Name | 16 |
 | Who Wants to Live Forever | 16 |
-| I Walk the Line / M'ap Tann Pèlen / Transmission | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 14 |
 | The Hunt | 14 |
@@ -197,13 +197,13 @@ muda depois de descontado o roteamento de mensagens.
 | Concrete Cage Trap | 5 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 5 |
 | Killing In The Name | 5 |
+| Love Rollercoaster | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 5 |
 | Dazed and Confused / Get It Together | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
-| Love Rollercoaster | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
 | Run This Town | 4 |
@@ -277,6 +277,7 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Reed em Phantom Liberty | 1 |
 | The Lord Giveth and Taketh Away | 1 |
 | The Pickup / Venus in Furs | 1 |
+| The Rescue / The Ride / The Ripperdoc | 1 |
 | Upgrade U | 1 |
 | Waiting for Dodger | 1 |
 | Wakako's Favorite | 1 |
@@ -502,7 +503,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 938 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 931 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

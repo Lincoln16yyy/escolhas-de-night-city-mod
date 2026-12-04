@@ -1,12 +1,12 @@
 {
-  "marcados": 1078,
+  "marcados": 1085,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 820,
+    "sem consequência": 827,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 366
+    "família": 373
   },
   "prioridade_original": {
-    "1": 286,
-    "2": 133,
-    "3": 659
+    "1": 289,
+    "2": 136,
+    "3": 660
   },
   "por_prioridade": {
-    "revisado_por_missao": 1078,
-    "1": 274,
-    "2": 107,
-    "3": 557
+    "revisado_por_missao": 1085,
+    "1": 271,
+    "2": 104,
+    "3": 556
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 122
+      "grupos": 124
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -59,6 +59,10 @@
       "grupos": 20
     },
     {
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "grupos": 19
+    },
+    {
       "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
       "grupos": 19
     },
@@ -67,12 +71,8 @@
       "grupos": 19
     },
     {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
-      "grupos": 18
-    },
-    {
       "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
-      "grupos": 18
+      "grupos": 19
     },
     {
       "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
@@ -87,16 +87,16 @@
       "grupos": 17
     },
     {
+      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
+      "grupos": 16
+    },
+    {
       "missao": "The Damned / You Know My Name",
       "grupos": 16
     },
     {
       "missao": "Who Wants to Live Forever",
       "grupos": 16
-    },
-    {
-      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
-      "grupos": 15
     },
     {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
@@ -275,6 +275,10 @@
       "grupos": 5
     },
     {
+      "missao": "Love Rollercoaster",
+      "grupos": 5
+    },
+    {
       "missao": "Rota de Songbird em Phantom Liberty",
       "grupos": 5
     },
@@ -296,10 +300,6 @@
     },
     {
       "missao": "Happy Together",
-      "grupos": 4
-    },
-    {
-      "missao": "Love Rollercoaster",
       "grupos": 4
     },
     {
@@ -592,6 +592,10 @@
     },
     {
       "missao": "The Pickup / Venus in Furs",
+      "grupos": 1
+    },
+    {
+      "missao": "The Rescue / The Ride / The Ripperdoc",
       "grupos": 1
     },
     {

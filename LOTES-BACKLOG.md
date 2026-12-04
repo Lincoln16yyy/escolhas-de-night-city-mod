@@ -4337,3 +4337,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 61f8a68b3d04 | 1 | sem consequência | As três variantes que avançam compartilham as ações de diário e chegam a 359. O tópico opcional retorna a 332 sem gravar fatos. Nós: sq011_07b_thugs.scene.json #332. |
 | 68f4b81c238a | 1 | sem consequência | A pergunta retorna a 17 e grava fatos usados na própria conversa. A opção que segue a 36 continua disponível. Nós: sq012_05a_sex_shop.scene.json #17. |
 | 6b11fff6752b | 1 | sem consequência | As perguntas retornam a 1000 e gravam apenas os tópicos da conversa. A saída que atualiza o diário e segue a 7522 permanece disponível. Nós: sq025_05_scan.scene.json #1000. |
+
+## Lote 211 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| fcc866e29efe | 1 | aguardando | A pergunta retorna a 994 e grava um fato lido na próxima conversa com Alt. O nó 208 seleciona os menus 203 ou 209. Falta comparar as continuações. Nós: q110_14_alt.scene.json #994. |
+| 1f152af5b951 | 1 | aguardando | As opções que voltam a 89 escrevem estados distintos de redirecionamento. A opção seguinte inicia o procedimento. Falta verificar como os estados afetam o resultado do contrato. Nós: sts_wbr_jpn_09_netrunner.scene.json #89. |
+| 640bb2e49e3e | 1 | sem consequência | As duas respostas de avanço compartilham as ações de missão e chegam a 2 ou 1675. O tópico retorna a 731 e altera o marcador de olhar. Nós: sa_ep1_introduction_scene_muamar.scene.json #731. |
+| a6772cd099b2 | 1 | sem consequência | As duas respostas de avanço compartilham as ações de veículo e chegam a 708 ou 725. Os dois tópicos retornam a 16 e usam o mesmo controle de olhar. Nós: sa_ep1_introduction_scene_muamar.scene.json #16. |
+| 31bae9d079b0 | 1 | aguardando | A leitura no nó 545 da ligação alcança ações diferentes de diário e abre o menu 298 em uma saída. Falta confirmar o efeito dessas ações antes de classificar a pergunta. Nós: q000_kid_01b_meet_your_fixer.scene.json #58. |
+| 5f50b6d8a24c | 1 | sem consequência | As duas falas de preparação retornam a 10 e encerram seu controle local. A opção que inicia o tutorial continua disponível quando a condição do exercício é satisfeita. Nós: q001_02a_fistfight_tutorial.scene.json #10. |
+| 5f559cf67321 | 1 | sem consequência | As duas variantes de avanço executam as mesmas ações e chegam a 1418 ou 1676. Os tópicos retornam a 1409. O fato diferencial de ajuda é escrito, sem leitor indexado. Nós: q105_06b_fingers_interrogation.scene.json #1409. |
+| 5fa84f941a9c | 1 | sem consequência | A pergunta retorna a 134 e escreve o marcador local de olhar. A opção de ajudar permanece disponível e avança a 73. Nós: mq006_01_intro.scene.json #134. |
+| 61b118362380 | 1 | sem consequência | Os tópicos retornam a 1020. A escrita do controle de fala é restaurada na mesma opção. As leituras nas cenas posteriores controlam a apresentação e não alcançam ações de missão. Nós: q110_14_alt.scene.json #1020. |
+| 6a45ee0d4500 | 1 | sem consequência | Os três tópicos retornam a 61 e compartilham a escrita 1101. A opção que atualiza o diário também executa 1101 e continua disponível. Nós: q000_corpo_02_to_elevators.scene.json #61. |
