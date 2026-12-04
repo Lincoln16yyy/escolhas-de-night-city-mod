@@ -3472,3 +3472,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | ea223b55a3c2 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 7: menu:19, menu:7. Nós: sq017_03_freeway_drive.scene.json #7. |
 | ea4b66ea80e0 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: cena:2. Nós: sq006_02a_tour.scene.json #6. |
 | ea9ad2861144 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 798: cena:1792, cena:2303, cena:2310, cena:2490, cena:2794, cena:2797, cena:2800 e outros. Nós: sq026_08_plan.scene.json #798. |
+
+## Lote 152 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| eb3d28e15b1a | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 253: menu:268, menu:301. Nós: mq025_08_finale.scene.json #253. |
+| eb6762efcc92 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 793: cena:1452, cena:1454, cena:2, cena:275, cena:278, cena:344, cena:78. Nós: q301_06a_shuttle_arrival.scene.json #793. |
+| ec0e6e59e082 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 825: cena:721, cena:733, cena:841, cena:847. Nós: q305_01_holocalls_to_netrunner.scene.json #825. |
+| ec322d44f47f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 445: cena:17, menu:445. Nós: sq024_03_badlands_race.scene.json #445. |
+| ed1759014b03 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1682: menu:1165, menu:1190, menu:2806, menu:2810, menu:800, menu:811, menu:812 e outros. Nós: sq004_08_farm.scene.json #1682. |
+| eda7306a85fb | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 2679: menu:1491, menu:2679. Nós: sq011_07a_royce.scene.json #2679. |
+| edd0b09cd2b6 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 395: cena:977, menu:395, menu:971. Nós: sts_ep1_13_v_auction.scene.json #395. |
+| ee6e0b4914b1 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 37: menu:143, menu:161, menu:230, menu:306. Nós: q305_02d_chang.scene.json #37. |
+| eeb7c678ba09 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 767: cena:517, cena:531, cena:771, cena:777, menu:767. Nós: q305_01_holocalls_to_netrunner.scene.json #767. |
+| eee8d2686a01 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 249: cena:150, cena:2781, menu:174, menu:2237, menu:2305, menu:286. Nós: q115_02d_misty.scene.json #249. |
