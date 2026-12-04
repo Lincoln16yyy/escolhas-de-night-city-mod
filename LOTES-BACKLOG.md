@@ -4442,3 +4442,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 362ab8651d21 | 2 | sem consequência | As perguntas podem voltar a 636 ou passar por 21. Os caminhos de encerramento compartilham as mesmas ações na saída 2. Nós: sobchak_default.scene.json #10, sobchak_default.scene.json #636. |
 | a76c9a8ea470 | 2 | sem consequência | As duas opções de avanço de 5 compartilham o nó 565 e chegam a 205. Os tópicos retornam ao próprio menu sem ações de missão. Nós: sa_ep1_courier_outro_muammar_dam.scene.json #5, sa_ep1_courier_outro_muammar_dam.scene.json #205. |
 | 1082eb0a5adc | 1 | sem consequência | As duas respostas de avanço compartilham os nós 124, 127 e 2186. A terceira passa pela conversa em 58. Os caminhos completos alcançam as mesmas ações de missão e saídas. Nós: q203_02b_kerry.scene.json #45. |
+
+## Lote 218 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 99da223f5dcd | 1 | sem consequência | O tópico retorna a 73. As respostas de avanço passam por 534 ou 379 e compartilham as ações até as saídas 5 e 575. Nós: sq026_15_end.scene.json #73. |
+| 9f028609e08a | 1 | sem consequência | As respostas de 88 passam por 94 ou 101. As rotas convergem nas mesmas ações e saídas da conversa com River. Nós: q203_03_sobchak.scene.json #88. |
+| c740b65d53e0 | 1 | sem consequência | O diálogo varia entre os menus 348 e 515, sem executar ações de missão antes deles. As continuações compartilham as mesmas ações e saída. Nós: q103_06_meet_panam.scene.json #477. |
+| d5b46ba822ff | 1 | sem consequência | Duas respostas passam por 376 antes de concluir. Os caminhos completos preservam as ações de diário e a saída 2. Nós: q110_08a_agent.scene.json #372. |
+| e4d176542313 | 1 | sem consequência | As respostas passam pelas conversas 109 ou 113. Essa diferença de percurso não altera o conjunto de ações que leva às saídas 6 e 611. Nós: q203_02d_panam.scene.json #102. |
+| f6416fd6603f | 1 | sem consequência | As respostas diretas compartilham as ações de veículo e diário até 304. O tópico pode retornar a 49 ou passar por 205, preservando a mesma continuação. Nós: sq023_02_ride_gloria.scene.json #49. |
+| fcb507919697 | 1 | sem consequência | As perguntas retornam a 385. As alternativas de avanço convergem em 309, inclusive a que passa pelo diálogo em 1012, e compartilham as ações de missão. Nós: sq023_01_hook.scene.json #385. |
+| 36f6aa7801dc | 1 | sem consequência | As falas de 98 passam por 101 ou 117. Os caminhos completos compartilham as ações de missão e a saída 500. Nós: q201_02_operation_room.scene.json #98. |
+| 3e453c512687 | 1 | sem consequência | Uma resposta passa pelo tópico em 94. As duas continuações alcançam as mesmas ações de diário e as saídas 8 e 824. Nós: q203_03_sobchak.scene.json #101. |
+| 7695f2d21cf9 | 1 | sem consequência | As respostas de 178 retomam a conversa em 198 ou 777. Os caminhos completos preservam as ações de missão e as saídas 2 e 2054. Nós: q204_05_buying_guitar.scene.json #178. |

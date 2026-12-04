@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1154**.
+Grupos com veredito de missão (sem prioridade): **1164**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1154** (`revisado_por_missao`).
-- Prioridade 1: **261**; 2: **100**; 3: **501**; revisado_por_missao: **1154**.
+- Grupos marcados por veredito de missão: **1164** (`revisado_por_missao`).
+- Prioridade 1: **259**; 2: **98**; 3: **495**; revisado_por_missao: **1164**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 896 |
+| sem consequência | 906 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -143,13 +143,13 @@ muda depois de descontado o roteamento de mensagens.
 | Tapeworm | 23 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 22 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
+| Ghost Town | 21 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 20 |
-| Ghost Town | 20 |
+| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
 | I Fought the Law | 20 |
-| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 19 |
+| I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
-| I Walk the Line / M'ap Tann Pèlen / Transmission | 18 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
 | The Damned / You Know My Name | 16 |
@@ -170,22 +170,24 @@ muda depois de descontado o roteamento de mensagens.
 | Love Like Fire / Playing for Time | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 10 |
+| New Dawn Fades | 10 |
 | Riders on the Storm | 10 |
 | Rádio Growl | 10 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 10 |
 | The Heist | 10 |
 | Heaviest of Hearts | 9 |
-| New Dawn Fades | 9 |
+| Where is My Mind? | 9 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 8 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
-| Where is My Mind? | 8 |
 | Cadeia de Brendan | 7 |
 | Heroes | 7 |
+| Path of Glory | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
+| Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 7 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
@@ -202,11 +204,9 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Songbird em Phantom Liberty | 5 |
 | Run This Town | 5 |
 | Shot by Both Sides | 5 |
-| Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 5 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
 | No Easy Way Out | 4 |
-| Path of Glory | 4 |
 | Phantom Liberty (quest) | 4 |
 | Spellbound | 4 |
 | mq009 | 4 |
@@ -508,7 +508,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 862 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 852 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -566,3 +566,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 208: 721 famílias restantes, 84 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 213: 689 famílias restantes, 116 grupos fechados nesta rodada, 0 dicas novas.
+
+- Após o lote 218: 646 famílias restantes, 186 grupos fechados nesta rodada, 0 dicas novas.
