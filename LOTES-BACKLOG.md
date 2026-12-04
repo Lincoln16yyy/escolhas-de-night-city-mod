@@ -2892,3 +2892,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 575f289748e5 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 217 → 44, 228. Nós: q103_10_escape.scene.json #217. |
 | 58549fa77083 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 2178 → 2178, 2229. Nós: q110_08a_agent.scene.json #2178. |
 | 590274a1a865 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 372 → 372. Nós: q305_06b_bunker_intro.scene.json #372. |
+
+## Lote 115 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 594a0c77c095 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 2438 → 1073, 1075, 1185, 1320, 1322, 1324, 2448, 2462, 3119, 4256. Nós: q306_10_finale.scene.json #2438. |
+| 5967ebf6a21d | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 810 → 810. Nós: mq028_02_park.scene.json #810. |
+| 59a881e45300 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 30 → 30, 128, 133. Nós: sq029_01a_phonecall.scene.json #30. |
+| 59f6e71ed707 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 2510 → 469, 1073, 1075, 1185, 1320, 1322, 1324, 2387, 2663, 3119 e outros. Nós: q306_10_finale.scene.json #2510. |
+| 59f77cddb6c4 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 257 → 257, 748, 855, 1656. Nós: mq303_01_hook.scene.json #257. |
+| 5a1ae9879099 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q000_corpo_03b_fly_to_lizzies.scene.json #19. |
+| 5ac53ac505cb | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 3060 → 2, 235, 1988, 2017, 2684, 2694. Nós: q304_04e_alex_heart_to_heart.scene.json #3060. |
+| 5af3ffffb023 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 34 → 2, 34, 72, 476. Nós: sts_ep1_01_anderson_saved.scene.json #34. |
+| 5ba032b22c55 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 182 → 168, 592. Nós: q113_14_yorinobu.scene.json #182. |
+| 5bf18275a20e | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 19 → 8. Nós: sts_std_arr_01_recepctionist_new.scene.json #19. |
