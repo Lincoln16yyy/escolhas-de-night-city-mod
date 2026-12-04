@@ -2230,3 +2230,12 @@ Cada linha registra uma decisão, com os identificadores do índice local.
 | Missão | Grupo no diário · opção | Evidência | Requisito pendente |
 | --- | --- | --- | --- |
 | Boat Drinks | `contacts/kerry_eurodyne/sq028_after_partner_3/sq028_07_ch_real_puzzle` · `sq028_07c_msg_right_answer` | A resposta escreve `sq028_kerry_vinyl`. A condição 198 da fase de SMS usa esse fato para habilitar a fase 197 e a interação com o toca-discos. | O renderizador atual de SMS recebe uma resposta por vez. Falta uma âncora de menu verificável para essa dica. |
+
+## Lote 75 — menus de teste sem referência
+
+| Missão | Cena ou grupo no diário | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Sinnerman | `sq023_00_chicken.scene.json` · `9` | 1556394870532104192, 1556394870532104208, 1556394870532104224, 1556394870532104256, 1556394870548881420, 1556394870548881436 | descartado | Cena interna de teste ou configuração. A busca pelo caminho da cena nas fases, no diário e nas cenas extraídas encontrou somente referências dentro do próprio recurso e de sua variante arquivada. |
+| Play It Safe | `q112_000_setup.scene.json` · `11` | 1651925268530479104, 1651925268530479120, 2138632237616283648 | descartado | Cena interna de teste ou configuração. A busca pelo caminho da cena nas fases, no diário e nas cenas extraídas encontrou somente referências dentro do próprio recurso e de sua variante arquivada. |
+| Sinnerman | `sq023_00_chicken.scene.json` · `48` | 1905522620214775808, 1905522620214775824, 1905522620214775840 | descartado | Cena interna de teste ou configuração. A busca pelo caminho da cena nas fases, no diário e nas cenas extraídas encontrou somente referências dentro do próprio recurso e de sua variante arquivada. |
+| Sinnerman | `sq023_00_chicken.scene.json` · `69` | 1969277430218592260, 1969278015122673664 | descartado | Cena interna de teste ou configuração. A busca pelo caminho da cena nas fases, no diário e nas cenas extraídas encontrou somente referências dentro do próprio recurso e de sua variante arquivada. |

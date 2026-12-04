@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **708**.
+Grupos com veredito de missão (sem prioridade): **712**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,8 +120,8 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **708** (`revisado_por_missao`).
-- Prioridade 1: **379**; 2: **155**; 3: **811**; revisado_por_missao: **708**.
+- Grupos marcados por veredito de missão: **712** (`revisado_por_missao`).
+- Prioridade 1: **378**; 2: **155**; 3: **808**; revisado_por_missao: **712**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -131,6 +131,7 @@ muda depois de descontado o roteamento de mensagens.
 | decisão do jogador | 19 |
 | ação física | 16 |
 | já coberta | 11 |
+| descartado | 4 |
 | sem escolha de diálogo | 4 |
 
 | Missão | Grupos marcados |
@@ -192,6 +193,7 @@ muda depois de descontado o roteamento de mensagens.
 | Dream On | 3 |
 | Hippocratic Oath | 3 |
 | KOLD MIRAGE | 3 |
+| Sinnerman | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
@@ -233,6 +235,7 @@ muda depois de descontado o roteamento de mensagens.
 | Last Caress / Totalimmortal | 1 |
 | Life's Work | 1 |
 | Path of Glory | 1 |
+| Play It Safe | 1 |
 | Rota de Reed em Phantom Liberty | 1 |
 | The Lord Giveth and Taketh Away | 1 |
 | Upgrade U | 1 |
@@ -460,7 +463,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1345 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1341 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

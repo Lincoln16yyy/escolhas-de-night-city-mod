@@ -1,5 +1,5 @@
 {
-  "marcados": 708,
+  "marcados": 712,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
@@ -7,24 +7,26 @@
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 151,
     "sem consequência": 486,
-    "já coberta": 11
+    "já coberta": 11,
+    "descartado": 4
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
     "grafo de cena": 648,
-    "grafo de SMS": 18
+    "grafo de SMS": 18,
+    "referências do grafo": 4
   },
   "prioridade_original": {
-    "1": 212,
+    "1": 213,
     "2": 85,
-    "3": 411
+    "3": 414
   },
   "por_prioridade": {
-    "1": 379,
-    "revisado_por_missao": 708,
+    "1": 378,
+    "revisado_por_missao": 712,
     "2": 155,
-    "3": 811
+    "3": 808
   },
   "missoes": [
     {
@@ -256,6 +258,10 @@
       "grupos": 3
     },
     {
+      "missao": "Sinnerman",
+      "grupos": 3
+    },
+    {
       "missao": "q103",
       "grupos": 3
     },
@@ -417,6 +423,10 @@
     },
     {
       "missao": "Path of Glory",
+      "grupos": 1
+    },
+    {
+      "missao": "Play It Safe",
       "grupos": 1
     },
     {
