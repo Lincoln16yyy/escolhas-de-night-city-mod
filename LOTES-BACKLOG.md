@@ -3862,3 +3862,13 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 451ec53984b0 | 1 | sem consequência | As respostas abrem a interface do vendedor ou do guarda-roupa, ou conversam com o atendente. Todas retornam ao mesmo menu. O recorte não tem concessão de item, compra executada pelo diálogo ou alteração de objetivo. Nós 6. Nós: bls_ina_se1_clothingshop_01.scene.json #6. |
 | 27f3f80ea435 | 2 | sem consequência | As perguntas de contexto retornam a 917 ou 930. As opções de avanço preservam as saídas 921 e 1114, respectivamente. Nós: sq026_08_plan.scene.json #917, sq026_08_plan.scene.json #930. |
 | 1e1968396ab7 | 1 | sem consequência | A pergunta sobre ajuda volta ao nó 1185. Repassar o plano continua disponível e leva a 1372. O fato controla a ambientação de Mitch na própria cena. Nós: q202_05_convoy.scene.json #1185. |
+
+## Lote 179 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 1e5aeb95f972 | 1 | sem consequência | As duas opções retornam ao nó 13. O fato de fala de Reed só é referenciado no recurso do briefing. Nós: q304_01_briefing.scene.json #13. |
+| 204bee22fae8 | 1 | sem consequência | Ouvir a música retorna a 2007. Levantar leva a 2017. O fato registra a posição e a continuação permanece disponível. Nós: q304_04e_alex_heart_to_heart.scene.json #2007. |
+| 2345d326338b | 1 | sem consequência | As perguntas opcionais voltam a 1762. A opção de discutir o plano permanece disponível; os fatos de variação são usados no mesmo recurso. Nós: q304_02b_car_rental.scene.json #1762. |
+| 335cf0e284e7 | 1 | sem consequência | As perguntas do encontro retornam a 1338. A mesma opção de avançar continua disponível e leva ao elevador por 1361 ou 594. Nós: sq026_04_maiko.scene.json #1338. |
+| 35f3ebb0c72a | 1 | sem consequência | As perguntas opcionais retornam a 1486. Perguntar pelo estúdio continua disponível e avança a 1494. Nós: q105_06b_fingers_interrogation.scene.json #1486. |

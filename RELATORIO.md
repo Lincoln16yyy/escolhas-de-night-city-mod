@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **797**.
+Grupos com veredito de missão (sem prioridade): **802**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **797** (`revisado_por_missao`).
-- Prioridade 1: **342**; 2: **137**; 3: **740**; revisado_por_missao: **797**.
+- Grupos marcados por veredito de missão: **802** (`revisado_por_missao`).
+- Prioridade 1: **342**; 2: **136**; 3: **736**; revisado_por_missao: **802**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 539 |
+| sem consequência | 544 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -150,7 +150,7 @@ muda depois de descontado o roteamento de mensagens.
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | The Hunt | 13 |
 | The Pickup | 13 |
-| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 11 |
+| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 12 |
 | The Damned / You Know My Name | 11 |
 | Rádio Growl | 10 |
 | Heaviest of Hearts | 9 |
@@ -186,6 +186,7 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 5 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
 | Love Rollercoaster | 4 |
@@ -205,6 +206,7 @@ muda depois de descontado o roteamento de mensagens.
 | Violence | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
@@ -234,10 +236,8 @@ muda depois de descontado o roteamento de mensagens.
 | sts_wat_nid_01 | 2 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 1 |
 | All Along the Watchtower | 1 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 1 |
 | Backs Against the Wall | 1 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 1 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 1 |
 | Burning Desire | 1 |
 | Cuckoo's Nest | 1 |
 | Dazed and Confused / Get It Together | 1 |
@@ -484,7 +484,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1219 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1214 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
