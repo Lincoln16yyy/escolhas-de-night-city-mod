@@ -3261,3 +3261,19 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | b682265633cb | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 593 → 603, 613, 1041. Nós: sq027_04_preparations_panam.scene.json #593. |
 | b71146f9661a | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 31 → 2, 45. Nós: mq035_hook_call.scene.json #31. |
 | b7ee1ba43878 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1201 → 424. Nós: sq029_04a_dinner.scene.json #1201. |
+
+## Lote 138 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| b8266acf3116 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 67 → 67, 132. Nós: sts_wat_nid_01_hal.scene.json #67. |
+| b87828496a08 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 234 → 255, 257. Nós: sts_hey_spr_01_padre_fixer_conversation.scene.json #234. |
+| b909facdef9b | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 13 → 2. Nós: q307_07_thugs.scene.json #13. |
+| b92463a24c2d | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 42 → 59, 99. Nós: sq028_03_chilling_out.scene.json #42. |
+| b9eaa08cefdb | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 5 → 5, 510, 997. Nós: sq027_04_preparations_mitch_bob.scene.json #5. |
+| ba21a37e3744 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 15 → 15. Nós: q304_01_briefing.scene.json #15. |
+| ba402106f9be | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 6372 → 6836. Nós: q303_02_nighthawks.scene.json #6372. |
+| ba8494787ec6 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 562 → 639, 761, 1772. Nós: q110_09c_confrontation.scene.json #562. |
+| bae683965719 | 1 | aguardando | A ação sobre item exige distinguir concessão ou perda permanente de uso temporário ou processamento. Próximos nós: 68 → 2, 53, 271. Nós: q305_02b_nix.scene.json #68. |
+| bb3ba9bba163 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 130 → 130, 230. Nós: sq024_04b_docks_scene.scene.json #130. |
