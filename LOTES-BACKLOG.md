@@ -3337,3 +3337,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | c9aa8f436d5b | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1104: cena:2161, cena:2450, cena:4285, cena:4290, cena:744, menu:3668. Nós: sq027_04_preparations_panam.scene.json #1104. |
 | ca6bdb54f36e | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: cena:2, menu:5. Nós: sq017_17_pachinko.scene.json #5. |
 | cab39b78e640 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 411: cena:1112, menu:670. Nós: sq024_02_santo_domingo_race.scene.json #411. |
+
+## Lote 143 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| cb15ba203713 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 74: cena:2, cena:83, menu:74. Nós: sq012_04a_meet_river.scene.json #74. |
+| cc13aeeb49ab | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1689: cena:284, cena:4341, menu:1353, menu:1689, menu:169. Nós: sq011_01_kerry_mansion.scene.json #1689. |
+| cc145a78a91f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 481: cena:100, cena:1539, menu:481. Nós: q304_02b_car_rental.scene.json #481. |
+| cd28ca228268 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. O índice não forneceu um limite verificável neste recorte. Nós: mq305_04b_lab_exploration.scene.json #1200. |
+| cd568bba395a | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1168: menu:1168, menu:2820. Nós: q110_13_alt_intro.scene.json #1168. |
+| cd8458695858 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1891: menu:4624, menu:4628. Nós: q305_04_pre_ambush_meeting.scene.json #1891. |
+| cd9e5f99c11e | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 884: cena:2, cena:2310, menu:894. Nós: q305_12_johnny.scene.json #884. |
+| cdc380f95409 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 22: cena:17, cena:615, menu:40. Nós: sts_wat_kab_04_give_the_shard.scene.json #22. |
+| ce7c71a08074 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1593: menu:1593. Nós: q303_06a_paradise_roleplay_restaurant_floor.scene.json #1593. |
+| cea1f67e144c | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1420: menu:1420, menu:1839. Nós: q003_01a_militech.scene.json #1420. |
