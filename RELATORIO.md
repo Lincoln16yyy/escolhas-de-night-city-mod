@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **528**.
+Grupos com veredito de missão (sem prioridade): **639**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **528** (`revisado_por_missao`).
-- Prioridade 1: **454**; 2: **179**; 3: **892**; revisado_por_missao: **528**.
+- Grupos marcados por veredito de missão: **639** (`revisado_por_missao`).
+- Prioridade 1: **406**; 2: **158**; 3: **850**; revisado_por_missao: **639**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 329 |
+| sem consequência | 440 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -136,74 +136,80 @@ muda depois de descontado o roteamento de mensagens.
 | Missão | Grupos marcados |
 | --- | ---: |
 | I Really Want to Stay at Your House | 52 |
-| Automatic Love | 41 |
+| Automatic Love | 51 |
+| Cena sem código de missão | 42 |
 | Lucretia My Reflection | 31 |
-| Cena sem código de missão | 24 |
 | Tapeworm | 22 |
 | Ghost Town | 20 |
-| I Fought the Law | 16 |
+| Play It Safe / Search and Destroy | 18 |
+| I Fought the Law | 17 |
 | Who Wants to Live Forever | 16 |
-| Play It Safe / Search and Destroy | 15 |
+| I Walk the Line / Transmission | 14 |
 | Pyramid Song | 13 |
 | The Pickup | 13 |
+| Birds with Broken Wings / Firestarter e missões associadas | 12 |
+| The Hunt | 12 |
 | Heaviest of Hearts | 9 |
+| The Damned / You Know My Name | 9 |
 | Desperate Measures | 8 |
+| Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
 | The Heist | 8 |
 | The Information | 8 |
 | Cadeia de Brendan | 7 |
 | Beat on the Brat | 6 |
+| Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
+| Following the River | 6 |
+| Missões de Judy entre Both Sides, Now e Pisces | 6 |
+| Rota dos Aldecaldos | 6 |
+| The Beast in Me | 6 |
 | The Prophet's Song | 6 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Killing In The Name | 5 |
 | New Dawn Fades | 5 |
+| Prólogo e treinamento | 5 |
+| Rota de Rogue | 5 |
 | Sacrum Profanum | 5 |
 | Shot by Both Sides | 5 |
-| The Damned / You Know My Name | 5 |
 | Where is My Mind? | 5 |
-| Birds with Broken Wings / Firestarter e missões associadas | 4 |
 | Dogtown Saints | 4 |
-| Following the River | 4 |
 | Happy Together | 4 |
 | Heroes | 4 |
+| Love Like Fire / Playing for Time | 4 |
 | Love Rollercoaster | 4 |
-| Missões de Judy entre Both Sides, Now e Pisces | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
 | Riders on the Storm | 4 |
-| Rota de Rogue | 4 |
 | Run This Town | 4 |
 | Spellbound | 4 |
-| The Beast in Me | 4 |
-| The Hunt | 4 |
 | mq009 | 4 |
+| q201 | 4 |
 | Big in Japan | 3 |
-| Epistrophy e missões da Delamain | 3 |
+| Boat Drinks | 3 |
+| Dream On | 3 |
 | Hippocratic Oath | 3 |
-| I Walk the Line / Transmission | 3 |
 | KOLD MIRAGE | 3 |
-| Rota dos Aldecaldos | 3 |
+| Rota de Songbird em Phantom Liberty | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
-| Boat Drinks | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
-| Chippin’ In / Blistering Love | 2 |
-| Dream On | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
+| Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
 | Full Disclosure | 2 |
 | Going-away Party | 2 |
 | I'll Fly Away | 2 |
+| Lightning Breaks / Life During Wartime | 2 |
 | Monster Hunt | 2 |
 | Never Fade Away (quest) | 2 |
 | On a Tight Leash | 2 |
 | Raymond Chandler Evening | 2 |
 | Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash | 2 |
-| Rota de Songbird em Phantom Liberty | 2 |
 | Send in the Clowns | 2 |
 | Shoot To Thrill | 2 |
+| Sinnerman e missões seguintes | 2 |
 | Sweet Dreams | 2 |
 | The Ballad of Buck Ravers | 2 |
 | The Man Who Killed Jason Foreman | 2 |
@@ -211,17 +217,19 @@ muda depois de descontado o roteamento de mensagens.
 | Who Wants to Live Forever / Things Done Changed | 2 |
 | Woman of La Mancha | 2 |
 | q004 | 2 |
+| sts_wat_nid_01 | 2 |
 | Backs Against the Wall | 1 |
 | Burning Desire | 1 |
 | Cuckoo's Nest | 1 |
+| Dazed and Confused / Get It Together | 1 |
 | Dirty Biz | 1 |
+| Double Life | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
-| Fool on the Hill e missões associadas | 1 |
 | Goodbye, Night City | 1 |
 | Jeopardy | 1 |
+| Last Caress / Totalimmortal | 1 |
 | Life's Work | 1 |
-| Lightning Breaks / Life During Wartime | 1 |
 | Path of Glory | 1 |
 | Rota de Reed em Phantom Liberty | 1 |
 | The Lord Giveth and Taketh Away | 1 |
@@ -230,11 +238,15 @@ muda depois de descontado o roteamento de mensagens.
 | Wakako's Favorite | 1 |
 | War Pigs | 1 |
 | We Have Your Wife | 1 |
+| With a Little Help from My Friends / Queen of the Highway | 1 |
 | mq000 | 1 |
 | mq037 | 1 |
+| q005 | 1 |
 | q202 | 1 |
 | sts_std_rcr_104 | 1 |
+| sts_wat_kab_08 | 1 |
 | sts_wat_kab_103 | 1 |
+| sts_wbr_jpn_09 | 1 |
 
 Grupos não marcados, por motivo: código de missão ambíguo (12); lote de triagem aponta mais de uma missão (605); missão não identificada no caminho (915); missão sem veredito de fechamento (496).
 <!-- prioridades:fim -->
@@ -264,7 +276,7 @@ Primeiros **100** de **2053** grupos, do maior para o menor risco: primeiro reco
 | 1 | 1 | cena | dakota_smith_defaut.scene.json · `22` | fato lido: holo_v_calls_dakota_end_activate |
 | 2 | 1 | cena | dyno_default.scene.json · `9` | fato lido: holo_v_calls_dino_end_activate |
 | 3 | 1 | cena | muamar_reyes_default.scene.json · `10` | fato lido: holo_v_calls_muamar_end_activate |
-| 4 | 1 | cena | mr_hands_default.scene.json · `9` | fato lido: holo_v_calls_mr_hands_end_activate, holo_v_calls_mr_hands_end_done |
+| 4 | revisado_por_missao | cena | mr_hands_default.scene.json · `9` | fato lido: holo_v_calls_mr_hands_end_activate, holo_v_calls_mr_hands_end_done |
 | 5 | 1 | cena | padre_default.scene.json · `9` | fato lido: holo_v_calls_padre_end_activate |
 | 6 | 1 | cena | reggie_default.scene.json · `61` | recompensa; fato lido: holo_v_calls_reggie_end_activate, mq043_done |
 | 7 | 1 | cena | wakako_okada_default.scene.json · `24` | fato lido: holo_v_calls_wakako_end_activate, q001_wakako_reward_given, q112_wakako_asked (+1) |
@@ -333,14 +345,14 @@ Primeiros **100** de **2053** grupos, do maior para o menor risco: primeiro reco
 | 70 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `10` | fato lido: sts_wat_kab_08_npc_persuaded |
 | 71 | revisado_por_missao | cena | sts_wat_kab_08_food_courier.scene.json · `48` | fato lido: sts_wat_kab_08_npc_persuaded |
 | 72 | 1 | cena | sts_wat_lch_03_ricky_wu.scene.json · `15` | fato lido: lch_03_ricky_follow |
-| 73 | 1 | cena | sts_wat_nid_01_hal.scene.json · `15` | fato lido: nid_01_lie |
+| 73 | revisado_por_missao | cena | sts_wat_nid_01_hal.scene.json · `15` | fato lido: nid_01_lie |
 | 74 | 1 | cena | sts_wat_nid_01_hal.scene.json · `67` | fato lido: nid_01_hal_rescued |
 | 75 | 1 | cena | sts_wat_nid_01_lizzie.scene.json · `110` | fato lido: nid_01_weak |
 | 76 | 1 | cena | sts_wbr_hil_07.scene.json · `178` | fato lido: hil_07_paid |
 | 77 | 1 | cena | sts_wbr_jpn_01_alex.scene.json · `22` | fato lido: jpn_01_know_alex, jpn_01_trunk_open |
 | 78 | 1 | cena | sts_wbr_jpn_01_meeting_sergei.scene.json · `8` | fato lido: jpn_01_garage_open, jpn_01_sergei_moves |
 | 79 | revisado_por_missao | cena | sts_wbr_jpn_05_ren_cheng.scene.json · `212` | fato lido: jpn_05_nam_endings |
-| 80 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `152` | fato lido: jpn_09_leave_car |
+| 80 | revisado_por_missao | cena | sts_wbr_jpn_09_netrunner.scene.json · `152` | fato lido: jpn_09_leave_car |
 | 81 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `82` | fato lido: jpn_09_situation_known |
 | 82 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `89` | fato lido: jpn_09_procedure_started, jpn_09_redirection_implemented |
 | 83 | 1 | cena | cct_dtn_food_02.scene.json · `51` | fato lido: dtn_02_find |
@@ -352,7 +364,7 @@ Primeiros **100** de **2053** grupos, do maior para o menor risco: primeiro reco
 | 89 | 1 | cena | wat_kab_foodshop_04.scene.json · `5` | fato lido: wat_kab_04_drinking_active |
 | 90 | 1 | cena | wat_kab_foodshop_04.scene.json · `532` | fato lido: wat_kab_04_drinking_active |
 | 91 | 1 | cena | wat_kab_netrunner_01.scene.json · `183` | fato lido: q305_yoko_despawn_block |
-| 92 | 1 | cena | wat_kab_netrunner_01.scene.json · `44` | fato lido: codex_yoko, q001_vendor_tbug_line_active |
+| 92 | revisado_por_missao | cena | wat_kab_netrunner_01.scene.json · `44` | fato lido: codex_yoko, q001_vendor_tbug_line_active |
 | 93 | 1 | cena | wat_kab_netrunner_01.scene.json · `779` | item; fato lido: q305_yoko_despawn_block |
 | 94 | 1 | cena | wat_kab_ripperdoc_02.scene.json · `19` | fato lido: kab_ripperdoc_02_ripperdoc_exposed, wat_kab_ripperdoc_02_default_on |
 | 95 | 1 | cena | wat_kab_ripperdoc_03_ok.scene.json · `5` | fato lido: sts_wat_kab_08_dave_located, sts_wat_kab_08_npc_persuaded |
@@ -360,7 +372,7 @@ Primeiros **100** de **2053** grupos, do maior para o menor risco: primeiro reco
 | 97 | 1 | cena | wat_lch_gunsmith_01.scene.json · `177` | item; fato lido: q001_wilson_shop_tutorial_seen |
 | 98 | 1 | cena | wat_lch_gunsmith_01.scene.json · `255` | item; fato lido: q001_wilson_shop_tutorial_seen |
 | 99 | 1 | cena | wat_lch_melee_01.scene.json · `3` | fato lido: mq025_quest_started |
-| 100 | 1 | cena | q201_05_cabin_day_7.scene.json · `1245` | fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done, q201_judy_call |
+| 100 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `1245` | fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done, q201_judy_call |
 <!-- pendentes:fim -->
 
 ## Auditoria dos DESCARTADO
@@ -446,7 +458,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1525 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1414 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
