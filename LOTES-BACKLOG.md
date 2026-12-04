@@ -2812,3 +2812,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 42bf495f961a | 1 | aguardando | A transição precisa ser confirmada na fase de mensagens e no retorno ao diário. Nós: cooked_journal.journal.json #contacts/kerry_eurodyne/sq028_after_partner_3/sq028_07_ch_real_puzzle. |
 | 43e9114a1759 | 1 | sem consequência | Os comentários sobre pistas retornam a 22. A fala que informa James e avança para 57 permanece disponível. Nós: mq029_01_james.scene.json #22. |
 | 44295a65ec8b | 1 | revisado_por_missao | As duas reações a Songbird chegam a 1262. A diferença registra o gesto na conversa; o menu que avança continua o mesmo. Nós: q304_03_songbird_meeting.scene.json #4814. |
+
+## Lote 110 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 4439e80c9abe | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 6 → 6, 12. Nós: sq027_03_saul_whistleblowing.scene.json #6. |
+| 4469ba7705af | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 395 → 395, 425, 435, 824, 875. Nós: mq033_ep1_grafitti.scene.json #395. |
+| 44f7605f3691 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 552 → 552, 2220. Nós: sq027_06_panzer.scene.json #552. |
+| 4502343c2e26 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 641 → 146, 318, 360, 622, 641, 773, 788, 812, 1398, 1407 e outros. Nós: q105_05_fingers_enter.scene.json #641. |
+| 4544ed47fcef | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 24 → 5, 511, 1118. Nós: sq029_05_morning_after.scene.json #24. |
+| 4551c23184b8 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 67 → 50. Nós: sq024_00_claire_hook.scene.json #67. |
+| 456a286b74dd | 1 | revisado_por_missao | Os quatro sabores e a recusa convergem em 1122. Os fatos da assinatura registram apenas o pedido de pizza. Nós: sq026_07_judys.scene.json #1104. |
+| 457e9f82f17e | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 797 → 921, 1211. Nós: sq017_06_capitan_caliente.scene.json #797. |
+| 46a7b1ae1664 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 1103 → 1083, 1103, 1869. Nós: q115_04_plan.scene.json #1103. |
+| 481c86f36bb4 | 1 | sem consequência | Perguntar pelo objeto retorna a 567. A opção que avança e atualiza o objetivo continua disponível. Nós: sq031_02b_rogue_afterlife.scene.json #567. |

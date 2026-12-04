@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2017**.
-Grupos com veredito de missão (sem prioridade): **771**.
+Grupos com veredito de missão (sem prioridade): **773**.
 Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
@@ -120,13 +120,13 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **771** (`revisado_por_missao`).
-- Prioridade 1: **344**; 2: **145**; 3: **757**; revisado_por_missao: **771**.
+- Grupos marcados por veredito de missão: **773** (`revisado_por_missao`).
+- Prioridade 1: **343**; 2: **144**; 3: **757**; revisado_por_missao: **773**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 514 |
-| revisado_por_missao | 182 |
+| sem consequência | 515 |
+| revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -151,9 +151,9 @@ muda depois de descontado o roteamento de mensagens.
 | The Hunt | 13 |
 | The Pickup | 13 |
 | Rádio Growl | 10 |
+| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 9 |
 | Heaviest of Hearts | 9 |
 | The Damned / You Know My Name | 9 |
-| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 8 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
 | Love Like Fire / Playing for Time | 8 |
@@ -232,6 +232,7 @@ muda depois de descontado o roteamento de mensagens.
 | Woman of La Mancha | 2 |
 | q004 | 2 |
 | sts_wat_nid_01 | 2 |
+| A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 1 |
 | Backs Against the Wall | 1 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 1 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 1 |
@@ -477,7 +478,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1246 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1244 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

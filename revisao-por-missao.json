@@ -1,12 +1,12 @@
 {
-  "marcados": 771,
+  "marcados": 773,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 182,
-    "sem consequência": 514,
+    "revisado_por_missao": 183,
+    "sem consequência": 515,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,17 +16,17 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 59
+    "família": 61
   },
   "prioridade_original": {
-    "1": 217,
-    "2": 95,
+    "1": 218,
+    "2": 96,
     "3": 459
   },
   "por_prioridade": {
-    "1": 344,
-    "revisado_por_missao": 771,
-    "2": 145,
+    "1": 343,
+    "revisado_por_missao": 773,
+    "2": 144,
     "3": 757
   },
   "missoes": [
@@ -91,16 +91,16 @@
       "grupos": 10
     },
     {
+      "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
+      "grupos": 9
+    },
+    {
       "missao": "Heaviest of Hearts",
       "grupos": 9
     },
     {
       "missao": "The Damned / You Know My Name",
       "grupos": 9
-    },
-    {
-      "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
-      "grupos": 8
     },
     {
       "missao": "Desperate Measures",
@@ -413,6 +413,10 @@
     {
       "missao": "sts_wat_nid_01",
       "grupos": 2
+    },
+    {
+      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
+      "grupos": 1
     },
     {
       "missao": "Backs Against the Wall",
