@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **863**.
+Grupos com veredito de missão (sem prioridade): **873**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **863** (`revisado_por_missao`).
-- Prioridade 1: **333**; 2: **127**; 3: **693**; revisado_por_missao: **863**.
+- Grupos marcados por veredito de missão: **873** (`revisado_por_missao`).
+- Prioridade 1: **326**; 2: **125**; 3: **692**; revisado_por_missao: **873**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 605 |
+| sem consequência | 615 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -145,8 +145,8 @@ muda depois de descontado o roteamento de mensagens.
 | Play It Safe / Search and Destroy | 19 |
 | I Fought the Law | 18 |
 | I Walk the Line / Transmission | 17 |
+| Pyramid Song | 16 |
 | Who Wants to Live Forever | 16 |
-| Pyramid Song | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 13 |
 | The Hunt | 13 |
@@ -160,28 +160,30 @@ muda depois de descontado o roteamento de mensagens.
 | The Information | 9 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
+| Following the River | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | Riders on the Storm | 8 |
 | The Heist | 8 |
+| Where is My Mind? | 8 |
 | Cadeia de Brendan | 7 |
-| Following the River | 7 |
 | New Dawn Fades | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 7 |
-| Where is My Mind? | 7 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 6 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 6 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
 | Interação de bar | 6 |
+| Life During Wartime / Lightning Breaks | 6 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
+| A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 5 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Dream On | 5 |
@@ -189,14 +191,13 @@ muda depois de descontado o roteamento de mensagens.
 | Killing In The Name | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
-| A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
-| Life During Wartime / Lightning Breaks | 4 |
 | Love Rollercoaster | 4 |
 | Never Fade Away (quest) | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
+| Queen of the Highway / With a Little Help from My Friends | 4 |
 | Run This Town | 4 |
 | Spellbound | 4 |
 | mq009 | 4 |
@@ -209,8 +210,9 @@ muda depois de descontado o roteamento de mensagens.
 | Hippocratic Oath | 3 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 3 |
 | KOLD MIRAGE | 3 |
-| Queen of the Highway / With a Little Help from My Friends | 3 |
 | Sinnerman | 3 |
+| Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 3 |
+| Things Done Changed / Who Wants to Live Forever | 3 |
 | Violence | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
@@ -219,6 +221,7 @@ muda depois de descontado o roteamento de mensagens.
 | Conversa de bar | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
+| For Whom the Bell Tolls / Knockin' on Heaven's Door | 2 |
 | Fortunate Son | 2 |
 | Full Disclosure | 2 |
 | Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On | 2 |
@@ -233,13 +236,11 @@ muda depois de descontado o roteamento de mensagens.
 | Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash | 2 |
 | Send in the Clowns | 2 |
 | Shoot To Thrill | 2 |
-| Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 2 |
 | Sinnerman e missões seguintes | 2 |
 | Sweet Dreams | 2 |
 | The Ballad of Buck Ravers | 2 |
 | The Highwayman | 2 |
 | The Man Who Killed Jason Foreman | 2 |
-| Things Done Changed / Who Wants to Live Forever | 2 |
 | Who Wants to Live Forever / Things Done Changed | 2 |
 | Woman of La Mancha | 2 |
 | q004 | 2 |
@@ -256,7 +257,6 @@ muda depois de descontado o roteamento de mensagens.
 | Double Life | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
-| For Whom the Bell Tolls / Knockin' on Heaven's Door | 1 |
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 1 |
 | Gig: Roads to Redemption / Roads to Redemption | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
@@ -380,7 +380,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 70 | 1 | cena | wat_lch_melee_01.scene.json · `3` | fato lido: mq025_quest_started |
 | 71 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `1245` | fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done, q201_judy_call |
 | 72 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2190` | fato lido: holo_v_calls_river_end_activate, q201_river_call |
-| 73 | 1 | cena | q201_05_cabin_day_7.scene.json · `2214` | fato lido: holo_v_calls_kerry_end_activate, q201_kerry_call |
+| 73 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2214` | fato lido: holo_v_calls_kerry_end_activate, q201_kerry_call |
 | 74 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2234` | fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done, q201_panam_call |
 | 75 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2264` | fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done, q201_panam_call |
 | 76 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2273` | fato lido: holo_v_calls_victor_end_activate, q201_victor_call |
@@ -402,8 +402,8 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 92 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `421` | fato lido: q103_kill_quest |
 | 93 | 1 | cena | q104_01b_calibration.scene.json · `1915` | fato lido: q104_plant_surpressed_safe |
 | 94 | 1 | cena | q104_07_gas_station_chats.scene.json · `31` | fato lido: q104_owner_told_about_anders |
-| 95 | 1 | cena | q104_08_courier_talks.scene.json · `1419` | fato lido: sq032_sickness_glitch |
-| 96 | 1 | cena | q104_08_courier_talks.scene.json · `1687` | item |
+| 95 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1419` | fato lido: sq032_sickness_glitch |
+| 96 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1687` | item |
 | 97 | revisado_por_missao | cena | q105_chicken.scene.json · `100` | fato lido: q105_dollhouse_hostile |
 | 98 | revisado_por_missao | cena | q105_chicken.scene.json · `179` | fato lido: q105_dollhouse_hostile |
 | 99 | revisado_por_missao | cena | q105_chicken.scene.json · `267` | fato lido: q105_03_knows_about_tom, q105_dollhouse_tom |
@@ -493,7 +493,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1153 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1143 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

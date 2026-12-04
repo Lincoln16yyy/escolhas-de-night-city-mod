@@ -3962,3 +3962,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | fd17730d6e34 | 1 | sem consequência | Perguntar pela procura dos ingressos volta a 757 sem gravar fatos. Perguntar o preço continua disponível e segue a 131 ou à saída 124. Nós: sq017_08_club_outside.scene.json #757. |
 | 0aac3a1a4346 | 1 | sem consequência | Os comentários retornam a 524 sem ações de missão. A opção de iniciar o trajeto permanece disponível e segue pela saída 521. Nós: sq004_04_drive.scene.json #524. |
 | 2006ec5037c3 | 1 | sem consequência | Afinar o instrumento retorna a 1679 sem atualizar o diário. Tocar continua disponível e avança a 178 com as mesmas atualizações. Nós: q204_05_buying_guitar.scene.json #1679. |
+
+## Lote 186 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 9d3c1036346f | 1 | sem consequência | A pergunta retorna a 323 sem mexer no inventário. A opção de seguir o plano permanece disponível e executa a mesma transição, inclusive a remoção da arma temporária. Nós: q115_04_preparations_final.scene.json #323. |
+| ad736b2bf686 | 1 | sem consequência | As duas perguntas retornam a 123 sem alterar o inventário. A opção que inicia a atividade permanece disponível e preserva as concessões e remoções do equipamento da sequência. Nós: sq029_03_argame.scene.json #123. |
+| ae5f505d7f80 | 1 | sem consequência | As perguntas opcionais retornam ao menu 30 sem alterar fatos ou diário. A ação que avança a entrega continua disponível e mantém o mesmo objetivo. Nós: sq027_05a_transport_delivered.scene.json #30. |
+| c4df647f2125 | 1 | sem consequência | O comentário opcional retorna a 1419 com o marcador de olhar. A opção que avança permanece disponível e leva a 1147. Nós: q104_08_courier_talks.scene.json #1419. |
+| c8ab2b6f6e27 | 1 | sem consequência | A fala opcional retorna a 251 sem alteração registrada. A opção de seguir a viagem permanece disponível e mantém as saídas 194 e 592. Nós: sq023_02_ride_gloria.scene.json #251. |
+| ddbdd572e8ea | 1 | sem consequência | As perguntas sobre o plano retornam ao nó 92 sem gravar fatos. A opção de tomar os remédios continua disponível e inicia a mesma transição de missão. Nós: sq031_00_johnny.scene.json #92. |
+| f0ca3aae712e | 1 | sem consequência | A opção de tocar no espelho retorna a 1076. A ação que avança a cena continua disponível e segue a 1073 ou à saída 1385. Nós: q307_03_hospital.scene.json #1076. |
+| ff235955a37f | 1 | sem consequência | As perguntas secundárias retornam a 2214 sem alterar estado. A chamada continua disponível e leva às saídas 2374 ou 3606. Nós: q201_05_cabin_day_7.scene.json #2214. |
+| 01b5f4fbe39d | 1 | sem consequência | A pergunta de contexto retorna a 1687 sem mexer no inventário. A opção que concede o caco continua disponível e leva ao nó 2475. Nós: q104_08_courier_talks.scene.json #1687. |
+| 09bd092f1653 | 1 | sem consequência | As perguntas de contexto retornam a 700. Uma registra que V perguntou o motivo. A opção que atualiza o objetivo de falar com Judy permanece disponível. Nós: sq030_05_lake_test.scene.json #700. |

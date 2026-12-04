@@ -1,12 +1,12 @@
 {
-  "marcados": 863,
+  "marcados": 873,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 605,
+    "sem consequência": 615,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 151
+    "família": 161
   },
   "prioridade_original": {
-    "1": 227,
-    "2": 113,
-    "3": 523
+    "1": 234,
+    "2": 115,
+    "3": 524
   },
   "por_prioridade": {
-    "1": 333,
-    "revisado_por_missao": 863,
-    "2": 127,
-    "3": 693
+    "1": 326,
+    "revisado_por_missao": 873,
+    "2": 125,
+    "3": 692
   },
   "missoes": [
     {
@@ -67,12 +67,12 @@
       "grupos": 17
     },
     {
-      "missao": "Who Wants to Live Forever",
+      "missao": "Pyramid Song",
       "grupos": 16
     },
     {
-      "missao": "Pyramid Song",
-      "grupos": 15
+      "missao": "Who Wants to Live Forever",
+      "grupos": 16
     },
     {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
@@ -127,6 +127,10 @@
       "grupos": 8
     },
     {
+      "missao": "Following the River",
+      "grupos": 8
+    },
+    {
       "missao": "Machine Gun",
       "grupos": 8
     },
@@ -143,11 +147,11 @@
       "grupos": 8
     },
     {
-      "missao": "Cadeia de Brendan",
-      "grupos": 7
+      "missao": "Where is My Mind?",
+      "grupos": 8
     },
     {
-      "missao": "Following the River",
+      "missao": "Cadeia de Brendan",
       "grupos": 7
     },
     {
@@ -164,10 +168,6 @@
     },
     {
       "missao": "The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race",
-      "grupos": 7
-    },
-    {
-      "missao": "Where is My Mind?",
       "grupos": 7
     },
     {
@@ -195,6 +195,10 @@
       "grupos": 6
     },
     {
+      "missao": "Life During Wartime / Lightning Breaks",
+      "grupos": 6
+    },
+    {
       "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
       "grupos": 6
     },
@@ -213,6 +217,10 @@
     {
       "missao": "The Prophet's Song",
       "grupos": 6
+    },
+    {
+      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
+      "grupos": 5
     },
     {
       "missao": "Balls to the Wall",
@@ -243,19 +251,11 @@
       "grupos": 5
     },
     {
-      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
-      "grupos": 4
-    },
-    {
       "missao": "Dogtown Saints",
       "grupos": 4
     },
     {
       "missao": "Happy Together",
-      "grupos": 4
-    },
-    {
-      "missao": "Life During Wartime / Lightning Breaks",
       "grupos": 4
     },
     {
@@ -272,6 +272,10 @@
     },
     {
       "missao": "Phantom Liberty (quest)",
+      "grupos": 4
+    },
+    {
+      "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 4
     },
     {
@@ -323,11 +327,15 @@
       "grupos": 3
     },
     {
-      "missao": "Queen of the Highway / With a Little Help from My Friends",
+      "missao": "Sinnerman",
       "grupos": 3
     },
     {
-      "missao": "Sinnerman",
+      "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
+      "grupos": 3
+    },
+    {
+      "missao": "Things Done Changed / Who Wants to Live Forever",
       "grupos": 3
     },
     {
@@ -360,6 +368,10 @@
     },
     {
       "missao": "Fool on the Hill e missões associadas",
+      "grupos": 2
+    },
+    {
+      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
       "grupos": 2
     },
     {
@@ -419,10 +431,6 @@
       "grupos": 2
     },
     {
-      "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
-      "grupos": 2
-    },
-    {
       "missao": "Sinnerman e missões seguintes",
       "grupos": 2
     },
@@ -440,10 +448,6 @@
     },
     {
       "missao": "The Man Who Killed Jason Foreman",
-      "grupos": 2
-    },
-    {
-      "missao": "Things Done Changed / Who Wants to Live Forever",
       "grupos": 2
     },
     {
@@ -508,10 +512,6 @@
     },
     {
       "missao": "Eye for an Eye",
-      "grupos": 1
-    },
-    {
-      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
       "grupos": 1
     },
     {
