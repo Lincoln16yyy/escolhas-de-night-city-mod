@@ -697,5 +697,18 @@
     ],
     "testado_em_jogo": false,
     "lote": 177
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+    "grupo": 1231,
+    "nivel": 1,
+    "id_opcao": "2012683066133192704",
+    "id_ancora": "2012682058812366852",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

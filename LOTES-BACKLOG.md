@@ -4502,3 +4502,9 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 55cca1ec5d8a | 1 | aguardando | As duas rotas compartilham o marcador de pergunta. Só uma alcança a escrita 461 no primeiro recorte. A fase do voo consome esse fato. Falta identificar quais mensagens e ações resultam dele. Nós: q203_04_delamain.scene.json #120. |
 | 56f89e3223a6 | 1 | aguardando | A opção 2012683066133192704 alcança a escrita do final solo no nó 1238. A tabela local do realçador de final secreto reconhece as duas opções em ambos os idiomas, mas atribui zero a ambas. Falta verificar se há marcação equivalente do mod e decidir a recomendação nesta bifurcação. Nós: q115_02b_ripperdoc_roof.scene.json #1231. |
 | 6b90ed677672 | 1 | aguardando | O guia do contrato coloca a descoberta do escritório antes da negociação, e o grafo confirma que o fato ajusta o objetivo de localizar o escritório. Falta verificar se a leitura da fase de combate pode afetar outro resultado antes de fechar. Nós: sts_ep1_13_v_auction.scene.json #2450. |
+
+## Lote 222 — Nocturne Op55N1
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 56f89e3223a6 | 1 | dica nova aplicável | A opção 2012683066133192704 abre a confirmação 1256. A âncora 2012682058812366852 identifica o menu 1231 em PT-BR e EN. O realçador complementar mantém suas próprias marcações. |

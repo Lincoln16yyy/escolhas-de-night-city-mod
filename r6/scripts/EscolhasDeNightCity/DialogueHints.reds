@@ -22,6 +22,17 @@ private func HasChoice(choices: array<String>, captionId: Uint64) -> Bool {
 
 private func EDNC_KeepUniqueItem(choices: array<String>, text: String) -> String {
   switch TDBID.ToNumber(TDBID.Create(text)) {
+    // Nocturne Op55N1, choice node 1231. Hearing the plan opens a confirmation.
+    case 92223348275ul:
+      if HasChoice(choices, 122934796317ul) {
+        return "  ·  Hear another plan before deciding";
+      }
+      break;
+    case 89087930896ul:
+      if HasChoice(choices, 115099321053ul) {
+        return "  ·  Ouça outro plano antes de decidir";
+      }
+      break;
     case 56446578116ul:
       if HasChoice(choices, 164890645185ul) {
         return "  ·  Keep the unique item";
