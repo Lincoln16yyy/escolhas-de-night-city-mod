@@ -1090,7 +1090,7 @@ cena,scenes/base/quest/main_quests/part1/q104/scenes/q104_01a_roadhouse_meeting.
 cena,scenes/base/quest/main_quests/part1/q104/scenes/q104_01b_calibration.scene.json,1544,3,continuação ou evidência incompleta,"[""1751847016967303168"", ""1751846701421424644""]",,
 cena,scenes/base/quest/main_quests/part1/q104/scenes/q104_01b_calibration.scene.json,1559,3,continuação ou evidência incompleta,"[""1751884862793052160"", ""1751888306551517184"", ""1751885639477489664""]",,
 cena,scenes/base/quest/main_quests/part1/q104/scenes/q104_01b_calibration.scene.json,1570,3,continuação ou evidência incompleta,"[""1751914258102874116"", ""1751915427424497664"", ""1751919180336721920""]",,
-cena,scenes/base/quest/main_quests/part1/q104/scenes/q104_01b_calibration.scene.json,1681,3,continuação ou evidência incompleta,"[""1760578910210879488"", ""1760578910227656724""]",,
+cena,scenes/base/quest/main_quests/part1/q104/scenes/q104_01b_calibration.scene.json,1681,revisado_por_missao,continuação ou evidência incompleta,"[""1760578910210879488"", ""1760578910227656724""]","Lightning Breaks / Life During Wartime: sem consequência (grafo de cena, Lote 63)",3
 cena,scenes/base/quest/main_quests/part1/q104/scenes/q104_01b_calibration.scene.json,1693,3,continuação ou evidência incompleta,"[""1760593810761052164"", ""1760594080773566464""]",,
 cena,scenes/base/quest/main_quests/part1/q104/scenes/q104_01b_calibration.scene.json,343,3,continuação ou evidência incompleta,"[""1486674898143883264"", ""1692187991292375040""]",,
 cena,scenes/base/quest/main_quests/part1/q104/scenes/q104_04_nomad_hurt.scene.json,148,3,continuação ou evidência incompleta,"[""1537225556340252676"", ""1719763649065250816""]",,

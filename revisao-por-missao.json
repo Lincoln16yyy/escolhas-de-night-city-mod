@@ -1,29 +1,29 @@
 {
-  "marcados": 476,
+  "marcados": 477,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 277,
+    "sem consequência": 278,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 434
+    "grafo de cena": 435
   },
   "prioridade_original": {
     "1": 135,
     "2": 61,
-    "3": 280
+    "3": 281
   },
   "por_prioridade": {
     "1": 456,
-    "revisado_por_missao": 476,
+    "revisado_por_missao": 477,
     "2": 179,
-    "3": 942
+    "3": 941
   },
   "missoes": [
     {
@@ -328,6 +328,10 @@
     },
     {
       "missao": "Life's Work",
+      "grupos": 1
+    },
+    {
+      "missao": "Lightning Breaks / Life During Wartime",
       "grupos": 1
     },
     {
