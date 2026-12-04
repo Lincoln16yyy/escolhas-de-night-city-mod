@@ -3502,3 +3502,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | f0ca3aae712e | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1076: cena:1385, menu:1073, menu:1076. Nós: q307_03_hospital.scene.json #1076. |
 | f13ab0b39a31 | 1 | sem consequência | As duas respostas sobre o descanso chegam a 24. Perguntar por Saul volta a 22 e preserva o avanço. Nós: sq004_09_morning_after.scene.json #22. |
 | f1de5f945803 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 319: menu:331, menu:652. Nós: q101_06c_memories_backalley_p1.scene.json #319. |
+
+## Lote 154 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| f2ef00cf919c | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 514: menu:412, menu:514. Nós: q116_05_mikoshi.scene.json #514. |
+| f38ca2872f7b | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 66: cena:2043, cena:2045, cena:2047, cena:2048, menu:368, menu:66. Nós: q000_corpo_03_jenkins.scene.json #66. |
+| f38e82662291 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 602: cena:1048, cena:591. Nós: mq037_01_brendan_scenes.scene.json #602. |
+| f4778cc9cf6b | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 127: cena:122, menu:1254, menu:1255, menu:305, menu:729. Nós: sq021_05_bbq.scene.json #127. |
+| f4b7009b8f73 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: contacts/river_ward/sq029_after_partner_2/15_ch_skid: menu:688, menu:701. Nós: contacts/river_ward/sq029_after_partner_2/15_ch_skid. |
+| f50bda792ee8 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 612: cena:2213, menu:612, menu:749. Nós: q304_04e_alex_heart_to_heart.scene.json #612. |
+| f6416fd6603f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 49: cena:304, cena:590, menu:205, menu:49. Nós: sq023_02_ride_gloria.scene.json #49. |
+| f670ebc43561 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1071: menu:1512. Nós: q105_02_lizzy_meet_judy.scene.json #1071. |
+| f6d53ff27e66 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 770: menu:775, menu:792. Nós: sq023_07_restaurant.scene.json #770. |
+| f7826b6d495c | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 666: menu:666. Nós: q105_04c_braindance_dealer.scene.json #666. |
