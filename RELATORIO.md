@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **475**.
+Grupos com veredito de missão (sem prioridade): **476**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **475** (`revisado_por_missao`).
-- Prioridade 1: **456**; 2: **179**; 3: **943**; revisado_por_missao: **475**.
+- Grupos marcados por veredito de missão: **476** (`revisado_por_missao`).
+- Prioridade 1: **456**; 2: **179**; 3: **942**; revisado_por_missao: **476**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 276 |
+| sem consequência | 277 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -185,6 +185,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Hunt | 3 |
 | A Day In The Life | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
+| Chippin’ In / Blistering Love | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fortunate Son | 2 |
 | Full Disclosure | 2 |
@@ -203,7 +204,6 @@ muda depois de descontado o roteamento de mensagens.
 | Violence | 2 |
 | Woman of La Mancha | 2 |
 | Backs Against the Wall | 1 |
-| Chippin’ In / Blistering Love | 1 |
 | Cuckoo's Nest | 1 |
 | Dirty Biz | 1 |
 | Every Breath You Take | 1 |
@@ -430,7 +430,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1578 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1577 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
