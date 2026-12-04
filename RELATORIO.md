@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **446**.
+Grupos com veredito de missão (sem prioridade): **449**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **446** (`revisado_por_missao`).
-- Prioridade 1: **465**; 2: **181**; 3: **961**; revisado_por_missao: **446**.
+- Grupos marcados por veredito de missão: **449** (`revisado_por_missao`).
+- Prioridade 1: **465**; 2: **181**; 3: **958**; revisado_por_missao: **449**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 247 |
+| sem consequência | 250 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -175,6 +175,7 @@ muda depois de descontado o roteamento de mensagens.
 | Hippocratic Oath | 3 |
 | I Walk the Line / Transmission | 3 |
 | KOLD MIRAGE | 3 |
+| Rota dos Aldecaldos | 3 |
 | The Hunt | 3 |
 | A Day In The Life | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
@@ -420,7 +421,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1607 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1604 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
