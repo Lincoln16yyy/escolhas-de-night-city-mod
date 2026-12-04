@@ -3652,3 +3652,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | 40aa16270f67 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: menu:4. Nós: wbr_jpn_netrun_02.scene.json #4. |
 | 40af60c965a2 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: menu:5. Nós: wbr_jpn_ripdoc_02.scene.json #5. |
 | 437ba39d062d | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: menu:24, menu:49, menu:5. Nós: hey_gle_prostitute_female.scene.json #5. |
+
+## Lote 164 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 446c5669e838 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: hey_spr_gunsmith_01.scene.json #6. |
+| 451ec53984b0 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: bls_ina_se1_clothingshop_01.scene.json #6. |
+| 46ea8ff1c926 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 61: cena:616, cena:641, cena:828, menu:61. Nós: reggie_default.scene.json #61. |
+| 4738b77fc408 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 235: menu:235. Nós: cz_con_junkshop_01.scene.json #235. |
+| 48a6db3d96ae | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:483, menu:6. Nós: hey_rey_foodshop_02.scene.json #6. |
+| 4cd6895e5d18 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4: menu:4. Nós: std_rcr_ripperdoc_01.scene.json #4. |
+| 4de980fcfe64 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: menu:16, menu:5. Nós: ue_metro_02_stations_v2.scene.json #5. |
+| 4e4e7bfbde60 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 11: menu:11. Nós: cz_stadium_black_market_01.scene.json #11. |
+| 519864575fdf | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: cz_monument_av_ripperdoc_farida.scene.json #6. |
+| 51ba3fb7c333 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1508: menu:1125, menu:1508. Nós: dlc6_apart_wat_nid_interactions.scene.json #1508. |
