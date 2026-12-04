@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1094**.
+Grupos com veredito de missão (sem prioridade): **1097**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1094** (`revisado_por_missao`).
-- Prioridade 1: **268**; 2: **102**; 3: **552**; revisado_por_missao: **1094**.
+- Grupos marcados por veredito de missão: **1097** (`revisado_por_missao`).
+- Prioridade 1: **267**; 2: **101**; 3: **551**; revisado_por_missao: **1097**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 836 |
+| sem consequência | 839 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -145,9 +145,9 @@ muda depois de descontado o roteamento de mensagens.
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 20 |
 | Ghost Town | 20 |
 | I Fought the Law | 20 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 20 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 19 |
 | Play It Safe / Search and Destroy | 19 |
-| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 19 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 16 |
@@ -161,8 +161,8 @@ muda depois de descontado o roteamento de mensagens.
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 12 |
 | Following the River | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
+| Queen of the Highway / With a Little Help from My Friends | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
-| Queen of the Highway / With a Little Help from My Friends | 10 |
 | Riders on the Storm | 10 |
 | Rádio Growl | 10 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 10 |
@@ -215,6 +215,7 @@ muda depois de descontado o roteamento de mensagens.
 | Boat Drinks | 3 |
 | Breaking News / Gig: Breaking News | 3 |
 | Dogtown Saints / Gig: Dogtown Saints | 3 |
+| From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 3 |
 | Hippocratic Oath | 3 |
 | I'll Fly Away | 3 |
 | KOLD MIRAGE | 3 |
@@ -229,7 +230,6 @@ muda depois de descontado o roteamento de mensagens.
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
-| From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 2 |
 | Full Disclosure | 2 |
 | Gig: Roads to Redemption / Roads to Redemption | 2 |
 | Gig: Serious Side Effects / Serious Side Effects | 2 |
@@ -505,7 +505,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 922 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 919 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -4382,3 +4382,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 7374bce0a7ee | 1 | aguardando | A leitura na próxima cena preserva o diário e o destino 565, mas altera a apresentação do local e os nós de aplicação ou remoção do mal-estar. Falta verificar se o efeito persiste após a saída. Nós: q112_03_reconnaissance.scene.json #1622. |
 | 8501b7c5f67b | 1 | aguardando | A fase do encontro lê o diagnóstico para acionar uma etapa do telefone e uma entrada de diário. Falta conferir o destino e o efeito dessa entrada sobre a missão. Nós: q306_01_ride_to_spaceport.scene.json #4515. |
 | 8b43f578939c | 1 | aguardando | A pergunta aumenta o contador no nó 388. Os menus 207, 217 e 224 consultam esse contador. Falta verificar quais opções ficam ocultas ou disponíveis depois. Nós: sq006_01a_apartment_welcome.scene.json #197. |
+
+## Lote 214 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 9d2a19f42d6f | 1 | sem consequência | As duas opções usam a mesma condição de proximidade. A pergunta retorna a 8 sem alterar estado, preservando o avanço ao nó 801 enquanto V está na área. Nós: q000_kid_01c_car.scene.json #8. |
+| 9d86215bb2da | 1 | aguardando | O rastreador já informa o caminho físico para evitar o pagamento. Neste menu, as duas falas de avanço ativam os mesmos marcadores, mas só uma é gratuita e exige origem específica. Falta confirmar se o rastreador permanece disponível nesse estado. Nós: q303_03_voodoo_boys.scene.json #916. |
+| bfd4781450e5 | 1 | aguardando | O tópico retorna ao nó 16 e altera o bloqueador de diálogo. Ele é lido também na conversa anterior do ripperdoc. Falta fechar a interação entre esse bloqueador e as entradas de diário. Nós: q115_02b_ripperdoc_roof.scene.json #16. |
+| c182cd7eab46 | 1 | sem consequência | As duas opções consultam a mesma área de proximidade. O tópico retorna a 523 e ajusta os marcadores de olhar. A saída para 518 permanece disponível na mesma área. Nós: sq027_02_panam_and_santiago.scene.json #523. |
+| 5967ebf6a21d | 1 | aguardando | Uma opção condicional aciona combate no nó 823. As outras retornam a 810 com estados diferentes do perseguidor. Falta rastrear a consequência após deixar o parque. Nós: mq028_02_park.scene.json #810. |
+| 6b27f7a6af28 | 1 | aguardando | Os fatos de localização e fragilidade têm referências no contrato. A regra existente no rastreador cobre a ordem entre neutralizar Anna e abrir o contêiner. Falta verificar se essas falas alteram a chance de cumprir essa ordem. Nós: sts_wat_nid_01_lizzie.scene.json #110. |
+| 8501b7c5f67b | 1 | sem consequência | Ambas as respostas retornam a 4515. A leitura do diagnóstico na fase só adiciona o contato de diagnóstico e a mensagem com seu resultado. Nós: q306_01_ride_to_spaceport.scene.json #4515. |
+| 87de6007735c | 1 | aguardando | A saída 113 desbloqueia os tokens de conteúdo do bar. A regra existente atua em 115. Falta rastrear 113 até o próximo encontro com Pepe. Nós: mq040_01_bar.scene.json #104. |
+| 8d8d49745cd7 | 1 | aguardando | Há uma dica para a verificação de segurança em outro menu. Neste nó, três alternativas escrevem fatos de falha e atualizam a pontuação. Falta comparar o efeito dessa pontuação sobre o acesso e testar a correspondência de qualquer regra por nó. Nós: q306_02_terminal_recon.scene.json #683. |
+| 8e1ffefb628a | 1 | aguardando | O menu tem temporizador. Uma resposta avança a 103, outra pode voltar a 802 com o fato de falha. Falta rastrear a saída automática e o efeito da falha. Nós: q302_06_basketball.scene.json #802. |
