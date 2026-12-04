@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1164**.
+Grupos com veredito de missão (sem prioridade): **1174**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1164** (`revisado_por_missao`).
-- Prioridade 1: **259**; 2: **98**; 3: **495**; revisado_por_missao: **1164**.
+- Grupos marcados por veredito de missão: **1174** (`revisado_por_missao`).
+- Prioridade 1: **256**; 2: **94**; 3: **492**; revisado_por_missao: **1174**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 906 |
+| sem consequência | 916 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,12 +136,12 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 135 |
+| Cena sem código de missão | 138 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 24 |
 | Tapeworm | 23 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 22 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
 | Ghost Town | 21 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 20 |
@@ -204,16 +204,18 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Songbird em Phantom Liberty | 5 |
 | Run This Town | 5 |
 | Shot by Both Sides | 5 |
+| Boat Drinks | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
+| Last Caress / Totalimmortal | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
 | Spellbound | 4 |
+| The Rescue / The Ride / The Ripperdoc | 4 |
 | mq009 | 4 |
 | q201 | 4 |
 | All Along the Watchtower | 3 |
 | Big in Japan | 3 |
-| Boat Drinks | 3 |
 | Breaking News / Gig: Breaking News | 3 |
 | Dogtown Saints / Gig: Dogtown Saints | 3 |
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 3 |
@@ -221,7 +223,6 @@ muda depois de descontado o roteamento de mensagens.
 | I'll Fly Away | 3 |
 | KOLD MIRAGE | 3 |
 | Sinnerman | 3 |
-| The Rescue / The Ride / The Ripperdoc | 3 |
 | Violence | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
@@ -277,7 +278,6 @@ muda depois de descontado o roteamento de mensagens.
 | Goodbye, Night City | 1 |
 | Imagine / Meetings Along The Edge / Poem Of The Atoms / Stairway To Heaven | 1 |
 | Jeopardy | 1 |
-| Last Caress / Totalimmortal | 1 |
 | Life's Work | 1 |
 | Play It Safe | 1 |
 | Rota de Reed em Phantom Liberty | 1 |
@@ -508,7 +508,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 852 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 842 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

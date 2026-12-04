@@ -4457,3 +4457,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 36f6aa7801dc | 1 | sem consequência | As falas de 98 passam por 101 ou 117. Os caminhos completos compartilham as ações de missão e a saída 500. Nós: q201_02_operation_room.scene.json #98. |
 | 3e453c512687 | 1 | sem consequência | Uma resposta passa pelo tópico em 94. As duas continuações alcançam as mesmas ações de diário e as saídas 8 e 824. Nós: q203_03_sobchak.scene.json #101. |
 | 7695f2d21cf9 | 1 | sem consequência | As respostas de 178 retomam a conversa em 198 ou 777. Os caminhos completos preservam as ações de missão e as saídas 2 e 2054. Nós: q204_05_buying_guitar.scene.json #178. |
+
+## Lote 219 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| b92463a24c2d | 1 | sem consequência | As respostas passam por 59 ou 99. As continuações preservam as mesmas ações de missão e as saídas 2 e 259. Nós: sq028_03_chilling_out.scene.json #42. |
+| df057b883913 | 1 | sem consequência | Os tópicos retornam a 438 ou passam por 682 antes de retomar a conversa. A opção de avanço para 445 continua disponível e executa as ações de diário. Nós: q113_07_mikoshi.scene.json #438. |
+| 6613a3763243 | 1 | sem consequência | As variantes de contexto se mantêm na conversa ou passam pelos menus 15 e 869. O encerramento compartilha as ações de ligação e chega à saída 2. Nós: panam_default.scene.json #4. |
+| 6ba0af822e76 | 1 | sem consequência | As opções variam os tópicos ou retornam a 4. O encerramento da chamada executa as mesmas ações e segue à saída 2. Nós: sobchak_default.scene.json #4. |
+| 79b18a9475d1 | 1 | sem consequência | Os tópicos passam por 76, 41, 104 e 85 e preservam o encerramento da chamada. O término compartilha as mesmas escritas. Nós: rogue_default.scene.json #4. |
+| 01d485139210 | 1 | sem consequência | A dança abre um trecho de apresentação. Os fatos da dança são locais. Dançar ou seguir a conversa preserva as mesmas ações de diário e as saídas 2 e 235. Nós: q304_04e_alex_heart_to_heart.scene.json #2017. |
+| 494720f0e40e | 1 | sem consequência | Os tópicos retornam a 1120 ou passam por 1131. Os caminhos completos preservam as ações do encontro e convergem nas mesmas saídas. Nós: q001_03a_meet_jackie_downstairs.scene.json #1120. |
+| 5ac53ac505cb | 1 | sem consequência | A opção de repetir a dança passa pelos menus 2017 e 2694 e usa marcadores locais. Os caminhos completos preservam as ações de diário e as saídas 2 e 235. Nós: q304_04e_alex_heart_to_heart.scene.json #3060. |
+| 5ba032b22c55 | 1 | sem consequência | Os caminhos passam pelos menus 168 ou 592, sem ação de missão entre eles e a escolha inicial. As continuações compartilham as ações de missão e as saídas 14 e 637. Nós: q113_14_yorinobu.scene.json #182. |
+| 6795febf9471 | 1 | sem consequência | Duas variantes chegam a 257 com as mesmas ações do diário. As outras passam pela conversa em 154. Os caminhos completos voltam a compartilhar o avanço até a saída 8. Nós: q113_07_mikoshi.scene.json #63. |
