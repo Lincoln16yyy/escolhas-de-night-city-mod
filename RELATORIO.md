@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **676**.
+Grupos com veredito de missão (sem prioridade): **708**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **676** (`revisado_por_missao`).
-- Prioridade 1: **379**; 2: **156**; 3: **842**; revisado_por_missao: **676**.
+- Grupos marcados por veredito de missão: **708** (`revisado_por_missao`).
+- Prioridade 1: **379**; 2: **155**; 3: **811**; revisado_por_missao: **708**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 454 |
+| sem consequência | 486 |
 | revisado_por_missao | 151 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -135,9 +135,9 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
+| Cena sem código de missão | 70 |
 | I Really Want to Stay at Your House | 70 |
-| Automatic Love | 52 |
-| Cena sem código de missão | 43 |
+| Automatic Love | 53 |
 | Lucretia My Reflection | 31 |
 | Tapeworm | 22 |
 | Ghost Town | 20 |
@@ -145,8 +145,8 @@ muda depois de descontado o roteamento de mensagens.
 | I Fought the Law | 17 |
 | I Walk the Line / Transmission | 17 |
 | Who Wants to Live Forever | 16 |
-| Birds with Broken Wings / Firestarter e missões associadas | 13 |
-| Pyramid Song | 13 |
+| Birds with Broken Wings / Firestarter e missões associadas | 14 |
+| Pyramid Song | 14 |
 | The Hunt | 13 |
 | The Pickup | 13 |
 | Heaviest of Hearts | 9 |
@@ -154,6 +154,7 @@ muda depois de descontado o roteamento de mensagens.
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
+| Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | The Heist | 8 |
 | The Information | 8 |
 | Cadeia de Brendan | 7 |
@@ -163,7 +164,6 @@ muda depois de descontado o roteamento de mensagens.
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
 | Following the River | 6 |
-| Missões de Judy entre Both Sides, Now e Pisces | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
@@ -460,7 +460,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1377 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1345 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
