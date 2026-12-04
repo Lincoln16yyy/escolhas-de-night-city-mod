@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1004**.
+Grupos com veredito de missão (sem prioridade): **1015**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1004** (`revisado_por_missao`).
-- Prioridade 1: **300**; 2: **115**; 3: **597**; revisado_por_missao: **1004**.
+- Grupos marcados por veredito de missão: **1015** (`revisado_por_missao`).
+- Prioridade 1: **300**; 2: **114**; 3: **587**; revisado_por_missao: **1015**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 746 |
+| sem consequência | 757 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -157,6 +157,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Pickup | 13 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 11 |
 | Following the River | 11 |
+| Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
 | Life During Wartime / Lightning Breaks | 10 |
 | Queen of the Highway / With a Little Help from My Friends | 10 |
 | Rádio Growl | 10 |
@@ -169,6 +170,7 @@ muda depois de descontado o roteamento de mensagens.
 | Riders on the Storm | 9 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 9 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 8 |
+| Belly of the Beast / Forward to Death / We Gotta Live Together | 8 |
 | Desperate Measures | 8 |
 | Dream On | 8 |
 | Epistrophy e missões da Delamain | 8 |
@@ -197,8 +199,6 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 5 |
-| Belly of the Beast / Forward to Death / We Gotta Live Together | 4 |
-| Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 4 |
 | Dazed and Confused / Get It Together | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
@@ -219,6 +219,7 @@ muda depois de descontado o roteamento de mensagens.
 | Violence | 3 |
 | q103 | 3 |
 | A Day In The Life | 2 |
+| All Along the Watchtower | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
@@ -249,7 +250,6 @@ muda depois de descontado o roteamento de mensagens.
 | Woman of La Mancha | 2 |
 | q004 | 2 |
 | sts_wat_nid_01 | 2 |
-| All Along the Watchtower | 1 |
 | Backs Against the Wall | 1 |
 | Burning Desire | 1 |
 | Cuckoo's Nest | 1 |
@@ -501,7 +501,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1012 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1001 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -553,3 +553,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 193: 807 famílias restantes, 157 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 198: 770 famílias restantes, 194 grupos fechados nesta rodada, 0 dicas novas.
+
+- Após o lote 203: 752 famílias restantes, 37 grupos fechados nesta rodada, 0 dicas novas.
