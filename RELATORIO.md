@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **853**.
+Grupos com veredito de missão (sem prioridade): **863**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **853** (`revisado_por_missao`).
-- Prioridade 1: **336**; 2: **128**; 3: **699**; revisado_por_missao: **853**.
+- Grupos marcados por veredito de missão: **863** (`revisado_por_missao`).
+- Prioridade 1: **333**; 2: **127**; 3: **693**; revisado_por_missao: **863**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 595 |
+| sem consequência | 605 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -148,9 +148,9 @@ muda depois de descontado o roteamento de mensagens.
 | Who Wants to Live Forever | 16 |
 | Pyramid Song | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
+| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 13 |
 | The Hunt | 13 |
 | The Pickup | 13 |
-| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 12 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 11 |
 | The Damned / You Know My Name | 11 |
 | Rádio Growl | 10 |
@@ -162,25 +162,26 @@ muda depois de descontado o roteamento de mensagens.
 | Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
+| Riders on the Storm | 8 |
 | The Heist | 8 |
 | Cadeia de Brendan | 7 |
 | Following the River | 7 |
+| New Dawn Fades | 7 |
 | Prólogo e treinamento | 7 |
-| Riders on the Storm | 7 |
 | Rota dos Aldecaldos | 7 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 7 |
 | Where is My Mind? | 7 |
+| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 6 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 6 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
 | Interação de bar | 6 |
-| New Dawn Fades | 6 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
-| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 5 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Dream On | 5 |
@@ -188,6 +189,7 @@ muda depois de descontado o roteamento de mensagens.
 | Killing In The Name | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
+| A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
 | Life During Wartime / Lightning Breaks | 4 |
@@ -199,15 +201,14 @@ muda depois de descontado o roteamento de mensagens.
 | Spellbound | 4 |
 | mq009 | 4 |
 | q201 | 4 |
-| A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 3 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 3 |
 | Big in Japan | 3 |
 | Boat Drinks | 3 |
 | Breaking News / Gig: Breaking News | 3 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 3 |
 | Hippocratic Oath | 3 |
+| I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 3 |
 | KOLD MIRAGE | 3 |
-| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 3 |
 | Queen of the Highway / With a Little Help from My Friends | 3 |
 | Sinnerman | 3 |
 | Violence | 3 |
@@ -260,7 +261,6 @@ muda depois de descontado o roteamento de mensagens.
 | Gig: Roads to Redemption / Roads to Redemption | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
 | Goodbye, Night City | 1 |
-| I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 1 |
 | Jeopardy | 1 |
 | Last Caress / Totalimmortal | 1 |
 | Life's Work | 1 |
@@ -493,7 +493,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1163 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1153 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

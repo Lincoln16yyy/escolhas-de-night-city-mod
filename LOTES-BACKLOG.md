@@ -3947,3 +3947,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 27704cdc4f72 | 1 | sem consequência | As opções de contexto retornam ao menu sem gravação de fato, alteração de objetivo ou concessão de item. As opções de avanço continuam disponíveis e têm as mesmas ações e destinos no recorte. Nós: 479 → menu:663. Nós: sts_ep1_03_mourner.scene.json #479. |
 | 4af0dbec816e | 1 | sem consequência | As opções de contexto retornam ao menu sem gravação de fato, alteração de objetivo ou concessão de item. As opções de avanço continuam disponíveis e têm as mesmas ações e destinos no recorte. Nós: 132 → cena:2, cena:471. Nós: q115_02c_holocalls.scene.json #132. |
 | 8c1b74faf414 | 1 | sem consequência | As opções de contexto retornam ao menu sem gravação de fato, alteração de objetivo ou concessão de item. As opções de avanço continuam disponíveis e têm as mesmas ações e destinos no recorte. Nós: 1097 → menu:1101. Nós: q307_06_viktor.scene.json #1097. |
+
+## Lote 185 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| a7590301f87f | 1 | sem consequência | As duas perguntas de contexto retornam a 744 sem efeitos registrados. A opção que avança para 949 preserva as mesmas escritas de diário, com uma variante de saída de cena. Nós: sq031_01d_smack_rogue.scene.json #744. |
+| ca6bdb54f36e | 1 | sem consequência | A pergunta de contexto retorna a 5. A opção de avisar sobre o encontro continua disponível e segue pela saída 2. Nós: sq017_17_pachinko.scene.json #5. |
+| cc13aeeb49ab | 1 | sem consequência | A pergunta de contexto retorna a 1689 sem gravar fatos. A opção de iniciar o contato com Nancy permanece disponível e preserva a transição de diário. Nós: sq011_01_kerry_mansion.scene.json #1689. |
+| e03c62074fbd | 1 | sem consequência | O elogio opcional retorna a 260 sem gravar estado. A opção de prosseguir pela saída 2 continua disponível. Nós: q000_nomad_07_hideout.scene.json #260. |
+| f38ca2872f7b | 1 | sem consequência | A pergunta sobre o caco retorna a 66. A ação de pegar o item continua disponível e é a única que o concede e avança o objetivo. Nós: q000_corpo_03_jenkins.scene.json #66. |
+| f946d27d57e6 | 1 | sem consequência | A pergunta sobre o nome retorna a 52 sem efeitos registrados. A resposta de avanço continua disponível e chega a 73 ou à saída 2. Nós: q000_kid_03_back_to_bar.scene.json #52. |
+| fc8ce33c528a | 1 | sem consequência | As perguntas secundárias retornam ao nó 414 sem gravar estado. A pergunta que avança continua disponível e segue a 420 ou 1709. Nós: sq026_13_hiromi.scene.json #414. |
+| fd17730d6e34 | 1 | sem consequência | Perguntar pela procura dos ingressos volta a 757 sem gravar fatos. Perguntar o preço continua disponível e segue a 131 ou à saída 124. Nós: sq017_08_club_outside.scene.json #757. |
+| 0aac3a1a4346 | 1 | sem consequência | Os comentários retornam a 524 sem ações de missão. A opção de iniciar o trajeto permanece disponível e segue pela saída 521. Nós: sq004_04_drive.scene.json #524. |
+| 2006ec5037c3 | 1 | sem consequência | Afinar o instrumento retorna a 1679 sem atualizar o diário. Tocar continua disponível e avança a 178 com as mesmas atualizações. Nós: q204_05_buying_guitar.scene.json #1679. |

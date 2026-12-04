@@ -1,12 +1,12 @@
 {
-  "marcados": 853,
+  "marcados": 863,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 595,
+    "sem consequência": 605,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 141
+    "família": 151
   },
   "prioridade_original": {
-    "1": 224,
-    "2": 112,
-    "3": 517
+    "1": 227,
+    "2": 113,
+    "3": 523
   },
   "por_prioridade": {
-    "1": 336,
-    "revisado_por_missao": 853,
-    "2": 128,
-    "3": 699
+    "1": 333,
+    "revisado_por_missao": 863,
+    "2": 127,
+    "3": 693
   },
   "missoes": [
     {
@@ -79,16 +79,16 @@
       "grupos": 14
     },
     {
+      "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
+      "grupos": 13
+    },
+    {
       "missao": "The Hunt",
       "grupos": 13
     },
     {
       "missao": "The Pickup",
       "grupos": 13
-    },
-    {
-      "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
-      "grupos": 12
     },
     {
       "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
@@ -135,6 +135,10 @@
       "grupos": 8
     },
     {
+      "missao": "Riders on the Storm",
+      "grupos": 8
+    },
+    {
       "missao": "The Heist",
       "grupos": 8
     },
@@ -147,11 +151,11 @@
       "grupos": 7
     },
     {
-      "missao": "Prólogo e treinamento",
+      "missao": "New Dawn Fades",
       "grupos": 7
     },
     {
-      "missao": "Riders on the Storm",
+      "missao": "Prólogo e treinamento",
       "grupos": 7
     },
     {
@@ -165,6 +169,10 @@
     {
       "missao": "Where is My Mind?",
       "grupos": 7
+    },
+    {
+      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
+      "grupos": 6
     },
     {
       "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
@@ -187,7 +195,7 @@
       "grupos": 6
     },
     {
-      "missao": "New Dawn Fades",
+      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
       "grupos": 6
     },
     {
@@ -205,10 +213,6 @@
     {
       "missao": "The Prophet's Song",
       "grupos": 6
-    },
-    {
-      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
-      "grupos": 5
     },
     {
       "missao": "Balls to the Wall",
@@ -237,6 +241,10 @@
     {
       "missao": "Shot by Both Sides",
       "grupos": 5
+    },
+    {
+      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
+      "grupos": 4
     },
     {
       "missao": "Dogtown Saints",
@@ -283,10 +291,6 @@
       "grupos": 4
     },
     {
-      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
-      "grupos": 3
-    },
-    {
       "missao": "Belly of the Beast / Forward to Death / We Gotta Live Together",
       "grupos": 3
     },
@@ -311,11 +315,11 @@
       "grupos": 3
     },
     {
-      "missao": "KOLD MIRAGE",
+      "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
       "grupos": 3
     },
     {
-      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
+      "missao": "KOLD MIRAGE",
       "grupos": 3
     },
     {
@@ -524,10 +528,6 @@
     },
     {
       "missao": "Goodbye, Night City",
-      "grupos": 1
-    },
-    {
-      "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
       "grupos": 1
     },
     {
