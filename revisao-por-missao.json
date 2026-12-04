@@ -1,16 +1,16 @@
 {
-  "marcados": 1209,
+  "marcados": 1221,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 183,
-    "sem consequência": 945,
+    "revisado_por_missao": 184,
+    "sem consequência": 950,
     "já coberta": 12,
     "descartado": 4,
-    "3": 3,
-    "1": 2
+    "3": 8,
+    "1": 3
   },
   "por_evidencia": {
     "código": 1,
@@ -18,18 +18,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 497
+    "família": 509
   },
   "prioridade_original": {
-    "1": 308,
+    "1": 312,
     "2": 153,
-    "3": 748
+    "3": 756
   },
   "por_prioridade": {
-    "revisado_por_missao": 1209,
-    "1": 252,
+    "revisado_por_missao": 1221,
+    "1": 248,
     "2": 87,
-    "3": 467
+    "3": 459
   },
   "missoes": [
     {
@@ -49,16 +49,16 @@
       "grupos": 32
     },
     {
+      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
+      "grupos": 26
+    },
+    {
       "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
       "grupos": 25
     },
     {
       "missao": "Tapeworm",
       "grupos": 25
-    },
-    {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
-      "grupos": 24
     },
     {
       "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
@@ -89,6 +89,10 @@
       "grupos": 18
     },
     {
+      "missao": "The Damned / You Know My Name",
+      "grupos": 18
+    },
+    {
       "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
       "grupos": 17
     },
@@ -102,10 +106,6 @@
     },
     {
       "missao": "Pyramid Song",
-      "grupos": 17
-    },
-    {
-      "missao": "The Damned / You Know My Name",
       "grupos": 17
     },
     {
@@ -221,15 +221,19 @@
       "grupos": 8
     },
     {
+      "missao": "Path of Glory",
+      "grupos": 8
+    },
+    {
       "missao": "Cadeia de Brendan",
       "grupos": 7
     },
     {
-      "missao": "Heroes",
+      "missao": "Changes",
       "grupos": 7
     },
     {
-      "missao": "Path of Glory",
+      "missao": "Heroes",
       "grupos": 7
     },
     {
@@ -289,6 +293,10 @@
       "grupos": 5
     },
     {
+      "missao": "From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy",
+      "grupos": 5
+    },
+    {
       "missao": "Killing In The Name",
       "grupos": 5
     },
@@ -314,10 +322,6 @@
     },
     {
       "missao": "Dogtown Saints",
-      "grupos": 4
-    },
-    {
-      "missao": "From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy",
       "grupos": 4
     },
     {
@@ -437,6 +441,10 @@
       "grupos": 2
     },
     {
+      "missao": "Gig: Occupational Hazard / Occupational Hazard",
+      "grupos": 2
+    },
+    {
       "missao": "Gig: Serious Side Effects / Serious Side Effects",
       "grupos": 2
     },
@@ -525,10 +533,6 @@
       "grupos": 1
     },
     {
-      "missao": "Changes",
-      "grupos": 1
-    },
-    {
       "missao": "Cuckoo's Nest",
       "grupos": 1
     },
@@ -566,10 +570,6 @@
     },
     {
       "missao": "Gig: No Fixers / No Fixers",
-      "grupos": 1
-    },
-    {
-      "missao": "Gig: Occupational Hazard / Occupational Hazard",
       "grupos": 1
     },
     {

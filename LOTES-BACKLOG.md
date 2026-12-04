@@ -4538,3 +4538,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 673fe20c2dec | 1 | sem consequência | As respostas passam por 92 ou 155 e registram o mesmo gesto de Johnny com nós equivalentes. Ambas preservam as ações de missão e a saída 237. Nós: sts_ep1_07_bomb_interaction.scene.json #37. |
 | 6b27f7a6af28 | 1 | aguardando | A leitura do fato de fraqueza segue para o diário 94 e para o controle de dispositivo 99. Falta confirmar se o objetivo ou o combate muda caso o jogador não pergunte. Nós: sts_wat_nid_01_lizzie.scene.json #110. |
 | 8ebe251e543e | 1 | aguardando | As duas opções compartilham o conjunto de ações alcançáveis após normalizar as escritas equivalentes. Ainda falta comparar quando a condição do caminho de 587 permite cada ação. Nós: q105_03a_dollhouse_manager.scene.json #1217. |
+
+## Lote 225 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| d8d5ec463ef4 | 1 | 3 | O tópico sobre a máscara usa fatos locais e passa por 8802. Os dois caminhos compartilham as ações de missão e chegam à saída 6573. Nós: q303_02_nighthawks.scene.json #4260. |
+| de16262be00a | 1 | aguardando | A opção que informa Dex grava o fato no nó 3387 e passa por 3402. O fato é lido em condições de menus posteriores e no nó 3432. Falta comparar os resultados efetivos dessas condições. Nós: q005_01_plan.scene.json #3545. |
+| f861be3b99af | 1 | aguardando | O diário 13 da fase do cruzeiro é o objetivo de quebrar objetos. Falta confirmar se aceitar a demonstração muda também o romance ou outro conteúdo posterior. Nós: sq028_04_destructive_tendencies.scene.json #19. |
+| 71891a2f76ed | 6 | 3 | As opções de contexto retornam ao menu e escrevem o marcador de olhar. As duas leituras desse marcador são de apresentação e não levam a ações de missão. As variantes de avanço compartilham as ações de diário. Nós: q116_05_mikoshi.scene.json #315, q116_05_mikoshi.scene.json #464, q116_05_mikoshi.scene.json #552, q116_05_mikoshi.scene.json #581, q116_05_mikoshi.scene.json #4548, q116_05_mikoshi.scene.json #4613. |
+| 2abba6b2facf | 2 | 1 | Os tópicos retornam a 1162 ou 2836 e escrevem apenas marcadores locais de olhar. As opções de avanço preservam as mesmas ações de veículo e diário. Nós: q304_06_disguise.scene.json #1162, q304_06_disguise.scene.json #2836. |
+| d06fc033f3fc | 2 | aguardando | A saída de 1192 e 1221 para 587 depende da pergunta prévia sobre Evelyn. As outras condições de 1221 distinguem serviços já usados. Falta seguir os estados concretos antes de fechar. Nós: q105_03a_dollhouse_manager.scene.json #1192, q105_03a_dollhouse_manager.scene.json #1221. |
+| 0f42e19fe874 | 1 | 3 | As quatro respostas chegam a 909 com as mesmas escritas de olhar. A variante por 918 compartilha as ações de missão e as saídas 2, 994 e 1239. Nós: q306_13b_epilogue_reed.scene.json #454. |
+| 55cca1ec5d8a | 1 | 1 | Os dois caminhos chegam à saída 86. As entradas 3 e 5 da fase do voo são mensagens de Emmerick, sem alteração de objetivo ou recompensa neste recorte. Nós: q203_04_delamain.scene.json #120. |
+| 6b27f7a6af28 | 1 | 1 | A pergunta da Mox libera o objetivo opcional de hackear o dispositivo para enfraquecer Anna. A sobrevivência de Hal depende de neutralizar Anna antes de abrir o contêiner, ação já sinalizada no rastreador. Nós: sts_wat_nid_01_lizzie.scene.json #110. |
+| 8ebe251e543e | 1 | aguardando | A saída para 587 consulta se V já perguntou por Evelyn. A outra resposta alcança o menu principal. Falta verificar quais opções de investigação cada estado permite. Nós: q105_03a_dollhouse_manager.scene.json #1217. |

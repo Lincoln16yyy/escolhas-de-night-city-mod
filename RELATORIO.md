@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1209**.
+Grupos com veredito de missão (sem prioridade): **1221**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,21 +120,21 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1209** (`revisado_por_missao`).
-- Prioridade 1: **252**; 2: **87**; 3: **467**; revisado_por_missao: **1209**.
+- Grupos marcados por veredito de missão: **1221** (`revisado_por_missao`).
+- Prioridade 1: **248**; 2: **87**; 3: **459**; revisado_por_missao: **1221**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 945 |
-| revisado_por_missao | 183 |
+| sem consequência | 950 |
+| revisado_por_missao | 184 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
 | já coberta | 12 |
+| 3 | 8 |
 | descartado | 4 |
 | sem escolha de diálogo | 4 |
-| 3 | 3 |
-| 1 | 2 |
+| 1 | 3 |
 
 | Missão | Grupos marcados |
 | --- | ---: |
@@ -142,9 +142,9 @@ muda depois de descontado o roteamento de mensagens.
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 26 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 25 |
 | Tapeworm | 25 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 24 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
 | Ghost Town | 21 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
@@ -152,11 +152,11 @@ muda depois de descontado o roteamento de mensagens.
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
+| The Damned / You Know My Name | 18 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 17 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 17 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
-| The Damned / You Know My Name | 17 |
 | Things Done Changed / Who Wants to Live Forever | 16 |
 | Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
@@ -185,9 +185,10 @@ muda depois de descontado o roteamento de mensagens.
 | Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
+| Path of Glory | 8 |
 | Cadeia de Brendan | 7 |
+| Changes | 7 |
 | Heroes | 7 |
-| Path of Glory | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | Beat on the Brat | 6 |
@@ -202,6 +203,7 @@ muda depois de descontado o roteamento de mensagens.
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Dazed and Confused / Get It Together | 5 |
+| From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 5 |
 | Killing In The Name | 5 |
 | Love Rollercoaster | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
@@ -209,7 +211,6 @@ muda depois de descontado o roteamento de mensagens.
 | Shot by Both Sides | 5 |
 | Boat Drinks | 4 |
 | Dogtown Saints | 4 |
-| From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 4 |
 | Gig: Talent Academy / Talent Academy | 4 |
 | Happy Together | 4 |
 | Last Caress / Totalimmortal | 4 |
@@ -239,6 +240,7 @@ muda depois de descontado o roteamento de mensagens.
 | Fortunate Son | 2 |
 | Full Disclosure | 2 |
 | Gig: MIA / MIA | 2 |
+| Gig: Occupational Hazard / Occupational Hazard | 2 |
 | Gig: Serious Side Effects / Serious Side Effects | 2 |
 | Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On | 2 |
 | Gig: The Man Who Killed Jason Foreman / The Man Who Killed Jason Foreman | 2 |
@@ -261,7 +263,6 @@ muda depois de descontado o roteamento de mensagens.
 | sts_wat_nid_01 | 2 |
 | Backs Against the Wall | 1 |
 | Burning Desire | 1 |
-| Changes | 1 |
 | Cuckoo's Nest | 1 |
 | Dirty Biz | 1 |
 | Dog Eat Dog / Hole in the Sky / Spider and the Fly | 1 |
@@ -272,7 +273,6 @@ muda depois de descontado o roteamento de mensagens.
 | Fixer, Merc, Soldier, Spy / Gig: Fixer, Merc, Soldier, Spy | 1 |
 | Gig: Monster Hunt / Monster Hunt | 1 |
 | Gig: No Fixers / No Fixers | 1 |
-| Gig: Occupational Hazard / Occupational Hazard | 1 |
 | Gig: Olive Branch / Olive Branch | 1 |
 | Gig: On a Tight Leash / On a Tight Leash | 1 |
 | Gig: Serial Suicide / Serial Suicide | 1 |
@@ -371,7 +371,7 @@ Primeiros **100** de **2015** grupos, do maior para o menor risco: primeiro reco
 | 43 | 1 | cena | sts_wat_lch_03_ricky_wu.scene.json · `15` | fato lido: lch_03_ricky_follow |
 | 44 | revisado_por_missao | cena | sts_wat_nid_01_hal.scene.json · `15` | fato lido: nid_01_lie |
 | 45 | revisado_por_missao | cena | sts_wat_nid_01_hal.scene.json · `67` | fato lido: nid_01_hal_rescued |
-| 46 | 1 | cena | sts_wat_nid_01_lizzie.scene.json · `110` | fato lido: nid_01_weak |
+| 46 | revisado_por_missao | cena | sts_wat_nid_01_lizzie.scene.json · `110` | fato lido: nid_01_weak |
 | 47 | revisado_por_missao | cena | sts_wbr_hil_07.scene.json · `178` | fato lido: hil_07_paid |
 | 48 | 1 | cena | sts_wbr_jpn_01_alex.scene.json · `22` | fato lido: jpn_01_know_alex, jpn_01_trunk_open |
 | 49 | revisado_por_missao | cena | sts_wbr_jpn_01_meeting_sergei.scene.json · `8` | fato lido: jpn_01_garage_open, jpn_01_sergei_moves |
@@ -404,7 +404,7 @@ Primeiros **100** de **2015** grupos, do maior para o menor risco: primeiro reco
 | 76 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2273` | fato lido: holo_v_calls_victor_end_activate, q201_victor_call |
 | 77 | 1 | cena | q201_06_cabin_day_8_to_29.scene.json · `2407` | fato lido: q201_mirror_on |
 | 78 | 1 | cena | q201_08_cabin_day_30_takemura.scene.json · `154` | fato lido: q201_earth |
-| 79 | 1 | cena | q203_04_delamain.scene.json · `120` | fato lido: q203_fact_begin_emmerick_texting |
+| 79 | revisado_por_missao | cena | q203_04_delamain.scene.json · `120` | fato lido: q203_fact_begin_emmerick_texting |
 | 80 | revisado_por_missao | cena | q203_04_delamain.scene.json · `44` | fato lido: q203_v_departs_with_delamain |
 | 81 | 1 | cena | q204_05_buying_guitar.scene.json · `16` | item |
 | 82 | 1 | cena | q204_05_buying_guitar.scene.json · `17` | item |
@@ -511,7 +511,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 806 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 794 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
