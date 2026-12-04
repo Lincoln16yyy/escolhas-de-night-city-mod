@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **477**.
+Grupos com veredito de missão (sem prioridade): **510**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **477** (`revisado_por_missao`).
-- Prioridade 1: **456**; 2: **179**; 3: **941**; revisado_por_missao: **477**.
+- Grupos marcados por veredito de missão: **510** (`revisado_por_missao`).
+- Prioridade 1: **456**; 2: **179**; 3: **908**; revisado_por_missao: **510**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 278 |
+| sem consequência | 311 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -140,6 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 | Lucretia My Reflection | 31 |
 | Tapeworm | 22 |
 | Ghost Town | 20 |
+| Cena sem código de missão | 16 |
 | I Fought the Law | 16 |
 | Who Wants to Live Forever | 16 |
 | Play It Safe / Search and Destroy | 15 |
@@ -175,6 +176,8 @@ muda depois de descontado o roteamento de mensagens.
 | Spellbound | 4 |
 | The Beast in Me | 4 |
 | The Damned / You Know My Name | 4 |
+| The Hunt | 4 |
+| mq009 | 4 |
 | Big in Japan | 3 |
 | Birds with Broken Wings / Firestarter e missões associadas | 3 |
 | Epistrophy e missões da Delamain | 3 |
@@ -182,10 +185,11 @@ muda depois de descontado o roteamento de mensagens.
 | I Walk the Line / Transmission | 3 |
 | KOLD MIRAGE | 3 |
 | Rota dos Aldecaldos | 3 |
-| The Hunt | 3 |
 | A Day In The Life | 2 |
+| Boat Drinks | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Chippin’ In / Blistering Love | 2 |
+| Dream On | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fortunate Son | 2 |
 | Full Disclosure | 2 |
@@ -202,12 +206,15 @@ muda depois de descontado o roteamento de mensagens.
 | The Ballad of Buck Ravers | 2 |
 | The Man Who Killed Jason Foreman | 2 |
 | Violence | 2 |
+| Who Wants to Live Forever / Things Done Changed | 2 |
 | Woman of La Mancha | 2 |
+| q004 | 2 |
 | Backs Against the Wall | 1 |
 | Cuckoo's Nest | 1 |
 | Dirty Biz | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
+| Fool on the Hill e missões associadas | 1 |
 | Goodbye, Night City | 1 |
 | Jeopardy | 1 |
 | Life's Work | 1 |
@@ -220,6 +227,9 @@ muda depois de descontado o roteamento de mensagens.
 | Wakako's Favorite | 1 |
 | War Pigs | 1 |
 | We Have Your Wife | 1 |
+| mq000 | 1 |
+| sts_std_rcr_104 | 1 |
+| sts_wat_kab_103 | 1 |
 
 Grupos não marcados, por motivo: código de missão ambíguo (12); lote de triagem aponta mais de uma missão (605); missão não identificada no caminho (915); missão sem veredito de fechamento (496).
 <!-- prioridades:fim -->
@@ -431,7 +441,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1576 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1543 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

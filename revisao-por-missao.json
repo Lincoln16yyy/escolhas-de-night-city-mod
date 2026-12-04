@@ -1,29 +1,29 @@
 {
-  "marcados": 477,
+  "marcados": 510,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 278,
+    "sem consequência": 311,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 435
+    "grafo de cena": 468
   },
   "prioridade_original": {
     "1": 135,
     "2": 61,
-    "3": 281
+    "3": 314
   },
   "por_prioridade": {
     "1": 456,
-    "revisado_por_missao": 477,
+    "revisado_por_missao": 510,
     "2": 179,
-    "3": 941
+    "3": 908
   },
   "missoes": [
     {
@@ -45,6 +45,10 @@
     {
       "missao": "Ghost Town",
       "grupos": 20
+    },
+    {
+      "missao": "Cena sem código de missão",
+      "grupos": 16
     },
     {
       "missao": "I Fought the Law",
@@ -187,6 +191,14 @@
       "grupos": 4
     },
     {
+      "missao": "The Hunt",
+      "grupos": 4
+    },
+    {
+      "missao": "mq009",
+      "grupos": 4
+    },
+    {
       "missao": "Big in Japan",
       "grupos": 3
     },
@@ -215,11 +227,11 @@
       "grupos": 3
     },
     {
-      "missao": "The Hunt",
-      "grupos": 3
+      "missao": "A Day In The Life",
+      "grupos": 2
     },
     {
-      "missao": "A Day In The Life",
+      "missao": "Boat Drinks",
       "grupos": 2
     },
     {
@@ -228,6 +240,10 @@
     },
     {
       "missao": "Chippin’ In / Blistering Love",
+      "grupos": 2
+    },
+    {
+      "missao": "Dream On",
       "grupos": 2
     },
     {
@@ -295,7 +311,15 @@
       "grupos": 2
     },
     {
+      "missao": "Who Wants to Live Forever / Things Done Changed",
+      "grupos": 2
+    },
+    {
       "missao": "Woman of La Mancha",
+      "grupos": 2
+    },
+    {
+      "missao": "q004",
       "grupos": 2
     },
     {
@@ -316,6 +340,10 @@
     },
     {
       "missao": "Eye for an Eye",
+      "grupos": 1
+    },
+    {
+      "missao": "Fool on the Hill e missões associadas",
       "grupos": 1
     },
     {
@@ -364,6 +392,18 @@
     },
     {
       "missao": "We Have Your Wife",
+      "grupos": 1
+    },
+    {
+      "missao": "mq000",
+      "grupos": 1
+    },
+    {
+      "missao": "sts_std_rcr_104",
+      "grupos": 1
+    },
+    {
+      "missao": "sts_wat_kab_103",
       "grupos": 1
     }
   ],
