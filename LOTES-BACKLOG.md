@@ -2364,3 +2364,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 62d74f7fc65e | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q113_05_av_flight.scene.json #14, sq029_04a_dinner.scene.json #424, q306_13_epilogue.scene.json #365. |
 | 6d65f59b75d0 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq029_04a_dinner.scene.json #311, sq029_04a_dinner.scene.json #329, sq029_04a_dinner.scene.json #447. |
 | 76c7b007b799 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q114_03d_alt_meeting.scene.json #190, q114_03d_alt_meeting.scene.json #195, q114_03d_alt_meeting.scene.json #223. |
+
+## Lote 82 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 7c03fc05bfe8 | 3 | aguardando | A transição precisa ser confirmada na fase de mensagens e no retorno ao diário. Nós: cooked_journal.journal.json #contacts/river_ward/sq029_after_partner_4/06_ch_corpo, cooked_journal.journal.json #contacts/river_ward/sq029_after_partner_4/07_ch_nomad, cooked_journal.journal.json #contacts/river_ward/sq029_after_partner_4/08_ch_sk. |
+| 85502097c93a | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q104_08_courier_talks.scene.json #1582, q104_08_courier_talks.scene.json #1656, q303_05_safehouse.scene.json #4290. |
+| 870f7fbf159a | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq011_01_kerry_mansion.scene.json #1040, sq011_01_kerry_mansion.scene.json #1316, sq011_01_kerry_mansion.scene.json #1333. |
+| 9bcbdaff9be6 | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q201_07_cabin_day_30.scene.json #974, q201_08_cabin_day_30_takemura.scene.json #14, q201_08_cabin_day_30_takemura.scene.json #27. |
+| 9dd05d524608 | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq026_08_plan.scene.json #1180, sq030_09_pier.scene.json #1268, sq030_09_pier.scene.json #1846. |
+| a58f62646d0b | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q305_04_pre_ambush_meeting.scene.json #1931, q305_04_pre_ambush_meeting.scene.json #1941, q305_04_pre_ambush_meeting.scene.json #4210. |
+| a882138bf44c | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq017_18_premiere.scene.json #400, sq017_18_premiere.scene.json #407, sq017_18_premiere.scene.json #430. |
+| abebbae5c949 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q108_04_exit.scene.json #137, q108_04_exit.scene.json #146, q108_04_exit.scene.json #167. |
+| b5f9b047844d | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q304_05_garage.scene.json #1892, q304_05_garage.scene.json #2551, q304_05_garage.scene.json #2559. |
+| b9a37e5c2bb6 | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q307_04_cabride.scene.json #744, q307_04_cabride.scene.json #782, q307_04_cabride.scene.json #832. |
