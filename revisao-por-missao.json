@@ -1,12 +1,12 @@
 {
-  "marcados": 813,
+  "marcados": 823,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 555,
+    "sem consequência": 565,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 101
+    "família": 111
   },
   "prioridade_original": {
     "1": 218,
-    "2": 105,
-    "3": 490
+    "2": 106,
+    "3": 499
   },
   "por_prioridade": {
     "1": 342,
-    "revisado_por_missao": 813,
-    "2": 135,
-    "3": 726
+    "revisado_por_missao": 823,
+    "2": 134,
+    "3": 717
   },
   "missoes": [
     {
@@ -95,15 +95,19 @@
       "grupos": 11
     },
     {
+      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
+      "grupos": 10
+    },
+    {
       "missao": "Rádio Growl",
       "grupos": 10
     },
     {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
+      "missao": "Heaviest of Hearts",
       "grupos": 9
     },
     {
-      "missao": "Heaviest of Hearts",
+      "missao": "The Information",
       "grupos": 9
     },
     {
@@ -128,10 +132,6 @@
     },
     {
       "missao": "The Heist",
-      "grupos": 8
-    },
-    {
-      "missao": "The Information",
       "grupos": 8
     },
     {
@@ -167,7 +167,15 @@
       "grupos": 6
     },
     {
+      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
+      "grupos": 6
+    },
+    {
       "missao": "Interação de bar",
+      "grupos": 6
+    },
+    {
+      "missao": "New Dawn Fades",
       "grupos": 6
     },
     {
@@ -211,15 +219,7 @@
       "grupos": 5
     },
     {
-      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
-      "grupos": 5
-    },
-    {
       "missao": "Killing In The Name",
-      "grupos": 5
-    },
-    {
-      "missao": "New Dawn Fades",
       "grupos": 5
     },
     {
@@ -299,7 +299,15 @@
       "grupos": 3
     },
     {
+      "missao": "Life During Wartime / Lightning Breaks",
+      "grupos": 3
+    },
+    {
       "missao": "Never Fade Away (quest)",
+      "grupos": 3
+    },
+    {
+      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
       "grupos": 3
     },
     {
@@ -315,7 +323,15 @@
       "grupos": 3
     },
     {
+      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
+      "grupos": 2
+    },
+    {
       "missao": "A Day In The Life",
+      "grupos": 2
+    },
+    {
+      "missao": "Belly of the Beast / Forward to Death / We Gotta Live Together",
       "grupos": 2
     },
     {
@@ -351,10 +367,6 @@
       "grupos": 2
     },
     {
-      "missao": "Life During Wartime / Lightning Breaks",
-      "grupos": 2
-    },
-    {
       "missao": "Lightning Breaks / Life During Wartime",
       "grupos": 2
     },
@@ -364,10 +376,6 @@
     },
     {
       "missao": "On a Tight Leash",
-      "grupos": 2
-    },
-    {
-      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
       "grupos": 2
     },
     {
@@ -427,19 +435,11 @@
       "grupos": 2
     },
     {
-      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
-      "grupos": 1
-    },
-    {
       "missao": "All Along the Watchtower",
       "grupos": 1
     },
     {
       "missao": "Backs Against the Wall",
-      "grupos": 1
-    },
-    {
-      "missao": "Belly of the Beast / Forward to Death / We Gotta Live Together",
       "grupos": 1
     },
     {
@@ -487,6 +487,10 @@
       "grupos": 1
     },
     {
+      "missao": "Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On",
+      "grupos": 1
+    },
+    {
       "missao": "Goodbye, Night City",
       "grupos": 1
     },
@@ -524,6 +528,10 @@
     },
     {
       "missao": "The Pickup / Venus in Furs",
+      "grupos": 1
+    },
+    {
+      "missao": "Things Done Changed / Who Wants to Live Forever",
       "grupos": 1
     },
     {

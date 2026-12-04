@@ -3887,3 +3887,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 044af2bf3ce6 | 1 | sem consequência | Os comentários secundários voltam a 2071. A fala de avanço vai a 2090. Os dois fatos registram a animação de reação de Reed. Nós: q304_04d_shard_pickup.scene.json #2071. |
 | 265f10d9279a | 1 | sem consequência | As falas de contexto retornam a 222, inclusive a que registra Q108_like_fluff. A opção de avanço para 306 permanece disponível. Nós: q108_21_finale.scene.json #222. |
 | 40d3e7d83c8d | 1 | sem consequência | As perguntas de contexto voltam a 144. As duas respostas de avanço chegam a 4628 ou 5533 com as mesmas atualizações do diário. A diferença do recorte é o olhar de Reed. Nós: q305_04_pre_ambush_meeting.scene.json #144. |
+
+## Lote 181 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| a0c343655f8c | 1 | sem consequência | O comentário opcional retorna a 3712 sem registrar ação de missão. A opção que segue para 3721 continua disponível. Nós: q304_01_briefing.scene.json #3712. |
+| a2986067db5d | 1 | sem consequência | As perguntas opcionais voltam a 545 sem executar alteração de missão. A resposta que leva a 838 continua disponível. Nós: sts_ep1_08_client_meeting.scene.json #545. |
+| a6d368ca893a | 1 | sem consequência | A pergunta condicional retorna a 461. A opção de avanço não exige condição e chega a 619. Nós: sq031_08_movie.scene.json #461. |
+| a94f52784c13 | 1 | sem consequência | As perguntas de contexto voltam a 146. A única opção de avanço permanece disponível e segue a 143. Nós: q204_04_to_music_store.scene.json #146. |
+| adeb719e9706 | 1 | sem consequência | A alternativa opcional retorna a 191 sem executar alteração de missão. A opção de avanço continua disponível e chega a 198. Nós: q000_kid_01c_car.scene.json #191. |
+| c411490393b4 | 1 | sem consequência | As perguntas de contexto retornam a 24. O fato da pergunta sobre Yorinobu é local à cena. A opção de avanço permanece disponível e chega a 241. Nós: q004_06_see_you_later_evelyn.scene.json #24. |
+| c4f7993bfca3 | 1 | sem consequência | A pergunta continua no nó 957. A resposta de avanço permanece disponível e atualiza os mesmos objetivos antes de 1402. Nós: q114_08_morning.scene.json #957. |
+| cd568bba395a | 1 | sem consequência | As três perguntas de contexto retornam a 1168 sem gravar estado. A opção de avanço continua disponível e leva a 2820. Nós: q110_13_alt_intro.scene.json #1168. |
+| d02d63ff6c2e | 1 | sem consequência | O comentário opcional retorna a 1600 e registra a posição de Johnny. A opção de avanço permanece disponível e segue a 1687. Nós: q104_08_courier_talks.scene.json #1600. |
+| d41635e78d6e | 1 | sem consequência | As duas respostas de avanço chegam aos mesmos destinos, 74 ou 1719. As três perguntas voltam a 210 e no máximo registram a pergunta feita no hospital. Nós: q307_03_hospital.scene.json #210. |

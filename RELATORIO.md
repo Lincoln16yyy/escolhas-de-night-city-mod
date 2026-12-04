@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **813**.
+Grupos com veredito de missão (sem prioridade): **823**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **813** (`revisado_por_missao`).
-- Prioridade 1: **342**; 2: **135**; 3: **726**; revisado_por_missao: **813**.
+- Grupos marcados por veredito de missão: **823** (`revisado_por_missao`).
+- Prioridade 1: **342**; 2: **134**; 3: **717**; revisado_por_missao: **823**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 555 |
+| sem consequência | 565 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -152,16 +152,16 @@ muda depois de descontado o roteamento de mensagens.
 | The Pickup | 13 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 12 |
 | The Damned / You Know My Name | 11 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 10 |
 | Rádio Growl | 10 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 9 |
 | Heaviest of Hearts | 9 |
+| The Information | 9 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
 | Love Like Fire / Playing for Time | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | The Heist | 8 |
-| The Information | 8 |
 | Cadeia de Brendan | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
@@ -170,7 +170,9 @@ muda depois de descontado o roteamento de mensagens.
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
 | Following the River | 6 |
+| I Walk the Line / M'ap Tann Pèlen / Transmission | 6 |
 | Interação de bar | 6 |
+| New Dawn Fades | 6 |
 | Riders on the Storm | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
@@ -181,9 +183,7 @@ muda depois de descontado o roteamento de mensagens.
 | Concrete Cage Trap | 5 |
 | Dream On | 5 |
 | Heroes | 5 |
-| I Walk the Line / M'ap Tann Pèlen / Transmission | 5 |
 | Killing In The Name | 5 |
-| New Dawn Fades | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 5 |
@@ -203,11 +203,15 @@ muda depois de descontado o roteamento de mensagens.
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 3 |
 | Hippocratic Oath | 3 |
 | KOLD MIRAGE | 3 |
+| Life During Wartime / Lightning Breaks | 3 |
 | Never Fade Away (quest) | 3 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 3 |
 | Sinnerman | 3 |
 | Violence | 3 |
 | q103 | 3 |
+| A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 2 |
 | A Day In The Life | 2 |
+| Belly of the Beast / Forward to Death / We Gotta Live Together | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
@@ -216,11 +220,9 @@ muda depois de descontado o roteamento de mensagens.
 | Full Disclosure | 2 |
 | Going-away Party | 2 |
 | I'll Fly Away | 2 |
-| Life During Wartime / Lightning Breaks | 2 |
 | Lightning Breaks / Life During Wartime | 2 |
 | Monster Hunt | 2 |
 | On a Tight Leash | 2 |
-| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 2 |
 | Queen of the Highway / With a Little Help from My Friends | 2 |
 | Raymond Chandler Evening | 2 |
 | Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash | 2 |
@@ -235,10 +237,8 @@ muda depois de descontado o roteamento de mensagens.
 | Woman of La Mancha | 2 |
 | q004 | 2 |
 | sts_wat_nid_01 | 2 |
-| A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 1 |
 | All Along the Watchtower | 1 |
 | Backs Against the Wall | 1 |
-| Belly of the Beast / Forward to Death / We Gotta Live Together | 1 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 1 |
 | Burning Desire | 1 |
 | Cuckoo's Nest | 1 |
@@ -250,6 +250,7 @@ muda depois de descontado o roteamento de mensagens.
 | Eye for an Eye | 1 |
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 1 |
 | Gig: Roads to Redemption / Roads to Redemption | 1 |
+| Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On | 1 |
 | Goodbye, Night City | 1 |
 | Jeopardy | 1 |
 | Last Caress / Totalimmortal | 1 |
@@ -260,6 +261,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Highwayman | 1 |
 | The Lord Giveth and Taketh Away | 1 |
 | The Pickup / Venus in Furs | 1 |
+| Things Done Changed / Who Wants to Live Forever | 1 |
 | Upgrade U | 1 |
 | Waiting for Dodger | 1 |
 | Wakako's Favorite | 1 |
@@ -485,7 +487,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1203 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1193 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
