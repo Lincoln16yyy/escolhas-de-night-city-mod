@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1174**.
+Grupos com veredito de missão (sem prioridade): **1181**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1174** (`revisado_por_missao`).
-- Prioridade 1: **256**; 2: **94**; 3: **492**; revisado_por_missao: **1174**.
+- Grupos marcados por veredito de missão: **1181** (`revisado_por_missao`).
+- Prioridade 1: **255**; 2: **92**; 3: **488**; revisado_por_missao: **1181**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 916 |
+| sem consequência | 923 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,15 +136,15 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 138 |
+| Cena sem código de missão | 140 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 24 |
 | Tapeworm | 23 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
+| Automatic Love / Disasterpiece / Double Life / The Space in Between | 21 |
 | Ghost Town | 21 |
-| Automatic Love / Disasterpiece / Double Life / The Space in Between | 20 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
 | I Fought the Law | 20 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
@@ -152,13 +152,13 @@ muda depois de descontado o roteamento de mensagens.
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 17 |
+| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 16 |
 | The Damned / You Know My Name | 16 |
 | Who Wants to Live Forever | 16 |
-| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
+| Dream On | 14 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 14 |
 | The Hunt | 14 |
-| Dream On | 13 |
 | The Information | 13 |
 | The Pickup | 13 |
 | Never Fade Away (quest) | 12 |
@@ -176,6 +176,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 10 |
 | The Heist | 10 |
 | Heaviest of Hearts | 9 |
+| Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 9 |
 | Where is My Mind? | 9 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 8 |
 | Desperate Measures | 8 |
@@ -187,7 +188,6 @@ muda depois de descontado o roteamento de mensagens.
 | Path of Glory | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
-| Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 7 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
@@ -508,7 +508,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 842 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 835 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

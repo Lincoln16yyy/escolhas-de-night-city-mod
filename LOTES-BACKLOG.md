@@ -4472,3 +4472,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 5ac53ac505cb | 1 | sem consequência | A opção de repetir a dança passa pelos menus 2017 e 2694 e usa marcadores locais. Os caminhos completos preservam as ações de diário e as saídas 2 e 235. Nós: q304_04e_alex_heart_to_heart.scene.json #3060. |
 | 5ba032b22c55 | 1 | sem consequência | Os caminhos passam pelos menus 168 ou 592, sem ação de missão entre eles e a escolha inicial. As continuações compartilham as ações de missão e as saídas 14 e 637. Nós: q113_14_yorinobu.scene.json #182. |
 | 6795febf9471 | 1 | sem consequência | Duas variantes chegam a 257 com as mesmas ações do diário. As outras passam pela conversa em 154. Os caminhos completos voltam a compartilhar o avanço até a saída 8. Nós: q113_07_mikoshi.scene.json #63. |
+
+## Lote 220 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| d1cbefb5ba01 | 1 | sem consequência | As respostas levam a 26 ou 33. As escritas diferenciais controlam a conversa e o telefone na cena. Os caminhos completos compartilham as ações de missão. Nós: sq023_11_01a_after_chase.scene.json #30. |
+| d71f267face0 | 1 | sem consequência | A pergunta retorna a 103. A alternativa que passa por 132 preserva as mesmas ações de missão e a saída 15. Nós: sq006_07a_final_choice.scene.json #103. |
+| efc31a1f1afe | 1 | aguardando | Uma opção chega diretamente às ações do confronto. Outra passa por 1178, e uma terceira retorna ao menu. Embora as ações alcançáveis coincidam, falta provar que as respostas preservam as mesmas rotas pacíficas em cada estado. Nós: q105_03c_dollhouse_woodman.scene.json #367. |
+| 0088152bc216 | 1 | sem consequência | O fato diferencial seleciona a variante de conversa no nó 409. As opções por 389 e 391 convergem na mesma continuação 322. Nós: nix_default.scene.json #387. |
+| 2a0c0d891899 | 1 | sem consequência | As falas em 104 escolhem tópicos da sessão de tarô. Os caminhos completos preservam as ações da sessão e as saídas 819 e 3326. Nós: misty_default.scene.json #104. |
+| d06fc033f3fc | 2 | aguardando | As opções alcançam os mesmos nós no recorte completo, mas os menus 1192 e 1221 aplicam condições distintas de entrada. Falta comparar quais rotas ficam disponíveis com essas condições. Nós: q105_03a_dollhouse_manager.scene.json #1192, q105_03a_dollhouse_manager.scene.json #1221. |
+| 4502343c2e26 | 1 | sem consequência | A fala de contexto passa por 773. Os caminhos completos compartilham as ações de diário e as saídas da cena. A leitura do fato de escuta no nó 812 converge nos mesmos destinos. Nós: q105_05_fingers_enter.scene.json #641. |
+| 55cca1ec5d8a | 1 | aguardando | Os caminhos de avanço terminam na mesma saída, mas a escrita no nó 461 habilita uma troca de mensagens na fase do voo. Falta verificar se a troca altera conteúdo além do diálogo. Nós: q203_04_delamain.scene.json #120. |
+| 6dd125487b50 | 1 | sem consequência | Os tópicos passam por 318, 483 ou 490. Os caminhos completos compartilham as mesmas ações de missão antes das saídas da cena. Nós: sq023_10_bd_studio.scene.json #311. |
+| 8268c2086703 | 1 | sem consequência | Os tópicos retornam a 1194 ou passam por 1460. Os caminhos completos compartilham as ações de missão e chegam à mesma saída 2. Nós: sq011_07a_royce.scene.json #1194. |

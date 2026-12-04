@@ -1,12 +1,12 @@
 {
-  "marcados": 1174,
+  "marcados": 1181,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 916,
+    "sem consequência": 923,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 462
+    "família": 469
   },
   "prioridade_original": {
-    "1": 304,
-    "2": 146,
-    "3": 724
+    "1": 305,
+    "2": 148,
+    "3": 728
   },
   "por_prioridade": {
-    "revisado_por_missao": 1174,
-    "1": 256,
-    "2": 94,
-    "3": 492
+    "revisado_por_missao": 1181,
+    "1": 255,
+    "2": 92,
+    "3": 488
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 138
+      "grupos": 140
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -59,12 +59,12 @@
       "grupos": 22
     },
     {
-      "missao": "Ghost Town",
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
       "grupos": 21
     },
     {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
-      "grupos": 20
+      "missao": "Ghost Town",
+      "grupos": 21
     },
     {
       "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
@@ -95,6 +95,10 @@
       "grupos": 17
     },
     {
+      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
+      "grupos": 16
+    },
+    {
       "missao": "The Damned / You Know My Name",
       "grupos": 16
     },
@@ -103,11 +107,11 @@
       "grupos": 16
     },
     {
-      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
-      "grupos": 15
+      "missao": "Birds with Broken Wings / Firestarter e missões associadas",
+      "grupos": 14
     },
     {
-      "missao": "Birds with Broken Wings / Firestarter e missões associadas",
+      "missao": "Dream On",
       "grupos": 14
     },
     {
@@ -117,10 +121,6 @@
     {
       "missao": "The Hunt",
       "grupos": 14
-    },
-    {
-      "missao": "Dream On",
-      "grupos": 13
     },
     {
       "missao": "The Information",
@@ -191,6 +191,10 @@
       "grupos": 9
     },
     {
+      "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
+      "grupos": 9
+    },
+    {
       "missao": "Where is My Mind?",
       "grupos": 9
     },
@@ -232,10 +236,6 @@
     },
     {
       "missao": "Rota dos Aldecaldos",
-      "grupos": 7
-    },
-    {
-      "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
       "grupos": 7
     },
     {
