@@ -2620,3 +2620,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 0e5aac61e17b | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sts_cct_dtn_04_target_elimination.scene.json #27. |
 | 0e7c6b5dfb83 | 1 | aguardando | Há tabela de recompensa no recorte. Falta demonstrar que a opção altera a concessão e não só o momento de recebê-la. Nós: mq303_04_bdprincess.scene.json #206. |
 | 0ec9924d5043 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq024_04_city_race.scene.json #408. |
+
+## Lote 98 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 0f42e19fe874 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q306_13b_epilogue_reed.scene.json #454. |
+| 0f99da98b040 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sts_ep1_03_mourner.scene.json #459. |
+| 1082eb0a5adc | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q203_02b_kerry.scene.json #45. |
+| 109e29bef96a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq017_09_club_inside.scene.json #2961. |
+| 110cafddee87 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq026_08_plan.scene.json #1508. |
+| 114cb4277072 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq004_08_farm.scene.json #811. |
+| 11e25ee578d9 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q306_07_somi_duty_free.scene.json #2018. |
+| 1221bee06bd8 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q110_10_voodoo_queen_phonecall.scene.json #17. |
+| 1272afe23739 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq027_02_panam_and_santiago.scene.json #518. |
+| 13548addb46d | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: sq011_01_kerry_mansion.scene.json #1590. |
