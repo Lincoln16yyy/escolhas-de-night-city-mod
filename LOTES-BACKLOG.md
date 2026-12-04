@@ -3100,3 +3100,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 8a9163d0f37c | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1748 → 1748, 1752, 1756, 1760, 1893, 2304. Nós: mq055_03_japantown.scene.json #1748. |
 | 8af332339d5a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 8802 → 5270, 8802. Nós: q303_02_nighthawks.scene.json #8802. |
 | 8b1936c2bdae | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 325 → 169. Nós: mq008_02_shooting_contest.scene.json #325. |
+
+## Lote 128 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 8b37b051d0f0 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 607 → 607. Nós: q105_04c_braindance_dealer.scene.json #607. |
+| 8b43f578939c | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 197 → 197, 207. Nós: sq006_01a_apartment_welcome.scene.json #197. |
+| 8b9dc2ced6e2 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 455 → 309, 455, 456. Nós: q115_00b_hanako.scene.json #455. |
+| 8bef6b334f91 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 311 → 311, 321, 352. Nós: q115_03a_alt.scene.json #311. |
+| 8c1b74faf414 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 1097 → 1097, 1101. Nós: q307_06_viktor.scene.json #1097. |
+| 8d7733f167d4 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 244 → 244, 258. Nós: q108_21_finale.scene.json #244. |
+| 8d8d49745cd7 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 683 → 34, 103, 146, 479, 683, 705, 974, 1066, 1069, 1072. Nós: q306_02_terminal_recon.scene.json #683. |
+| 8e0d2e67ad7b | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 951 → 972, 987. Nós: sts_wat_kab_07_prostitute_group.scene.json #951. |
+| 8e1ffefb628a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 802 → 103, 802. Nós: q302_06_basketball.scene.json #802. |
+| 8ebe251e543e | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1217 → 185, 216, 571, 587, 693, 925, 940, 1192, 1217, 1219 e outros. Nós: q105_03a_dollhouse_manager.scene.json #1217. |
