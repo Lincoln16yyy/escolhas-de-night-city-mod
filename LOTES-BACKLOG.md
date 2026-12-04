@@ -2348,3 +2348,19 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | fc120d0c3488 | 4 | aguardando | Pagar ou adiar altera os fatos de contratação e as opções de investigação. Falta comparar as vias e o resultado antes de recomendar. Nós: mr_hands_combat_zone_default.scene.json #797, mr_hands_combat_zone_default.scene.json #811, mr_hands_combat_zone_default.scene.json #829, mr_hands_combat_zone_default.scene.json #831. |
 | 01328487d50c | 3 | aguardando | O avanço textual converge, mas a resposta de agressão deve ser comparada com a mesma etapa por conversa. Nós: q110_09c_confrontation.scene.json #1064, q110_09c_confrontation.scene.json #1073, q110_09c_confrontation.scene.json #748. |
 | 063baea3e7db | 3 | revisado_por_missao | Os nós 478, 73 e 81 compõem o briefing. A escolha direta ou as perguntas sobre a reportagem levam a 44 ou 602. O bônus depende do objetivo de permanecer despercebido no local, conforme COBERTURA.md. Nós: sts_std_arr_05_fox_talk.scene.json #478, sts_std_arr_05_fox_talk.scene.json #73, sts_std_arr_05_fox_talk.scene.json #81. |
+
+## Lote 81 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 0815c484234e | 3 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q116_05_mikoshi.scene.json #4624, q116_05_mikoshi.scene.json #593, q116_05_mikoshi.scene.json #595. |
+| 202615ff3746 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q108_21_finale.scene.json #191, q108_21_finale.scene.json #193, q108_21_finale.scene.json #258. |
+| 44b66279cf73 | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q306_03_terminal_mood.scene.json #1320, q306_03_terminal_mood.scene.json #2784, q306_03_terminal_mood.scene.json #633. |
+| 49b510d9b269 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q307_08_misty.scene.json #542, q307_08_misty.scene.json #572, q307_08_misty.scene.json #9. |
+| 54423d1c9260 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q104_08_courier_talks.scene.json #1322, q104_08_courier_talks.scene.json #1575, q104_08_courier_talks.scene.json #1665. |
+| 58e9d5c9c560 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q105_03a_dollhouse_doll_02.scene.json #1019, q105_03a_dollhouse_doll_02.scene.json #1044, q105_03a_dollhouse_doll_02.scene.json #853. |
+| 596615fd8f87 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq023_04_glorias_house.scene.json #444, sq023_04_glorias_house.scene.json #458, sq023_04_glorias_house.scene.json #490. |
+| 62d74f7fc65e | 3 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: q113_05_av_flight.scene.json #14, sq029_04a_dinner.scene.json #424, q306_13_epilogue.scene.json #365. |
+| 6d65f59b75d0 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: sq029_04a_dinner.scene.json #311, sq029_04a_dinner.scene.json #329, sq029_04a_dinner.scene.json #447. |
+| 76c7b007b799 | 3 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: q114_03d_alt_meeting.scene.json #190, q114_03d_alt_meeting.scene.json #195, q114_03d_alt_meeting.scene.json #223. |
