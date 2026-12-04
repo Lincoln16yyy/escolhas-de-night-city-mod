@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **1015**.
+Grupos com veredito de missão (sem prioridade): **1030**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1015** (`revisado_por_missao`).
-- Prioridade 1: **300**; 2: **114**; 3: **587**; revisado_por_missao: **1015**.
+- Grupos marcados por veredito de missão: **1030** (`revisado_por_missao`).
+- Prioridade 1: **300**; 2: **114**; 3: **572**; revisado_por_missao: **1030**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 757 |
+| sem consequência | 772 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 110 |
+| Cena sem código de missão | 114 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -150,7 +150,9 @@ muda depois de descontado o roteamento de mensagens.
 | Pyramid Song | 16 |
 | Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
+| For Whom the Bell Tolls / Knockin' on Heaven's Door | 14 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 14 |
+| Dream On | 13 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 13 |
 | The Damned / You Know My Name | 13 |
 | The Hunt | 13 |
@@ -172,9 +174,7 @@ muda depois de descontado o roteamento de mensagens.
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 8 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 8 |
 | Desperate Measures | 8 |
-| Dream On | 8 |
 | Epistrophy e missões da Delamain | 8 |
-| For Whom the Bell Tolls / Knockin' on Heaven's Door | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | New Dawn Fades | 8 |
@@ -501,7 +501,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1001 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 986 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
