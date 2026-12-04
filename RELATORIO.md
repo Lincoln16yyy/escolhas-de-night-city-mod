@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **923**.
+Grupos com veredito de missão (sem prioridade): **933**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **923** (`revisado_por_missao`).
-- Prioridade 1: **314**; 2: **123**; 3: **656**; revisado_por_missao: **923**.
+- Grupos marcados por veredito de missão: **933** (`revisado_por_missao`).
+- Prioridade 1: **311**; 2: **122**; 3: **650**; revisado_por_missao: **933**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 665 |
+| sem consequência | 675 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -136,7 +136,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 82 |
+| Cena sem código de missão | 84 |
 | I Really Want to Stay at Your House | 70 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -144,21 +144,21 @@ muda depois de descontado o roteamento de mensagens.
 | Ghost Town | 20 |
 | I Fought the Law | 19 |
 | Play It Safe / Search and Destroy | 19 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 17 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 18 |
 | I Walk the Line / Transmission | 17 |
 | Pyramid Song | 16 |
 | Who Wants to Live Forever | 16 |
+| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
-| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 14 |
 | The Hunt | 13 |
 | The Pickup | 13 |
 | Following the River | 11 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 11 |
 | The Damned / You Know My Name | 11 |
+| Life During Wartime / Lightning Breaks | 10 |
 | Rádio Growl | 10 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 9 |
 | Heaviest of Hearts | 9 |
-| Life During Wartime / Lightning Breaks | 9 |
 | Love Like Fire / Playing for Time | 9 |
 | Riders on the Storm | 9 |
 | The Heist | 9 |
@@ -176,6 +176,7 @@ muda depois de descontado o roteamento de mensagens.
 | Dream On | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
+| A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 6 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
@@ -186,7 +187,6 @@ muda depois de descontado o roteamento de mensagens.
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
-| A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 5 |
 | Balls to the Wall | 5 |
 | Concrete Cage Trap | 5 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 5 |
@@ -197,6 +197,7 @@ muda depois de descontado o roteamento de mensagens.
 | Shot by Both Sides | 5 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 5 |
 | Things Done Changed / Who Wants to Live Forever | 5 |
+| Dazed and Confused / Get It Together | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
 | Love Rollercoaster | 4 |
@@ -220,7 +221,6 @@ muda depois de descontado o roteamento de mensagens.
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
-| Dazed and Confused / Get It Together | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
@@ -258,7 +258,9 @@ muda depois de descontado o roteamento de mensagens.
 | Double Life | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
+| Gig: No Fixers / No Fixers | 1 |
 | Gig: Occupational Hazard / Occupational Hazard | 1 |
+| Gig: Olive Branch / Olive Branch | 1 |
 | Gig: Prototype in the Scraper / Prototype in the Scraper | 1 |
 | Gig: Roads to Redemption / Roads to Redemption | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
@@ -327,7 +329,7 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 14 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `12` | fato lido: player_drunk |
 | 15 | 1 | cena | dan_default.scene.json · `6` | fato lido: hil_06_car |
 | 16 | 1 | cena | tiny_mike_default.scene.json · `4` | fato lido: player_drunk |
-| 17 | 1 | cena | sts_bls_ina_06_01_hostage.scene.json · `21` | fato lido: #ina_06_objective_to_pick_up |
+| 17 | revisado_por_missao | cena | sts_bls_ina_06_01_hostage.scene.json · `21` | fato lido: #ina_06_objective_to_pick_up |
 | 18 | 1 | cena | sts_cct_dtn_03_main_scene.scene.json · `8` | item |
 | 19 | 1 | cena | sts_cct_dtn_04_target_elimination.scene.json · `27` | fato lido: sts_cct_dtn_04_koch_run_away, sts_cct_dtn_04_koch_run_off |
 | 20 | 1 | cena | sts_hey_gle_01_tucker.scene.json · `4` | fato lido: gle_01_tucker_offer_refused |
@@ -359,10 +361,10 @@ Primeiros **100** de **2016** grupos, do maior para o menor risco: primeiro reco
 | 46 | 1 | cena | sts_wat_nid_01_lizzie.scene.json · `110` | fato lido: nid_01_weak |
 | 47 | revisado_por_missao | cena | sts_wbr_hil_07.scene.json · `178` | fato lido: hil_07_paid |
 | 48 | 1 | cena | sts_wbr_jpn_01_alex.scene.json · `22` | fato lido: jpn_01_know_alex, jpn_01_trunk_open |
-| 49 | 1 | cena | sts_wbr_jpn_01_meeting_sergei.scene.json · `8` | fato lido: jpn_01_garage_open, jpn_01_sergei_moves |
+| 49 | revisado_por_missao | cena | sts_wbr_jpn_01_meeting_sergei.scene.json · `8` | fato lido: jpn_01_garage_open, jpn_01_sergei_moves |
 | 50 | revisado_por_missao | cena | sts_wbr_jpn_05_ren_cheng.scene.json · `212` | fato lido: jpn_05_nam_endings |
 | 51 | revisado_por_missao | cena | sts_wbr_jpn_09_netrunner.scene.json · `152` | fato lido: jpn_09_leave_car |
-| 52 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `82` | fato lido: jpn_09_situation_known |
+| 52 | revisado_por_missao | cena | sts_wbr_jpn_09_netrunner.scene.json · `82` | fato lido: jpn_09_situation_known |
 | 53 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `89` | fato lido: jpn_09_procedure_started, jpn_09_redirection_implemented |
 | 54 | 1 | cena | cct_dtn_food_02.scene.json · `51` | fato lido: dtn_02_find |
 | 55 | 1 | cena | elcoyote_barman_default.scene.json · `7` | fato lido: holo_v_calls_pepe_end_activate |
@@ -496,7 +498,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1093 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1083 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

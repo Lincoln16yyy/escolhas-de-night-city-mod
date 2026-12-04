@@ -4052,3 +4052,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 7327a1457835 | 1 | sem consequência | As duas respostas de avanço compartilham a ação de sentar Misty e chegam a 237. A pergunta retorna a 221 sem gravar fatos. Nós: q307_08_misty.scene.json #221. |
 | 8127905b13bd | 1 | sem consequência | A pergunta retorna a 81 sem escrever fatos. A opção de encerrar a conversa permanece disponível e segue a 2. Nós: sq006_06a_clandestine.scene.json #81. |
 | 8321f7ee4244 | 1 | sem consequência | Os dois tópicos opcionais retornam a 2154. O fato sobre o estado de Evelyn é local. A resposta de avanço permanece disponível e segue a 1500. Nós: q105_11_judys_evelyn.scene.json #2154. |
+
+## Lote 192 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| c71bf8531e21 | 1 | sem consequência | As três perguntas retornam a 821. Os fatos de contexto são lidos na mesma cena. A opção de seguir a 1256 permanece disponível. Nós: sq031_03_ebunike.scene.json #821. |
+| 5eb90d955519 | 1 | sem consequência | A pergunta retorna a 82 sem gravar fatos. A opção que avança a 89 e registra o andamento permanece disponível. Nós: sts_wbr_jpn_09_netrunner.scene.json #82. |
+| 672a28a17c1d | 1 | sem consequência | A fala opcional retorna a 43 sem gravar fatos. A opção que avança a 50 ou 736 permanece disponível. Nós: mq003_01_homeless.scene.json #43. |
+| 21d90719d578 | 1 | sem consequência | As duas respostas de avanço chegam a 327, com uma variação de reconhecimento usada na própria cena. A pergunta sobre a proposta retorna a 248. Nós: mq303_01_hook.scene.json #248. |
+| 63d0845a2289 | 1 | sem consequência | As duas respostas de avanço executam os mesmos nós telefônicos e chegam a 414. O fato adicional é lido na própria cena. A pergunta volta a 429. Nós: sq026_13_hiromi.scene.json #429. |
+| 6e7054973770 | 1 | sem consequência | A pergunta opcional retorna a 21 sem alterar o objetivo. A opção que atualiza o objetivo e segue ao nó 2 permanece disponível. Nós: sts_bls_ina_06_01_hostage.scene.json #21. |
+| 6f99bff95f8c | 1 | sem consequência | As duas respostas de avanço chegam a 257. O fato adicional do nó 406 altera a reação dentro da conversa. A pergunta retorna a 327. Nós: mq303_01_hook.scene.json #327. |
+| 7b52e31a1b08 | 1 | sem consequência | As duas perguntas retornam a 8 sem alterar estado da missão. A opção que segue a 205 e abre a garagem permanece disponível. Nós: sts_wbr_jpn_01_meeting_sergei.scene.json #8. |
+| 82fb693c35c1 | 1 | sem consequência | As duas perguntas retornam a 1328 e compartilham o mesmo controle de olhar. A resposta que executa as atualizações de diário e segue a 1296 ou 2357 continua disponível. Nós: q104_01a_roadhouse_meeting.scene.json #1328. |
+| 8502f6212518 | 1 | sem consequência | Os três tópicos opcionais retornam a 1262. O fato adicional de tópico é local. A resposta que segue para a continuação da cena permanece disponível. Nós: q304_03_songbird_meeting.scene.json #1262. |
