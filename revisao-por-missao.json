@@ -1,12 +1,12 @@
 {
-  "marcados": 734,
+  "marcados": 742,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 167,
-    "sem consequência": 492,
+    "revisado_por_missao": 171,
+    "sem consequência": 496,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,18 +16,18 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 22
+    "família": 30
   },
   "prioridade_original": {
     "1": 214,
     "2": 85,
-    "3": 435
+    "3": 443
   },
   "por_prioridade": {
     "1": 347,
-    "revisado_por_missao": 734,
+    "revisado_por_missao": 742,
     "2": 155,
-    "3": 781
+    "3": 773
   },
   "missoes": [
     {
@@ -104,6 +104,10 @@
     },
     {
       "missao": "Epistrophy e missões da Delamain",
+      "grupos": 8
+    },
+    {
+      "missao": "Love Like Fire / Playing for Time",
       "grupos": 8
     },
     {
@@ -207,15 +211,15 @@
       "grupos": 5
     },
     {
+      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
+      "grupos": 4
+    },
+    {
       "missao": "Dogtown Saints",
       "grupos": 4
     },
     {
       "missao": "Happy Together",
-      "grupos": 4
-    },
-    {
-      "missao": "Love Like Fire / Playing for Time",
       "grupos": 4
     },
     {

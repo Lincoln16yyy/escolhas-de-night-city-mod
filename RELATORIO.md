@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2017**.
-Grupos com veredito de missão (sem prioridade): **734**.
+Grupos com veredito de missão (sem prioridade): **742**.
 Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
@@ -120,13 +120,13 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **734** (`revisado_por_missao`).
-- Prioridade 1: **347**; 2: **155**; 3: **781**; revisado_por_missao: **734**.
+- Grupos marcados por veredito de missão: **742** (`revisado_por_missao`).
+- Prioridade 1: **347**; 2: **155**; 3: **773**; revisado_por_missao: **742**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 492 |
-| revisado_por_missao | 167 |
+| sem consequência | 496 |
+| revisado_por_missao | 171 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -155,6 +155,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Damned / You Know My Name | 9 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
+| Love Like Fire / Playing for Time | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | The Heist | 8 |
@@ -180,9 +181,9 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | Where is My Mind? | 5 |
+| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 4 |
 | Dogtown Saints | 4 |
 | Happy Together | 4 |
-| Love Like Fire / Playing for Time | 4 |
 | Love Rollercoaster | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
@@ -467,7 +468,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1283 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1275 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
