@@ -4142,3 +4142,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 8f78a37b2eba | 1 | sem consequência | A conversa e a animação de beber retornam a 41. A saída segue a 11 e encerra a sessão. Nós: cz_con_foodshop_01.scene.json #41. |
 | 6f198c29100d | 1 | sem consequência | A pergunta retorna a 1234. O fato de contexto libera variantes no nó 77 da conversa no caminhão. Ambas retornam a 77 sem ações de missão. Nós: q004_02_meeting_evelyn.scene.json #1234. |
 | 7a4f3e9dab27 | 1 | sem consequência | A pergunta volta a 610 e a saída 541 permanece disponível. Na conversa de Panam, o nó 1352 lê o fato da pergunta. As duas saídas dessa condição têm as mesmas ações de missão e chegam aos mesmos destinos. Nós: sq027_04_preparations_carol.scene.json #610. |
+
+## Lote 198 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| c3d9d4009f73 | 1 | aguardando | As respostas de avanço convergem em 250. Os tópicos retornam a 313 e escrevem o mesmo fato, que a saída do Megaprédio lê no nó 448. Falta comprovar a equivalência dos destinos 283 e 1428. Nós: q105_06c_finding_studio.scene.json #313. |
+| 2487df562f2f | 1 | aguardando | A despedida escreve o fato no nó 1491, e as duas perguntas retornam a 240. O fato também aparece nas cenas posteriores do encontro. Falta comprovar que a disponibilidade do item é independente dessa escrita. Nós: judy_default.scene.json #240. |
+| 37b54f291fc2 | 1 | aguardando | A primeira opção retorna a 226 com uma escrita adicional. A despedida passa por 1487. Os fatos aparecem em encontros posteriores. Falta determinar quais leituras alteram conteúdo disponível. Nós: judy_default.scene.json #226. |
+| 8691e15ab498 | 1 | aguardando | Os três tópicos retornam a 255 e compartilham a escrita 550. A saída passa por 249 e grava um fato também presente na cena do churrasco. Falta confirmar se a leitura só controla a apresentação. Nós: joss_default.scene.json #255. |
+| eb5c58cde927 | 1 | aguardando | A despedida é a única opção que escreve o fato no nó 1497. Ele reaparece em encontros posteriores. Falta distinguir desbloqueio de conteúdo de mudança de diálogo. Nós: judy_default.scene.json #36. |
+| d0d5d539a397 | 1 | sem consequência | As três opções convergem em 637. A terceira passa pelos menus 357 ou 371. Os dois fatos intermediários são lidos apenas na cena e a transição executa a mesma remoção do traje. Nós: q115_03a_alt.scene.json #352. |
+| 3a3fb42dcea3 | 1 | aguardando | As duas opções seguem a 2. Uma aplica o fato temporário de embriaguez e a outra usa a escrita 2353. O fato também aparece na fase persistente. Falta confirmar o efeito fora da conversa. Nós: q113_05_av_flight.scene.json #38. |
+| 528cc3087555 | 1 | aguardando | A pergunta retorna a 149, e a conclusão avança a 182. O fato da conclusão também aparece em outra cena. Falta confirmar a consequência dessa referência. Nós: sq032_07_finale.scene.json #149. |
+| 74872e30465d | 1 | aguardando | As duas respostas disparam a mesma transição, mas apenas uma escreve o fato no nó 748. Uma cena posterior lê esse fato. Falta comparar o resultado das duas entradas cinematográficas. Nós: q307_08_misty.scene.json #18. |
+| 8d7733f167d4 | 1 | sem consequência | As duas respostas de avanço chegam a 258 e compartilham a escrita de continuidade 628. O fato adicional só ocorre no mesmo recurso. A pergunta retorna a 244. Nós: q108_21_finale.scene.json #244. |

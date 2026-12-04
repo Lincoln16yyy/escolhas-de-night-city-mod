@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **47**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2016**.
-Grupos com veredito de missão (sem prioridade): **976**.
+Grupos com veredito de missão (sem prioridade): **978**.
 Conferência: **2373 = 47 + 310 + 2016** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **976** (`revisado_por_missao`).
-- Prioridade 1: **305**; 2: **116**; 3: **619**; revisado_por_missao: **976**.
+- Grupos marcados por veredito de missão: **978** (`revisado_por_missao`).
+- Prioridade 1: **304**; 2: **116**; 3: **618**; revisado_por_missao: **978**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 718 |
+| sem consequência | 720 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -170,12 +170,12 @@ muda depois de descontado o roteamento de mensagens.
 | Desperate Measures | 8 |
 | Dream On | 8 |
 | Epistrophy e missões da Delamain | 8 |
+| For Whom the Bell Tolls / Knockin' on Heaven's Door | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | New Dawn Fades | 8 |
 | Where is My Mind? | 8 |
 | Cadeia de Brendan | 7 |
-| For Whom the Bell Tolls / Knockin' on Heaven's Door | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 6 |
@@ -184,6 +184,7 @@ muda depois de descontado o roteamento de mensagens.
 | Clampdown | 6 |
 | Heroes | 6 |
 | Interação de bar | 6 |
+| Never Fade Away (quest) | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
@@ -192,7 +193,6 @@ muda depois de descontado o roteamento de mensagens.
 | Concrete Cage Trap | 5 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 5 |
 | Killing In The Name | 5 |
-| Never Fade Away (quest) | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 5 |
@@ -501,7 +501,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1040 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1038 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -551,3 +551,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 188: 855 famílias restantes, 109 grupos fechados nesta rodada, 0 dicas novas.
 
 - Após o lote 193: 807 famílias restantes, 157 grupos fechados nesta rodada, 0 dicas novas.
+
+- Após o lote 198: 770 famílias restantes, 194 grupos fechados nesta rodada, 0 dicas novas.
