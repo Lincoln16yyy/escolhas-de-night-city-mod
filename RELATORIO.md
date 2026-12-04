@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **46**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2017**.
-Grupos com veredito de missão (sem prioridade): **782**.
+Grupos com veredito de missão (sem prioridade): **785**.
 Conferência: **2373 = 46 + 310 + 2017** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **782** (`revisado_por_missao`).
-- Prioridade 1: **343**; 2: **138**; 3: **754**; revisado_por_missao: **782**.
+- Grupos marcados por veredito de missão: **785** (`revisado_por_missao`).
+- Prioridade 1: **343**; 2: **138**; 3: **751**; revisado_por_missao: **785**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 524 |
+| sem consequência | 527 |
 | revisado_por_missao | 183 |
 | convergência | 21 |
 | decisão do jogador | 19 |
@@ -170,6 +170,7 @@ muda depois de descontado o roteamento de mensagens.
 | Clampdown | 6 |
 | Following the River | 6 |
 | Interação de bar | 6 |
+| Riders on the Storm | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
@@ -180,7 +181,6 @@ muda depois de descontado o roteamento de mensagens.
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 5 |
 | Killing In The Name | 5 |
 | New Dawn Fades | 5 |
-| Riders on the Storm | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Shot by Both Sides | 5 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 4 |
@@ -198,6 +198,7 @@ muda depois de descontado o roteamento de mensagens.
 | Big in Japan | 3 |
 | Boat Drinks | 3 |
 | Breaking News / Gig: Breaking News | 3 |
+| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 3 |
 | Hippocratic Oath | 3 |
 | KOLD MIRAGE | 3 |
 | Sinnerman | 3 |
@@ -206,7 +207,6 @@ muda depois de descontado o roteamento de mensagens.
 | A Day In The Life | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
-| Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 2 |
 | Fixer, Merc, Soldier, Spy | 2 |
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
@@ -245,6 +245,7 @@ muda depois de descontado o roteamento de mensagens.
 | Double Life | 1 |
 | Every Breath You Take | 1 |
 | Eye for an Eye | 1 |
+| From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 1 |
 | Gig: Roads to Redemption / Roads to Redemption | 1 |
 | Goodbye, Night City | 1 |
 | Jeopardy | 1 |
@@ -482,7 +483,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1235 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1232 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
