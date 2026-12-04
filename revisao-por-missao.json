@@ -1,29 +1,29 @@
 {
-  "marcados": 467,
+  "marcados": 471,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 268,
+    "sem consequência": 272,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 425
+    "grafo de cena": 429
   },
   "prioridade_original": {
-    "1": 132,
-    "2": 60,
-    "3": 275
+    "1": 134,
+    "2": 61,
+    "3": 276
   },
   "por_prioridade": {
-    "1": 459,
-    "revisado_por_missao": 467,
-    "2": 180,
-    "3": 947
+    "1": 457,
+    "revisado_por_missao": 471,
+    "2": 179,
+    "3": 946
   },
   "missoes": [
     {
@@ -191,6 +191,10 @@
       "grupos": 3
     },
     {
+      "missao": "Epistrophy e missões da Delamain",
+      "grupos": 3
+    },
+    {
       "missao": "Hippocratic Oath",
       "grupos": 3
     },
@@ -316,6 +320,10 @@
     },
     {
       "missao": "Life's Work",
+      "grupos": 1
+    },
+    {
+      "missao": "Missões de Judy entre Both Sides, Now e Pisces",
       "grupos": 1
     },
     {

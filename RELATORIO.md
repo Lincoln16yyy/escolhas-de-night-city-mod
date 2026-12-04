@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **467**.
+Grupos com veredito de missão (sem prioridade): **471**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **467** (`revisado_por_missao`).
-- Prioridade 1: **459**; 2: **180**; 3: **947**; revisado_por_missao: **467**.
+- Grupos marcados por veredito de missão: **471** (`revisado_por_missao`).
+- Prioridade 1: **457**; 2: **179**; 3: **946**; revisado_por_missao: **471**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 268 |
+| sem consequência | 272 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -176,6 +176,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Damned / You Know My Name | 4 |
 | Big in Japan | 3 |
 | Birds with Broken Wings / Firestarter e missões associadas | 3 |
+| Epistrophy e missões da Delamain | 3 |
 | Hippocratic Oath | 3 |
 | I Walk the Line / Transmission | 3 |
 | KOLD MIRAGE | 3 |
@@ -208,6 +209,7 @@ muda depois de descontado o roteamento de mensagens.
 | Goodbye, Night City | 1 |
 | Jeopardy | 1 |
 | Life's Work | 1 |
+| Missões de Judy entre Both Sides, Now e Pisces | 1 |
 | Path of Glory | 1 |
 | Rota de Reed em Phantom Liberty | 1 |
 | The Lord Giveth and Taketh Away | 1 |
@@ -427,7 +429,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1586 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1582 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

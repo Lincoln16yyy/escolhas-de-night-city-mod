@@ -352,12 +352,12 @@ cena,scenes/base/quest/side_quests/sq024/scenes/sq024_04b_docks_scene.scene.json
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_05_big_race.scene.json,282,1,fato lido: sq024_big_use_v_car,"[""1834162228737089536"", ""1834162479187369984""]",,
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_05b_trauma_team.scene.json,252,1,fato lido: sq024_drive_with_claire_end,"[""1883376874828079108"", ""1883377053455097856""]",,
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_06_bar_ending.scene.json,165,1,recompensa,"[""1862101436650885124"", ""1862101578888122368""]",,
-cena,scenes/base/quest/side_quests/sq025/scenes/sq025_03_reception.scene.json,230,1,"fato lido: delamain_briefing_talk, delamain_main_screen_talk, delamain_receptionist_talk (+1)","[""1786623066166697984"", ""1786622759999283204""]",,
+cena,scenes/base/quest/side_quests/sq025/scenes/sq025_03_reception.scene.json,230,revisado_por_missao,"fato lido: delamain_briefing_talk, delamain_main_screen_talk, delamain_receptionist_talk (+1)","[""1786623066166697984"", ""1786622759999283204""]","Epistrophy e missões da Delamain: sem consequência (grafo de cena, Lote 56)",1
 cena,scenes/base/quest/side_quests/sq025/scenes/sq025_03_reception.scene.json,30,1,fato lido: delamain_briefing_talk,"[""1724128929710776324"", ""1741387240130650112""]",,
 cena,scenes/base/quest/side_quests/sq025/scenes/sq025_05_scan.scene.json,1000,1,"fato lido: holo_delamain_deep_vehicle_talk, sq025_deep_done","[""1832824766208319492"", ""1832838698293698560"", ""1832838798755667968""]",,
 cena,scenes/base/quest/side_quests/sq025/scenes/sq025_06_reward.scene.json,13,1,"fato lido: delamain_default_on, sq025_delamain_default","[""1730283129746399236"", ""1740126323413786624""]",,
 cena,scenes/base/quest/side_quests/sq025/scenes/sq025_10_resolution.scene.json,1283,1,"fato lido: q305_haunted_weapon_commentary_01, q305_haunted_weapon_random_whisper_01","[""1934617410316820480"", ""1934637400554233856""]",,
-cena,scenes/base/quest/side_quests/sq026/scenes/sq026_02_holocall_judy.scene.json,145,1,"fato lido: holo_judy_calls_v_end_activate, holo_judy_calls_v_end_done","[""1915317265128710148"", ""1915319250242461696""]",,
+cena,scenes/base/quest/side_quests/sq026/scenes/sq026_02_holocall_judy.scene.json,145,revisado_por_missao,"fato lido: holo_judy_calls_v_end_activate, holo_judy_calls_v_end_done","[""1915317265128710148"", ""1915319250242461696""]","Missões de Judy entre Both Sides, Now e Pisces: sem consequência (grafo de cena, Lote 56)",1
 cena,scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json,1020,1,"fato lido: sq026_05a_combat_start_judy, sq026_05a_combat_start_woodman","[""1915397926510354436"", ""1915399215822626816""]",,
 cena,scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json,731,1,"fato lido: sq026_05a_combat_start_judy, sq026_05a_combat_start_woodman","[""1908164962005532672"", ""1908165408329809920"", ""1908165581504233472"", ""1912863542225887232""]",,
 cena,scenes/base/quest/side_quests/sq026/scenes/sq026_07_judys.scene.json,1104,1,"fato lido: sq026_artichoke_pizza, sq026_pepperoni_pizza, sq026_tuna_pizza","[""1877943629443194880"", ""1877929555841998848"", ""1877943523159531520"", ""1877943966665236480""]",,
@@ -717,7 +717,7 @@ cena,scenes/base/quest/side_quests/sq024/scenes/sq024_04_city_race.scene.json,41
 cena,scenes/base/quest/side_quests/sq025/scenes/sq025_04_briefing.scene.json,87,2,diário: diario,"[""1725495417193537540"", ""1740190851337986048""]",,
 cena,scenes/base/quest/side_quests/sq025/scenes/sq025_10_resolution.scene.json,1044,2,diário: diario,"[""1785232223182692356"", ""1785264761586491392""]",,
 cena,scenes/base/quest/side_quests/sq025/scenes/sq025_10_resolution.scene.json,1303,2,diário: diario,"[""1937642093572284420"", ""1937642247067033600""]",,
-cena,scenes/base/quest/side_quests/sq025/scenes/sq025_10_resolution.scene.json,1312,2,diário: diario,"[""1937668478428798980"", ""1937668695844741120""]",,
+cena,scenes/base/quest/side_quests/sq025/scenes/sq025_10_resolution.scene.json,1312,revisado_por_missao,diário: diario,"[""1937668478428798980"", ""1937668695844741120""]","Epistrophy e missões da Delamain: sem consequência (grafo de cena, Lote 56)",2
 cena,scenes/base/quest/side_quests/sq025/scenes/sq025_10_resolution.scene.json,1320,2,diário: diario,"[""1937708032342908932"", ""1937708221506019328""]",,
 cena,scenes/base/quest/side_quests/sq026/scenes/sq026_01a_suicide.scene.json,11,2,diário: diario,"[""1693995841509900292"", ""1831288552922243072"", ""1693996697466683392"", ""1803903982153457664""]",,
 cena,scenes/base/quest/side_quests/sq026/scenes/sq026_01a_suicide.scene.json,3863,2,diário: diario,"[""2440802207153205248"", ""2440802127327211520"", ""2440801122573299712"", ""1803903982153457664""]",,
@@ -1643,7 +1643,7 @@ cena,scenes/base/quest/side_quests/sq024/scenes/sq024_04_city_race.scene.json,40
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_04b_docks_scene.scene.json,130,3,continuação ou evidência incompleta,"[""1783773749796937728"", ""1856206701260312576""]",,
 cena,scenes/base/quest/side_quests/sq024/scenes/sq024_06_bar_ending.scene.json,159,revisado_por_missao,continuação ou evidência incompleta,"[""1862095873326059524"", ""1862096402244571136""]","The Beast in Me: sem consequência (grafo de cena, Lote 55)",3
 cena,scenes/base/quest/side_quests/sq025/scenes/sq025_04_briefing.scene.json,227,3,continuação ou evidência incompleta,"[""1925657080312127492"", ""1925657402485006336""]",,
-cena,scenes/base/quest/side_quests/sq025/scenes/sq025_05_scan.scene.json,1500,3,continuação ou evidência incompleta,"[""2005321995620212740"", ""2005322543161434112""]",,
+cena,scenes/base/quest/side_quests/sq025/scenes/sq025_05_scan.scene.json,1500,revisado_por_missao,continuação ou evidência incompleta,"[""2005321995620212740"", ""2005322543161434112""]","Epistrophy e missões da Delamain: sem consequência (grafo de cena, Lote 56)",3
 cena,scenes/base/quest/side_quests/sq026/scenes/sq026_01b_roof.scene.json,278,3,continuação ou evidência incompleta,"[""1906876133319622656"", ""1833118183086317572"", ""1833120464502480896"", ""1833125265470611456""]",,
 cena,scenes/base/quest/side_quests/sq026/scenes/sq026_01b_roof.scene.json,28,3,continuação ou evidência incompleta,"[""1695131715807199236"", ""1831520835776241664"", ""1831519728446431232""]",,
 cena,scenes/base/quest/side_quests/sq026/scenes/sq026_01b_roof.scene.json,378,3,continuação ou evidência incompleta,"[""1877717801103245316"", ""1934309781035180032""]",,
