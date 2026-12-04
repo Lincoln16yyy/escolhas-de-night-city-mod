@@ -1,29 +1,29 @@
 {
-  "marcados": 455,
+  "marcados": 457,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 1,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 146,
-    "sem consequência": 256,
+    "sem consequência": 258,
     "já coberta": 11
   },
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 413
+    "grafo de cena": 415
   },
   "prioridade_original": {
     "1": 129,
     "2": 59,
-    "3": 267
+    "3": 269
   },
   "por_prioridade": {
     "1": 462,
-    "revisado_por_missao": 455,
+    "revisado_por_missao": 457,
     "2": 181,
-    "3": 955
+    "3": 953
   },
   "missoes": [
     {
@@ -175,6 +175,10 @@
       "grupos": 4
     },
     {
+      "missao": "The Damned / You Know My Name",
+      "grupos": 4
+    },
+    {
       "missao": "Big in Japan",
       "grupos": 3
     },
@@ -256,10 +260,6 @@
     },
     {
       "missao": "The Ballad of Buck Ravers",
-      "grupos": 2
-    },
-    {
-      "missao": "The Damned / You Know My Name",
       "grupos": 2
     },
     {

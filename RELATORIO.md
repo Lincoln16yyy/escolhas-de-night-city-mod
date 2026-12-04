@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **17**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2053**.
-Grupos com veredito de missão (sem prioridade): **455**.
+Grupos com veredito de missão (sem prioridade): **457**.
 Conferência: **2380 = 17 + 310 + 2053** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **455** (`revisado_por_missao`).
-- Prioridade 1: **462**; 2: **181**; 3: **955**; revisado_por_missao: **455**.
+- Grupos marcados por veredito de missão: **457** (`revisado_por_missao`).
+- Prioridade 1: **462**; 2: **181**; 3: **953**; revisado_por_missao: **457**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 256 |
+| sem consequência | 258 |
 | revisado_por_missao | 146 |
 | convergência | 21 |
 | ação física | 16 |
@@ -172,6 +172,7 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Rogue | 4 |
 | Run This Town | 4 |
 | Spellbound | 4 |
+| The Damned / You Know My Name | 4 |
 | Big in Japan | 3 |
 | Hippocratic Oath | 3 |
 | I Walk the Line / Transmission | 3 |
@@ -193,7 +194,6 @@ muda depois de descontado o roteamento de mensagens.
 | Shoot To Thrill | 2 |
 | Sweet Dreams | 2 |
 | The Ballad of Buck Ravers | 2 |
-| The Damned / You Know My Name | 2 |
 | The Man Who Killed Jason Foreman | 2 |
 | Violence | 2 |
 | Woman of La Mancha | 2 |
@@ -423,7 +423,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1598 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 1596 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

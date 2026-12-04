@@ -1876,13 +1876,13 @@ cena,scenes/ep1/quest/main_quests/q303/scenes/q303_03a_voodoo_baron.scene.json,2
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_04_mr_hands.scene.json,3004,3,continuação ou evidência incompleta,"[""3353391647253729284"", ""3353393114119278592""]",,
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_04_mr_hands.scene.json,3034,3,continuação ou evidência incompleta,"[""3359357067337011204"", ""3359437264476311552""]",,
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_05_safehouse.scene.json,4290,3,continuação ou evidência incompleta,"[""3367949522219175940"", ""3367950139738165248"", ""3367950390138114048""]",,
-cena,scenes/ep1/quest/main_quests/q303/scenes/q303_06_paradise.scene.json,3282,3,continuação ou evidência incompleta,"[""3497008290793132036"", ""3497009105226305536""]",,
+cena,scenes/ep1/quest/main_quests/q303/scenes/q303_06_paradise.scene.json,3282,revisado_por_missao,continuação ou evidência incompleta,"[""3497008290793132036"", ""3497009105226305536""]","The Damned / You Know My Name: sem consequência (grafo de cena, Lote 44)",3
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_06_paradise.scene.json,3333,3,continuação ou evidência incompleta,"[""3497186461891039240"", ""3497186461891039260"", ""3537567501557829632""]",,
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_06_paradise.scene.json,641,3,continuação ou evidência incompleta,"[""3257799998927147008"", ""3152086130576617472""]",,
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_06a_paradise_roleplay_restaurant_floor.scene.json,1584,3,continuação ou evidência incompleta,"[""3162216677400391684"", ""3162217158453506048"", ""3162217450226069504""]",,
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_06a_paradise_roleplay_restaurant_floor.scene.json,1593,3,continuação ou evidência incompleta,"[""3162219912416735236"", ""3192675897131220992""]",,
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_06b_paradise_technical.scene.json,454,3,continuação ou evidência incompleta,"[""3123481408535924740"", ""3123481752384966656"", ""3123481919502815232""]",,
-cena,scenes/ep1/quest/main_quests/q303/scenes/q303_07_finale.scene.json,1742,3,continuação ou evidência incompleta,"[""3111973104198488068"", ""3545072056692510720"", ""3111974040954343424""]",,
+cena,scenes/ep1/quest/main_quests/q303/scenes/q303_07_finale.scene.json,1742,revisado_por_missao,continuação ou evidência incompleta,"[""3111973104198488068"", ""3545072056692510720"", ""3111974040954343424""]","The Damned / You Know My Name: sem consequência (grafo de cena, Lote 44)",3
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_07_finale.scene.json,2153,3,continuação ou evidência incompleta,"[""3172322810577760256"", ""3341961398125203456""]",,
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_07_finale.scene.json,3764,3,continuação ou evidência incompleta,"[""3146202193639796740"", ""3146214139520905216"", ""3261336508133675008""]",,
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_07_finale.scene.json,3782,3,continuação ou evidência incompleta,"[""3261351901111914500"", ""3339083294738354176""]",,
