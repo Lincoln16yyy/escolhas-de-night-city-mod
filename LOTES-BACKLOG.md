@@ -3832,3 +3832,14 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | eec854369f67 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 9: cena:19. Nós: ue_metro_02_stations.scene.json #9. |
 | ef06f963aa23 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 195: cena:413, cena:5, cena:573, menu:201, menu:354. Nós: joss_default.scene.json #195. |
 | f09aa3d3a543 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 9: cena:180, cena:2, cena:225, cena:292, menu:9. Nós: padre_default.scene.json #9. |
+
+## Lote 176 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| f258fbe890fb | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 3: menu:3. Nós: hey_spr_clothingshop_01.scene.json #3. |
+| f26b63be98f9 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: std_arr_medicstore_01.scene.json #6. |
+| f565ea983605 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: menu:5. Nós: wat_kab_ripperdoc_03_ok.scene.json #5. |
+| f96bd20fe640 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 31: menu:21, menu:31. Nós: wat_kab_medicstore_01.scene.json #31. |
+| ff6b0b63e1ef | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 24: menu:180, menu:24. Nós: cct_cpz_food_01.scene.json #24. |
+| ff6fa240266e | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:6. Nós: std_arr_ripperdoc_01.scene.json #6. |
