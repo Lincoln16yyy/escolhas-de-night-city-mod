@@ -1,12 +1,12 @@
 {
-  "marcados": 802,
+  "marcados": 813,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 183,
-    "sem consequência": 544,
+    "sem consequência": 555,
     "já coberta": 11,
     "descartado": 4
   },
@@ -16,23 +16,23 @@
     "grafo de cena": 648,
     "grafo de SMS": 18,
     "referências do grafo": 4,
-    "família": 90
+    "família": 101
   },
   "prioridade_original": {
     "1": 218,
-    "2": 104,
-    "3": 480
+    "2": 105,
+    "3": 490
   },
   "por_prioridade": {
     "1": 342,
-    "revisado_por_missao": 802,
-    "2": 136,
-    "3": 736
+    "revisado_por_missao": 813,
+    "2": 135,
+    "3": 726
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 77
+      "grupos": 79
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -97,6 +97,10 @@
     {
       "missao": "Rádio Growl",
       "grupos": 10
+    },
+    {
+      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
+      "grupos": 9
     },
     {
       "missao": "Heaviest of Hearts",
@@ -231,10 +235,6 @@
       "grupos": 5
     },
     {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
-      "grupos": 4
-    },
-    {
       "missao": "Dogtown Saints",
       "grupos": 4
     },
@@ -271,6 +271,10 @@
       "grupos": 4
     },
     {
+      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
+      "grupos": 3
+    },
+    {
       "missao": "Big in Japan",
       "grupos": 3
     },
@@ -295,6 +299,10 @@
       "grupos": 3
     },
     {
+      "missao": "Never Fade Away (quest)",
+      "grupos": 3
+    },
+    {
       "missao": "Sinnerman",
       "grupos": 3
     },
@@ -308,10 +316,6 @@
     },
     {
       "missao": "A Day In The Life",
-      "grupos": 2
-    },
-    {
-      "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
       "grupos": 2
     },
     {
@@ -347,15 +351,15 @@
       "grupos": 2
     },
     {
+      "missao": "Life During Wartime / Lightning Breaks",
+      "grupos": 2
+    },
+    {
       "missao": "Lightning Breaks / Life During Wartime",
       "grupos": 2
     },
     {
       "missao": "Monster Hunt",
-      "grupos": 2
-    },
-    {
-      "missao": "Never Fade Away (quest)",
       "grupos": 2
     },
     {
@@ -439,6 +443,10 @@
       "grupos": 1
     },
     {
+      "missao": "Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion",
+      "grupos": 1
+    },
+    {
       "missao": "Burning Desire",
       "grupos": 1
     },
@@ -488,10 +496,6 @@
     },
     {
       "missao": "Last Caress / Totalimmortal",
-      "grupos": 1
-    },
-    {
-      "missao": "Life During Wartime / Lightning Breaks",
       "grupos": 1
     },
     {

@@ -3872,3 +3872,18 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 2345d326338b | 1 | sem consequência | As perguntas opcionais voltam a 1762. A opção de discutir o plano permanece disponível; os fatos de variação são usados no mesmo recurso. Nós: q304_02b_car_rental.scene.json #1762. |
 | 335cf0e284e7 | 1 | sem consequência | As perguntas do encontro retornam a 1338. A mesma opção de avançar continua disponível e leva ao elevador por 1361 ou 594. Nós: sq026_04_maiko.scene.json #1338. |
 | 35f3ebb0c72a | 1 | sem consequência | As perguntas opcionais retornam a 1486. Perguntar pelo estúdio continua disponível e avança a 1494. Nós: q105_06b_fingers_interrogation.scene.json #1486. |
+
+## Lote 180 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| d3078eebdca2 | 1 | sem consequência | As duas respostas chegam a 574. A única escrita divergente é q105_smoking, ligada ao gesto de fumar durante a conversa. Nós: q105_11_judys_evelyn.scene.json #2245. |
+| d9c9f7937429 | 1 | sem consequência | O comentário volta ao menu 3527. A resposta que avança para 3544 continua disponível e ajusta o olhar de Reed. Nós: q304_04d_shard_pickup.scene.json #3527. |
+| ddb41fb0bf15 | 1 | sem consequência | A pergunta pessoal volta a 463 e muda a animação de olhar. Perguntar pelo plano continua disponível e avança a 1472. Nós: q104_01a_roadhouse_meeting.scene.json #463. |
+| f50bda792ee8 | 1 | sem consequência | A opção de beber retorna a 612. O estado registra a mudança de posição. A opção que continua a conversa com Alex permanece disponível. Nós: q304_04e_alex_heart_to_heart.scene.json #612. |
+| 8d37142ed656 | 1 | sem consequência | As três opções da loja de roupas do estádio retornam a 4. Os fatos distinguem serviço e guarda-roupa, sem conceder itens por diálogo. Nós: cz_stadium_clothing_01.scene.json #4. |
+| 9b6cfc77fbc0 | 1 | sem consequência | O menu de roupas reabre o nó 22. A única diferença no estado de missão é o registro da abertura do guarda-roupa. Nós: cct_dtn_cloth_01.scene.json #22. |
+| 2278f683fbf3 | 2 | sem consequência | Em ambas as variantes de preparação do disfarce, as perguntas voltam aos menus 2273 ou 2275. A opção de avançar continua disponível. Os fatos do recorte registram reações e a apresentação da tecnologia. Nós: q304_06_disguise.scene.json #2273, q304_06_disguise.scene.json #2275. |
+| 044af2bf3ce6 | 1 | sem consequência | Os comentários secundários voltam a 2071. A fala de avanço vai a 2090. Os dois fatos registram a animação de reação de Reed. Nós: q304_04d_shard_pickup.scene.json #2071. |
+| 265f10d9279a | 1 | sem consequência | As falas de contexto retornam a 222, inclusive a que registra Q108_like_fluff. A opção de avanço para 306 permanece disponível. Nós: q108_21_finale.scene.json #222. |
+| 40d3e7d83c8d | 1 | sem consequência | As perguntas de contexto voltam a 144. As duas respostas de avanço chegam a 4628 ou 5533 com as mesmas atualizações do diário. A diferença do recorte é o olhar de Reed. Nós: q305_04_pre_ambush_meeting.scene.json #144. |
