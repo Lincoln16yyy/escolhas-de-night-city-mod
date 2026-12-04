@@ -3397,3 +3397,18 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | d9c9f7937429 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 3527: menu:3527, menu:3544. Nós: q304_04d_shard_pickup.scene.json #3527. |
 | da2494e541ac | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 804: cena:823, menu:810. Nós: mq028_02_park.scene.json #804. |
 | da4a091eb121 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: contacts/river_ward/sq029_after_partner_2/28_ch_choose: menu:1001, menu:1013, menu:1023, menu:982. Nós: contacts/river_ward/sq029_after_partner_2/28_ch_choose. |
+
+## Lote 147 — famílias de consequência
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| db1d4e04cf14 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 3034: cena:4199, cena:4226, cena:4612, cena:4615, cena:4622, cena:4624, menu:2473 e outros. Nós: q303_04_mr_hands.scene.json #3034. |
+| db1e054f172d | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 536: menu:541, menu:610. Nós: sq027_04_preparations_carol.scene.json #536. |
+| db29826be53f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 33: menu:36. Nós: sq023_11_01a_after_chase.scene.json #33. |
+| dbb02f415f3f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 35: menu:213, menu:217, menu:43. Nós: q305_02e_sandra.scene.json #35. |
+| dbc90dd20337 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 4602: cena:8371, cena:8398, cena:8411, menu:2468, menu:3908, menu:4602. Nós: q303_05_safehouse.scene.json #4602. |
+| dc252d7a7180 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 812: menu:146, menu:2618, menu:812. Nós: q105_05_fingers_enter.scene.json #812. |
+| dca548867c8d | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: contacts/devilery/mq055_gifts/04_delivery_ch: menu:442, menu:450, menu:458, menu:468, menu:553, menu:563, menu:580 e outros. Nós: contacts/devilery/mq055_gifts/04_delivery_ch. |
+| dcf7de7325fc | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 970: cena:1027, cena:2721, cena:972, menu:2102. Nós: sq026_08_plan.scene.json #970. |
+| dcfd526d9260 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 659: menu:666. Nós: q105_04c_braindance_dealer.scene.json #659. |
+| dd0207285eab | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 49: menu:49. Nós: sts_cct_cpz_01_prisoner_chat.scene.json #49. |
