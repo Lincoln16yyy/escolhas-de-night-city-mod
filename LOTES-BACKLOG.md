@@ -3165,3 +3165,19 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | 9bfd0f828202 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 775 → 675, 775. Nós: q101_08_takemura_v_room.scene.json #775. |
 | 9d2a19f42d6f | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 8 → 8, 801. Nós: q000_kid_01c_car.scene.json #8. |
 | 9d3c1036346f | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 323 → 323, 350, 527, 529, 564. Nós: q115_04_preparations_final.scene.json #323. |
+
+## Lote 132 — famílias de consequência
+
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 9d671cbb1227 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 1005 → 181. Nós: sts_std_arr_06_scn.scene.json #1005. |
+| 9d8511835bf4 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1494 → 1494, 2608. Nós: q105_06b_fingers_interrogation.scene.json #1494. |
+| 9d86215bb2da | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 916 → 916. Nós: q303_03_voodoo_boys.scene.json #916. |
+| 9dda972a8f4e | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 338 → 439, 450. Nós: q307_01_pickup.scene.json #338. |
+| 9e560ebd5ebf | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 344 → 8, 344. Nós: q203_03_sobchak.scene.json #344. |
+| 9e91cda89983 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 734 → 734, 744. Nós: sq031_01d_smack_rogue.scene.json #734. |
+| 9f028609e08a | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 88 → 94, 101. Nós: q203_03_sobchak.scene.json #88. |
+| 9f7110215485 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 922 → 310, 922, 2452. Nós: sq004_02_intro.scene.json #922. |
+| 9ffd879567f9 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1018 → 2, 1018. Nós: q307_06_viktor.scene.json #1018. |
+| a02aed01001f | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 244 → 242, 243. Nós: mq012_00_stud.scene.json #244. |
