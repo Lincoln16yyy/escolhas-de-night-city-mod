@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **53**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2010**.
-Grupos com veredito de missão (sem prioridade): **1402**.
+Grupos com veredito de missão (sem prioridade): **1434**.
 Conferência: **2373 = 53 + 310 + 2010** (fecha).
 <!-- estado:fim -->
 
@@ -120,14 +120,14 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1402** (`revisado_por_missao`).
-- Prioridade 1: **191**; 2: **75**; 3: **342**; revisado_por_missao: **1402**.
+- Grupos marcados por veredito de missão: **1434** (`revisado_por_missao`).
+- Prioridade 1: **185**; 2: **70**; 3: **321**; revisado_por_missao: **1434**.
 
 | Veredito | Grupos |
 | --- | ---: |
 | sem consequência | 997 |
 | revisado_por_missao | 195 |
-| sem_consequencia | 110 |
+| sem_consequencia | 142 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -143,17 +143,18 @@ muda depois de descontado o roteamento de mensagens.
 | Cena sem código de missão | 186 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 53 |
+| I Fought the Law | 37 |
 | Lucretia My Reflection | 35 |
+| Tapeworm | 33 |
 | Following the River | 32 |
-| I Fought the Law | 29 |
-| Tapeworm | 28 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 26 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 25 |
 | Ghost Town | 23 |
+| Who Wants to Live Forever | 23 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
-| Who Wants to Live Forever | 22 |
 | Pyramid Song | 21 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
+| Dream On | 20 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
 | Never Fade Away (quest) | 19 |
 | Play It Safe / Search and Destroy | 19 |
@@ -161,21 +162,20 @@ muda depois de descontado o roteamento de mensagens.
 | I Really Want to Stay at Your House (quest) | 18 |
 | The Damned / You Know My Name | 18 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 17 |
-| Dream On | 17 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 17 |
 | I Walk the Line / Transmission | 17 |
 | The Heist | 17 |
 | Things Done Changed / Who Wants to Live Forever | 16 |
+| The Hunt | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
-| The Hunt | 14 |
+| New Dawn Fades | 14 |
 | Where is My Mind? | 14 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 13 |
+| Riders on the Storm | 13 |
 | The Information | 13 |
 | The Pickup | 13 |
-| New Dawn Fades | 12 |
 | Path of Glory | 12 |
 | Queen of the Highway / With a Little Help from My Friends | 12 |
-| Riders on the Storm | 12 |
 | Changes | 11 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
@@ -190,10 +190,10 @@ muda depois de descontado o roteamento de mensagens.
 | Boat Drinks | 8 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
+| Heroes | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | Cadeia de Brendan | 7 |
-| Heroes | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | Sacrum Profanum | 7 |
@@ -215,14 +215,17 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Songbird em Phantom Liberty | 5 |
 | Run This Town | 5 |
 | Shot by Both Sides | 5 |
+| Sinnerman | 5 |
+| Spellbound | 5 |
+| Corpo of the Month | 4 |
 | Dogtown Saints | 4 |
 | Gig: Talent Academy / Talent Academy | 4 |
 | Last Caress / Totalimmortal | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
-| Spellbound | 4 |
 | mq009 | 4 |
 | q201 | 4 |
+| A Day In The Life | 3 |
 | Big in Japan | 3 |
 | Breaking News / Gig: Breaking News | 3 |
 | Dogtown Saints / Gig: Dogtown Saints | 3 |
@@ -232,11 +235,10 @@ muda depois de descontado o roteamento de mensagens.
 | I'll Fly Away | 3 |
 | KOLD MIRAGE | 3 |
 | Send in the Clowns | 3 |
-| Sinnerman | 3 |
 | Violence | 3 |
 | q103 | 3 |
-| A Day In The Life | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
+| Burning Desire | 2 |
 | Conversa de bar | 2 |
 | Don't Lose Your Mind / Epistrophy / Epistrophy: Badlands / Epistrophy: Coastview / Epistrophy: North Oak / Epistrophy: Northside / Epistrophy: Rancho Coronado / Epistrophy: The Glen / Epistrophy: Wellsprings / Human Nature / Tune Up | 2 |
 | Eye for an Eye / Gig: Eye for an Eye | 2 |
@@ -270,7 +272,6 @@ muda depois de descontado o roteamento de mensagens.
 | sts_wat_nid_01 | 2 |
 | Backs Against the Wall | 1 |
 | Bloodsport / Gig: Bloodsport | 1 |
-| Burning Desire | 1 |
 | Cuckoo's Nest | 1 |
 | Dirty Biz | 1 |
 | Dog Eat Dog / Hole in the Sky / Spider and the Fly | 1 |
@@ -301,6 +302,7 @@ muda depois de descontado o roteamento de mensagens.
 | Life's Work | 1 |
 | Play It Safe | 1 |
 | Rota de Reed em Phantom Liberty | 1 |
+| Stadium Love | 1 |
 | The Lord Giveth and Taketh Away | 1 |
 | The Pickup / Venus in Furs | 1 |
 | Upgrade U | 1 |
@@ -423,8 +425,8 @@ Primeiros **100** de **2010** grupos, do maior para o menor risco: primeiro reco
 | 78 | 1 | cena | q201_08_cabin_day_30_takemura.scene.json · `154` | fato lido: q201_earth |
 | 79 | revisado_por_missao | cena | q203_04_delamain.scene.json · `120` | fato lido: q203_fact_begin_emmerick_texting |
 | 80 | revisado_por_missao | cena | q203_04_delamain.scene.json · `44` | fato lido: q203_v_departs_with_delamain |
-| 81 | 1 | cena | q204_05_buying_guitar.scene.json · `16` | item |
-| 82 | 1 | cena | q204_05_buying_guitar.scene.json · `17` | item |
+| 81 | revisado_por_missao | cena | q204_05_buying_guitar.scene.json · `16` | item |
+| 82 | revisado_por_missao | cena | q204_05_buying_guitar.scene.json · `17` | item |
 | 83 | revisado_por_missao | cena | q204_08_farewell.scene.json · `9` | item |
 | 84 | revisado_por_missao | cena | q204_09_bus_station.scene.json · `138` | fato lido: q204_02_sad_words |
 | 85 | revisado_por_missao | cena | q101_05_after_crash.scene.json · `300` | fato lido: holo_v_calls_delamain_end_activate, holo_v_calls_delamain_start_activate |
@@ -528,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 608 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 576 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -659,3 +661,7 @@ A checagem de entradas ativas fechou mais 7 grupos. Restam 113 grupos estacionad
 O rastreio em conjunto das visitas aos apartamentos fechou mais 13 grupos. Restam 100 grupos estacionados.
 
 Dois menus de contexto de Ronald em Lucretia My Reflection foram fechados após o rastreio de suas leituras locais e das mensagens. A sessão de publicação termina com 98 grupos estacionados. As cinco dicas publicadas continuam pendentes de teste em jogo.
+
+A revisão de 32 grupos em lote fechou menus inativos, respostas convergentes e adiamentos recuperáveis. O saldo é de 66 grupos.
+
+Ainda sem regra neste lote: em Treating Symptoms, os menus 15/536/583/629 de sts_ep1_12_final_scene permitem abortar a conversa e iniciar combate antes da decisão que preserva a missão posterior. Em Raymond Chandler Evening, o menu 104 de mq040_01_bar aceita retomar uma recusa inicial, mas a recusa definitiva chega à saída refused_quest e ao nó 72 de falha no diário. Esses pontos continuam no saldo.

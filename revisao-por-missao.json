@@ -1,5 +1,5 @@
 {
-  "marcados": 1402,
+  "marcados": 1434,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
@@ -11,7 +11,7 @@
     "descartado": 4,
     "3": 10,
     "1": 3,
-    "sem_consequencia": 110,
+    "sem_consequencia": 142,
     "coberta": 11
   },
   "por_evidencia": {
@@ -24,18 +24,18 @@
     "triagem de ações": 5,
     "índice e grafo": 1,
     "diagnóstico de leitores": 2,
-    "rastreio de continuação": 118
+    "rastreio de continuação": 150
   },
   "prioridade_original": {
-    "1": 365,
-    "2": 164,
-    "3": 873
+    "1": 371,
+    "2": 169,
+    "3": 894
   },
   "por_prioridade": {
-    "revisado_por_missao": 1402,
-    "1": 191,
-    "2": 75,
-    "3": 342
+    "revisado_por_missao": 1434,
+    "1": 185,
+    "2": 70,
+    "3": 321
   },
   "missoes": [
     {
@@ -51,20 +51,20 @@
       "grupos": 53
     },
     {
+      "missao": "I Fought the Law",
+      "grupos": 37
+    },
+    {
       "missao": "Lucretia My Reflection",
       "grupos": 35
     },
     {
+      "missao": "Tapeworm",
+      "grupos": 33
+    },
+    {
       "missao": "Following the River",
       "grupos": 32
-    },
-    {
-      "missao": "I Fought the Law",
-      "grupos": 29
-    },
-    {
-      "missao": "Tapeworm",
-      "grupos": 28
     },
     {
       "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
@@ -79,11 +79,11 @@
       "grupos": 23
     },
     {
-      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
-      "grupos": 22
+      "missao": "Who Wants to Live Forever",
+      "grupos": 23
     },
     {
-      "missao": "Who Wants to Live Forever",
+      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
       "grupos": 22
     },
     {
@@ -92,6 +92,10 @@
     },
     {
       "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
+      "grupos": 20
+    },
+    {
+      "missao": "Dream On",
       "grupos": 20
     },
     {
@@ -123,10 +127,6 @@
       "grupos": 17
     },
     {
-      "missao": "Dream On",
-      "grupos": 17
-    },
-    {
       "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
       "grupos": 17
     },
@@ -143,11 +143,15 @@
       "grupos": 16
     },
     {
+      "missao": "The Hunt",
+      "grupos": 15
+    },
+    {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
       "grupos": 14
     },
     {
-      "missao": "The Hunt",
+      "missao": "New Dawn Fades",
       "grupos": 14
     },
     {
@@ -159,6 +163,10 @@
       "grupos": 13
     },
     {
+      "missao": "Riders on the Storm",
+      "grupos": 13
+    },
+    {
       "missao": "The Information",
       "grupos": 13
     },
@@ -167,19 +175,11 @@
       "grupos": 13
     },
     {
-      "missao": "New Dawn Fades",
-      "grupos": 12
-    },
-    {
       "missao": "Path of Glory",
       "grupos": 12
     },
     {
       "missao": "Queen of the Highway / With a Little Help from My Friends",
-      "grupos": 12
-    },
-    {
-      "missao": "Riders on the Storm",
       "grupos": 12
     },
     {
@@ -239,6 +239,10 @@
       "grupos": 8
     },
     {
+      "missao": "Heroes",
+      "grupos": 8
+    },
+    {
       "missao": "Machine Gun",
       "grupos": 8
     },
@@ -248,10 +252,6 @@
     },
     {
       "missao": "Cadeia de Brendan",
-      "grupos": 7
-    },
-    {
-      "missao": "Heroes",
       "grupos": 7
     },
     {
@@ -339,6 +339,18 @@
       "grupos": 5
     },
     {
+      "missao": "Sinnerman",
+      "grupos": 5
+    },
+    {
+      "missao": "Spellbound",
+      "grupos": 5
+    },
+    {
+      "missao": "Corpo of the Month",
+      "grupos": 4
+    },
+    {
       "missao": "Dogtown Saints",
       "grupos": 4
     },
@@ -359,16 +371,16 @@
       "grupos": 4
     },
     {
-      "missao": "Spellbound",
-      "grupos": 4
-    },
-    {
       "missao": "mq009",
       "grupos": 4
     },
     {
       "missao": "q201",
       "grupos": 4
+    },
+    {
+      "missao": "A Day In The Life",
+      "grupos": 3
     },
     {
       "missao": "Big in Japan",
@@ -407,10 +419,6 @@
       "grupos": 3
     },
     {
-      "missao": "Sinnerman",
-      "grupos": 3
-    },
-    {
       "missao": "Violence",
       "grupos": 3
     },
@@ -419,11 +427,11 @@
       "grupos": 3
     },
     {
-      "missao": "A Day In The Life",
+      "missao": "Bring Me the Head of Gustavo Orta",
       "grupos": 2
     },
     {
-      "missao": "Bring Me the Head of Gustavo Orta",
+      "missao": "Burning Desire",
       "grupos": 2
     },
     {
@@ -559,10 +567,6 @@
       "grupos": 1
     },
     {
-      "missao": "Burning Desire",
-      "grupos": 1
-    },
-    {
       "missao": "Cuckoo's Nest",
       "grupos": 1
     },
@@ -680,6 +684,10 @@
     },
     {
       "missao": "Rota de Reed em Phantom Liberty",
+      "grupos": 1
+    },
+    {
+      "missao": "Stadium Love",
       "grupos": 1
     },
     {
