@@ -27,10 +27,10 @@
   "regras_existentes": 310,
   "regras_existentes_total": 310,
   "pendentes": 2010,
-  "revisado_por_missao": 1290,
+  "revisado_por_missao": 1293,
   "por_prioridade": {
-    "revisado_por_missao": 1290,
-    "1": 227,
+    "revisado_por_missao": 1293,
+    "1": 224,
     "2": 86,
     "3": 407
   },
@@ -393,8 +393,8 @@
     "familias_restantes": 0,
     "por_resultado": {
       "fora_do_escopo": 510,
-      "estacionada": 210,
-      "sem_consequencia": 9
+      "estacionada": 207,
+      "sem_consequencia": 12
     }
   },
   "diagnostico_estacionados": {
@@ -422,9 +422,9 @@
       "regras_no_menu_completo": 0
     },
     "rastreio_de_continuacoes": {
-      "revisados": 12,
-      "fechados": 6,
-      "estacionados_restantes": 215
+      "revisados": 20,
+      "fechados": 9,
+      "estacionados_restantes": 207
     },
     "rodada_de_dicas": {
       "dicas_novas": 5,

@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **53**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2010**.
-Grupos com veredito de missão (sem prioridade): **1290**.
+Grupos com veredito de missão (sem prioridade): **1293**.
 Conferência: **2373 = 53 + 310 + 2010** (fecha).
 <!-- estado:fim -->
 
@@ -120,8 +120,8 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1290** (`revisado_por_missao`).
-- Prioridade 1: **227**; 2: **86**; 3: **407**; revisado_por_missao: **1290**.
+- Grupos marcados por veredito de missão: **1293** (`revisado_por_missao`).
+- Prioridade 1: **224**; 2: **86**; 3: **407**; revisado_por_missao: **1293**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -131,8 +131,8 @@ muda depois de descontado o roteamento de mensagens.
 | decisão do jogador | 19 |
 | ação física | 16 |
 | já coberta | 12 |
+| sem_consequencia | 12 |
 | 3 | 10 |
-| sem_consequencia | 9 |
 | descartado | 4 |
 | sem escolha de diálogo | 4 |
 | 1 | 3 |
@@ -146,11 +146,11 @@ muda depois de descontado o roteamento de mensagens.
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 26 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 25 |
 | Tapeworm | 25 |
+| I Fought the Law | 23 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
 | Ghost Town | 21 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
 | Following the River | 20 |
-| I Fought the Law | 20 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
@@ -518,7 +518,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 720 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 717 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -630,3 +630,5 @@ Restam 211 grupos estacionados. A nova dica ainda aguarda teste em jogo.
 O destaque do menu 24 leva ao menu 1440 e mantém abertas as propostas posteriores. A alternativa grava a recusa no nó 994, com leitores nas fases posteriores da academia e do estádio. O destaque preserva a possibilidade de negociar, deixando a escolha final com o jogador.
 
 A rodada acumulou 5 dicas pendentes de teste em jogo. Restam 210 grupos estacionados.
+
+A revisão seguinte verificou 8 menus. Fechou 3 no encerramento de I Fought the Law, com a mesma recompensa e avanço. Em Heroes, a oferenda do cinto libera um prêmio de Padre cuja composição ainda precisa ser confirmada. Restam 207 grupos estacionados.
