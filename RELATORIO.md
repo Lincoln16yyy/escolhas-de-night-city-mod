@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **53**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2010**.
-Grupos com veredito de missão (sem prioridade): **1293**.
+Grupos com veredito de missão (sem prioridade): **1335**.
 Conferência: **2373 = 53 + 310 + 2010** (fecha).
 <!-- estado:fim -->
 
@@ -120,18 +120,19 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1293** (`revisado_por_missao`).
-- Prioridade 1: **224**; 2: **86**; 3: **407**; revisado_por_missao: **1293**.
+- Grupos marcados por veredito de missão: **1335** (`revisado_por_missao`).
+- Prioridade 1: **214**; 2: **82**; 3: **379**; revisado_por_missao: **1335**.
 
 | Veredito | Grupos |
 | --- | ---: |
 | sem consequência | 997 |
 | revisado_por_missao | 195 |
+| sem_consequencia | 43 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
 | já coberta | 12 |
-| sem_consequencia | 12 |
+| coberta | 11 |
 | 3 | 10 |
 | descartado | 4 |
 | sem escolha de diálogo | 4 |
@@ -143,14 +144,16 @@ muda depois de descontado o roteamento de mensagens.
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
+| Following the River | 29 |
+| Tapeworm | 27 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 26 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 25 |
-| Tapeworm | 25 |
-| I Fought the Law | 23 |
+| I Fought the Law | 24 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
+| Who Wants to Live Forever | 22 |
 | Ghost Town | 21 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
-| Following the River | 20 |
+| Pyramid Song | 20 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
@@ -158,35 +161,35 @@ muda depois de descontado o roteamento de mensagens.
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 17 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 17 |
 | I Walk the Line / Transmission | 17 |
-| Pyramid Song | 17 |
 | Things Done Changed / Who Wants to Live Forever | 16 |
-| Who Wants to Live Forever | 16 |
+| Dream On | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
-| Dream On | 14 |
+| Never Fade Away (quest) | 14 |
+| The Heist | 14 |
 | The Hunt | 14 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 13 |
-| Never Fade Away (quest) | 13 |
 | The Information | 13 |
 | The Pickup | 13 |
+| Where is My Mind? | 13 |
+| Path of Glory | 12 |
 | Queen of the Highway / With a Little Help from My Friends | 12 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
 | Love Like Fire / Playing for Time | 11 |
+| New Dawn Fades | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
-| New Dawn Fades | 10 |
-| Path of Glory | 10 |
 | Riders on the Storm | 10 |
 | Rádio Growl | 10 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 10 |
-| The Heist | 10 |
 | Heaviest of Hearts | 9 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 9 |
-| Where is My Mind? | 9 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 8 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
+| All Along the Watchtower | 7 |
+| Boat Drinks | 7 |
 | Cadeia de Brendan | 7 |
 | Changes | 7 |
 | Heroes | 7 |
@@ -203,7 +206,6 @@ muda depois de descontado o roteamento de mensagens.
 | The Prophet's Song | 6 |
 | The Rescue / The Ride / The Ripperdoc | 6 |
 | Balls to the Wall | 5 |
-| Boat Drinks | 5 |
 | Concrete Cage Trap | 5 |
 | Dazed and Confused / Get It Together | 5 |
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 5 |
@@ -220,7 +222,6 @@ muda depois de descontado o roteamento de mensagens.
 | Spellbound | 4 |
 | mq009 | 4 |
 | q201 | 4 |
-| All Along the Watchtower | 3 |
 | Big in Japan | 3 |
 | Breaking News / Gig: Breaking News | 3 |
 | Dogtown Saints / Gig: Dogtown Saints | 3 |
@@ -243,6 +244,7 @@ muda depois de descontado o roteamento de mensagens.
 | Full Disclosure | 2 |
 | Gig: MIA / MIA | 2 |
 | Gig: Occupational Hazard / Occupational Hazard | 2 |
+| Gig: Serious Side Effects | 2 |
 | Gig: Serious Side Effects / Serious Side Effects | 2 |
 | Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On | 2 |
 | Gig: The Man Who Killed Jason Foreman / The Man Who Killed Jason Foreman | 2 |
@@ -281,9 +283,9 @@ muda depois de descontado o roteamento de mensagens.
 | Gig: On a Tight Leash / On a Tight Leash | 1 |
 | Gig: Roads to Redemption | 1 |
 | Gig: Serial Suicide / Serial Suicide | 1 |
-| Gig: Serious Side Effects | 1 |
 | Gig: Spy in the Jungle | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
+| Gig: Waiting for Dodger | 1 |
 | Gig: Wakako's Favorite / Wakako's Favorite | 1 |
 | Goodbye, Night City | 1 |
 | Imagine / Meetings Along The Edge / Poem Of The Atoms / Stairway To Heaven | 1 |
@@ -518,7 +520,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 717 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 675 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -632,3 +634,8 @@ O destaque do menu 24 leva ao menu 1440 e mantém abertas as propostas posterior
 A rodada acumulou 5 dicas pendentes de teste em jogo. Restam 210 grupos estacionados.
 
 A revisão seguinte verificou 8 menus. Fechou 3 no encerramento de I Fought the Law, com a mesma recompensa e avanço. Em Heroes, a oferenda do cinto libera um prêmio de Padre cuja composição ainda precisa ser confirmada. Restam 207 grupos estacionados.
+
+A varredura de cenas em lote fechou 33 grupos por convergência verificada ou cobertura do mod BeWithYou. Restam 174 grupos estacionados.
+No epílogo Where is My Mind?, o menu 154 da cena q201_08_cabin_day_30_takemura continua aberto para inclusão de aviso neutro. Suas opções escrevem q201_ice e q201_earth, e a segunda é lida pela fase final do jogo. O menu usa IDs diferentes da variante já destacada.
+
+A mesma revisão fechou mais 9 menus de conversa, calibração e apresentação. O saldo após o lote é de 165 grupos.
