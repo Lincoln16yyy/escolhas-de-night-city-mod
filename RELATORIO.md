@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **53**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2010**.
-Grupos com veredito de missão (sem prioridade): **1434**.
+Grupos com veredito de missão (sem prioridade): **1457**.
 Conferência: **2373 = 53 + 310 + 2010** (fecha).
 <!-- estado:fim -->
 
@@ -120,14 +120,14 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1434** (`revisado_por_missao`).
-- Prioridade 1: **185**; 2: **70**; 3: **321**; revisado_por_missao: **1434**.
+- Grupos marcados por veredito de missão: **1457** (`revisado_por_missao`).
+- Prioridade 1: **178**; 2: **63**; 3: **312**; revisado_por_missao: **1457**.
 
 | Veredito | Grupos |
 | --- | ---: |
 | sem consequência | 997 |
 | revisado_por_missao | 195 |
-| sem_consequencia | 142 |
+| sem_consequencia | 165 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -143,16 +143,16 @@ muda depois de descontado o roteamento de mensagens.
 | Cena sem código de missão | 186 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 53 |
-| I Fought the Law | 37 |
+| I Fought the Law | 41 |
 | Lucretia My Reflection | 35 |
-| Tapeworm | 33 |
-| Following the River | 32 |
+| Following the River | 34 |
+| Tapeworm | 34 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 26 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 25 |
+| Pyramid Song | 24 |
 | Ghost Town | 23 |
 | Who Wants to Live Forever | 23 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
-| Pyramid Song | 21 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
 | Dream On | 20 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
@@ -165,18 +165,19 @@ muda depois de descontado o roteamento de mensagens.
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 17 |
 | I Walk the Line / Transmission | 17 |
 | The Heist | 17 |
+| The Hunt | 16 |
 | Things Done Changed / Who Wants to Live Forever | 16 |
-| The Hunt | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
+| Changes | 14 |
 | New Dawn Fades | 14 |
+| Riders on the Storm | 14 |
 | Where is My Mind? | 14 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 13 |
-| Riders on the Storm | 13 |
 | The Information | 13 |
 | The Pickup | 13 |
+| Heroes | 12 |
 | Path of Glory | 12 |
 | Queen of the Highway / With a Little Help from My Friends | 12 |
-| Changes | 11 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
 | Love Like Fire / Playing for Time | 11 |
@@ -184,19 +185,19 @@ muda depois de descontado o roteamento de mensagens.
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
 | Rádio Growl | 10 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 10 |
+| Boat Drinks | 9 |
 | Heaviest of Hearts | 9 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 9 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 8 |
-| Boat Drinks | 8 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
-| Heroes | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
 | Cadeia de Brendan | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
 | Sacrum Profanum | 7 |
+| Shot by Both Sides | 7 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
@@ -212,16 +213,15 @@ muda depois de descontado o roteamento de mensagens.
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 5 |
 | Happy Together | 5 |
 | Killing In The Name | 5 |
+| No Easy Way Out | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Run This Town | 5 |
-| Shot by Both Sides | 5 |
 | Sinnerman | 5 |
 | Spellbound | 5 |
 | Corpo of the Month | 4 |
 | Dogtown Saints | 4 |
 | Gig: Talent Academy / Talent Academy | 4 |
 | Last Caress / Totalimmortal | 4 |
-| No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
 | mq009 | 4 |
 | q201 | 4 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 576 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 553 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -665,3 +665,7 @@ Dois menus de contexto de Ronald em Lucretia My Reflection foram fechados após 
 A revisão de 32 grupos em lote fechou menus inativos, respostas convergentes e adiamentos recuperáveis. O saldo é de 66 grupos.
 
 Ainda sem regra neste lote: em Treating Symptoms, os menus 15/536/583/629 de sts_ep1_12_final_scene permitem abortar a conversa e iniciar combate antes da decisão que preserva a missão posterior. Em Raymond Chandler Evening, o menu 104 de mq040_01_bar aceita retomar uma recusa inicial, mas a recusa definitiva chega à saída refused_quest e ao nó 72 de falha no diário. Esses pontos continuam no saldo.
+
+O lote confirmou 23 grupos sem perda persistente. Inclui os menus de travessia em Mikoshi, que preservam as duas saídas do epílogo em cada estado anterior conferido. Restam 43 grupos estacionados.
+
+Entre os pontos ainda aguardando regra estão Boat Drinks, menu 11, com recusa ligada à falha da missão, e Beat on the Brat em Arroyo, menu 137, com diferença entre encerrar e abrir o confronto que permite obter a arma icônica. As cinco dicas anteriores continuam registradas como pendentes de teste em jogo.

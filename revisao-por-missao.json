@@ -1,5 +1,5 @@
 {
-  "marcados": 1434,
+  "marcados": 1457,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
@@ -11,7 +11,7 @@
     "descartado": 4,
     "3": 10,
     "1": 3,
-    "sem_consequencia": 142,
+    "sem_consequencia": 165,
     "coberta": 11
   },
   "por_evidencia": {
@@ -24,18 +24,18 @@
     "triagem de ações": 5,
     "índice e grafo": 1,
     "diagnóstico de leitores": 2,
-    "rastreio de continuação": 150
+    "rastreio de continuação": 173
   },
   "prioridade_original": {
-    "1": 371,
-    "2": 169,
-    "3": 894
+    "1": 378,
+    "2": 176,
+    "3": 903
   },
   "por_prioridade": {
-    "revisado_por_missao": 1434,
-    "1": 185,
-    "2": 70,
-    "3": 321
+    "revisado_por_missao": 1457,
+    "1": 178,
+    "2": 63,
+    "3": 312
   },
   "missoes": [
     {
@@ -52,19 +52,19 @@
     },
     {
       "missao": "I Fought the Law",
-      "grupos": 37
+      "grupos": 41
     },
     {
       "missao": "Lucretia My Reflection",
       "grupos": 35
     },
     {
-      "missao": "Tapeworm",
-      "grupos": 33
+      "missao": "Following the River",
+      "grupos": 34
     },
     {
-      "missao": "Following the River",
-      "grupos": 32
+      "missao": "Tapeworm",
+      "grupos": 34
     },
     {
       "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
@@ -73,6 +73,10 @@
     {
       "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
       "grupos": 25
+    },
+    {
+      "missao": "Pyramid Song",
+      "grupos": 24
     },
     {
       "missao": "Ghost Town",
@@ -85,10 +89,6 @@
     {
       "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
       "grupos": 22
-    },
-    {
-      "missao": "Pyramid Song",
-      "grupos": 21
     },
     {
       "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
@@ -139,19 +139,27 @@
       "grupos": 17
     },
     {
-      "missao": "Things Done Changed / Who Wants to Live Forever",
+      "missao": "The Hunt",
       "grupos": 16
     },
     {
-      "missao": "The Hunt",
-      "grupos": 15
+      "missao": "Things Done Changed / Who Wants to Live Forever",
+      "grupos": 16
     },
     {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
       "grupos": 14
     },
     {
+      "missao": "Changes",
+      "grupos": 14
+    },
+    {
       "missao": "New Dawn Fades",
+      "grupos": 14
+    },
+    {
+      "missao": "Riders on the Storm",
       "grupos": 14
     },
     {
@@ -163,10 +171,6 @@
       "grupos": 13
     },
     {
-      "missao": "Riders on the Storm",
-      "grupos": 13
-    },
-    {
       "missao": "The Information",
       "grupos": 13
     },
@@ -175,16 +179,16 @@
       "grupos": 13
     },
     {
+      "missao": "Heroes",
+      "grupos": 12
+    },
+    {
       "missao": "Path of Glory",
       "grupos": 12
     },
     {
       "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 12
-    },
-    {
-      "missao": "Changes",
-      "grupos": 11
     },
     {
       "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
@@ -215,6 +219,10 @@
       "grupos": 10
     },
     {
+      "missao": "Boat Drinks",
+      "grupos": 9
+    },
+    {
       "missao": "Heaviest of Hearts",
       "grupos": 9
     },
@@ -227,19 +235,11 @@
       "grupos": 8
     },
     {
-      "missao": "Boat Drinks",
-      "grupos": 8
-    },
-    {
       "missao": "Desperate Measures",
       "grupos": 8
     },
     {
       "missao": "Epistrophy e missões da Delamain",
-      "grupos": 8
-    },
-    {
-      "missao": "Heroes",
       "grupos": 8
     },
     {
@@ -264,6 +264,10 @@
     },
     {
       "missao": "Sacrum Profanum",
+      "grupos": 7
+    },
+    {
+      "missao": "Shot by Both Sides",
       "grupos": 7
     },
     {
@@ -327,15 +331,15 @@
       "grupos": 5
     },
     {
+      "missao": "No Easy Way Out",
+      "grupos": 5
+    },
+    {
       "missao": "Rota de Songbird em Phantom Liberty",
       "grupos": 5
     },
     {
       "missao": "Run This Town",
-      "grupos": 5
-    },
-    {
-      "missao": "Shot by Both Sides",
       "grupos": 5
     },
     {
@@ -360,10 +364,6 @@
     },
     {
       "missao": "Last Caress / Totalimmortal",
-      "grupos": 4
-    },
-    {
-      "missao": "No Easy Way Out",
       "grupos": 4
     },
     {
