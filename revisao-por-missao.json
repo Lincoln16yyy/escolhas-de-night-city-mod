@@ -1,5 +1,5 @@
 {
-  "marcados": 1335,
+  "marcados": 1369,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
@@ -11,7 +11,7 @@
     "descartado": 4,
     "3": 10,
     "1": 3,
-    "sem_consequencia": 43,
+    "sem_consequencia": 77,
     "coberta": 11
   },
   "por_evidencia": {
@@ -24,18 +24,18 @@
     "triagem de ações": 5,
     "índice e grafo": 1,
     "diagnóstico de leitores": 2,
-    "rastreio de continuação": 51
+    "rastreio de continuação": 85
   },
   "prioridade_original": {
-    "1": 342,
-    "2": 157,
-    "3": 836
+    "1": 358,
+    "2": 159,
+    "3": 852
   },
   "por_prioridade": {
-    "revisado_por_missao": 1335,
-    "1": 214,
-    "2": 82,
-    "3": 379
+    "revisado_por_missao": 1369,
+    "1": 198,
+    "2": 80,
+    "3": 363
   },
   "missoes": [
     {
@@ -56,11 +56,15 @@
     },
     {
       "missao": "Following the River",
+      "grupos": 31
+    },
+    {
+      "missao": "I Fought the Law",
       "grupos": 29
     },
     {
       "missao": "Tapeworm",
-      "grupos": 27
+      "grupos": 28
     },
     {
       "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
@@ -69,10 +73,6 @@
     {
       "missao": "Automatic Love / Disasterpiece / Double Life / The Space in Between",
       "grupos": 25
-    },
-    {
-      "missao": "I Fought the Law",
-      "grupos": 24
     },
     {
       "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
@@ -87,11 +87,11 @@
       "grupos": 21
     },
     {
-      "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
-      "grupos": 20
+      "missao": "Pyramid Song",
+      "grupos": 21
     },
     {
-      "missao": "Pyramid Song",
+      "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
       "grupos": 20
     },
     {
@@ -107,11 +107,19 @@
       "grupos": 18
     },
     {
+      "missao": "Never Fade Away (quest)",
+      "grupos": 18
+    },
+    {
       "missao": "The Damned / You Know My Name",
       "grupos": 18
     },
     {
       "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
+      "grupos": 17
+    },
+    {
+      "missao": "Dream On",
       "grupos": 17
     },
     {
@@ -123,27 +131,23 @@
       "grupos": 17
     },
     {
-      "missao": "Things Done Changed / Who Wants to Live Forever",
+      "missao": "The Heist",
       "grupos": 16
     },
     {
-      "missao": "Dream On",
-      "grupos": 15
+      "missao": "Things Done Changed / Who Wants to Live Forever",
+      "grupos": 16
     },
     {
       "missao": "Birds with Broken Wings / Firestarter e missões associadas",
       "grupos": 14
     },
     {
-      "missao": "Never Fade Away (quest)",
-      "grupos": 14
-    },
-    {
-      "missao": "The Heist",
-      "grupos": 14
-    },
-    {
       "missao": "The Hunt",
+      "grupos": 14
+    },
+    {
+      "missao": "Where is My Mind?",
       "grupos": 14
     },
     {
@@ -159,8 +163,8 @@
       "grupos": 13
     },
     {
-      "missao": "Where is My Mind?",
-      "grupos": 13
+      "missao": "New Dawn Fades",
+      "grupos": 12
     },
     {
       "missao": "Path of Glory",
@@ -169,6 +173,10 @@
     {
       "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 12
+    },
+    {
+      "missao": "Changes",
+      "grupos": 11
     },
     {
       "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
@@ -180,10 +188,6 @@
     },
     {
       "missao": "Love Like Fire / Playing for Time",
-      "grupos": 11
-    },
-    {
-      "missao": "New Dawn Fades",
       "grupos": 11
     },
     {
@@ -203,6 +207,10 @@
       "grupos": 10
     },
     {
+      "missao": "All Along the Watchtower",
+      "grupos": 9
+    },
+    {
       "missao": "Heaviest of Hearts",
       "grupos": 9
     },
@@ -212,6 +220,10 @@
     },
     {
       "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
+      "grupos": 8
+    },
+    {
+      "missao": "Boat Drinks",
       "grupos": 8
     },
     {
@@ -231,19 +243,7 @@
       "grupos": 8
     },
     {
-      "missao": "All Along the Watchtower",
-      "grupos": 7
-    },
-    {
-      "missao": "Boat Drinks",
-      "grupos": 7
-    },
-    {
       "missao": "Cadeia de Brendan",
-      "grupos": 7
-    },
-    {
-      "missao": "Changes",
       "grupos": 7
     },
     {
@@ -315,6 +315,10 @@
       "grupos": 5
     },
     {
+      "missao": "Happy Together",
+      "grupos": 5
+    },
+    {
       "missao": "Killing In The Name",
       "grupos": 5
     },
@@ -336,10 +340,6 @@
     },
     {
       "missao": "Gig: Talent Academy / Talent Academy",
-      "grupos": 4
-    },
-    {
-      "missao": "Happy Together",
       "grupos": 4
     },
     {
@@ -467,6 +467,10 @@
       "grupos": 2
     },
     {
+      "missao": "Gig: Talent Academy",
+      "grupos": 2
+    },
+    {
       "missao": "Gig: The Man Who Killed Jason Foreman / The Man Who Killed Jason Foreman",
       "grupos": 2
     },
@@ -583,6 +587,18 @@
       "grupos": 1
     },
     {
+      "missao": "Gig: Bloodsport",
+      "grupos": 1
+    },
+    {
+      "missao": "Gig: Dogtown Saints",
+      "grupos": 1
+    },
+    {
+      "missao": "Gig: For My Son",
+      "grupos": 1
+    },
+    {
       "missao": "Gig: Monster Hunt / Monster Hunt",
       "grupos": 1
     },
@@ -592,6 +608,10 @@
     },
     {
       "missao": "Gig: No Fixers / No Fixers",
+      "grupos": 1
+    },
+    {
+      "missao": "Gig: Olive Branch",
       "grupos": 1
     },
     {
@@ -624,6 +644,10 @@
     },
     {
       "missao": "Gig: Wakako's Favorite / Wakako's Favorite",
+      "grupos": 1
+    },
+    {
+      "missao": "Gig: Woman of La Mancha",
       "grupos": 1
     },
     {

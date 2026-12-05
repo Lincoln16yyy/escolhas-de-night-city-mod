@@ -27,12 +27,12 @@
   "regras_existentes": 310,
   "regras_existentes_total": 310,
   "pendentes": 2010,
-  "revisado_por_missao": 1335,
+  "revisado_por_missao": 1369,
   "por_prioridade": {
-    "revisado_por_missao": 1335,
-    "1": 214,
-    "2": 82,
-    "3": 379
+    "revisado_por_missao": 1369,
+    "1": 198,
+    "2": 80,
+    "3": 363
   },
   "triagem_inofensiva": {
     "lotes": 7,
@@ -393,8 +393,8 @@
     "familias_restantes": 0,
     "por_resultado": {
       "fora_do_escopo": 510,
-      "estacionada": 165,
-      "sem_consequencia": 43,
+      "estacionada": 131,
+      "sem_consequencia": 77,
       "coberta": 11
     }
   },
@@ -423,9 +423,9 @@
       "regras_no_menu_completo": 0
     },
     "rastreio_de_continuacoes": {
-      "revisados": 61,
-      "fechados": 51,
-      "estacionados_restantes": 165
+      "revisados": 91,
+      "fechados": 85,
+      "estacionados_restantes": 131
     },
     "rodada_de_dicas": {
       "dicas_novas": 5,

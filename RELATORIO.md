@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **53**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2010**.
-Grupos com veredito de missão (sem prioridade): **1335**.
+Grupos com veredito de missão (sem prioridade): **1369**.
 Conferência: **2373 = 53 + 310 + 2010** (fecha).
 <!-- estado:fim -->
 
@@ -120,14 +120,14 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1335** (`revisado_por_missao`).
-- Prioridade 1: **214**; 2: **82**; 3: **379**; revisado_por_missao: **1335**.
+- Grupos marcados por veredito de missão: **1369** (`revisado_por_missao`).
+- Prioridade 1: **198**; 2: **80**; 3: **363**; revisado_por_missao: **1369**.
 
 | Veredito | Grupos |
 | --- | ---: |
 | sem consequência | 997 |
 | revisado_por_missao | 195 |
-| sem_consequencia | 43 |
+| sem_consequencia | 77 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -144,54 +144,54 @@ muda depois de descontado o roteamento de mensagens.
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
-| Following the River | 29 |
-| Tapeworm | 27 |
+| Following the River | 31 |
+| I Fought the Law | 29 |
+| Tapeworm | 28 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 26 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 25 |
-| I Fought the Law | 24 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
 | Who Wants to Live Forever | 22 |
 | Ghost Town | 21 |
+| Pyramid Song | 21 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
-| Pyramid Song | 20 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
+| Never Fade Away (quest) | 18 |
 | The Damned / You Know My Name | 18 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 17 |
+| Dream On | 17 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 17 |
 | I Walk the Line / Transmission | 17 |
+| The Heist | 16 |
 | Things Done Changed / Who Wants to Live Forever | 16 |
-| Dream On | 15 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
-| Never Fade Away (quest) | 14 |
-| The Heist | 14 |
 | The Hunt | 14 |
+| Where is My Mind? | 14 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 13 |
 | The Information | 13 |
 | The Pickup | 13 |
-| Where is My Mind? | 13 |
+| New Dawn Fades | 12 |
 | Path of Glory | 12 |
 | Queen of the Highway / With a Little Help from My Friends | 12 |
+| Changes | 11 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
 | Love Like Fire / Playing for Time | 11 |
-| New Dawn Fades | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
 | Riders on the Storm | 10 |
 | Rádio Growl | 10 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 10 |
+| All Along the Watchtower | 9 |
 | Heaviest of Hearts | 9 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 9 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 8 |
+| Boat Drinks | 8 |
 | Desperate Measures | 8 |
 | Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
-| All Along the Watchtower | 7 |
-| Boat Drinks | 7 |
 | Cadeia de Brendan | 7 |
-| Changes | 7 |
 | Heroes | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
@@ -209,13 +209,13 @@ muda depois de descontado o roteamento de mensagens.
 | Concrete Cage Trap | 5 |
 | Dazed and Confused / Get It Together | 5 |
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 5 |
+| Happy Together | 5 |
 | Killing In The Name | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Run This Town | 5 |
 | Shot by Both Sides | 5 |
 | Dogtown Saints | 4 |
 | Gig: Talent Academy / Talent Academy | 4 |
-| Happy Together | 4 |
 | Last Caress / Totalimmortal | 4 |
 | No Easy Way Out | 4 |
 | Phantom Liberty (quest) | 4 |
@@ -247,6 +247,7 @@ muda depois de descontado o roteamento de mensagens.
 | Gig: Serious Side Effects | 2 |
 | Gig: Serious Side Effects / Serious Side Effects | 2 |
 | Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On | 2 |
+| Gig: Talent Academy | 2 |
 | Gig: The Man Who Killed Jason Foreman / The Man Who Killed Jason Foreman | 2 |
 | Going-away Party | 2 |
 | Lightning Breaks / Life During Wartime | 2 |
@@ -276,9 +277,13 @@ muda depois de descontado o roteamento de mensagens.
 | Eye for an Eye | 1 |
 | Fifth Column / Gig: Fifth Column | 1 |
 | Fixer, Merc, Soldier, Spy / Gig: Fixer, Merc, Soldier, Spy | 1 |
+| Gig: Bloodsport | 1 |
+| Gig: Dogtown Saints | 1 |
+| Gig: For My Son | 1 |
 | Gig: Monster Hunt / Monster Hunt | 1 |
 | Gig: Nasty Hangover / Nasty Hangover | 1 |
 | Gig: No Fixers / No Fixers | 1 |
+| Gig: Olive Branch | 1 |
 | Gig: Olive Branch / Olive Branch | 1 |
 | Gig: On a Tight Leash / On a Tight Leash | 1 |
 | Gig: Roads to Redemption | 1 |
@@ -287,6 +292,7 @@ muda depois de descontado o roteamento de mensagens.
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
 | Gig: Waiting for Dodger | 1 |
 | Gig: Wakako's Favorite / Wakako's Favorite | 1 |
+| Gig: Woman of La Mancha | 1 |
 | Goodbye, Night City | 1 |
 | Imagine / Meetings Along The Edge / Poem Of The Atoms / Stairway To Heaven | 1 |
 | Jeopardy | 1 |
@@ -359,7 +365,7 @@ Primeiros **100** de **2010** grupos, do maior para o menor risco: primeiro reco
 | 22 | revisado_por_missao | cena | sts_hey_rey_01_03_gustavo.scene.json · `122` | fato lido: rey_01_start_combat |
 | 23 | revisado_por_missao | cena | sts_hey_rey_06_receptionist.scene.json · `203` | fato lido: rey_06_go_to_the_morgue |
 | 24 | 1 | cena | sts_hey_spr_01_padre_fixer_conversation.scene.json · `234` | fato lido: holo_v_calls_padre_end_activate |
-| 25 | 1 | cena | sts_pac_wwd_05_bouncer.scene.json · `6` | fato lido: wwd_05_logan_located |
+| 25 | revisado_por_missao | cena | sts_pac_wwd_05_bouncer.scene.json · `6` | fato lido: wwd_05_logan_located |
 | 26 | revisado_por_missao | cena | sts_std_arr_01_cleaner_new.scene.json · `6` | fato lido: arr_01_techie_fixer_room_talk |
 | 27 | revisado_por_missao | cena | sts_std_arr_01_recepctionist_new.scene.json · `19` | fato lido: arr_01_talk_room |
 | 28 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `478` | fato lido: arr_05_tracking_device |
@@ -382,7 +388,7 @@ Primeiros **100** de **2010** grupos, do maior para o menor risco: primeiro reco
 | 45 | revisado_por_missao | cena | sts_wat_nid_01_hal.scene.json · `67` | fato lido: nid_01_hal_rescued |
 | 46 | revisado_por_missao | cena | sts_wat_nid_01_lizzie.scene.json · `110` | fato lido: nid_01_weak |
 | 47 | revisado_por_missao | cena | sts_wbr_hil_07.scene.json · `178` | fato lido: hil_07_paid |
-| 48 | 1 | cena | sts_wbr_jpn_01_alex.scene.json · `22` | fato lido: jpn_01_know_alex, jpn_01_trunk_open |
+| 48 | revisado_por_missao | cena | sts_wbr_jpn_01_alex.scene.json · `22` | fato lido: jpn_01_know_alex, jpn_01_trunk_open |
 | 49 | revisado_por_missao | cena | sts_wbr_jpn_01_meeting_sergei.scene.json · `8` | fato lido: jpn_01_garage_open, jpn_01_sergei_moves |
 | 50 | revisado_por_missao | cena | sts_wbr_jpn_05_ren_cheng.scene.json · `212` | fato lido: jpn_05_nam_endings |
 | 51 | revisado_por_missao | cena | sts_wbr_jpn_09_netrunner.scene.json · `152` | fato lido: jpn_09_leave_car |
@@ -411,7 +417,7 @@ Primeiros **100** de **2010** grupos, do maior para o menor risco: primeiro reco
 | 74 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2234` | fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done, q201_panam_call |
 | 75 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2264` | fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done, q201_panam_call |
 | 76 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2273` | fato lido: holo_v_calls_victor_end_activate, q201_victor_call |
-| 77 | 1 | cena | q201_06_cabin_day_8_to_29.scene.json · `2407` | fato lido: q201_mirror_on |
+| 77 | revisado_por_missao | cena | q201_06_cabin_day_8_to_29.scene.json · `2407` | fato lido: q201_mirror_on |
 | 78 | 1 | cena | q201_08_cabin_day_30_takemura.scene.json · `154` | fato lido: q201_earth |
 | 79 | revisado_por_missao | cena | q203_04_delamain.scene.json · `120` | fato lido: q203_fact_begin_emmerick_texting |
 | 80 | revisado_por_missao | cena | q203_04_delamain.scene.json · `44` | fato lido: q203_v_departs_with_delamain |
@@ -520,7 +526,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 675 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 641 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -639,3 +645,5 @@ A varredura de cenas em lote fechou 33 grupos por convergência verificada ou co
 No epílogo Where is My Mind?, o menu 154 da cena q201_08_cabin_day_30_takemura continua aberto para inclusão de aviso neutro. Suas opções escrevem q201_ice e q201_earth, e a segunda é lida pela fase final do jogo. O menu usa IDs diferentes da variante já destacada.
 
 A mesma revisão fechou mais 9 menus de conversa, calibração e apresentação. O saldo após o lote é de 165 grupos.
+
+O lote seguinte fechou 34 grupos após cruzar caminhos da cena e da fase, incluindo adiamentos recuperáveis e rotas de transporte. O saldo após o lote é de 131 grupos.
