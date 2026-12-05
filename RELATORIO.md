@@ -675,3 +675,5 @@ Entre os pontos ainda aguardando regra estão Boat Drinks, menu 11, com recusa l
 Os vereditos, os IDs e as âncoras bilíngues estão no [rastreio de continuações](estacionados-continuacoes.csv). A exclusividade foi verificada no índice de opções, incluindo as duas variantes esperadas da conversa com Jago. Raymond Chandler Evening depende da visibilidade de uma âncora condicional.
 
 Foram confirmados 14 candidatos a destaque e 2 para aviso neutro. A análise também registrou 23 diferenças locais, objetivos opcionais, custos ou recompensas comuns. 3 grupos ainda exigem evidência de resultado e um SMS foi movido para fora do escopo. Permanecem 42 grupos estacionados.
+
+Dos três casos antes inconclusivos, a oferta de Fred ficou classificada como condição de pagamento comum: ouvir a proposta dá acesso à escolha posterior, e o prêmio da vitória continua o mesmo. Em Heroes, o registro mantém o prêmio sem detalhar as concessões. Em Every Breath You Take, o socket vazio da opção de silêncio exige observação em jogo. Restam dois casos sem resultado completo e 42 grupos estacionados. [Guia da luta](https://www.powerpyx.com/cyberpunk-2077-beat-on-the-brat-walkthrough/)

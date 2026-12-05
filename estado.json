@@ -438,11 +438,11 @@
         "objetivo_opcional": 1,
         "custo_comum": 7,
         "candidata_neutra": 2,
-        "aguardando": 3,
+        "aguardando": 2,
         "candidata": 14,
         "fora_do_escopo": 1,
         "efeito_temporario": 1,
-        "recompensa_comum": 2
+        "recompensa_comum": 3
       },
       "grupos_com_ancora_bilingue": 16,
       "somente_ancora_condicional": 1,
