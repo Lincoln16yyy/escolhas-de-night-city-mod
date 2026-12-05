@@ -602,3 +602,5 @@ Histograma a–e: a = 0, b = 2, c = 130, d = 2, e = 89.
 O diagnóstico registra efeitos por ID e leitores em recursos exportados. Referências literais nos binários de scripts e TweakDB são registradas sem atribuir um leitor. A busca estática não resolve referências dinâmicas ou hash sem nome. As âncoras propostas são pares exclusivos no índice e precisam de validação da regra e das variantes antes de uso.
 
 [Diagnóstico por grupo](estacionados-diagnostico.csv) · [Candidatas e âncoras propostas](estacionados-candidatas.csv)
+
+A verificação por texto de execução em PT-BR e EN confirmou pares exclusivos em 106 candidatas. 10 dependem de âncora condicional. Em 26 candidatas, a exclusividade segue sem comprovação. A comparação com regras de legenda existentes usou a oferta completa do menu e não cobre marcadores de objetivos ou regras em etapas anteriores. [Verificação de âncoras](estacionados-ancoras.csv)

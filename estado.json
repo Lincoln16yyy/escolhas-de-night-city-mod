@@ -411,6 +411,15 @@
     "candidatas": 132,
     "com_ancora_proposta": 26,
     "dicas_novas": 0,
-    "estacionados": 221
+    "estacionados": 221,
+    "verificacao_de_ancoras": {
+      "por_resultado": {
+        "exclusiva nos dois idiomas": 106,
+        "par não confirmado nos dois idiomas": 25,
+        "sem par proposto": 1
+      },
+      "somente_ancora_condicional": 10,
+      "regras_no_menu_completo": 0
+    }
   }
 }
