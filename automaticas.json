@@ -762,5 +762,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_fiona.scene.json",
+    "grupo": 24,
+    "nivel": 1,
+    "id_opcao": "2746229724919812100",
+    "id_ancora": "2746233088986501120",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

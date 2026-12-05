@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **52**.
+Grupos com nova dica automática: **53**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **2011**.
+Grupos em `pendentes.csv`: **2010**.
 Grupos com veredito de missão (sem prioridade): **1290**.
-Conferência: **2373 = 52 + 310 + 2011** (fecha).
+Conferência: **2373 = 53 + 310 + 2010** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1290** (`revisado_por_missao`).
-- Prioridade 1: **228**; 2: **86**; 3: **407**; revisado_por_missao: **1290**.
+- Prioridade 1: **227**; 2: **86**; 3: **407**; revisado_por_missao: **1290**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -329,7 +329,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **2011** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **2010** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -518,7 +518,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 721 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 720 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -624,3 +624,9 @@ O menu 1287 agora destaca a continuação para a cabana, em PT-BR e EN. A varian
 Em The Hunt, o menu 198 diferencia a tentativa de acesso direto ao computador e a busca da senha. A tentativa direta depende de condição de atributo. Em Every Breath You Take, o menu 53 diferencia combate imediato, mas a análise não confirmou desbloqueio de conteúdo de nível 1 ou 2 depois dessa escolha. Ambos seguem estacionados.
 
 Restam 211 grupos estacionados. A nova dica ainda aguarda teste em jogo.
+
+## Talent Academy — abertura da negociação
+
+O destaque do menu 24 leva ao menu 1440 e mantém abertas as propostas posteriores. A alternativa grava a recusa no nó 994, com leitores nas fases posteriores da academia e do estádio. O destaque preserva a possibilidade de negociar, deixando a escolha final com o jogador.
+
+A rodada acumulou 5 dicas pendentes de teste em jogo. Restam 210 grupos estacionados.

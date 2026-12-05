@@ -147,6 +147,17 @@ private func EDNC_KeepUniqueItem(choices: array<String>, text: String) -> String
         return "  ·  Mantém a cena opcional disponível.";
       }
       break;
+    // sts_ep1_13_fiona, nó 24.
+    case 64398561997ul:
+      if HasChoice(choices, 40495977541ul) {
+        return "  ·  Keeps the negotiation available.";
+      }
+      break;
+    case 72055096782ul:
+      if HasChoice(choices, 56136056456ul) {
+        return "  ·  Mantém a negociação disponível.";
+      }
+      break;
   }
   return "";
 }
