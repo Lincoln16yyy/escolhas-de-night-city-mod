@@ -20,5 +20,16 @@
     "personalizacao": "MenuScenario_CharacterCustomizationMirror"
   },
   "regra_de_conversa": "As opções podem retornar ao menu ou seguir pela mesma entrada do próximo nó. Uma saída sem destino verificável exige revisão.",
-  "regra_de_fatos": "Admitem-se marcadores de atendimento exclusivamente locais à cena do vendedor, sem leitura por missão ou por outra cena. Os demais fatos exigem revisão."
+  "regra_de_fatos": "Admitem-se marcadores de atendimento exclusivamente locais à cena do vendedor, sem leitura por missão ou por outra cena. Os demais fatos exigem revisão.",
+  "acoes_cosmeticas_verificaveis": [
+    "tom ou resposta de mensagem",
+    "decoração",
+    "reprodução de música",
+    "presente cosmético",
+    "abrir painéis",
+    "animação",
+    "câmera",
+    "áudio"
+  ],
+  "regra_cosmetica": "A ação precisa ser demonstrada no índice ou grafo. Fatos com leitores e itens exigem verificar o alvo e o efeito. A descrição ou o nome da ação não basta."
 }

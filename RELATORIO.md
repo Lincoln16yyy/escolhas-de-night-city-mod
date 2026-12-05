@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1273**.
+Grupos com veredito de missão (sem prioridade): **1281**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,13 +120,13 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1273** (`revisado_por_missao`).
-- Prioridade 1: **237**; 2: **87**; 3: **418**; revisado_por_missao: **1273**.
+- Grupos marcados por veredito de missão: **1281** (`revisado_por_missao`).
+- Prioridade 1: **232**; 2: **87**; 3: **415**; revisado_por_missao: **1281**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 990 |
-| revisado_por_missao | 194 |
+| sem consequência | 997 |
+| revisado_por_missao | 195 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -138,7 +138,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 183 |
+| Cena sem código de missão | 186 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
@@ -152,6 +152,7 @@ muda depois de descontado o roteamento de mensagens.
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
+| Following the River | 18 |
 | The Damned / You Know My Name | 18 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 17 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 17 |
@@ -161,7 +162,6 @@ muda depois de descontado o roteamento de mensagens.
 | Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | Dream On | 14 |
-| Following the River | 14 |
 | The Hunt | 14 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 13 |
 | The Information | 13 |
@@ -201,6 +201,7 @@ muda depois de descontado o roteamento de mensagens.
 | The Prophet's Song | 6 |
 | The Rescue / The Ride / The Ripperdoc | 6 |
 | Balls to the Wall | 5 |
+| Boat Drinks | 5 |
 | Concrete Cage Trap | 5 |
 | Dazed and Confused / Get It Together | 5 |
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 5 |
@@ -209,7 +210,6 @@ muda depois de descontado o roteamento de mensagens.
 | Rota de Songbird em Phantom Liberty | 5 |
 | Run This Town | 5 |
 | Shot by Both Sides | 5 |
-| Boat Drinks | 4 |
 | Dogtown Saints | 4 |
 | Gig: Talent Academy / Talent Academy | 4 |
 | Happy Together | 4 |
@@ -514,7 +514,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 742 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 734 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

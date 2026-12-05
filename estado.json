@@ -383,5 +383,17 @@
       "9308ee3da395"
     ],
     "fechadas_automaticamente": 5
+  },
+  "passada_unica": {
+    "grupos_iniciais": 734,
+    "grupos_catalogo": 224,
+    "grupos_fora": 510,
+    "familias_triadas_antes": 85,
+    "lotes": 1,
+    "familias_restantes": 31,
+    "por_resultado": {
+      "fora_do_escopo": 510,
+      "estacionada": 193
+    }
   }
 }

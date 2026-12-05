@@ -1,1284 +1,516 @@
 # Issues futuras
 
-Blocos prontos para virar issue, um por missão, com os grupos que
-continuam em `pendentes.csv` sem dica automática nem veredito de
-missão. Cada bloco traz o motivo registrado e o que precisa ser
-verificado antes de qualquer dica.
-
-## fora de missão: cenas sem código
-
-- **Título sugerido:** fora de missão: cenas sem código: revisar 1279 grupos sem consequência comprovada
-- **Grupos:** 1279 (cena 1261, sms 18)
-- **Prioridades:** 1: 366, 2: 177, 3: 736.
-- **Motivos:**
-  - 736 · continuação ou evidência incompleta
-  - 177 · diário: diario
-  - 18 · item
-  - 14 · recompensa
-  - 9 · fato lido: player_drunk
-  - 7 · item; fato lido: q306_launchpad_retreated_scenario
-  - 6 · recompensa; fato lido: joss_default_on, sq021_done, sq021_finale_time_unpause (+1)
-  - 4 · fato lido: cyberspace_on
-  - 4 · fato lido: holo_judy_calls_v_end_activate, holo_judy_calls_v_end_done
-  - 4 · fato lido: holo_v_calls_joss_end_activate
-  - 4 · fato lido: q000_vr_custom_savelock
-  - 4 · fato lido: q105_03_knows_about_tom
-  - 4 · fato lido: sa_ep1_117_toggledoff_force, sa_ep1_courier_force_despawn_and_block
-  - 4 · fato lido: sq030_rom_ext_abuela_counter
-  - 3 · fato lido: holo_kerry_calls_v_end_activate
-  - 3 · fato lido: joss_default_on
-  - 3 · fato lido: sq029_partner4_romantic
-  - 3 · item/recompensa
-  - 2 · fato lido: audio_songbird_calls_v_end_activate, holo_songbird_calls_v_end_done
-  - 2 · fato lido: ep1_airdrop_pause, q304_03_songbird_walking_spline
-  - 2 · fato lido: glossary_cyberspace
-  - 2 · fato lido: holo_mr_hands_calls_v_end_activate, holo_mr_hands_calls_v_end_done, holo_v_calls_mr_hands_end_activate (+1)
-  - 2 · fato lido: holo_reed_calls_v_end_activate, holo_reed_calls_v_end_done
-  - 2 · fato lido: holo_v_calls_chang_hoon_nam_end_activate, holo_v_calls_chang_hoon_nam_end_done, q305_chang_return_call (+2)
-  - 2 · fato lido: holo_v_calls_elizabeth_end_activate
-  - 2 · fato lido: holo_v_calls_hanako_end_activate
-  - 2 · fato lido: holo_v_calls_hanako_start_activate, holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done (+2)
-  - 2 · fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done
-  - 2 · fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done, q201_panam_call
-  - 2 · fato lido: holo_v_calls_reed_end_activate, holo_v_calls_reed_end_done
-  - 2 · fato lido: holo_v_calls_river_end_activate
-  - 2 · fato lido: holo_v_calls_sandra_dorsett_end_activate, holo_v_calls_sandra_dorsett_end_done, q305_check_other_netrunners (+2)
-  - 2 · fato lido: mq033_vic_dialogue_off
-  - 2 · fato lido: q000_jackie_char_entry
-  - 2 · fato lido: q105_01_door_open
-  - 2 · fato lido: q105_06a_wait
-  - 2 · fato lido: q105_dollhouse_hostile
-  - 2 · fato lido: q105_dollhouse_investigation_active
-  - 2 · fato lido: q105_dollhouse_room_6, q105_dollhouse_room_9
-  - 2 · fato lido: q105_dollhouse_tom
-  - 2 · fato lido: q112_rec_corrupt, q112_rec_trucks
-  - 2 · fato lido: q303_johnny_tree_talk_done, radio_on
-  - 2 · fato lido: q304_06_netrunners_car_parked_front
-  - 2 · fato lido: q304_07_kill_disguise
-  - 2 · fato lido: q306_finale_deal_done
-  - 2 · fato lido: sq017_kerry_kiss
-  - 2 · fato lido: sq021_sobchak_friend
-  - 2 · fato lido: sq021_sobchak_friend, sq029_river_lover
-  - 2 · fato lido: sq023_joshua_doubting
-  - 2 · fato lido: sq026_05a_combat_start_judy, sq026_05a_combat_start_woodman
-  - 2 · fato lido: sq027_declared_together
-  - 2 · fato lido: sq029_river_had_sex
-  - 2 · fato lido: sq029_river_knows_johnny
-  - 2 · fato lido: tv_on
-  - 1 · fato lido: #sq024_01a_claire_anim_done, sq024_claire_met
-  - 1 · fato lido: air_traffic_off, sq011_nancy_pulitzer
-  - 1 · fato lido: air_traffic_off, sq011_nancy_pulitzer, sq011_patricia_combat_path (+4)
-  - 1 · fato lido: air_traffic_off, sq031_cool_metal_fire_start
-  - 1 · fato lido: air_traffic_off, totentanz_dancefloor_on
-  - 1 · fato lido: audio_officer_daniels_calls_v_start_activate, courier_outro_call_with_daniels_active, sa_ep1_courier_outro_daniels_talk_triggered (+1)
-  - 1 · fato lido: audio_songbird_calls_v_end_activate, holo_songbird_calls_v_end_done, sb_talk_active
-  - 1 · fato lido: av_traffic_kurts_av_variant_enabled, codex_slider, q303_03_baron_done
-  - 1 · fato lido: codex_alex, q303_johnny_tree_talk_done, radio_on
-  - 1 · fato lido: codex_farida, q304_farida_started_secured
-  - 1 · fato lido: delamain_briefing_talk
-  - 1 · fato lido: delamain_briefing_talk, delamain_main_screen_talk, delamain_receptionist_talk (+1)
-  - 1 · fato lido: delamain_default_on, sq025_delamain_default
-  - 1 · fato lido: disable_combat_events, sa_ep1_courier_muamar_intro_scene_finished
-  - 1 · fato lido: disable_tutorials
-  - 1 · fato lido: glossary_night_corp
-  - 1 · fato lido: holo_coach_calls_v_start_activate
-  - 1 · fato lido: holo_delamain_deep_vehicle_talk, sq025_deep_done
-  - 1 · fato lido: holo_judy_calls_v_end_activate, holo_judy_calls_v_end_done, holo_judy_calls_v_start_activate (+4)
-  - 1 · fato lido: holo_judy_calls_v_start_activate, holo_judy_calls_v_start_done
-  - 1 · fato lido: holo_mr_stud_calls_v_end_activate
-  - 1 · fato lido: holo_muamar_calls_v_end_activate
-  - 1 · fato lido: holo_panam_calls_v_end_activate, holo_panam_calls_v_end_done
-  - 1 · fato lido: holo_panam_calls_v_end_activate, holo_panam_calls_v_end_done, holo_v_calls_panam_end_activate (+1)
-  - 1 · fato lido: holo_river_calls_v_end_activate, holo_river_calls_v_end_done
-  - 1 · fato lido: holo_rogue_calls_v_end_activate, holo_v_calls_rogue_end_activate
-  - 1 · fato lido: holo_songbird_calls_v_end_activate, holo_songbird_calls_v_end_done, q301_hook_pulse (+1)
-  - 1 · fato lido: holo_takemura_calls_v_end_activate, holo_takemura_calls_v_end_done
-  - 1 · fato lido: holo_v_calls_alex_end_activate, q304_trasmitter_04_done
-  - 1 · fato lido: holo_v_calls_chang_hoon_nam_end_activate, holo_v_calls_chang_hoon_nam_end_done, q305_chang_available (+2)
-  - 1 · fato lido: holo_v_calls_delamain_end_activate
-  - 1 · fato lido: holo_v_calls_delamain_end_activate, holo_v_calls_delamain_start_activate
-  - 1 · fato lido: holo_v_calls_evelyn_end_activate
-  - 1 · fato lido: holo_v_calls_jackie_end_activate
-  - 1 · fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done
-  - 1 · fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done, judy_dd_holocall
-  - 1 · fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done, q105_04a_judy_called
-  - 1 · fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done, q201_judy_call
-  - 1 · fato lido: holo_v_calls_judy_start_activate, holo_v_calls_kerry_start_activate, holo_v_calls_panam_start_activate (+5)
-  - 1 · fato lido: holo_v_calls_kerry_end_activate
-  - 1 · fato lido: holo_v_calls_kerry_end_activate, q201_kerry_call
-  - 1 · fato lido: holo_v_calls_mama_welles_end_activate
-  - 1 · fato lido: holo_v_calls_misty_end_activate, jackie_default_on
-  - 1 · fato lido: holo_v_calls_mitch_end_activate
-  - 1 · fato lido: holo_v_calls_mr_hands_end_activate, holo_v_calls_mr_hands_end_done
-  - 1 · fato lido: holo_v_calls_nix_end_activate, q305_check_other_netrunners, q305_nix_return_call (+1)
-  - 1 · fato lido: holo_v_calls_nix_end_activate, q305_netruners_objective_force_update, q305_other_netruners_objective_force_update
-  - 1 · fato lido: holo_v_calls_river_end_activate, q201_river_call
-  - 1 · fato lido: holo_v_calls_rogue_end_activate
-  - 1 · fato lido: holo_v_calls_saul_end_activate, saul_dd_in_call
-  - 1 · fato lido: holo_v_calls_stephen_start_activate, radio_on, sq011_deactivate_kerry_clues (+2)
-  - 1 · fato lido: holo_v_calls_takemura_end_activate, q112_wakako_drive_talked
-  - 1 · fato lido: holo_v_calls_victor_end_activate, mq033_vic_dialogue_off
-  - 1 · fato lido: holo_v_calls_victor_end_activate, q201_victor_call
-  - 1 · fato lido: holo_v_calls_wakako_end_activate, q105_06d_fixer_package, q105_wakako_holocall_active (+3)
-  - 1 · fato lido: holo_victor_calls_v_end_activate, holo_victor_calls_v_end_done
-  - 1 · fato lido: holo_wakako_calls_v_end_activate, holo_wakako_calls_v_end_done
-  - 1 · fato lido: judy_default_on, kerry_default_on, panam_default_on (+2)
-  - 1 · fato lido: judys_apartment_exploration, radio_on
-  - 1 · fato lido: mq000_hairdresser_used
-  - 1 · fato lido: mq014_roundabout
-  - 1 · fato lido: mq017_kirk_briefing_ended
-  - 1 · fato lido: mq032_monk1_met
-  - 1 · fato lido: mq033_minor_grafitti_cups_reward, mq033_minor_grafitti_pentacles_reward, mq033_minor_grafitti_reward_choose (+2)
-  - 1 · fato lido: mq303_blueline_gangers, mq303_combat_started, mq303_gangers_left_actors (+1)
-  - 1 · fato lido: mq303_fail_shank_knows
-  - 1 · fato lido: mq303_failed
-  - 1 · fato lido: mq303_tool_freed
-  - 1 · fato lido: mq303_tool_kissed
-  - 1 · fato lido: mws_jim_done
-  - 1 · fato lido: q000_kid_start_waitress
-  - 1 · fato lido: q000_vr_custom_savelock, q000_vr_tutorial_gyro_started, q000_vr_tutorial_skipped
-  - 1 · fato lido: q001_wakako_reward_given
-  - 1 · fato lido: q003_anthony_intimidated
-  - 1 · fato lido: q003_maelstrom_first
-  - 1 · fato lido: q003_sold_signatures
-  - 1 · fato lido: q004_render_mode
-  - 1 · fato lido: q101_08_takemura_hmm
-  - 1 · fato lido: q104_done, q104_haru_interrogated
-  - 1 · fato lido: q104_owner_told_about_anders
-  - 1 · fato lido: q104_plant_surpressed_safe
-  - 1 · fato lido: q105_02_judy_promise
-  - 1 · fato lido: q105_03_knows_about_tom, q105_dollhouse_tom
-  - 1 · fato lido: q105_03c_deal_netrunner
-  - 1 · fato lido: q105_03c_woodman_failed, q105_03c_woodman_succeeded, q105_woodman_fight_engaged
-  - 1 · fato lido: q105_05_fingers_clear
-  - 1 · fato lido: q105_06c_contact_fixer, q105_06c_look_dealer, q105_06c_visit_shop
-  - 1 · fato lido: q105_06d_fixer_package, q105_wakako_holocall_active, wakako_default_on (+1)
-  - 1 · fato lido: q105_blackmarket_braindance_found
-  - 1 · fato lido: q105_testdef_dollhouse_male
-  - 1 · fato lido: q108_13_atlantis_rogue_known_backroom
-  - 1 · fato lido: q110_02_camera_scan_start
-  - 1 · fato lido: q110_brigitte_char_entry, voodoo_queen_default_on
-  - 1 · fato lido: q110_butcher_shop_done
-  - 1 · fato lido: q110_done
-  - 1 · fato lido: q110_var_agent_noticed
-  - 1 · fato lido: q112_01_market_sec_room_start
-  - 1 · fato lido: q112_combatdebug
-  - 1 · fato lido: q112_jump_to_takemura_scene, q112_rec_drive_together
-  - 1 · fato lido: q112_market_second_part, q112_market_security
-  - 1 · fato lido: q112_market_upstairs
-  - 1 · fato lido: q112_rec_in_progress
-  - 1 · fato lido: q112_rec_in_progress, q112_rec_trucks
-  - 1 · fato lido: q112_reconnaissance_done, q112_skip_reconnaissance
-  - 1 · fato lido: q112_safehouse_combat_test
-  - 1 · fato lido: q112_setup_01_market, q112_setup_02_rec, q112_setup_03_infiltration
-  - 1 · fato lido: q112_setup_04_parade_start, q112_setup_05_parade_boss, q112_setup_06_parade_abduction (+1)
-  - 1 · fato lido: q112_setup_skip_abduction
-  - 1 · fato lido: q112_skip_reconnaissance
-  - 1 · fato lido: q112_takemura_dead
-  - 1 · fato lido: q112_wakako_drive
-  - 1 · fato lido: q113_atrium_takemura_stealth
-  - 1 · fato lido: q114_kill_panzer_scene
-  - 1 · fato lido: q115_rogue_put_gun_down
-  - 1 · fato lido: q201_earth
-  - 1 · fato lido: q201_mirror_on
-  - 1 · fato lido: q203_fact_begin_emmerick_texting
-  - 1 · fato lido: q203_v_departs_with_delamain
-  - 1 · fato lido: q204_02_sad_words
-  - 1 · fato lido: q303_02_v_disarmed_alex
-  - 1 · fato lido: q303_lizzy_start
-  - 1 · fato lido: q303_lobby_combat_provoked_tech_guy
-  - 1 · fato lido: q303_vdb_combat_with_intro_guards, q303_vdb_reed_audio_call_active
-  - 1 · fato lido: q304_car_hack
-  - 1 · fato lido: q304_outfit_time
-  - 1 · fato lido: q305_carol_available, q305_carol_return_call
-  - 1 · fato lido: q305_check_other_netrunners, q305_nix_return_call, q305_other_netruners_objective_force_update
-  - 1 · fato lido: q305_haunted_weapon_commentary_01, q305_haunted_weapon_random_whisper_01
-  - 1 · fato lido: q305_sandra_cool_line_used
-  - 1 · fato lido: q305_use_smoke_granade
-  - 1 · fato lido: q306_01_diagnostics
-  - 1 · fato lido: q306_fail_cell_busted
-  - 1 · fato lido: radio_on, sq021_briefing_harris_done
-  - 1 · fato lido: radio_on, sq032_sickness_glitch, sq032_sickness_headache
-  - 1 · fato lido: rogue_default_on
-  - 1 · fato lido: sq006_fact_begin_tour
-  - 1 · fato lido: sq006_fact_elizabeth_smoking
-  - 1 · fato lido: sq011_talk_later_denny
-  - 1 · fato lido: sq012_fact_holt_killed_mayor
-  - 1 · fato lido: sq012_fact_move_limo
-  - 1 · fato lido: sq012_fact_sex_shop_remove_weapon_restriction
-  - 1 · fato lido: sq012_fact_warn_river
-  - 1 · fato lido: sq012_river_met
-  - 1 · fato lido: sq012_river_reached_market_spot
-  - 1 · fato lido: sq017_backstage_reached
-  - 1 · fato lido: sq017_us_cracks_char_entry
-  - 1 · fato lido: sq021_limo_after_chase, sq023_hook_choice_1
-  - 1 · fato lido: sq023_joshua_introduced
-  - 1 · fato lido: sq023_quest_time_ends
-  - 1 · fato lido: sq023_restaurant_scene_on
-  - 1 · fato lido: sq024_big_use_v_car
-  - 1 · fato lido: sq024_city_race_accepted_ride_back
-  - 1 · fato lido: sq024_city_use_v_car
-  - 1 · fato lido: sq024_claire_met
-  - 1 · fato lido: sq024_drive_with_claire_end
-  - 1 · fato lido: sq024_sd_v_car
-  - 1 · fato lido: sq026_artichoke_pizza, sq026_pepperoni_pizza, sq026_tuna_pizza
-  - 1 · fato lido: sq027_panam_lover
-  - 1 · fato lido: sq027_prep_bob_mitch_override, sq027_prep_carol_override, sq027_prep_teddy_cassidy_override (+1)
-  - 1 · fato lido: sq028_decided_to_demo_with_kerry
-  - 1 · fato lido: sq028_kerry_dislike, sq028_kerry_relationship
-  - 1 · fato lido: sq028_kerry_sex
-  - 1 · fato lido: sq028_kerry_vinyl
-  - 1 · fato lido: sq028_taxi_together
-  - 1 · fato lido: sq029_rom_ext_v_chose_1, sq029_rom_ext_v_chose_2
-  - 1 · fato lido: sq029_v_chooses_corpo
-  - 1 · fato lido: sq029_v_chooses_nomad
-  - 1 · fato lido: sq029_v_chooses_sk
-  - 1 · fato lido: sq030_11_romance
-  - 1 · fato lido: sq030_refused_dive
-  - 1 · fato lido: sq032_johnny_friend
-  - 1 · fato lido: sq032_sickness_glitch
-  - 1 · fato lido: totentanz_dancefloor_on
-  - 1 · fato lido: wakako_default_on
-  - 1 · fato lido: wst_ep1_06_hasan_scene_finished
-  - 1 · fato lido: wst_ep1_11_hotdog_finished
-  - 1 · fato lido: wst_ep1_11_ncpd_finished
-  - 1 · fato lido: wst_ep1_11_ncpd_start
-  - 1 · item; fato lido: air_traffic_off, q115_rogue_in_av, q115_terminate_mirror_scene
-  - 1 · item; fato lido: air_traffic_off, sq011_dumdum_dead, sq011_nancy_pulitzer (+5)
-  - 1 · item; fato lido: bls_ina_se1_clothingshop_01_default_on, bls_ina_se1_foodshop_02_default_on, sq029_ar_kids_won
-  - 1 · item; fato lido: cyberspace_on, johnny_on
-  - 1 · item; fato lido: q105_blackmarket_braindance_found
-  - 1 · item; fato lido: q306_alex_coin_given
-  - 1 · item; fato lido: sq017_ticket_checked
-  - 1 · item; fato lido: sq018_03_ball_ofrenda, sq018_03_belt_ofrenda, sq018_03_book_ofrenda (+1)
-  - 1 · item; fato lido: sq023_bill_killed, sq023_chase_sts_forbidden, sq023_quest_time_ends
-  - 1 · item; fato lido: sq030_gameplay_lock_on, sq030_sex_done
-  - 1 · item; fato lido: sq030_sex_done
-  - 1 · recompensa; fato lido: bob_default_on, mitch_default_on, sq027_mitch_busy
-  - 1 · recompensa; fato lido: encoded_shard_tutorial, q003_01_corpo_takejob, q003_militech_refused
-  - 1 · recompensa; fato lido: grenade_inventory_tutorial, q000_vr_custom_savelock
-  - 1 · recompensa; fato lido: judy_default_on, judys_apartment_intercom
-  - 1 · recompensa; fato lido: q003_brick_dead, q003_brick_saved
-  - 1 · recompensa; fato lido: q110_placide_char_entry
-  - 1 · recompensa; fato lido: q112_00c_wakako_dialogue_01, q112_wakako_active, wakako_default_on (+1)
-  - 1 · recompensa; fato lido: sq012_fact_holt_killed_mayor
-  - 1 · recompensa; fato lido: sq017_backstage_usc_savelock, sq017_us_cracks_char_entry
-  - 1 · recompensa; fato lido: sq021_after_lab_time, yawen_packard_default_on
-  - 1 · recompensa; fato lido: sq027_04_reward
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: open_world/vendors
-
-- **Título sugerido:** fora de missão: open_world/vendors: revisar 141 grupos sem consequência comprovada
-- **Grupos:** 141 (cena 141)
-- **Prioridades:** 1: 17, 2: 1, 3: 123.
-- **Motivos:**
-  - 123 · continuação ou evidência incompleta
-  - 4 · fato lido: wat_kab_04_drinking_active
-  - 2 · item; fato lido: q001_wilson_shop_tutorial_seen
-  - 1 · diário: diario
-  - 1 · fato lido: codex_yoko, q001_vendor_tbug_line_active
-  - 1 · fato lido: dtn_02_find
-  - 1 · fato lido: holo_v_calls_pepe_end_activate
-  - 1 · fato lido: kab_ripperdoc_02_ripperdoc_exposed, wat_kab_ripperdoc_02_default_on
-  - 1 · fato lido: mq025_quest_started
-  - 1 · fato lido: q004_meet_evelyn_scene
-  - 1 · fato lido: q305_yoko_despawn_block
-  - 1 · fato lido: sts_wat_kab_08_dave_located, sts_wat_kab_08_npc_persuaded
-  - 1 · item; fato lido: lch_05_alarm, lch_05_blackmaill, lch_05_have_eye (+1)
-  - 1 · item; fato lido: q305_yoko_despawn_block
-  - 1 · recompensa
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## I Really Want to Stay at Your House
-
-- **Título sugerido:** I Really Want to Stay at Your House: revisar 90 grupos sem consequência comprovada
-- **Grupos:** 90 (cena 70, sms 20)
-- **Prioridades:** 1: 21, 2: 5, 3: 64.
-- **Motivos:**
-  - 64 · continuação ou evidência incompleta
-  - 8 · fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3)
-  - 8 · fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4)
-  - 5 · diário: diario
-  - 1 · fato lido: mq055_car_01, mq055_car_02, mq055_car_03 (+1)
-  - 1 · fato lido: mq055_deliver_judy, mq055_deliver_kerry, mq055_deliver_panam
-  - 1 · fato lido: mq055_flowers_blue, mq055_flowers_pink
-  - 1 · fato lido: mq055_note_generic, mq055_note_judy, mq055_note_kerry (+2)
-  - 1 · fato lido: tv_on
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: open_world/scenes
-
-- **Título sugerido:** fora de missão: open_world/scenes: revisar 50 grupos sem consequência comprovada
-- **Grupos:** 50 (cena 50)
-- **Prioridades:** 1: 33, 3: 17.
-- **Motivos:**
-  - 29 · item
-  - 17 · continuação ou evidência incompleta
-  - 3 · fato lido: player_drunk
-  - 1 · fato lido: hil_06_car
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Who Wants to Live Forever
-
-- **Título sugerido:** Who Wants to Live Forever: revisar 42 grupos sem consequência comprovada
-- **Grupos:** 42 (cena 42)
-- **Prioridades:** 1: 6, 2: 7, 3: 29.
-- **Motivos:**
-  - 29 · continuação ou evidência incompleta
-  - 7 · diário: diario
-  - 2 · fato lido: holo_v_calls_river_end_activate
-  - 1 · fato lido: holo_reed_calls_v_end_activate, holo_reed_calls_v_end_done, holo_v_calls_reed_end_activate (+2)
-  - 1 · fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done
-  - 1 · fato lido: holo_v_calls_kerry_end_activate
-  - 1 · fato lido: holo_v_calls_victor_end_activate
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Lucretia My Reflection
-
-- **Título sugerido:** Lucretia My Reflection: revisar 40 grupos sem consequência comprovada
-- **Grupos:** 40 (cena 40)
-- **Prioridades:** 1: 15, 2: 5, 3: 20.
-- **Motivos:**
-  - 20 · continuação ou evidência incompleta
-  - 5 · diário: diario
-  - 4 · fato lido: ep1_side_content, myers_default, q302_04_caliente (+4)
-  - 4 · fato lido: q302_ronald_messages_enabled
-  - 1 · fato lido: 01_escape_the_cz_bottom_crashsite_patroles, q302_chase_delay_patrols, q302_chase_player_mounted (+8)
-  - 1 · fato lido: audio_songbird_calls_v_end_activate, audio_songbird_calls_v_start_activate, holo_songbird_calls_v_end_done (+1)
-  - 1 · fato lido: q302_04_clear_for_hands, q302_jacob_airdrop_text
-  - 1 · fato lido: q302_06a_player_car_secured
-  - 1 · fato lido: q302_oath_pledged
-  - 1 · fato lido: q302_reed_interrogation_fail
-  - 1 · fato lido: q302_squat_scene_end
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Tapeworm
-
-- **Título sugerido:** Tapeworm: revisar 34 grupos sem consequência comprovada
-- **Grupos:** 34 (cena 34)
-- **Prioridades:** 1: 3, 2: 15, 3: 16.
-- **Motivos:**
-  - 16 · continuação ou evidência incompleta
-  - 15 · diário: diario
-  - 3 · fato lido: glossary_mikoshi
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## The Information
-
-- **Título sugerido:** The Information: revisar 30 grupos sem consequência comprovada
-- **Grupos:** 30 (cena 30)
-- **Prioridades:** 1: 9, 2: 5, 3: 16.
-- **Motivos:**
-  - 16 · continuação ou evidência incompleta
-  - 5 · diário: diario
-  - 2 · fato lido: q004_nightclub_accessed, q004_nightclub_entered
-  - 1 · fato lido: dex_default_on, holo_v_calls_dex_end_activate
-  - 1 · fato lido: holo_panam_calls_v_end_activate, holo_panam_calls_v_end_done, holo_v_calls_panam_end_activate (+1)
-  - 1 · fato lido: player_drunk
-  - 1 · fato lido: q004_bd_tutorial_skipped
-  - 1 · fato lido: q004_evelyn_char_entry, q004_evelyn_ended_walk, q004_saburo_char_entry (+1)
-  - 1 · fato lido: sq004_panam_wait_raffencamp
-  - 1 · recompensa; fato lido: evelyn_default_on
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Ghost Town
-
-- **Título sugerido:** Ghost Town: revisar 27 grupos sem consequência comprovada
-- **Grupos:** 27 (cena 27)
-- **Prioridades:** 1: 5, 2: 2, 3: 20.
-- **Motivos:**
-  - 20 · continuação ou evidência incompleta
-  - 3 · fato lido: q103_kill_quest
-  - 2 · diário: diario
-  - 1 · fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done
-  - 1 · fato lido: q103_panam_met
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## The Heist
-
-- **Título sugerido:** The Heist: revisar 18 grupos sem consequência comprovada
-- **Grupos:** 18 (cena 18)
-- **Prioridades:** 1: 4, 2: 2, 3: 12.
-- **Motivos:**
-  - 12 · continuação ou evidência incompleta
-  - 2 · diário: diario
-  - 1 · fato lido: q005_coworker_warned
-  - 1 · fato lido: q005_plan_finished
-  - 1 · fato lido: q005_tele_to_delamain
-  - 1 · item; fato lido: air_traffic_off
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: open_world/metro
-
-- **Título sugerido:** fora de missão: open_world/metro: revisar 16 grupos sem consequência comprovada
-- **Grupos:** 16 (cena 16)
-- **Prioridades:** 1: 4, 3: 12.
-- **Motivos:**
-  - 12 · continuação ou evidência incompleta
-  - 1 · fato lido: ue_metro_active_station, ue_metro_track_selected
-  - 1 · fato lido: ue_metro_enable_line_section_ui, ue_metro_track_reverse, ue_metro_track_selected
-  - 1 · fato lido: ue_metro_track_reverse
-  - 1 · fato lido: ue_metro_track_reverse, ue_metro_track_selected
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Run This Town
-
-- **Título sugerido:** Run This Town: revisar 12 grupos sem consequência comprovada
-- **Grupos:** 12 (cena 12)
-- **Prioridades:** 1: 6, 2: 3, 3: 3.
-- **Motivos:**
-  - 3 · continuação ou evidência incompleta
-  - 3 · diário: diario
-  - 2 · fato lido: mq304_know_where_bennett_meeting
-  - 1 · fato lido: codex_aguilar
-  - 1 · fato lido: codex_bennett, codex_charlie_boulder, codex_jago
-  - 1 · item/recompensa; fato lido: mq304_bennet_killed, mq304_bennett_boss, mq304_jago_boss (+1)
-  - 1 · recompensa; fato lido: holo_v_calls_mr_hands_end_activate, holo_v_calls_mr_hands_end_done
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Sinnerman
-
-- **Título sugerido:** Sinnerman: revisar 11 grupos sem consequência comprovada
-- **Grupos:** 11 (cena 11)
-- **Prioridades:** 1: 1, 3: 10.
-- **Motivos:**
-  - 10 · continuação ou evidência incompleta
-  - 1 · fato lido: mq037_clerk_aggroed, mq037_clerk_convinced
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: vendors/stadium
-
-- **Título sugerido:** fora de missão: vendors/stadium: revisar 11 grupos sem consequência comprovada
-- **Grupos:** 11 (cena 11)
-- **Prioridades:** 3: 11.
-- **Motivos:**
-  - 11 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Talent Academy
-
-- **Título sugerido:** Talent Academy: revisar 10 grupos sem consequência comprovada
-- **Grupos:** 10 (cena 10)
-- **Prioridades:** 1: 8, 3: 2.
-- **Motivos:**
-  - 3 · fato lido: sts_ep1_13_tommie_scene_end
-  - 2 · continuação ou evidência incompleta
-  - 1 · fato lido: sts_ep1_13_bar_bad_answer
-  - 1 · fato lido: sts_ep1_13_doors_reset, sts_ep1_13_scan_hand
-  - 1 · fato lido: sts_ep1_13_fiona_deal_refuse, sts_ep1_13_fiona_dialogue_active
-  - 1 · fato lido: sts_ep1_13_fiona_mail_found
-  - 1 · fato lido: sts_ep1_13_talked_to_hands_contact, sts_ep1_13_v_is_authorized
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: fixers/mr_hands
-
-- **Título sugerido:** fora de missão: fixers/mr_hands: revisar 9 grupos sem consequência comprovada
-- **Grupos:** 9 (cena 9)
-- **Prioridades:** 1: 8, 3: 1.
-- **Motivos:**
-  - 4 · fato lido: q305_01_netrunner_picked_Mr_Hands, q305_check_other_netrunners
-  - 2 · fato lido: holo_mr_hands_calls_v_end_activate, holo_mr_hands_calls_v_end_done, holo_v_calls_mr_hands_end_activate (+1)
-  - 1 · continuação ou evidência incompleta
-  - 1 · fato lido: holo_v_calls_mr_hands_end_activate, holo_v_calls_mr_hands_end_done
-  - 1 · fato lido: mr_hands_reward_received
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Beat on the Brat
-
-- **Título sugerido:** Beat on the Brat: revisar 8 grupos sem consequência comprovada
-- **Grupos:** 8 (cena 8)
-- **Prioridades:** 1: 1, 3: 7.
-- **Motivos:**
-  - 7 · continuação ou evidência incompleta
-  - 1 · fato lido: mq025_razor_walks
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Dogtown Saints
-
-- **Título sugerido:** Dogtown Saints: revisar 8 grupos sem consequência comprovada
-- **Grupos:** 8 (cena 8)
-- **Prioridades:** 1: 5, 2: 1, 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-  - 1 · diário: diario
-  - 1 · fato lido: codex_odel_bailey
-  - 1 · fato lido: codex_odel_bailey, sts_ep1_01_odel_scene_end, sts_ep1_01_office_mappin (+1)
-  - 1 · fato lido: ep1_sts01_andersons_method
-  - 1 · fato lido: sts_ep1_01_odel_chat_finished
-  - 1 · fato lido: sts_ep1_01_scavs_in_basement
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Machine Gun
-
-- **Título sugerido:** Machine Gun: revisar 8 grupos sem consequência comprovada
-- **Grupos:** 8 (cena 8)
-- **Prioridades:** 1: 7, 3: 1.
-- **Motivos:**
-  - 2 · fato lido: mq007_skippy_annoyed
-  - 1 · continuação ou evidência incompleta
-  - 1 · fato lido: mq007_opt_A
-  - 1 · fato lido: mq007_skippy_annoyed, mq007_skippy_cheer, mq007_skippy_happy (+1)
-  - 1 · fato lido: mq007_skippy_annoyed, mq007_skippy_frown
-  - 1 · fato lido: mq007_skippy_cheer, mq007_skippy_frown, mq007_skippy_smile
-  - 1 · recompensa
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## No Easy Way Out
-
-- **Título sugerido:** No Easy Way Out: revisar 7 grupos sem consequência comprovada
-- **Grupos:** 7 (cena 7)
-- **Prioridades:** 1: 4, 2: 1, 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-  - 2 · fato lido: mq306_quest_accepted
-  - 1 · diário: diario
-  - 1 · item; fato lido: mq306_leaving_ripper
-  - 1 · recompensa
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Shot by Both Sides
-
-- **Título sugerido:** Shot by Both Sides: revisar 7 grupos sem consequência comprovada
-- **Grupos:** 7 (cena 7)
-- **Prioridades:** 1: 4, 2: 1, 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-  - 1 · diário: diario
-  - 1 · fato lido: codex_dante_caruso, mq305_04_johnny_despawned
-  - 1 · fato lido: holo_mr_hands_calls_v_end_activate, holo_mr_hands_calls_v_end_done, mq305_mr_hands_sends_briefing
-  - 1 · fato lido: mq305_04b_told_about_max_jones
-  - 1 · recompensa
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## The Man Who Killed Jason Foreman
-
-- **Título sugerido:** The Man Who Killed Jason Foreman: revisar 7 grupos sem consequência comprovada
-- **Grupos:** 7 (cena 7)
-- **Prioridades:** 1: 5, 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-  - 2 · fato lido: sts_ep1_03_wagner_death_chosen
-  - 1 · fato lido: sts_ep1_03_community_movement
-  - 1 · item; fato lido: ep1_03_shard_obtained
-  - 1 · item; fato lido: sts_ep1_03_wagner_dead, sts_ep1_03_wagner_found
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: open_world/fixers
-
-- **Título sugerido:** fora de missão: open_world/fixers: revisar 7 grupos sem consequência comprovada
-- **Grupos:** 7 (cena 7)
-- **Prioridades:** 1: 7.
-- **Motivos:**
-  - 1 · fato lido: holo_v_calls_dakota_end_activate
-  - 1 · fato lido: holo_v_calls_dino_end_activate
-  - 1 · fato lido: holo_v_calls_mr_hands_end_activate, holo_v_calls_mr_hands_end_done
-  - 1 · fato lido: holo_v_calls_muamar_end_activate
-  - 1 · fato lido: holo_v_calls_padre_end_activate
-  - 1 · fato lido: holo_v_calls_wakako_end_activate, q001_wakako_reward_given, q112_wakako_asked (+1)
-  - 1 · recompensa; fato lido: holo_v_calls_reggie_end_activate, mq043_done
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: vendors/container_zone
-
-- **Título sugerido:** fora de missão: vendors/container_zone: revisar 7 grupos sem consequência comprovada
-- **Grupos:** 7 (cena 7)
-- **Prioridades:** 1: 1, 3: 6.
-- **Motivos:**
-  - 6 · continuação ou evidência incompleta
-  - 1 · fato lido: cz_con_gunsmith_01_guitar_destroyed
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Clampdown
-
-- **Título sugerido:** Clampdown: revisar 6 grupos sem consequência comprovada
-- **Grupos:** 6 (cena 6)
-- **Prioridades:** 3: 6.
-- **Motivos:**
-  - 6 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Concrete Cage Trap
-
-- **Título sugerido:** Concrete Cage Trap: revisar 6 grupos sem consequência comprovada
-- **Grupos:** 6 (cena 6)
-- **Prioridades:** 1: 3, 3: 3.
-- **Motivos:**
-  - 3 · continuação ou evidência incompleta
-  - 1 · fato lido: kab_01_entry_hinted
-  - 1 · fato lido: kab_01_fixer_ride_arrived, kab_01_tiny_mike_follow, sts_wat_kab_01_tiny_interrupted_by_combat
-  - 1 · fato lido: kab_01_mike_escort, kab_01_mike_follows_v
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Every Breath You Take
-
-- **Título sugerido:** Every Breath You Take: revisar 6 grupos sem consequência comprovada
-- **Grupos:** 6 (cena 6)
-- **Prioridades:** 1: 2, 3: 4.
-- **Motivos:**
-  - 4 · continuação ou evidência incompleta
-  - 1 · fato lido: holo_blue_moon_calls_v_end_activate, holo_blue_moon_calls_v_end_done, holo_v_calls_blue_moon_end_activate
-  - 1 · fato lido: mq028_wrong_target
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Love Rollercoaster
-
-- **Título sugerido:** Love Rollercoaster: revisar 6 grupos sem consequência comprovada
-- **Grupos:** 6 (cena 6)
-- **Prioridades:** 1: 1, 2: 2, 3: 3.
-- **Motivos:**
-  - 3 · continuação ou evidência incompleta
-  - 2 · diário: diario
-  - 1 · fato lido: mq006_fixing_the_rollercoaster_on
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Happy Together
-
-- **Título sugerido:** Happy Together: revisar 5 grupos sem consequência comprovada
-- **Grupos:** 5 (cena 5)
-- **Prioridades:** 1: 1, 3: 4.
-- **Motivos:**
-  - 4 · continuação ou evidência incompleta
-  - 1 · fato lido: mq010_talk_to_barry_maybe
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Killing In The Name
-
-- **Título sugerido:** Killing In The Name: revisar 5 grupos sem consequência comprovada
-- **Grupos:** 5 (cena 5)
-- **Prioridades:** 1: 2, 2: 2, 3: 1.
-- **Motivos:**
-  - 2 · diário: diario
-  - 1 · continuação ou evidência incompleta
-  - 1 · fato lido: holo_v_calls_nancy_end_activate
-  - 1 · fato lido: mq018_swedenborg_disabled, mq018_swedenborg_trolled
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Serious Side Effects
-
-- **Título sugerido:** Serious Side Effects: revisar 5 grupos sem consequência comprovada
-- **Grupos:** 5 (cena 5)
-- **Prioridades:** 1: 2, 3: 3.
-- **Motivos:**
-  - 3 · continuação ou evidência incompleta
-  - 1 · fato lido: arr_01_talk_room
-  - 1 · fato lido: arr_01_techie_fixer_room_talk
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Spellbound
-
-- **Título sugerido:** Spellbound: revisar 5 grupos sem consequência comprovada
-- **Grupos:** 5 (cena 5)
-- **Prioridades:** 1: 3, 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-  - 2 · fato lido: nix_default_on
-  - 1 · fato lido: mq015_02_coordinates
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Woman of La Mancha
-
-- **Título sugerido:** Woman of La Mancha: revisar 5 grupos sem consequência comprovada
-- **Grupos:** 5 (cena 5)
-- **Prioridades:** 1: 2, 3: 3.
-- **Motivos:**
-  - 3 · continuação ou evidência incompleta
-  - 2 · fato lido: sts_wat_kab_08_npc_persuaded
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: open_world/street_stories
-
-- **Título sugerido:** fora de missão: open_world/street_stories: revisar 5 grupos sem consequência comprovada
-- **Grupos:** 5 (cena 5)
-- **Prioridades:** 1: 3, 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-  - 1 · fato lido: jpn_09_leave_car
-  - 1 · fato lido: jpn_09_procedure_started, jpn_09_redirection_implemented
-  - 1 · fato lido: jpn_09_situation_known
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Occupational Hazard
-
-- **Título sugerido:** Occupational Hazard: revisar 4 grupos sem consequência comprovada
-- **Grupos:** 4 (cena 4)
-- **Prioridades:** 1: 3, 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-  - 1 · fato lido: nid_01_hal_rescued
-  - 1 · fato lido: nid_01_lie
-  - 1 · fato lido: nid_01_weak
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## On a Tight Leash
-
-- **Título sugerido:** On a Tight Leash: revisar 4 grupos sem consequência comprovada
-- **Grupos:** 4 (cena 4)
-- **Prioridades:** 1: 1, 3: 3.
-- **Motivos:**
-  - 3 · continuação ou evidência incompleta
-  - 1 · fato lido: holo_v_calls_padre_end_activate
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Prototype in the Scraper
-
-- **Título sugerido:** Prototype in the Scraper: revisar 4 grupos sem consequência comprovada
-- **Grupos:** 4 (cena 4)
-- **Prioridades:** 1: 1, 3: 3.
-- **Motivos:**
-  - 3 · continuação ou evidência incompleta
-  - 1 · fato lido: sts_ep1_04_blueprints_hasan, sts_ep1_04_hasan_let_go_earlier
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Raymond Chandler Evening
-
-- **Título sugerido:** Raymond Chandler Evening: revisar 4 grupos sem consequência comprovada
-- **Grupos:** 4 (cena 4)
-- **Prioridades:** 1: 1, 2: 2, 3: 1.
-- **Motivos:**
-  - 2 · diário: diario
-  - 1 · continuação ou evidência incompleta
-  - 1 · fato lido: player_drunk
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Roads to Redemption
-
-- **Título sugerido:** Roads to Redemption: revisar 4 grupos sem consequência comprovada
-- **Grupos:** 4 (cena 4)
-- **Prioridades:** 3: 4.
-- **Motivos:**
-  - 4 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Violence
-
-- **Título sugerido:** Violence: revisar 4 grupos sem consequência comprovada
-- **Grupos:** 4 (cena 3, sms 1)
-- **Prioridades:** 1: 1, 2: 2, 3: 1.
-- **Motivos:**
-  - 2 · diário: diario
-  - 1 · continuação ou evidência incompleta
-  - 1 · fato lido: wat_lch_foodshop_03_default_on
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## A Day In The Life
-
-- **Título sugerido:** A Day In The Life: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 2: 2, 3: 1.
-- **Motivos:**
-  - 2 · diário: diario
-  - 1 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Bloodsport
-
-- **Título sugerido:** Bloodsport: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 1: 1, 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-  - 1 · fato lido: lch_03_ricky_follow
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Breaking News
-
-- **Título sugerido:** Breaking News: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 1: 3.
-- **Motivos:**
-  - 3 · fato lido: arr_05_tracking_device
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Eye for an Eye
-
-- **Título sugerido:** Eye for an Eye: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 1: 1, 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-  - 1 · fato lido: gle_01_tucker_offer_refused
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Fixer, Merc, Soldier, Spy
-
-- **Título sugerido:** Fixer, Merc, Soldier, Spy: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 1: 1, 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-  - 1 · fato lido: holo_v_calls_reggie_end_activate
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Fortunate Son
-
-- **Título sugerido:** Fortunate Son: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 2: 2, 3: 1.
-- **Motivos:**
-  - 2 · diário: diario
-  - 1 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Hippocratic Oath
-
-- **Título sugerido:** Hippocratic Oath: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 1: 1, 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-  - 1 · fato lido: sts_wat_kab_02_patient_dead
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## KOLD MIRAGE
-
-- **Título sugerido:** KOLD MIRAGE: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 1: 1, 2: 1, 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-  - 1 · diário: diario
-  - 1 · fato lido: nix_default_on
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Monster Hunt
-
-- **Título sugerido:** Monster Hunt: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 3: 3.
-- **Motivos:**
-  - 3 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Send in the Clowns
-
-- **Título sugerido:** Send in the Clowns: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 1: 1, 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-  - 1 · recompensa
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Spy in the Jungle
-
-- **Título sugerido:** Spy in the Jungle: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 3: 3.
-- **Motivos:**
-  - 3 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: vendors/monument_av
-
-- **Título sugerido:** fora de missão: vendors/monument_av: revisar 3 grupos sem consequência comprovada
-- **Grupos:** 3 (cena 3)
-- **Prioridades:** 3: 3.
-- **Motivos:**
-  - 3 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Full Disclosure
-
-- **Título sugerido:** Full Disclosure: revisar 2 grupos sem consequência comprovada
-- **Grupos:** 2 (cena 2)
-- **Prioridades:** 1: 1, 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-  - 1 · item
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## MIA
-
-- **Título sugerido:** MIA: revisar 2 grupos sem consequência comprovada
-- **Grupos:** 2 (cena 2)
-- **Prioridades:** 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Olive Branch
-
-- **Título sugerido:** Olive Branch: revisar 2 grupos sem consequência comprovada
-- **Grupos:** 2 (cena 2)
-- **Prioridades:** 1: 2.
-- **Motivos:**
-  - 1 · fato lido: jpn_01_garage_open, jpn_01_sergei_moves
-  - 1 · fato lido: jpn_01_know_alex, jpn_01_trunk_open
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Shoot To Thrill
-
-- **Título sugerido:** Shoot To Thrill: revisar 2 grupos sem consequência comprovada
-- **Grupos:** 2 (cena 2)
-- **Prioridades:** 1: 2.
-- **Motivos:**
-  - 1 · fato lido: holo_wilson_calls_v_end_activate
-  - 1 · item/recompensa; fato lido: air_traffic_off, mq011_shooting_over
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Sweet Dreams
-
-- **Título sugerido:** Sweet Dreams: revisar 2 grupos sem consequência comprovada
-- **Grupos:** 2 (cena 2)
-- **Prioridades:** 1: 1, 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-  - 1 · item; fato lido: mq036_offer_refused
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## The Highwayman
-
-- **Título sugerido:** The Highwayman: revisar 2 grupos sem consequência comprovada
-- **Grupos:** 2 (cena 2)
-- **Prioridades:** 3: 2.
-- **Motivos:**
-  - 2 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Waiting for Dodger
-
-- **Título sugerido:** Waiting for Dodger: revisar 2 grupos sem consequência comprovada
-- **Grupos:** 2 (cena 2)
-- **Prioridades:** 1: 1, 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-  - 1 · fato lido: codex_carl_dodger_robinson
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Wakako's Favorite
-
-- **Título sugerido:** Wakako's Favorite: revisar 2 grupos sem consequência comprovada
-- **Grupos:** 2 (cena 2)
-- **Prioridades:** 1: 1, 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-  - 1 · fato lido: jpn_05_nam_endings
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: vendors/cz_foodshop_01
-
-- **Título sugerido:** fora de missão: vendors/cz_foodshop_01: revisar 2 grupos sem consequência comprovada
-- **Grupos:** 2 (cena 2)
-- **Prioridades:** 1: 1, 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-  - 1 · fato lido: sts_ep1_06_drug_dealer_meeting
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## A Lack of Empathy
-
-- **Título sugerido:** A Lack of Empathy: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 1: 1.
-- **Motivos:**
-  - 1 · item
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Backs Against the Wall
-
-- **Título sugerido:** Backs Against the Wall: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 1: 1.
-- **Motivos:**
-  - 1 · fato lido: kab_03_johnny, kab_03_peace
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Dirty Biz
-
-- **Título sugerido:** Dirty Biz: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Fifth Column
-
-- **Título sugerido:** Fifth Column: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 1: 1.
-- **Motivos:**
-  - 1 · fato lido: gle_04_authorized, gle_04_drink_with_bouncer
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## For My Son
-
-- **Título sugerido:** For My Son: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 1: 1.
-- **Motivos:**
-  - 1 · fato lido: wwd_05_logan_located
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Goodbye, Night City
-
-- **Título sugerido:** Goodbye, Night City: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Guinea Pigs
-
-- **Título sugerido:** Guinea Pigs: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 1: 1.
-- **Motivos:**
-  - 1 · fato lido: sts_cct_dtn_04_koch_run_away, sts_cct_dtn_04_koch_run_off
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Life's Work
-
-- **Título sugerido:** Life's Work: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Nasty Hangover
-
-- **Título sugerido:** Nasty Hangover: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## No Fixers
-
-- **Título sugerido:** No Fixers: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 1: 1.
-- **Motivos:**
-  - 1 · fato lido: #ina_06_objective_to_pick_up
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Serial Suicide
-
-- **Título sugerido:** Serial Suicide: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Stadium Love
-
-- **Título sugerido:** Stadium Love: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## The Union Strikes Back
-
-- **Título sugerido:** The Union Strikes Back: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Tyger and Vulture
-
-- **Título sugerido:** Tyger and Vulture: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 1: 1.
-- **Motivos:**
-  - 1 · fato lido: hil_07_paid
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Where Eagles Dare
-
-- **Título sugerido:** Where Eagles Dare: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (sms 1)
-- **Prioridades:** 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: open_world/passenger
-
-- **Título sugerido:** fora de missão: open_world/passenger: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 1: 1.
-- **Motivos:**
-  - 1 · fato lido: passenger_johnnyisaway
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## fora de missão: vendors/spaceport
-
-- **Título sugerido:** fora de missão: vendors/spaceport: revisar 1 grupos sem consequência comprovada
-- **Grupos:** 1 (cena 1)
-- **Prioridades:** 3: 1.
-- **Motivos:**
-  - 1 · continuação ou evidência incompleta
-- **O que verificar:** confirmar no dump de legendas o texto em PT-BR e
-  EN, achar a âncora `HasChoice` que só passa neste nó e provar uma
-  consequência de nível 1 ou 2 antes de propor a dica.
-
-## Totais
-
-- Grupos nos blocos: **2028**.
-- Grupos fora de missão identificada seguem nos blocos de template;
-  a ausência de código de missão não prova ausência de consequência.
-
-Motivos dos grupos sem missão única: .
+Grupos sem vínculo inequívoco com o catálogo, excluídos da passada.
+
+| Família | Recurso | Nó ou grupo | Classe |
+| --- | --- | --- | --- |
+| 46ea8ff1c926 | `reggie_default` | `61` | fora_do_escopo |
+| 232f814adaeb | `wakako_okada_default` | `24` | fora_do_escopo |
+| 72cb4da84921 | `thepassenger` | `1826` | fora_do_escopo |
+| 86bd67bfcce0 | `homeless_interactive_template_02` | `1907` | fora_do_escopo |
+| dad499b0cc25 | `dan_default` | `6` | fora_do_escopo |
+| 58fce1d356d4 | `tiny_mike_default` | `4` | fora_do_escopo |
+| 1f152af5b951 | `sts_wbr_jpn_09_netrunner` | `89` | fora_do_escopo |
+| a18986e827be | `bls_ina_se1_foodshop_01` | `6` | fora_do_escopo |
+| 25da14424e48 | `bls_ina_se1_foodshop_01` | `121` | fora_do_escopo |
+| 25da14424e48 | `hey_gle_foodshop_02` | `430` | fora_do_escopo |
+| 0a7e9a16c185 | `bls_ina_se1_ripperdoc_01` | `6` | fora_do_escopo |
+| 65ee906db3b4 | `cct_cpz_food_01` | `4` | fora_do_escopo |
+| ff6b0b63e1ef | `cct_cpz_food_01` | `24` | fora_do_escopo |
+| 3abd88f6fcb1 | `cct_dtn_food_01` | `19` | fora_do_escopo |
+| a90c6014c9fe | `cct_dtn_food_02` | `51` | fora_do_escopo |
+| 981fd2d1a686 | `cct_dtn_ripdoc_01` | `22` | fora_do_escopo |
+| ae2ba03b0a3a | `hey_gle_prostitute_male` | `28` | fora_do_escopo |
+| 437ba39d062d | `hey_gle_prostitute_female` | `5` | fora_do_escopo |
+| ebe17cfaa4eb | `hey_gle_prostitute_female` | `24` | fora_do_escopo |
+| ebe17cfaa4eb | `hey_gle_prostitute_female` | `49` | fora_do_escopo |
+| 3e4b0a862b60 | `elcoyote_barman_default` | `7` | fora_do_escopo |
+| 7e018a54e958 | `elcoyote_barman_default` | `464` | fora_do_escopo |
+| 645647213483 | `hey_rey_foodshop_02` | `483` | fora_do_escopo |
+| 645647213483 | `hey_rey_foodshop_02` | `557` | fora_do_escopo |
+| 645647213483 | `hey_rey_foodshop_02` | `560` | fora_do_escopo |
+| 04d0276530e5 | `hey_rey_foodshop_04` | `3` | fora_do_escopo |
+| 81a8509ef12c | `hey_spr_ripperdoc_01` | `6` | fora_do_escopo |
+| 81a8509ef12c | `hey_spr_ripperdoc_01` | `19` | fora_do_escopo |
+| 81a8509ef12c | `hey_spr_ripperdoc_01` | `24` | fora_do_escopo |
+| 25abf9dbebdc | `pac_wwd_ripdoc_01` | `5` | fora_do_escopo |
+| ff6fa240266e | `std_arr_ripperdoc_01` | `6` | fora_do_escopo |
+| 4cd6895e5d18 | `std_rcr_ripperdoc_01` | `4` | fora_do_escopo |
+| cc44c71bcbfe | `wat_kab_foodshop_02` | `21` | fora_do_escopo |
+| ec6bc0aee997 | `wat_kab_foodshop_02` | `76` | fora_do_escopo |
+| 09f794765b47 | `wat_kab_foodshop_03` | `5` | fora_do_escopo |
+| 667dc4503a4e | `wat_kab_foodshop_04` | `5` | fora_do_escopo |
+| 667dc4503a4e | `wat_kab_foodshop_04` | `532` | fora_do_escopo |
+| d47982528492 | `wat_kab_foodshop_04` | `20` | fora_do_escopo |
+| 3f5b2316efad | `wat_kab_medicstore_01` | `21` | fora_do_escopo |
+| 682587a92a22 | `wat_kab_netrunner_01` | `183` | fora_do_escopo |
+| b9e9d0e885d7 | `wat_kab_netrunner_01` | `413` | fora_do_escopo |
+| 27de6b1d7f92 | `wat_kab_netrunner_01` | `779` | fora_do_escopo |
+| b2a65c7f77dc | `wat_kab_ripperdoc_01` | `6` | fora_do_escopo |
+| aee4d9fd51fe | `wat_kab_ripperdoc_02` | `19` | fora_do_escopo |
+| f565ea983605 | `wat_kab_ripperdoc_03_ok` | `5` | fora_do_escopo |
+| a735262e2aac | `wat_lch_foodshop_02` | `34` | fora_do_escopo |
+| e60c9939c9c9 | `wat_lch_gunsmith_01` | `145` | fora_do_escopo |
+| aaa5d1965b5f | `wat_lch_gunsmith_01` | `177` | fora_do_escopo |
+| 27d4ea939850 | `wat_lch_gunsmith_01` | `255` | fora_do_escopo |
+| a6f4aa5777eb | `wat_lch_melee_01` | `3` | fora_do_escopo |
+| 5f3abe9d5a65 | `wat_nid_foodshop_02` | `18` | fora_do_escopo |
+| 6427ed3bef9f | `wat_nid_ripperdoc_01` | `18` | fora_do_escopo |
+| ebfb9a8ed729 | `wbr_hil_foodshop_01` | `6` | fora_do_escopo |
+| 22a238d16f9d | `wbr_hil_foodshop_02` | `7` | fora_do_escopo |
+| 22a238d16f9d | `wbr_hil_foodshop_02` | `248` | fora_do_escopo |
+| e8606efefd41 | `wbr_hil_foodshop_02` | `30` | fora_do_escopo |
+| e8606efefd41 | `wbr_hil_foodshop_02` | `307` | fora_do_escopo |
+| 030f646ad4d0 | `wbr_hil_ripdoc_01` | `7` | fora_do_escopo |
+| 2a97c2184b32 | `wbr_jpn_cloth_01` | `5` | fora_do_escopo |
+| 3eda452199a9 | `wbr_jpn_cloth_01` | `17` | fora_do_escopo |
+| d5f0ce7bc40b | `wbr_jpn_cloth_01` | `32` | fora_do_escopo |
+| 97c9b39b56c1 | `wbr_jpn_food_04` | `5` | fora_do_escopo |
+| d427d603d775 | `wbr_jpn_melee_01` | `10` | fora_do_escopo |
+| 9096b460f9d8 | `wbr_jpn_prostitute_female` | `5` | fora_do_escopo |
+| c2914ca300f7 | `wbr_jpn_prostitute_male` | `5` | fora_do_escopo |
+| 99afe7f8d929 | `wbr_jpn_ripdoc_01` | `5` | fora_do_escopo |
+| 40af60c965a2 | `wbr_jpn_ripdoc_02` | `5` | fora_do_escopo |
+| f1de5f945803 | `q101_06c_memories_backalley_p1` | `319` | fora_do_escopo |
+| ca4821afe96a | `q101_07c_johnny_triggers` | `648` | fora_do_escopo |
+| ca4821afe96a | `q101_07c_johnny_triggers` | `660` | fora_do_escopo |
+| 6b0d7b39ad01 | `q101_08_takemura_v_room` | `121` | fora_do_escopo |
+| c1d8f6386659 | `q101_08_takemura_v_room` | `711` | fora_do_escopo |
+| 778b30583023 | `q104_01b_calibration` | `343` | fora_do_escopo |
+| 778b30583023 | `q104_01b_calibration` | `1559` | fora_do_escopo |
+| ceb36540cf33 | `q104_01b_calibration` | `1570` | fora_do_escopo |
+| ceb36540cf33 | `q104_01b_calibration` | `1693` | fora_do_escopo |
+| 28e2c6047c99 | `q104_01b_calibration` | `1915` | fora_do_escopo |
+| d5088261cfc4 | `q104_05_av_debris` | `835` | fora_do_escopo |
+| 0380a0f9765a | `q104_05_av_debris` | `1697` | fora_do_escopo |
+| 54423d1c9260 | `q104_08_courier_talks` | `1322` | fora_do_escopo |
+| 54423d1c9260 | `q104_08_courier_talks` | `1575` | fora_do_escopo |
+| 54423d1c9260 | `q104_08_courier_talks` | `1665` | fora_do_escopo |
+| 85502097c93a | `q104_08_courier_talks` | `1582` | fora_do_escopo |
+| 85502097c93a | `q104_08_courier_talks` | `1656` | fora_do_escopo |
+| 85502097c93a | `q303_05_safehouse` | `4290` | fora_do_escopo |
+| 98a499e7737e | `q104_08_courier_talks` | `1591` | fora_do_escopo |
+| faf24e7d30f9 | `q105_01b_barman` | `55` | fora_do_escopo |
+| f670ebc43561 | `q105_02_lizzy_meet_judy` | `1071` | fora_do_escopo |
+| 9018fa60055f | `q105_02_lizzy_meet_judy` | `1215` | fora_do_escopo |
+| d0629c1e7c5d | `q105_02_lizzy_meet_judy` | `1235` | fora_do_escopo |
+| e2f81ceaee50 | `q105_02_lizzy_meet_judy` | `1675` | fora_do_escopo |
+| aed3d4c684d0 | `q105_02_lizzy_meet_judy` | `1695` | fora_do_escopo |
+| 67e39171d7f9 | `q105_03a_dollhouse_doll_01` | `1272` | fora_do_escopo |
+| 67e39171d7f9 | `q105_03a_dollhouse_doll_01` | `2185` | fora_do_escopo |
+| 67e39171d7f9 | `q105_03a_dollhouse_doll_02` | `1582` | fora_do_escopo |
+| 67e39171d7f9 | `q105_03a_dollhouse_doll_02` | `3868` | fora_do_escopo |
+| 67e39171d7f9 | `q105_03b_dollhouse_tom` | `653` | fora_do_escopo |
+| 27da01143648 | `q105_03a_dollhouse_doll_01` | `1275` | fora_do_escopo |
+| 27da01143648 | `q105_03a_dollhouse_doll_02` | `799` | fora_do_escopo |
+| 711514114880 | `q105_03a_dollhouse_doll_01` | `1526` | fora_do_escopo |
+| 711514114880 | `q105_03a_dollhouse_doll_02` | `723` | fora_do_escopo |
+| 026ab24111ab | `q105_03a_dollhouse_doll_02` | `806` | fora_do_escopo |
+| 3a34682ed207 | `q105_03a_dollhouse_manager` | `587` | fora_do_escopo |
+| 3b9717e3c12e | `q105_03a_dollhouse_manager` | `693` | fora_do_escopo |
+| d06fc033f3fc | `q105_03a_dollhouse_manager` | `1192` | fora_do_escopo |
+| d06fc033f3fc | `q105_03a_dollhouse_manager` | `1221` | fora_do_escopo |
+| 8ebe251e543e | `q105_03a_dollhouse_manager` | `1217` | fora_do_escopo |
+| 2104c26a1896 | `q105_03a_dollhouse_manager` | `1219` | fora_do_escopo |
+| 2f658f17ef37 | `q105_03b_dollhouse_tom` | `896` | fora_do_escopo |
+| efc31a1f1afe | `q105_03c_dollhouse_woodman` | `367` | fora_do_escopo |
+| fc1092a17221 | `q105_03c_dollhouse_woodman` | `454` | fora_do_escopo |
+| 2da4dbbc332b | `q105_03c_dollhouse_woodman` | `3357` | fora_do_escopo |
+| 8b37b051d0f0 | `q105_04c_braindance_dealer` | `607` | fora_do_escopo |
+| dcfd526d9260 | `q105_04c_braindance_dealer` | `659` | fora_do_escopo |
+| f7826b6d495c | `q105_04c_braindance_dealer` | `666` | fora_do_escopo |
+| 51ee1d593763 | `q105_05_fingers_enter` | `318` | fora_do_escopo |
+| 2793fbca549b | `q105_05_fingers_enter` | `788` | fora_do_escopo |
+| a2909df73af0 | `q105_06a_fingers_escape` | `263` | fora_do_escopo |
+| a2909df73af0 | `q105_06a_fingers_escape` | `619` | fora_do_escopo |
+| 398dfe422469 | `q105_06a_fingers_escape` | `439` | fora_do_escopo |
+| 20ab544aee79 | `q105_06a_fingers_escape` | `787` | fora_do_escopo |
+| c68e9e9dbeac | `q105_06b_fingers_interrogation` | `1418` | fora_do_escopo |
+| c68e9e9dbeac | `q105_06b_fingers_interrogation` | `1462` | fora_do_escopo |
+| c68e9e9dbeac | `q105_06b_fingers_interrogation` | `1545` | fora_do_escopo |
+| c68e9e9dbeac | `q105_06b_fingers_interrogation` | `2608` | fora_do_escopo |
+| 657df290f7bf | `q105_06b_fingers_interrogation` | `1775` | fora_do_escopo |
+| 657df290f7bf | `q105_06b_fingers_interrogation` | `1782` | fora_do_escopo |
+| 9e82964a3ff5 | `q105_06c_finding_studio` | `12` | fora_do_escopo |
+| 9e82964a3ff5 | `q105_06c_finding_studio` | `250` | fora_do_escopo |
+| 7cea5f2ca95e | `q105_06c_finding_studio` | `466` | fora_do_escopo |
+| 69c71e394956 | `q110_09a_lookout_intercept` | `12` | fora_do_escopo |
+| 69c71e394956 | `q110_09a_lookout_intercept` | `201` | fora_do_escopo |
+| ba8494787ec6 | `q110_09c_confrontation` | `562` | fora_do_escopo |
+| 01328487d50c | `q110_09c_confrontation` | `748` | fora_do_escopo |
+| 01328487d50c | `q110_09c_confrontation` | `1064` | fora_do_escopo |
+| 01328487d50c | `q110_09c_confrontation` | `1073` | fora_do_escopo |
+| 838983179fc7 | `q110_09c_confrontation` | `935` | fora_do_escopo |
+| 1221bee06bd8 | `q110_10_voodoo_queen_phonecall` | `17` | fora_do_escopo |
+| bd71e2852824 | `q110_13_alt_intro` | `2820` | fora_do_escopo |
+| bd71e2852824 | `q110_13_alt_intro` | `2828` | fora_do_escopo |
+| fcc866e29efe | `q110_14_alt` | `994` | fora_do_escopo |
+| 489fe419912b | `q112_00b_secret_meeting` | `109` | fora_do_escopo |
+| 28c602fe08d9 | `q112_00b_secret_meeting` | `882` | fora_do_escopo |
+| fd630dad5763 | `q112_01_market` | `383` | fora_do_escopo |
+| a3b52625c613 | `q112_01_market_02` | `420` | fora_do_escopo |
+| 0b0a7d05ce17 | `q112_01_market_02` | `581` | fora_do_escopo |
+| 0b0a7d05ce17 | `q112_01_market_02` | `1349` | fora_do_escopo |
+| 084683ec7bd6 | `q112_01_market_02` | `1579` | fora_do_escopo |
+| bb6752fc300d | `q112_03_reconnaissance` | `209` | fora_do_escopo |
+| 7374bce0a7ee | `q112_03_reconnaissance` | `1622` | fora_do_escopo |
+| 683dc3c294d0 | `q112_11_shotgun` | `163` | fora_do_escopo |
+| 7fe2a456d2cd | `q113_03a_haru_kasai_drive` | `211` | fora_do_escopo |
+| 62d74f7fc65e | `q113_05_av_flight` | `14` | fora_do_escopo |
+| 62d74f7fc65e | `q306_13_epilogue` | `365` | fora_do_escopo |
+| 3a3fb42dcea3 | `q113_05_av_flight` | `38` | fora_do_escopo |
+| 7bb1a4621936 | `q113_07_mikoshi` | `257` | fora_do_escopo |
+| 78f645c4efbd | `q113_11_top_atrium` | `294` | fora_do_escopo |
+| 62d0e69c612e | `q114_03a_panzer` | `1915` | fora_do_escopo |
+| 7891157eb5d7 | `q114_03b_training` | `992` | fora_do_escopo |
+| d8ea6ac6c7a4 | `q114_04b_party` | `3000` | fora_do_escopo |
+| f06e2492e54d | `q115_00b_hanako` | `309` | fora_do_escopo |
+| f06e2492e54d | `q115_00b_hanako` | `341` | fora_do_escopo |
+| f06e2492e54d | `q115_00b_hanako` | `456` | fora_do_escopo |
+| f06e2492e54d | `q115_00b_hanako` | `461` | fora_do_escopo |
+| f06e2492e54d | `q115_00b_hanako` | `2118` | fora_do_escopo |
+| f06e2492e54d | `q115_00b_hanako` | `2129` | fora_do_escopo |
+| f06e2492e54d | `q115_00b_hanako` | `2147` | fora_do_escopo |
+| 5f45c6e10b80 | `q115_00b_hanako` | `416` | fora_do_escopo |
+| bfd4781450e5 | `q115_02b_ripperdoc_roof` | `16` | fora_do_escopo |
+| d47389198f93 | `q115_02b_ripperdoc_roof` | `201` | fora_do_escopo |
+| a5ad1e25111c | `q115_02c_holocalls` | `236` | fora_do_escopo |
+| a5ad1e25111c | `q115_02c_holocalls` | `237` | fora_do_escopo |
+| 7ff1baf7e78d | `q115_02d_misty` | `174` | fora_do_escopo |
+| eee8d2686a01 | `q115_02d_misty` | `249` | fora_do_escopo |
+| f4b9ff8adba0 | `q115_03_rogue` | `582` | fora_do_escopo |
+| f4b9ff8adba0 | `q115_03_rogue` | `1170` | fora_do_escopo |
+| 042e4ba436d1 | `q000_corpo_01_security_gate` | `258` | fora_do_escopo |
+| d168a6214bd6 | `q000_corpo_02_to_elevators` | `12` | fora_do_escopo |
+| fe2f7014a156 | `q000_corpo_03_jenkins` | `340` | fora_do_escopo |
+| 0f33393caa55 | `q000_corpo_03a_office_chats` | `54` | fora_do_escopo |
+| 0f33393caa55 | `q000_corpo_03a_office_chats` | `68` | fora_do_escopo |
+| 5a1ae9879099 | `q000_corpo_03b_fly_to_lizzies` | `19` | fora_do_escopo |
+| 31bae9d079b0 | `q000_kid_01b_meet_your_fixer` | `58` | fora_do_escopo |
+| dfb36b5ef9ab | `q000_kid_02a_confront_jackie` | `79` | fora_do_escopo |
+| b2344b90a3f6 | `q000_nomad_03_jackie` | `305` | fora_do_escopo |
+| b2344b90a3f6 | `q000_nomad_03_jackie` | `355` | fora_do_escopo |
+| 825b23a32db2 | `q000_vr_tutorial` | `10439` | fora_do_escopo |
+| 2613d853f1b3 | `q001_03a_jackie_dex_intro` | `1585` | fora_do_escopo |
+| cea1f67e144c | `q003_01a_militech` | `1420` | fora_do_escopo |
+| 07a03dbee598 | `q003_07a_final_corp` | `194` | fora_do_escopo |
+| 69603f478faa | `q003_07aa_final_traitor` | `9` | fora_do_escopo |
+| 865465709c2c | `mq000_01_apartment` | `658` | fora_do_escopo |
+| e5bf818895d8 | `mq000_01_apartment` | `1246` | fora_do_escopo |
+| 340cf7d2cd4f | `mq003_01_homeless` | `66` | fora_do_escopo |
+| 290a90807110 | `mq009_01_hook` | `25` | fora_do_escopo |
+| d6cee4940245 | `mq009_01_hook` | `57` | fora_do_escopo |
+| 0914a13c95a9 | `mq009_02_second_meeting` | `27` | fora_do_escopo |
+| 0914a13c95a9 | `mq009_02_second_meeting` | `75` | fora_do_escopo |
+| 0914a13c95a9 | `mq009_02_second_meeting` | `83` | fora_do_escopo |
+| 60be6bda3539 | `mq009_03_execution` | `33` | fora_do_escopo |
+| 60be6bda3539 | `mq009_03_execution` | `72` | fora_do_escopo |
+| 039334b1796f | `mq014_01_hook` | `10` | fora_do_escopo |
+| c88bd5783735 | `mq014_01_hook` | `39` | fora_do_escopo |
+| 76991e605d3e | `mq014_03_second` | `8` | fora_do_escopo |
+| 2583fa5ab79d | `mq014_05_third` | `7` | fora_do_escopo |
+| 684891ffcbc8 | `mq014_07_fourth` | `7` | fora_do_escopo |
+| 20c6038bc749 | `mq017_streetkid_01_kirk_calling` | `19` | fora_do_escopo |
+| df624a31c3b1 | `mq017_streetkid_03_confront_thugs` | `168` | fora_do_escopo |
+| df624a31c3b1 | `mq017_streetkid_03_confront_thugs` | `254` | fora_do_escopo |
+| 8f36daf7a883 | `mq017_streetkid_03_confront_thugs` | `305` | fora_do_escopo |
+| 4469ba7705af | `mq033_ep1_grafitti` | `395` | fora_do_escopo |
+| 15965c72da59 | `takemura_default` | `6` | fora_do_escopo |
+| b43c68920d44 | `jackie_default` | `28` | fora_do_escopo |
+| 7b8416854bfc | `judy_default` | `128` | fora_do_escopo |
+| 7b8416854bfc | `judy_default` | `596` | fora_do_escopo |
+| 7b8416854bfc | `judy_default` | `607` | fora_do_escopo |
+| 7f64aadd5696 | `judy_default` | `145` | fora_do_escopo |
+| acba2e99cb42 | `judy_default` | `1543` | fora_do_escopo |
+| 358d3f871090 | `saul_default` | `9` | fora_do_escopo |
+| 717198063200 | `sq011_00_intro` | `360` | fora_do_escopo |
+| 13548addb46d | `sq011_01_kerry_mansion` | `1590` | fora_do_escopo |
+| 6f42bd95fed9 | `sq011_07a_royce` | `427` | fora_do_escopo |
+| 0090b5294609 | `sq011_07b_thugs` | `1150` | fora_do_escopo |
+| 6b0e6e3273f6 | `sq011_08b_denny_henry` | `261` | fora_do_escopo |
+| fb7cb0bf434d | `sq011_08b_denny_henry` | `572` | fora_do_escopo |
+| 457e9f82f17e | `sq017_06_capitan_caliente` | `797` | fora_do_escopo |
+| 52cefcf42fcb | `sq017_06_capitan_caliente` | `1196` | fora_do_escopo |
+| e2b76e8a9d2a | `sq017_08_club_outside` | `1720` | fora_do_escopo |
+| 72c2ea6f538b | `sq017_09_club_inside` | `98` | fora_do_escopo |
+| e3f55e96ae06 | `sq017_09_club_inside` | `345` | fora_do_escopo |
+| d6ac0bd68bca | `sq017_09_club_inside` | `2957` | fora_do_escopo |
+| dd5e0346e1b2 | `sq017_09_club_inside` | `2959` | fora_do_escopo |
+| 109e29bef96a | `sq017_09_club_inside` | `2961` | fora_do_escopo |
+| 264fd0309b7a | `sq017_10_us_crack_intro` | `583` | fora_do_escopo |
+| d31a5376dca4 | `sq017_18_premiere` | `204` | fora_do_escopo |
+| d31a5376dca4 | `sq017_18_premiere` | `458` | fora_do_escopo |
+| a882138bf44c | `sq017_18_premiere` | `400` | fora_do_escopo |
+| a882138bf44c | `sq017_18_premiere` | `407` | fora_do_escopo |
+| a882138bf44c | `sq017_18_premiere` | `430` | fora_do_escopo |
+| c862eb01e323 | `sq023_03_call` | `41` | fora_do_escopo |
+| 9c72b0232c7c | `sq023_03_call` | `44` | fora_do_escopo |
+| 9c72b0232c7c | `sq023_03_call` | `54` | fora_do_escopo |
+| 0981f380898e | `sq023_03_call` | `228` | fora_do_escopo |
+| af07217db943 | `sq023_04_glorias_house` | `420` | fora_do_escopo |
+| 596615fd8f87 | `sq023_04_glorias_house` | `444` | fora_do_escopo |
+| 596615fd8f87 | `sq023_04_glorias_house` | `458` | fora_do_escopo |
+| 596615fd8f87 | `sq023_04_glorias_house` | `490` | fora_do_escopo |
+| f50a53e954b2 | `sq023_04_glorias_house` | `467` | fora_do_escopo |
+| f50a53e954b2 | `sq023_04_glorias_house` | `498` | fora_do_escopo |
+| e43b457038cd | `sq023_07_restaurant` | `755` | fora_do_escopo |
+| a716efe68af7 | `sq023_07_restaurant` | `762` | fora_do_escopo |
+| f6d53ff27e66 | `sq023_07_restaurant` | `770` | fora_do_escopo |
+| 038522eee413 | `sq023_11_01a_after_chase` | `26` | fora_do_escopo |
+| 4551c23184b8 | `sq024_00_claire_hook` | `67` | fora_do_escopo |
+| bb59300b53a5 | `sq024_01a_claire_garage` | `170` | fora_do_escopo |
+| 7b6288c03bc3 | `sq024_01a_claire_garage` | `209` | fora_do_escopo |
+| cab39b78e640 | `sq024_02_santo_domingo_race` | `411` | fora_do_escopo |
+| 84e36d8de9a3 | `sq024_02b_santo_domingo_race_end` | `296` | fora_do_escopo |
+| 84e36d8de9a3 | `sq024_03b_badlands_race_end` | `133` | fora_do_escopo |
+| ff3e3b6f5e55 | `sq024_03b_badlands_race_end` | `31` | fora_do_escopo |
+| cf89b60cab8d | `sq024_04_city_race` | `323` | fora_do_escopo |
+| 6e7be51ff85e | `sq024_04b_docks_scene` | `127` | fora_do_escopo |
+| 256250f1e0a9 | `sq024_05_big_race` | `282` | fora_do_escopo |
+| 6a87d0a82dd7 | `sq024_05b_trauma_team` | `252` | fora_do_escopo |
+| 1613f454fd57 | `sq025_03_reception` | `30` | fora_do_escopo |
+| a64a558f5c62 | `sq025_06_reward` | `13` | fora_do_escopo |
+| 7bc0cea28e94 | `sq026_04_maiko` | `658` | fora_do_escopo |
+| fc5cd6c48940 | `sq026_04_maiko` | `1061` | fora_do_escopo |
+| 93d4d088311d | `sq026_05a_leave` | `731` | fora_do_escopo |
+| 22a103c3d39a | `sq026_05a_leave` | `739` | fora_do_escopo |
+| 979fe053cdfd | `sq026_05a_leave` | `958` | fora_do_escopo |
+| ea9ad2861144 | `sq026_08_plan` | `798` | fora_do_escopo |
+| 86ae7ed0868c | `sq026_08_plan` | `921` | fora_do_escopo |
+| 86ae7ed0868c | `sq026_08_plan` | `1622` | fora_do_escopo |
+| dcf7de7325fc | `sq026_08_plan` | `970` | fora_do_escopo |
+| 1cba8da75765 | `sq026_08_plan` | `1128` | fora_do_escopo |
+| 953c79427890 | `sq026_08_plan` | `1146` | fora_do_escopo |
+| 9dd05d524608 | `sq026_08_plan` | `1180` | fora_do_escopo |
+| 110cafddee87 | `sq026_08_plan` | `1508` | fora_do_escopo |
+| c28b49559e36 | `sq026_13_hiromi` | `420` | fora_do_escopo |
+| b67f6f045ffc | `sq026_13_hiromi` | `548` | fora_do_escopo |
+| 5115429284bb | `sq027_01_phone_call` | `62` | fora_do_escopo |
+| 1272afe23739 | `sq027_02_panam_and_santiago` | `518` | fora_do_escopo |
+| 29539235cb9d | `sq027_02_panam_and_santiago` | `1077` | fora_do_escopo |
+| 29539235cb9d | `sq027_02_panam_and_santiago` | `3893` | fora_do_escopo |
+| d9ab6db89987 | `sq027_02_panam_and_santiago` | `3866` | fora_do_escopo |
+| db1e054f172d | `sq027_04_preparations_carol` | `536` | fora_do_escopo |
+| e5b3fcfcad97 | `sq027_04_preparations_cassidy_teddy` | `509` | fora_do_escopo |
+| e5b3fcfcad97 | `sq027_04_preparations_cassidy_teddy` | `513` | fora_do_escopo |
+| e5b3fcfcad97 | `sq027_04_preparations_cassidy_teddy` | `535` | fora_do_escopo |
+| b682265633cb | `sq027_04_preparations_panam` | `593` | fora_do_escopo |
+| 08a5f8253ef4 | `sq027_04_preparations_panam` | `603` | fora_do_escopo |
+| c9aa8f436d5b | `sq027_04_preparations_panam` | `1104` | fora_do_escopo |
+| 6740474ce854 | `sq027_04a_camping` | `331` | fora_do_escopo |
+| bcc77e477821 | `sq027_04a_camping` | `395` | fora_do_escopo |
+| 44f7605f3691 | `sq027_06_panzer` | `552` | fora_do_escopo |
+| c7d915b114fa | `sq027_06_panzer` | `879` | fora_do_escopo |
+| 16d653b575e9 | `sq027_09_new_camp_wakeup` | `556` | fora_do_escopo |
+| 5558658bbdcc | `sq027_09_new_camp_wakeup` | `596` | fora_do_escopo |
+| 7df48f383a9f | `sq031_01a_smack_afterlife` | `21` | fora_do_escopo |
+| 757eb30a7852 | `sq031_05_grave` | `560` | fora_do_escopo |
+| 4e27bbfb74a2 | `sq031_05_grave` | `595` | fora_do_escopo |
+| bd1cc738d25f | `sq031_05_grave` | `605` | fora_do_escopo |
+| bd1cc738d25f | `sq031_05_grave` | `676` | fora_do_escopo |
+| b67497d98da3 | `sq031_05_grave` | `624` | fora_do_escopo |
+| 1c9e20a13444 | `sq031_08_movie` | `658` | fora_do_escopo |
+| 1c9e20a13444 | `sq031_08_movie` | `950` | fora_do_escopo |
+| 4e286f83b744 | `joss_default` | `6` | fora_do_escopo |
+| 4e286f83b744 | `joss_default` | `249` | fora_do_escopo |
+| 4e286f83b744 | `joss_default` | `354` | fora_do_escopo |
+| ef06f963aa23 | `joss_default` | `195` | fora_do_escopo |
+| 8691e15ab498 | `joss_default` | `255` | fora_do_escopo |
+| 26f1ed887708 | `kerry_default` | `61` | fora_do_escopo |
+| 07e627b4f414 | `mama_welles_default` | `4` | fora_do_escopo |
+| cc4ab109e61d | `misty_default` | `4` | fora_do_escopo |
+| 6335ea813c40 | `misty_default` | `3345` | fora_do_escopo |
+| 546357f29ae6 | `misty_default` | `3407` | fora_do_escopo |
+| 696bf9d44771 | `mitch_default` | `4` | fora_do_escopo |
+| b19b7d246b05 | `nix_default` | `6` | fora_do_escopo |
+| 82abb76dec85 | `nix_default` | `389` | fora_do_escopo |
+| 52099ebffecb | `nix_default` | `391` | fora_do_escopo |
+| 39b9e6b6c303 | `victor_vector_default` | `9` | fora_do_escopo |
+| 3903b8a6f7fa | `dlc6_apart_cct_dtn_interactions` | `1721` | fora_do_escopo |
+| e7f80fd99da7 | `dlc6_apart_hey_gle_interactions` | `658` | fora_do_escopo |
+| e7f80fd99da7 | `dlc6_apart_hey_gle_interactions` | `1394` | fora_do_escopo |
+| 3bfc4ea152eb | `dlc6_apart_wbr_jpn_interactions` | `658` | fora_do_escopo |
+| 3bfc4ea152eb | `dlc6_apart_wbr_jpn_interactions` | `1644` | fora_do_escopo |
+| 3bfc4ea152eb | `dlc6_apart_wbr_jpn_interactions` | `1801` | fora_do_escopo |
+| 32d99cc5231f | `dlc6_apart_wbr_jpn_interactions` | `1865` | fora_do_escopo |
+| 7306e7f9e547 | `impulse` | `10` | fora_do_escopo |
+| fc120d0c3488 | `mr_hands_combat_zone_default` | `797` | fora_do_escopo |
+| fc120d0c3488 | `mr_hands_combat_zone_default` | `811` | fora_do_escopo |
+| fc120d0c3488 | `mr_hands_combat_zone_default` | `829` | fora_do_escopo |
+| fc120d0c3488 | `mr_hands_combat_zone_default` | `831` | fora_do_escopo |
+| 959e6593e8a3 | `mr_hands_combat_zone_default` | `1558` | fora_do_escopo |
+| 4420077bc0e5 | `sa_ep1_courier_outro_end` | `129` | fora_do_escopo |
+| 4420077bc0e5 | `sa_ep1_courier_outro_end` | `296` | fora_do_escopo |
+| 8a89635d3423 | `sa_ep1_courier_outro_muammar_start` | `52` | fora_do_escopo |
+| 7aff65fdc135 | `sa_ep1_109_vehicle_enter` | `6` | fora_do_escopo |
+| 325b0e0098c5 | `cz_con_foodshop_01` | `11` | fora_do_escopo |
+| bd715f545177 | `cz_con_gunsmith_01` | `47` | fora_do_escopo |
+| 86b70b5fee6b | `cz_con_ripdoc_01` | `47` | fora_do_escopo |
+| 36a25158aa6c | `cz_foodshop_01` | `6` | fora_do_escopo |
+| 546d3e664221 | `cz_monument_av_ripperdoc_anderson` | `6` | fora_do_escopo |
+| 519864575fdf | `cz_monument_av_ripperdoc_farida` | `6` | fora_do_escopo |
+| 4e4e7bfbde60 | `cz_stadium_black_market_01` | `11` | fora_do_escopo |
+| bcfafdd82266 | `cz_stadium_food_03` | `36` | fora_do_escopo |
+| 672ff600b4e7 | `cz_stadium_junk_01` | `5` | fora_do_escopo |
+| 319f44237150 | `cz_stadium_netrunner_01` | `6` | fora_do_escopo |
+| c827b6e50378 | `cz_stadium_ripperdoc_01` | `5` | fora_do_escopo |
+| 1474113aa861 | `q301_00_holocall_hook` | `2515` | fora_do_escopo |
+| 27d7f7432b0b | `q301_00_holocall_hook` | `4163` | fora_do_escopo |
+| 4abdeee93798 | `q301_00_holocall_hook` | `4179` | fora_do_escopo |
+| f088251e7bf7 | `q301_01_border` | `1075` | fora_do_escopo |
+| 97701ce5f0a2 | `q301_05a_crashsite` | `325` | fora_do_escopo |
+| 6847bee69b80 | `q301_05a_crashsite` | `365` | fora_do_escopo |
+| eb6762efcc92 | `q301_06a_shuttle_arrival` | `793` | fora_do_escopo |
+| 34ed8ca89d30 | `q303_02_nighthawks` | `2675` | fora_do_escopo |
+| 5136e5ca0b81 | `q303_02_nighthawks` | `5415` | fora_do_escopo |
+| 5136e5ca0b81 | `q303_02_nighthawks` | `8839` | fora_do_escopo |
+| ba402106f9be | `q303_02_nighthawks` | `6372` | fora_do_escopo |
+| e0b438c690e3 | `q303_02_nighthawks` | `6836` | fora_do_escopo |
+| 213e90fe3c1c | `q303_02_nighthawks` | `7134` | fora_do_escopo |
+| 213e90fe3c1c | `q303_02_nighthawks` | `7140` | fora_do_escopo |
+| c20fbe66a839 | `q303_02_nighthawks` | `7201` | fora_do_escopo |
+| 9d86215bb2da | `q303_03_voodoo_boys` | `916` | fora_do_escopo |
+| 349505d13de7 | `q303_03_voodoo_boys` | `1545` | fora_do_escopo |
+| 25956f6b9ed3 | `q303_03_voodoo_boys` | `3646` | fora_do_escopo |
+| 5c419ccd2ab6 | `q303_03a_voodoo_baron` | `1113` | fora_do_escopo |
+| 5c419ccd2ab6 | `q303_03a_voodoo_baron` | `1180` | fora_do_escopo |
+| 5c419ccd2ab6 | `q303_03a_voodoo_baron` | `1438` | fora_do_escopo |
+| 5c419ccd2ab6 | `q303_03a_voodoo_baron` | `2167` | fora_do_escopo |
+| e7bcae40cf27 | `q303_03a_voodoo_baron` | `1266` | fora_do_escopo |
+| ded6e3e6dac8 | `q303_03a_voodoo_baron` | `2198` | fora_do_escopo |
+| 60932bb43e48 | `q303_04_mr_hands` | `3004` | fora_do_escopo |
+| db1d4e04cf14 | `q303_04_mr_hands` | `3034` | fora_do_escopo |
+| dbc90dd20337 | `q303_05_safehouse` | `4602` | fora_do_escopo |
+| 0981337dd1d3 | `q303_06_paradise` | `641` | fora_do_escopo |
+| bcc78c50d2b5 | `q303_06a_paradise_roleplay_restaurant_floor` | `1584` | fora_do_escopo |
+| ce7c71a08074 | `q303_06a_paradise_roleplay_restaurant_floor` | `1593` | fora_do_escopo |
+| 2dfa848ccd20 | `q303_07_finale` | `2153` | fora_do_escopo |
+| 688822b27ea2 | `q303_07_finale` | `2328` | fora_do_escopo |
+| cf0ae4f02229 | `q303_07_finale` | `2330` | fora_do_escopo |
+| 9aa71812cc53 | `q303_07_finale` | `3764` | fora_do_escopo |
+| 9bc45c3e92ee | `q303_07_finale` | `3921` | fora_do_escopo |
+| 9bc45c3e92ee | `q303_07_finale` | `5790` | fora_do_escopo |
+| 9bc45c3e92ee | `q303_07_finale` | `7094` | fora_do_escopo |
+| 9bc45c3e92ee | `q303_07_finale` | `7332` | fora_do_escopo |
+| 9bc45c3e92ee | `q303_07_finale` | `9292` | fora_do_escopo |
+| b8d005353d68 | `q303_07_finale` | `4081` | fora_do_escopo |
+| b8d005353d68 | `q303_07_finale` | `4219` | fora_do_escopo |
+| b8d005353d68 | `q303_07_finale` | `7168` | fora_do_escopo |
+| b8d005353d68 | `q303_07_finale` | `9185` | fora_do_escopo |
+| 0de087f865b7 | `q303_07_finale` | `4377` | fora_do_escopo |
+| bc1d25c43802 | `q303_07_finale` | `4487` | fora_do_escopo |
+| 142f19f5014a | `q303_07_finale` | `4534` | fora_do_escopo |
+| 024f0222211d | `q303_08_reed_conversation` | `4111` | fora_do_escopo |
+| 4b4fb365ee56 | `q304_01_briefing` | `1421` | fora_do_escopo |
+| 4b4fb365ee56 | `q304_01_briefing` | `1433` | fora_do_escopo |
+| 405df75bee6a | `q304_02b_car_rental` | `13` | fora_do_escopo |
+| 4ddab038eeb7 | `q304_02b_car_rental` | `466` | fora_do_escopo |
+| 92eb6c3b1bde | `q304_02c_car_rental_kids` | `1475` | fora_do_escopo |
+| e7b7a22da492 | `q304_03_songbird_meeting` | `16` | fora_do_escopo |
+| e7b7a22da492 | `q304_03_songbird_meeting` | `5225` | fora_do_escopo |
+| c298031e3526 | `q304_03_songbird_meeting` | `1696` | fora_do_escopo |
+| c298031e3526 | `q304_03_songbird_meeting` | `1719` | fora_do_escopo |
+| e846c5e5b4d6 | `q304_03_songbird_meeting` | `4858` | fora_do_escopo |
+| b1bf000365a8 | `q304_04_entering_stadium` | `1115` | fora_do_escopo |
+| e811b9c66168 | `q304_04e_alex_heart_to_heart` | `757` | fora_do_escopo |
+| 48ec7b59669b | `q304_05_garage` | `479` | fora_do_escopo |
+| b5f9b047844d | `q304_05_garage` | `1892` | fora_do_escopo |
+| b5f9b047844d | `q304_05_garage` | `2551` | fora_do_escopo |
+| b5f9b047844d | `q304_05_garage` | `2559` | fora_do_escopo |
+| d258040454ca | `q304_07_deal` | `271` | fora_do_escopo |
+| d258040454ca | `q304_07_deal` | `294` | fora_do_escopo |
+| d258040454ca | `q304_07_deal` | `428` | fora_do_escopo |
+| d258040454ca | `q304_07_deal` | `448` | fora_do_escopo |
+| a3ba61f949f6 | `q304_07_deal` | `288` | fora_do_escopo |
+| a3ba61f949f6 | `q304_07_deal` | `2149` | fora_do_escopo |
+| a3ba61f949f6 | `q304_07_deal` | `2163` | fora_do_escopo |
+| a3ba61f949f6 | `q304_07_deal` | `2333` | fora_do_escopo |
+| a3ba61f949f6 | `q304_07_deal` | `5286` | fora_do_escopo |
+| a3ba61f949f6 | `q304_07_deal` | `5334` | fora_do_escopo |
+| a3ba61f949f6 | `q304_07_deal` | `5397` | fora_do_escopo |
+| a3ba61f949f6 | `q304_07_deal` | `5452` | fora_do_escopo |
+| 0fdf7fd3adcb | `q304_07_deal` | `470` | fora_do_escopo |
+| 0fdf7fd3adcb | `q304_07_deal` | `2965` | fora_do_escopo |
+| 96a6e89764f2 | `q304_07_deal` | `1522` | fora_do_escopo |
+| 96a6e89764f2 | `q304_07_deal` | `1817` | fora_do_escopo |
+| 3cbfd450c921 | `q304_07_deal` | `5298` | fora_do_escopo |
+| 3cbfd450c921 | `q304_07_deal` | `5344` | fora_do_escopo |
+| 3cbfd450c921 | `q304_07_deal` | `5407` | fora_do_escopo |
+| 3cbfd450c921 | `q304_07_deal` | `5462` | fora_do_escopo |
+| eec8d9947703 | `q304_07b_lab` | `365` | fora_do_escopo |
+| eec8d9947703 | `q304_07b_lab` | `832` | fora_do_escopo |
+| 463e08d72388 | `q304_07b_lab` | `442` | fora_do_escopo |
+| 463e08d72388 | `q304_07b_lab` | `862` | fora_do_escopo |
+| 1d5654219edf | `q304_09c_songbird_escape_combat` | `38` | fora_do_escopo |
+| ef4f009b3790 | `q304_09c_songbird_escape_combat` | `130` | fora_do_escopo |
+| fe7565190200 | `q304_09c_songbird_escape_combat` | `758` | fora_do_escopo |
+| 08fb5e6cc72d | `q305_01_holocalls_to_netrunner` | `758` | fora_do_escopo |
+| eeb7c678ba09 | `q305_01_holocalls_to_netrunner` | `767` | fora_do_escopo |
+| ec0e6e59e082 | `q305_01_holocalls_to_netrunner` | `825` | fora_do_escopo |
+| e95be2b95f6c | `q305_01_holocalls_to_netrunner` | `1369` | fora_do_escopo |
+| 40d51c96c217 | `q305_01_holocalls_to_netrunner` | `1377` | fora_do_escopo |
+| c4b4a552d4ee | `q305_01_holocalls_to_netrunner` | `1420` | fora_do_escopo |
+| d2464a488562 | `q305_02b_nix` | `53` | fora_do_escopo |
+| bae683965719 | `q305_02b_nix` | `68` | fora_do_escopo |
+| 713275dd521b | `q305_02d_chang` | `29` | fora_do_escopo |
+| ee6e0b4914b1 | `q305_02d_chang` | `37` | fora_do_escopo |
+| 36528f0fbb8d | `q305_02e_sandra` | `23` | fora_do_escopo |
+| 500ad3e0b191 | `q305_02e_sandra` | `29` | fora_do_escopo |
+| dbb02f415f3f | `q305_02e_sandra` | `35` | fora_do_escopo |
+| cd8458695858 | `q305_04_pre_ambush_meeting` | `1891` | fora_do_escopo |
+| c3adceffeadc | `q305_04_pre_ambush_meeting` | `1905` | fora_do_escopo |
+| a58f62646d0b | `q305_04_pre_ambush_meeting` | `1931` | fora_do_escopo |
+| a58f62646d0b | `q305_04_pre_ambush_meeting` | `1941` | fora_do_escopo |
+| a58f62646d0b | `q305_04_pre_ambush_meeting` | `4210` | fora_do_escopo |
+| 3573d92c3119 | `q305_04_pre_ambush_meeting` | `4241` | fora_do_escopo |
+| 3573d92c3119 | `q305_04_pre_ambush_meeting` | `5551` | fora_do_escopo |
+| 590274a1a865 | `q305_06b_bunker_intro` | `372` | fora_do_escopo |
+| a37c86a505a7 | `q305_06b_bunker_intro` | `3094` | fora_do_escopo |
+| cd9e5f99c11e | `q305_12_johnny` | `884` | fora_do_escopo |
+| 257a138985ec | `q305_13_reed_epilogue` | `295` | fora_do_escopo |
+| 257a138985ec | `q305_13_reed_epilogue` | `303` | fora_do_escopo |
+| 257a138985ec | `q305_13_reed_epilogue` | `348` | fora_do_escopo |
+| 257a138985ec | `q305_13_reed_epilogue` | `757` | fora_do_escopo |
+| 295c68ff4fe0 | `q306_00_holo_reed` | `206` | fora_do_escopo |
+| e3778eec48e6 | `q306_02_terminal_recon` | `34` | fora_do_escopo |
+| 8d8d49745cd7 | `q306_02_terminal_recon` | `683` | fora_do_escopo |
+| 44b66279cf73 | `q306_03_terminal_mood` | `633` | fora_do_escopo |
+| 44b66279cf73 | `q306_03_terminal_mood` | `1320` | fora_do_escopo |
+| 44b66279cf73 | `q306_03_terminal_mood` | `2784` | fora_do_escopo |
+| 87b3fd9a6b32 | `q306_03_terminal_mood` | `1953` | fora_do_escopo |
+| 932eb83d237a | `q306_03_terminal_mood` | `1994` | fora_do_escopo |
+| 73a8b7dd2b77 | `q306_04_meeting_contact` | `483` | fora_do_escopo |
+| b5095a8b400d | `q306_04_meeting_contact` | `726` | fora_do_escopo |
+| 11e25ee578d9 | `q306_07_somi_duty_free` | `2018` | fora_do_escopo |
+| d2ac4699da6d | `q306_10_finale` | `284` | fora_do_escopo |
+| d2ac4699da6d | `q306_10_finale` | `1075` | fora_do_escopo |
+| 9308ee3da395 | `q306_10_finale` | `2347` | fora_do_escopo |
+| 9308ee3da395 | `q306_10_finale` | `2448` | fora_do_escopo |
+| f0b2079dc350 | `q306_10_finale` | `2349` | fora_do_escopo |
+| 594a0c77c095 | `q306_10_finale` | `2438` | fora_do_escopo |
+| 6ca5c5c717dd | `q306_10_finale` | `2462` | fora_do_escopo |
+| 6ca5c5c717dd | `q306_10_finale` | `2502` | fora_do_escopo |
+| 59f6e71ed707 | `q306_10_finale` | `2510` | fora_do_escopo |
+| 28c116370ad4 | `q306_10_finale` | `3673` | fora_do_escopo |
+| 806912f8912c | `q306_11_resolution` | `297` | fora_do_escopo |
+| b3068efb3d89 | `mq303_01_hook` | `165` | fora_do_escopo |
+| 59f77cddb6c4 | `mq303_01_hook` | `257` | fora_do_escopo |
+| c04db1cb82e8 | `mq303_01_hook` | `556` | fora_do_escopo |
+| 30bad70827c2 | `mq303_01_hook` | `908` | fora_do_escopo |
+| 77f48cf3e6c8 | `mq303_01_hook` | `918` | fora_do_escopo |
+| 6eb6b74cd206 | `mq303_01_hook` | `1116` | fora_do_escopo |
+| 7947f5911bab | `mq303_02_linas_mansion` | `102` | fora_do_escopo |
+| 17b9cbc55cf4 | `mq303_02_linas_mansion` | `214` | fora_do_escopo |
+| 0dedd2c9cd68 | `sts_10_bill_default` | `30` | fora_do_escopo |
+| a2d69ebb1f24 | `sts_04_hasan_default` | `130` | fora_do_escopo |
+| 66b11eae7710 | `cooked_journal` | `contacts/marianne/mq058_00_hook/04a_v1` | fora_do_escopo |
+| f5ceb6169346 | `cooked_journal` | `contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_followup` | fora_do_escopo |
+| f5ceb6169346 | `cooked_journal` | `contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_negotiate` | fora_do_escopo |
+| 9b7f61226f54 | `cooked_journal` | `contacts/lizzy_wizzy/mq019_01_took_job/02_ch_no_trouble` | fora_do_escopo |
+| d5b9fc2d9d0c | `cooked_journal` | `contacts/judy/q301_rom_after_crash/09a_ch_immortality` | fora_do_escopo |
+| d5b9fc2d9d0c | `cooked_journal` | `contacts/judy/q301_rom_after_crash/09b_ch_sane` | fora_do_escopo |
+| d5b9fc2d9d0c | `cooked_journal` | `contacts/judy/q301_rom_after_crash/17_ch_got_it` | fora_do_escopo |
+| 2f4363209c8d | `cooked_journal` | `contacts/grandma_alvarez/sq030_rom_ext_interrogation/02_ch_intro` | fora_do_escopo |
+| 2f4363209c8d | `cooked_journal` | `contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_corpo_ch_maiko` | fora_do_escopo |
+| 2f4363209c8d | `cooked_journal` | `contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_street_ch_history` | fora_do_escopo |
+| 2f4363209c8d | `cooked_journal` | `contacts/grandma_alvarez/sq030_rom_ext_interrogation/05_ch_merc` | fora_do_escopo |
