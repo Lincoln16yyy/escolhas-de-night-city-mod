@@ -1,12 +1,12 @@
 {
-  "marcados": 1263,
+  "marcados": 1273,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 192,
-    "sem consequência": 982,
+    "revisado_por_missao": 194,
+    "sem consequência": 990,
     "já coberta": 12,
     "descartado": 4,
     "3": 10,
@@ -16,29 +16,30 @@
     "código": 1,
     "lote": 41,
     "grafo de cena": 648,
-    "grafo de SMS": 18,
+    "grafo de SMS": 23,
     "referências do grafo": 4,
-    "família": 551
+    "família": 551,
+    "triagem de ações": 5
   },
   "prioridade_original": {
-    "1": 318,
+    "1": 323,
     "2": 153,
-    "3": 792
+    "3": 797
   },
   "por_prioridade": {
-    "revisado_por_missao": 1263,
-    "1": 242,
+    "revisado_por_missao": 1273,
+    "1": 237,
     "2": 87,
-    "3": 423
+    "3": 418
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 178
+      "grupos": 183
     },
     {
       "missao": "I Really Want to Stay at Your House",
-      "grupos": 70
+      "grupos": 72
     },
     {
       "missao": "Automatic Love",
@@ -125,6 +126,10 @@
       "grupos": 14
     },
     {
+      "missao": "Following the River",
+      "grupos": 14
+    },
+    {
       "missao": "The Hunt",
       "grupos": 14
     },
@@ -147,10 +152,6 @@
     {
       "missao": "Queen of the Highway / With a Little Help from My Friends",
       "grupos": 12
-    },
-    {
-      "missao": "Following the River",
-      "grupos": 11
     },
     {
       "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",

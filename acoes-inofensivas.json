@@ -1,0 +1,24 @@
+{
+  "eventos_de_apresentacao": [
+    "scnDialogLineEvent",
+    "scnPlaySkAnimEvent",
+    "scnPlayFacialAnimEvent",
+    "scnChangeIdleAnimEvent",
+    "scnAddIdleAnimEvent",
+    "scnLookAtEvent",
+    "scnLookAtAdvancedEvent",
+    "scnPoseCorrectionEvent",
+    "scnAudioEvent",
+    "scnPlaySoundEvent",
+    "scneventsCameraParamsEvent",
+    "scneventsCameraPlacementEvent",
+    "scneventsSetAnimFeatureEvent"
+  ],
+  "interfaces": {
+    "painel_de_compras": "questVendorPanel_NodeType",
+    "guarda_roupa": "MenuScenario_Wardrobe",
+    "personalizacao": "MenuScenario_CharacterCustomizationMirror"
+  },
+  "regra_de_conversa": "As opções podem retornar ao menu ou seguir pela mesma entrada do próximo nó. Uma saída sem destino verificável exige revisão.",
+  "regra_de_fatos": "Admitem-se marcadores de atendimento exclusivamente locais à cena do vendedor, sem leitura por missão ou por outra cena. Os demais fatos exigem revisão."
+}

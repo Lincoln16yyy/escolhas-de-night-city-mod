@@ -4628,3 +4628,20 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | e0b93254a308 | 1 | sem consequência | O serviço abre o painel no nó 8. O serviço e o tópico de conversa retornam a 18. Nós: wat_nid_medicstore_01.scene.json #18. |
 | e9f0b35f0b47 | 1 | sem consequência | O painel da loja e o guarda-roupa são abertos pelos nós 8 e 83. Todas as respostas voltam a 18. Nós: wat_nid_clothingshop_01.scene.json #18. |
 | ec4f75217a40 | 1 | sem consequência | A escolha de serviço abre o painel no nó 8 e registra a visita. As duas respostas retornam a 4. Nós: wat_nid_medicstore_02.scene.json #4. |
+
+## Lote 231 — triagem de 50 famílias
+
+10 grupos fechados, 5 pelo verificador. 40 famílias seguem para revisão individual.
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| eb7a8ce319fe | 1 | sem consequência | wbr_jpn_food_01.scene.json #5: retorno ao mesmo menu com animação de atendimento, apresentação, leitura de condição, marcador local de atendimento, painel de compras, roteamento. |
+| 6c5bebd567d5 | 1 | sem consequência | wbr_jpn_food_02.scene.json #5: retorno ao mesmo menu com animação de atendimento, apresentação, leitura de condição, marcador local de atendimento, painel de compras. |
+| 40aa16270f67 | 1 | sem consequência | wbr_jpn_netrun_02.scene.json #4: retorno ao mesmo menu com animação de atendimento, apresentação, leitura de condição, marcador local de atendimento, painel de compras. |
+| 34b919a10881 | 1 | sem consequência | cz_con_medicstore_01.scene.json #47: retorno ao mesmo menu com animação de atendimento, apresentação, leitura de condição, marcador local de atendimento, painel de compras. |
+| 28f3cd95e86c | 1 | sem consequência | cz_stadium_medic_01.scene.json #7: retorno ao mesmo menu com animação de atendimento, apresentação, espera da apresentação, leitura de condição, marcador local de atendimento, painel de compras. |
+| 2487ae60a08a | 1 | sem consequência | As respostas de origem corporativa ou padrão escolhem o nome usado na conversa e chegam aos mesmos menus 688 e 701. |
+| 89ffee78e792 | 1 | sem consequência | As respostas de origem nômade ou padrão escolhem o nome usado na conversa e chegam aos mesmos menus 688 e 701. |
+| f4b7009b8f73 | 1 | sem consequência | As respostas de origem marginal ou padrão escolhem o nome usado na conversa e chegam aos mesmos menus 688 e 701. |
+| 033b74075892 | 1 | revisado_por_missao | As respostas escolhem a miniatura para presente e chegam aos mesmos menus de entrega. |
+| dca548867c8d | 1 | revisado_por_missao | As respostas escolhem o destinatário do presente e gravam a conclusão do pedido. |
