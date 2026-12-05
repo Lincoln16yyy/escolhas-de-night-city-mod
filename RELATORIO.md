@@ -669,3 +669,9 @@ Ainda sem regra neste lote: em Treating Symptoms, os menus 15/536/583/629 de sts
 O lote confirmou 23 grupos sem perda persistente. Inclui os menus de travessia em Mikoshi, que preservam as duas saídas do epílogo em cada estado anterior conferido. Restam 43 grupos estacionados.
 
 Entre os pontos ainda aguardando regra estão Boat Drinks, menu 11, com recusa ligada à falha da missão, e Beat on the Brat em Arroyo, menu 137, com diferença entre encerrar e abrir o confronto que permite obter a arma icônica. As cinco dicas anteriores continuam registradas como pendentes de teste em jogo.
+
+## Triagem dos 43 grupos restantes
+
+Os vereditos, os IDs e as âncoras bilíngues estão no [rastreio de continuações](estacionados-continuacoes.csv). A exclusividade foi verificada no índice de opções, incluindo as duas variantes esperadas da conversa com Jago. Raymond Chandler Evening depende da visibilidade de uma âncora condicional.
+
+Foram confirmados 14 candidatos a destaque e 2 para aviso neutro. A análise também registrou 23 diferenças locais, objetivos opcionais, custos ou recompensas comuns. 3 grupos ainda exigem evidência de resultado e um SMS foi movido para fora do escopo. Permanecem 42 grupos estacionados.

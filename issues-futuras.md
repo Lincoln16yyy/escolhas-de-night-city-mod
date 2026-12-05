@@ -514,3 +514,5 @@ Grupos sem vínculo inequívoco com o catálogo, excluídos da passada.
 | 2f4363209c8d | `cooked_journal` | `contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_corpo_ch_maiko` | fora_do_escopo |
 | 2f4363209c8d | `cooked_journal` | `contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_street_ch_history` | fora_do_escopo |
 | 2f4363209c8d | `cooked_journal` | `contacts/grandma_alvarez/sq030_rom_ext_interrogation/05_ch_merc` | fora_do_escopo |
+
+O SMS contacts/jim/hunt/01_ride_ch foi reclassificado como fora_do_escopo. O leitor pertence ao encontro independente mws_jim, sem vínculo com a missão The Hunt.

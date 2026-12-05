@@ -392,9 +392,9 @@
     "lotes": 2,
     "familias_restantes": 0,
     "por_resultado": {
-      "fora_do_escopo": 510,
+      "fora_do_escopo": 511,
       "sem_consequencia": 165,
-      "estacionada": 43,
+      "estacionada": 42,
       "coberta": 11
     }
   },
@@ -423,13 +423,30 @@
       "regras_no_menu_completo": 0
     },
     "rastreio_de_continuacoes": {
-      "revisados": 177,
+      "revisados": 217,
       "fechados": 173,
-      "estacionados_restantes": 43
+      "estacionados_restantes": 42
     },
     "rodada_de_dicas": {
       "dicas_novas": 5,
       "estacionados_restantes": 210
+    },
+    "triagem_final": {
+      "grupos_revisados": 43,
+      "por_veredito": {
+        "rota_local": 12,
+        "objetivo_opcional": 1,
+        "custo_comum": 7,
+        "candidata_neutra": 2,
+        "aguardando": 3,
+        "candidata": 14,
+        "fora_do_escopo": 1,
+        "efeito_temporario": 1,
+        "recompensa_comum": 2
+      },
+      "grupos_com_ancora_bilingue": 16,
+      "somente_ancora_condicional": 1,
+      "estacionados_restantes": 42
     }
   }
 }
