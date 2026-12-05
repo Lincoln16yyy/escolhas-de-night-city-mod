@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1286**.
+Grupos com veredito de missão (sem prioridade): **1290**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,8 +120,8 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1286** (`revisado_por_missao`).
-- Prioridade 1: **231**; 2: **87**; 3: **411**; revisado_por_missao: **1286**.
+- Grupos marcados por veredito de missão: **1290** (`revisado_por_missao`).
+- Prioridade 1: **231**; 2: **87**; 3: **407**; revisado_por_missao: **1290**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -132,7 +132,7 @@ muda depois de descontado o roteamento de mensagens.
 | ação física | 16 |
 | já coberta | 12 |
 | 3 | 10 |
-| sem_consequencia | 5 |
+| sem_consequencia | 9 |
 | descartado | 4 |
 | sem escolha de diálogo | 4 |
 | 1 | 3 |
@@ -165,15 +165,16 @@ muda depois de descontado o roteamento de mensagens.
 | Dream On | 14 |
 | The Hunt | 14 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 13 |
+| Never Fade Away (quest) | 13 |
 | The Information | 13 |
 | The Pickup | 13 |
-| Never Fade Away (quest) | 12 |
 | Queen of the Highway / With a Little Help from My Friends | 12 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
 | Love Like Fire / Playing for Time | 11 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
 | New Dawn Fades | 10 |
+| Path of Glory | 10 |
 | Riders on the Storm | 10 |
 | Rádio Growl | 10 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 10 |
@@ -186,7 +187,6 @@ muda depois de descontado o roteamento de mensagens.
 | Epistrophy e missões da Delamain | 8 |
 | Machine Gun | 8 |
 | Missões de Judy entre Both Sides, Now e Pisces | 8 |
-| Path of Glory | 8 |
 | Cadeia de Brendan | 7 |
 | Changes | 7 |
 | Heroes | 7 |
@@ -196,6 +196,7 @@ muda depois de descontado o roteamento de mensagens.
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
 | Interação de bar | 6 |
+| Love Rollercoaster | 6 |
 | Rota de Rogue | 6 |
 | Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
@@ -207,7 +208,6 @@ muda depois de descontado o roteamento de mensagens.
 | Dazed and Confused / Get It Together | 5 |
 | From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy | 5 |
 | Killing In The Name | 5 |
-| Love Rollercoaster | 5 |
 | Rota de Songbird em Phantom Liberty | 5 |
 | Run This Town | 5 |
 | Shot by Both Sides | 5 |
@@ -518,7 +518,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 729 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 725 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -608,3 +608,5 @@ O diagnóstico registra efeitos por ID e leitores em recursos exportados. Refer�
 A verificação por texto de execução em PT-BR e EN confirmou pares exclusivos em 106 candidatas. 10 dependem de âncora condicional. Em 26 candidatas, a exclusividade segue sem comprovação. A comparação com regras de legenda existentes usou a oferta completa do menu e não cobre marcadores de objetivos ou regras em etapas anteriores. [Verificação de âncoras](estacionados-ancoras.csv)
 
 O [rastreio de continuações](estacionados-continuacoes.csv) revisou 6 nós, fechou os dois menus de abertura que convergem em Roads to Redemption e Spy in the Jungle e manteve 219 grupos estacionados no total.
+
+O segundo rastreio verificou 6 menus e fechou 4 com leituras restritas à apresentação ou a réplicas da própria cena. Restam 215 grupos estacionados.
