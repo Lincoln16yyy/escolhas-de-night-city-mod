@@ -710,5 +710,44 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_03/scenes/sts_ep1_03_wagner_standoff.scene.json",
+    "grupo": 704,
+    "nivel": 1,
+    "id_opcao": "3420494871458582532",
+    "id_ancora": "3416322303784751120",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_03/scenes/sts_ep1_03_wagner_standoff.scene.json",
+    "grupo": 740,
+    "nivel": 1,
+    "id_opcao": "3425704111647330308",
+    "id_ancora": "3416322303784751120",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_07_oath.scene.json",
+    "grupo": 5464,
+    "nivel": 1,
+    "id_opcao": "3213236500930338816",
+    "id_ancora": "3213207503659966464",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

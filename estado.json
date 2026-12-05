@@ -23,15 +23,15 @@
     "gameJournalPhoneChoiceGroup": 793
   },
   "fatos_com_referencia": 14322,
-  "automaticas": 48,
+  "automaticas": 51,
   "regras_existentes": 310,
   "regras_existentes_total": 310,
-  "pendentes": 2015,
+  "pendentes": 2012,
   "revisado_por_missao": 1290,
   "por_prioridade": {
     "revisado_por_missao": 1290,
-    "1": 231,
-    "2": 87,
+    "1": 229,
+    "2": 86,
     "3": 407
   },
   "triagem_inofensiva": {
@@ -393,7 +393,7 @@
     "familias_restantes": 0,
     "por_resultado": {
       "fora_do_escopo": 510,
-      "estacionada": 215,
+      "estacionada": 212,
       "sem_consequencia": 9
     }
   },
@@ -425,6 +425,10 @@
       "revisados": 12,
       "fechados": 6,
       "estacionados_restantes": 215
+    },
+    "rodada_de_dicas": {
+      "dicas_novas": 3,
+      "estacionados_restantes": 212
     }
   }
 }

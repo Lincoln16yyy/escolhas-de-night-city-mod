@@ -103,6 +103,39 @@ private func EDNC_KeepUniqueItem(choices: array<String>, text: String) -> String
         return "  ·  Preserva o item único";
       }
       break;
+    // sts_ep1_03_wagner_standoff, nó 704.
+    case 150045203320ul:
+      if HasChoice(choices, 114779446638ul) {
+        return "  ·  Keeps an optional job available.";
+      }
+      break;
+    case 174129479268ul:
+      if HasChoice(choices, 163349200311ul) {
+        return "  ·  Mantém uma missão opcional disponível.";
+      }
+      break;
+    // sts_ep1_03_wagner_standoff, nó 740.
+    case 135468715640ul:
+      if HasChoice(choices, 114779446638ul) {
+        return "  ·  Keeps an optional job available.";
+      }
+      break;
+    case 164964512657ul:
+      if HasChoice(choices, 163349200311ul) {
+        return "  ·  Mantém uma missão opcional disponível.";
+      }
+      break;
+    // q302_07_oath, nó 5464.
+    case 195003744240ul:
+      if HasChoice(choices, 75412353228ul) {
+        return "  ·  Keeps the expansion campaign open.";
+      }
+      break;
+    case 188268295043ul:
+      if HasChoice(choices, 91507712073ul) {
+        return "  ·  Mantém a campanha da expansão aberta.";
+      }
+      break;
   }
   return "";
 }
