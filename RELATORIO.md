@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **53**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2010**.
-Grupos com veredito de missão (sem prioridade): **1369**.
+Grupos com veredito de missão (sem prioridade): **1400**.
 Conferência: **2373 = 53 + 310 + 2010** (fecha).
 <!-- estado:fim -->
 
@@ -120,14 +120,14 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1369** (`revisado_por_missao`).
-- Prioridade 1: **198**; 2: **80**; 3: **363**; revisado_por_missao: **1369**.
+- Grupos marcados por veredito de missão: **1400** (`revisado_por_missao`).
+- Prioridade 1: **193**; 2: **75**; 3: **342**; revisado_por_missao: **1400**.
 
 | Veredito | Grupos |
 | --- | ---: |
 | sem consequência | 997 |
 | revisado_por_missao | 195 |
-| sem_consequencia | 77 |
+| sem_consequencia | 108 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -143,27 +143,28 @@ muda depois de descontado o roteamento de mensagens.
 | Cena sem código de missão | 186 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 53 |
-| Lucretia My Reflection | 32 |
-| Following the River | 31 |
+| Lucretia My Reflection | 33 |
+| Following the River | 32 |
 | I Fought the Law | 29 |
 | Tapeworm | 28 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 26 |
 | Automatic Love / Disasterpiece / Double Life / The Space in Between | 25 |
+| Ghost Town | 23 |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
 | Who Wants to Live Forever | 22 |
-| Ghost Town | 21 |
 | Pyramid Song | 21 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
+| Never Fade Away (quest) | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
-| Never Fade Away (quest) | 18 |
+| I Really Want to Stay at Your House (quest) | 18 |
 | The Damned / You Know My Name | 18 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 17 |
 | Dream On | 17 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 17 |
 | I Walk the Line / Transmission | 17 |
-| The Heist | 16 |
+| The Heist | 17 |
 | Things Done Changed / Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | The Hunt | 14 |
@@ -174,15 +175,15 @@ muda depois de descontado o roteamento de mensagens.
 | New Dawn Fades | 12 |
 | Path of Glory | 12 |
 | Queen of the Highway / With a Little Help from My Friends | 12 |
+| Riders on the Storm | 12 |
 | Changes | 11 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
 | Love Like Fire / Playing for Time | 11 |
+| All Along the Watchtower | 10 |
 | Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion | 10 |
-| Riders on the Storm | 10 |
 | Rádio Growl | 10 |
 | The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race | 10 |
-| All Along the Watchtower | 9 |
 | Heaviest of Hearts | 9 |
 | Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go | 9 |
 | A Cool Metal Fire / Blistering Love / Chippin' In (quest) | 8 |
@@ -195,13 +196,13 @@ muda depois de descontado o roteamento de mensagens.
 | Heroes | 7 |
 | Prólogo e treinamento | 7 |
 | Rota dos Aldecaldos | 7 |
+| Sacrum Profanum | 7 |
 | Beat on the Brat | 6 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
 | Interação de bar | 6 |
 | Love Rollercoaster | 6 |
 | Rota de Rogue | 6 |
-| Sacrum Profanum | 6 |
 | The Beast in Me | 6 |
 | The Prophet's Song | 6 |
 | The Rescue / The Ride / The Ripperdoc | 6 |
@@ -230,6 +231,7 @@ muda depois de descontado o roteamento de mensagens.
 | Hippocratic Oath | 3 |
 | I'll Fly Away | 3 |
 | KOLD MIRAGE | 3 |
+| Send in the Clowns | 3 |
 | Sinnerman | 3 |
 | Violence | 3 |
 | q103 | 3 |
@@ -242,6 +244,7 @@ muda depois de descontado o roteamento de mensagens.
 | Fool on the Hill e missões associadas | 2 |
 | Fortunate Son | 2 |
 | Full Disclosure | 2 |
+| Gig: Bloodsport | 2 |
 | Gig: MIA / MIA | 2 |
 | Gig: Occupational Hazard / Occupational Hazard | 2 |
 | Gig: Serious Side Effects | 2 |
@@ -255,7 +258,6 @@ muda depois de descontado o roteamento de mensagens.
 | On a Tight Leash | 2 |
 | Raymond Chandler Evening | 2 |
 | Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash | 2 |
-| Send in the Clowns | 2 |
 | Shoot To Thrill | 2 |
 | Sinnerman e missões seguintes | 2 |
 | Sweet Dreams | 2 |
@@ -277,7 +279,7 @@ muda depois de descontado o roteamento de mensagens.
 | Eye for an Eye | 1 |
 | Fifth Column / Gig: Fifth Column | 1 |
 | Fixer, Merc, Soldier, Spy / Gig: Fixer, Merc, Soldier, Spy | 1 |
-| Gig: Bloodsport | 1 |
+| Gig: A Lack of Empathy | 1 |
 | Gig: Dogtown Saints | 1 |
 | Gig: For My Son | 1 |
 | Gig: Monster Hunt / Monster Hunt | 1 |
@@ -358,7 +360,7 @@ Primeiros **100** de **2010** grupos, do maior para o menor risco: primeiro reco
 | 15 | 1 | cena | dan_default.scene.json · `6` | fato lido: hil_06_car |
 | 16 | 1 | cena | tiny_mike_default.scene.json · `4` | fato lido: player_drunk |
 | 17 | revisado_por_missao | cena | sts_bls_ina_06_01_hostage.scene.json · `21` | fato lido: #ina_06_objective_to_pick_up |
-| 18 | 1 | cena | sts_cct_dtn_03_main_scene.scene.json · `8` | item |
+| 18 | revisado_por_missao | cena | sts_cct_dtn_03_main_scene.scene.json · `8` | item |
 | 19 | 1 | cena | sts_cct_dtn_04_target_elimination.scene.json · `27` | fato lido: sts_cct_dtn_04_koch_run_away, sts_cct_dtn_04_koch_run_off |
 | 20 | revisado_por_missao | cena | sts_hey_gle_01_tucker.scene.json · `4` | fato lido: gle_01_tucker_offer_refused |
 | 21 | revisado_por_missao | cena | sts_hey_gle_04_bouncer.scene.json · `6` | fato lido: gle_04_authorized, gle_04_drink_with_bouncer |
@@ -431,7 +433,7 @@ Primeiros **100** de **2010** grupos, do maior para o menor risco: primeiro reco
 | 88 | revisado_por_missao | cena | q103_05_panam_call.scene.json · `24` | fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done |
 | 89 | revisado_por_missao | cena | q103_06_meet_panam.scene.json · `360` | fato lido: q103_panam_met |
 | 90 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `10` | fato lido: q103_kill_quest |
-| 91 | 1 | cena | q103_15_roadhouse_bar.scene.json · `146` | fato lido: q103_kill_quest |
+| 91 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `146` | fato lido: q103_kill_quest |
 | 92 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `421` | fato lido: q103_kill_quest |
 | 93 | 1 | cena | q104_01b_calibration.scene.json · `1915` | fato lido: q104_plant_surpressed_safe |
 | 94 | revisado_por_missao | cena | q104_07_gas_station_chats.scene.json · `31` | fato lido: q104_owner_told_about_anders |
@@ -526,7 +528,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 641 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 610 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -647,3 +649,11 @@ No epílogo Where is My Mind?, o menu 154 da cena q201_08_cabin_day_30_takemura 
 A mesma revisão fechou mais 9 menus de conversa, calibração e apresentação. O saldo após o lote é de 165 grupos.
 
 O lote seguinte fechou 34 grupos após cruzar caminhos da cena e da fase, incluindo adiamentos recuperáveis e rotas de transporte. O saldo após o lote é de 131 grupos.
+
+O lote seguinte fechou 11 grupos após cruzar caminhos da cena e da fase, incluindo ligações recuperáveis e diálogos de contexto. O saldo após o lote é de 120 grupos.
+
+Continuam aguardando aplicação as lacunas confirmadas em The Hunt (menus 127 e 305 do jantar), Run This Town (menus 47 e 640 da conversa com Jago) e Every Breath You Take (menus 804 e 810 da investigação). O rastreio identificou saídas que podem encerrar uma oportunidade ou iniciar confronto; esses grupos ficam no saldo.
+
+A checagem de entradas ativas fechou mais 7 grupos. Restam 113 grupos estacionados.
+
+O rastreio em conjunto das visitas aos apartamentos fechou mais 13 grupos. Restam 100 grupos estacionados.
