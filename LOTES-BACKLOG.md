@@ -4672,3 +4672,12 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | 7c03fc05bfe8 | 3 | sem consequência | As três variantes consultam o fato para escolher entre a mensagem romântica ou a resposta de origem, ambas antes do encerramento. |
 | 2e6c5a2fa2c9 | 1 | sem consequência | A loja e o guarda-roupa abrem nos nós 20 e 337. A opção de conversa e ambas as interfaces retornam a 47. |
 | 4738b77fc408 | 1 | sem consequência | O painel abre no nó 229. O tópico de conversa e o atendimento retornam a 235, com marcadores locais. |
+
+## Lote 237 — triagem de 50 famílias
+
+2 grupos fechados, 0 pelo verificador. 48 famílias seguem para revisão individual.
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| 42bf495f961a | 1 | revisado_por_missao | A resposta correta grava o fato do vinil. A fase referencia a decoração e o controle de reprodução, sem concessão de item nas opções. |
+| dce68f0bd047 | 1 | sem consequência | A opção de atendimento abre a loja no nó 5. As outras controlam a pose do atendente. Todas voltam a 4. |

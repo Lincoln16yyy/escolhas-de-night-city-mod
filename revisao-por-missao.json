@@ -1,12 +1,12 @@
 {
-  "marcados": 1279,
+  "marcados": 1281,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
-    "revisado_por_missao": 194,
-    "sem consequência": 996,
+    "revisado_por_missao": 195,
+    "sem consequência": 997,
     "já coberta": 12,
     "descartado": 4,
     "3": 10,
@@ -15,27 +15,27 @@
   "por_evidencia": {
     "código": 1,
     "lote": 41,
-    "grafo de cena": 650,
-    "grafo de SMS": 27,
+    "grafo de cena": 651,
+    "grafo de SMS": 28,
     "referências do grafo": 4,
     "família": 551,
     "triagem de ações": 5
   },
   "prioridade_original": {
-    "1": 327,
+    "1": 328,
     "2": 153,
-    "3": 799
+    "3": 800
   },
   "por_prioridade": {
-    "revisado_por_missao": 1279,
-    "1": 233,
+    "revisado_por_missao": 1281,
+    "1": 232,
     "2": 87,
-    "3": 416
+    "3": 415
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 185
+      "grupos": 186
     },
     {
       "missao": "I Really Want to Stay at Your House",
@@ -286,6 +286,10 @@
       "grupos": 5
     },
     {
+      "missao": "Boat Drinks",
+      "grupos": 5
+    },
+    {
       "missao": "Concrete Cage Trap",
       "grupos": 5
     },
@@ -316,10 +320,6 @@
     {
       "missao": "Shot by Both Sides",
       "grupos": 5
-    },
-    {
-      "missao": "Boat Drinks",
-      "grupos": 4
     },
     {
       "missao": "Dogtown Saints",
