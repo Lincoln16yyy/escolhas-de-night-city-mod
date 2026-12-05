@@ -4657,3 +4657,7 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 ## Lote 234 — triagem de 50 famílias
 
 0 grupos fechados, 0 pelo verificador. 50 famílias seguem para revisão individual.
+
+## Lote 235 — triagem de 50 famílias
+
+0 grupos fechados, 0 pelo verificador. 50 famílias seguem para revisão individual.

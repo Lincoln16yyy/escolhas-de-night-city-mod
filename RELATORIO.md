@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1263**.
+Grupos com veredito de missão (sem prioridade): **1273**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,13 +120,13 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1263** (`revisado_por_missao`).
-- Prioridade 1: **242**; 2: **87**; 3: **423**; revisado_por_missao: **1263**.
+- Grupos marcados por veredito de missão: **1273** (`revisado_por_missao`).
+- Prioridade 1: **237**; 2: **87**; 3: **418**; revisado_por_missao: **1273**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 982 |
-| revisado_por_missao | 192 |
+| sem consequência | 990 |
+| revisado_por_missao | 194 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -138,8 +138,8 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 178 |
-| I Really Want to Stay at Your House | 70 |
+| Cena sem código de missão | 183 |
+| I Really Want to Stay at Your House | 72 |
 | Automatic Love | 53 |
 | Lucretia My Reflection | 32 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 26 |
@@ -161,13 +161,13 @@ muda depois de descontado o roteamento de mensagens.
 | Who Wants to Live Forever | 16 |
 | Birds with Broken Wings / Firestarter e missões associadas | 14 |
 | Dream On | 14 |
+| Following the River | 14 |
 | The Hunt | 14 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 13 |
 | The Information | 13 |
 | The Pickup | 13 |
 | Never Fade Away (quest) | 12 |
 | Queen of the Highway / With a Little Help from My Friends | 12 |
-| Following the River | 11 |
 | I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel! | 11 |
 | Life During Wartime / Lightning Breaks | 11 |
 | Love Like Fire / Playing for Time | 11 |
@@ -514,7 +514,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 752 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 742 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -578,3 +578,5 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 223: 615 famílias restantes, 224 grupos fechados nesta rodada, 1 dica nova.
 
 - Após o lote 228: 584 famílias restantes, 266 grupos fechados nesta rodada, 1 dica nova.
+
+- Após o lote 235: 554 famílias e 742 grupos restantes. 0 dicas novas na rodada.
