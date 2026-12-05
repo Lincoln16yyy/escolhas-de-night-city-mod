@@ -4645,3 +4645,7 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | f4b7009b8f73 | 1 | sem consequência | As respostas de origem marginal ou padrão escolhem o nome usado na conversa e chegam aos mesmos menus 688 e 701. |
 | 033b74075892 | 1 | revisado_por_missao | As respostas escolhem a miniatura para presente e chegam aos mesmos menus de entrega. |
 | dca548867c8d | 1 | revisado_por_missao | As respostas escolhem o destinatário do presente e gravam a conclusão do pedido. |
+
+## Lote 232 — triagem de 50 famílias
+
+0 grupos fechados, 0 pelo verificador. 50 famílias seguem para revisão individual.
