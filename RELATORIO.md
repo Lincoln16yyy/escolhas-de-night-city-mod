@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **53**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2010**.
-Grupos com veredito de missão (sem prioridade): **1400**.
+Grupos com veredito de missão (sem prioridade): **1402**.
 Conferência: **2373 = 53 + 310 + 2010** (fecha).
 <!-- estado:fim -->
 
@@ -120,14 +120,14 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1400** (`revisado_por_missao`).
-- Prioridade 1: **193**; 2: **75**; 3: **342**; revisado_por_missao: **1400**.
+- Grupos marcados por veredito de missão: **1402** (`revisado_por_missao`).
+- Prioridade 1: **191**; 2: **75**; 3: **342**; revisado_por_missao: **1402**.
 
 | Veredito | Grupos |
 | --- | ---: |
 | sem consequência | 997 |
 | revisado_por_missao | 195 |
-| sem_consequencia | 108 |
+| sem_consequencia | 110 |
 | convergência | 21 |
 | decisão do jogador | 19 |
 | ação física | 16 |
@@ -143,7 +143,7 @@ muda depois de descontado o roteamento de mensagens.
 | Cena sem código de missão | 186 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 53 |
-| Lucretia My Reflection | 33 |
+| Lucretia My Reflection | 35 |
 | Following the River | 32 |
 | I Fought the Law | 29 |
 | Tapeworm | 28 |
@@ -528,7 +528,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 610 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 608 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -657,3 +657,5 @@ Continuam aguardando aplicação as lacunas confirmadas em The Hunt (menus 127 e
 A checagem de entradas ativas fechou mais 7 grupos. Restam 113 grupos estacionados.
 
 O rastreio em conjunto das visitas aos apartamentos fechou mais 13 grupos. Restam 100 grupos estacionados.
+
+Dois menus de contexto de Ronald em Lucretia My Reflection foram fechados após o rastreio de suas leituras locais e das mensagens. A sessão de publicação termina com 98 grupos estacionados. As cinco dicas publicadas continuam pendentes de teste em jogo.
