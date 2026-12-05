@@ -4661,3 +4661,14 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 ## Lote 235 — triagem de 50 famílias
 
 0 grupos fechados, 0 pelo verificador. 50 famílias seguem para revisão individual.
+
+## Lote 236 — triagem de 50 famílias
+
+6 grupos fechados, 0 pelo verificador. 46 famílias seguem para revisão individual.
+
+| Família | Grupos | Veredito | Evidência |
+| --- | ---: | --- | --- |
+| da4a091eb121 | 1 | sem consequência | As duas opções escolhem a continuação da conversa de River. As leituras da fase registram apenas mensagens do contato. |
+| 7c03fc05bfe8 | 3 | sem consequência | As três variantes consultam o fato para escolher entre a mensagem romântica ou a resposta de origem, ambas antes do encerramento. |
+| 2e6c5a2fa2c9 | 1 | sem consequência | A loja e o guarda-roupa abrem nos nós 20 e 337. A opção de conversa e ambas as interfaces retornam a 47. |
+| 4738b77fc408 | 1 | sem consequência | O painel abre no nó 229. O tópico de conversa e o atendimento retornam a 235, com marcadores locais. |
