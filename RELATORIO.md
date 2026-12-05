@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1281**.
+Grupos com veredito de missão (sem prioridade): **1282**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,8 +120,8 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1281** (`revisado_por_missao`).
-- Prioridade 1: **232**; 2: **87**; 3: **415**; revisado_por_missao: **1281**.
+- Grupos marcados por veredito de missão: **1282** (`revisado_por_missao`).
+- Prioridade 1: **231**; 2: **87**; 3: **415**; revisado_por_missao: **1282**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -135,6 +135,7 @@ muda depois de descontado o roteamento de mensagens.
 | descartado | 4 |
 | sem escolha de diálogo | 4 |
 | 1 | 3 |
+| sem_consequencia | 1 |
 
 | Missão | Grupos marcados |
 | --- | ---: |
@@ -279,6 +280,7 @@ muda depois de descontado o roteamento de mensagens.
 | Gig: Olive Branch / Olive Branch | 1 |
 | Gig: On a Tight Leash / On a Tight Leash | 1 |
 | Gig: Serial Suicide / Serial Suicide | 1 |
+| Gig: Serious Side Effects | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
 | Gig: Wakako's Favorite / Wakako's Favorite | 1 |
 | Goodbye, Night City | 1 |
@@ -355,7 +357,7 @@ Primeiros **100** de **2015** grupos, do maior para o menor risco: primeiro reco
 | 24 | 1 | cena | sts_hey_spr_01_padre_fixer_conversation.scene.json · `234` | fato lido: holo_v_calls_padre_end_activate |
 | 25 | 1 | cena | sts_pac_wwd_05_bouncer.scene.json · `6` | fato lido: wwd_05_logan_located |
 | 26 | revisado_por_missao | cena | sts_std_arr_01_cleaner_new.scene.json · `6` | fato lido: arr_01_techie_fixer_room_talk |
-| 27 | 1 | cena | sts_std_arr_01_recepctionist_new.scene.json · `19` | fato lido: arr_01_talk_room |
+| 27 | revisado_por_missao | cena | sts_std_arr_01_recepctionist_new.scene.json · `19` | fato lido: arr_01_talk_room |
 | 28 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `478` | fato lido: arr_05_tracking_device |
 | 29 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `73` | fato lido: arr_05_tracking_device |
 | 30 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `81` | fato lido: arr_05_tracking_device |
@@ -514,7 +516,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 734 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 733 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -580,3 +582,13 @@ todas as combinações de mods continua dependendo do roteiro de teste.
 - Após o lote 228: 584 famílias restantes, 266 grupos fechados nesta rodada, 1 dica nova.
 
 - Após o lote 235: 554 famílias e 742 grupos restantes. 0 dicas novas na rodada.
+
+## Encerramento da passada por família
+
+A fila do catálogo foi esgotada no lote 239. Os grupos estacionados mantêm sua
+prioridade técnica em `pendentes.csv` e o motivo em `familias.csv`. Grupos
+sem vínculo inequívoco com o catálogo estão em `issues-futuras.md`.
+Os totais da passada estão em `estado.json`, na chave `passada_unica`.
+
+
+- Lote 239 — 31 revisadas / 1 sem_consequencia / 0 coberta / 0 dica_nova / 30 estacionada / 0 restantes.

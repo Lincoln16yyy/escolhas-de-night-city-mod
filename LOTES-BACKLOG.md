@@ -4683,3 +4683,5 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | dce68f0bd047 | 1 | sem consequência | A opção de atendimento abre a loja no nó 5. As outras controlam a pose do atendente. Todas voltam a 4. |
 
 - Lote 238 — 50 revisadas / 0 sem_consequencia / 0 coberta / 0 dica_nova / 50 estacionada / 31 restantes.
+
+- Lote 239 — 31 revisadas / 1 sem_consequencia / 0 coberta / 0 dica_nova / 30 estacionada / 0 restantes.
