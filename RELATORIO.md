@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1284**.
+Grupos com veredito de missão (sem prioridade): **1286**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,8 +120,8 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1284** (`revisado_por_missao`).
-- Prioridade 1: **231**; 2: **87**; 3: **413**; revisado_por_missao: **1284**.
+- Grupos marcados por veredito de missão: **1286** (`revisado_por_missao`).
+- Prioridade 1: **231**; 2: **87**; 3: **411**; revisado_por_missao: **1286**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -132,10 +132,10 @@ muda depois de descontado o roteamento de mensagens.
 | ação física | 16 |
 | já coberta | 12 |
 | 3 | 10 |
+| sem_consequencia | 5 |
 | descartado | 4 |
 | sem escolha de diálogo | 4 |
 | 1 | 3 |
-| sem_consequencia | 3 |
 
 | Missão | Grupos marcados |
 | --- | ---: |
@@ -279,8 +279,10 @@ muda depois de descontado o roteamento de mensagens.
 | Gig: No Fixers / No Fixers | 1 |
 | Gig: Olive Branch / Olive Branch | 1 |
 | Gig: On a Tight Leash / On a Tight Leash | 1 |
+| Gig: Roads to Redemption | 1 |
 | Gig: Serial Suicide / Serial Suicide | 1 |
 | Gig: Serious Side Effects | 1 |
+| Gig: Spy in the Jungle | 1 |
 | Gig: Tyger and Vulture / Tyger and Vulture | 1 |
 | Gig: Wakako's Favorite / Wakako's Favorite | 1 |
 | Goodbye, Night City | 1 |
@@ -516,7 +518,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 731 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 729 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -604,3 +606,5 @@ O diagnóstico registra efeitos por ID e leitores em recursos exportados. Refer�
 [Diagnóstico por grupo](estacionados-diagnostico.csv) · [Candidatas e âncoras propostas](estacionados-candidatas.csv)
 
 A verificação por texto de execução em PT-BR e EN confirmou pares exclusivos em 106 candidatas. 10 dependem de âncora condicional. Em 26 candidatas, a exclusividade segue sem comprovação. A comparação com regras de legenda existentes usou a oferta completa do menu e não cobre marcadores de objetivos ou regras em etapas anteriores. [Verificação de âncoras](estacionados-ancoras.csv)
+
+O [rastreio de continuações](estacionados-continuacoes.csv) revisou 6 nós, fechou os dois menus de abertura que convergem em Roads to Redemption e Spy in the Jungle e manteve 219 grupos estacionados no total.
