@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **51**.
+Grupos com nova dica automática: **52**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **2012**.
+Grupos em `pendentes.csv`: **2011**.
 Grupos com veredito de missão (sem prioridade): **1290**.
-Conferência: **2373 = 51 + 310 + 2012** (fecha).
+Conferência: **2373 = 52 + 310 + 2011** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1290** (`revisado_por_missao`).
-- Prioridade 1: **229**; 2: **86**; 3: **407**; revisado_por_missao: **1290**.
+- Prioridade 1: **228**; 2: **86**; 3: **407**; revisado_por_missao: **1290**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -329,7 +329,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **2012** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **2011** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -518,7 +518,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 722 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 721 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -616,3 +616,11 @@ O segundo rastreio verificou 6 menus e fechou 4 com leituras restritas à aprese
 Aplicados três destaques em PT-BR e EN: menus 704 e 740 do confronto de Rinder, que mantêm a conversa e a missão opcional disponíveis, e menu 5464 em Lucretia My Reflection, que mantém aberta a campanha da expansão. As opções de saída executam os fatos de encerramento nos nós 508 e 192, respectivamente.
 
 Restam 212 grupos estacionados. As dicas estão registradas como pendentes de teste em jogo.
+
+## Pyramid Song — sequência do píer
+
+O menu 1287 agora destaca a continuação para a cabana, em PT-BR e EN. A variante de confirmação no menu 159 já tem regra. O bônus de exploração lê os mesmos dois objetivos nos dois caminhos. O mod BeWithYou instalado tem entradas para a ligação no menu 203, incluindo a opção de flerte condicional. O menu do píer 1287 não tem essa entrada.
+
+Em The Hunt, o menu 198 diferencia a tentativa de acesso direto ao computador e a busca da senha. A tentativa direta depende de condição de atributo. Em Every Breath You Take, o menu 53 diferencia combate imediato, mas a análise não confirmou desbloqueio de conteúdo de nível 1 ou 2 depois dessa escolha. Ambos seguem estacionados.
+
+Restam 211 grupos estacionados. A nova dica ainda aguarda teste em jogo.

@@ -136,6 +136,17 @@ private func EDNC_KeepUniqueItem(choices: array<String>, text: String) -> String
         return "  ·  Mantém a campanha da expansão aberta.";
       }
       break;
+    // sq030_09_pier, nó 1287.
+    case 69452430069ul:
+      if HasChoice(choices, 74378356774ul) {
+        return "  ·  Keeps the optional scene available.";
+      }
+      break;
+    case 107081237720ul:
+      if HasChoice(choices, 95203353337ul) {
+        return "  ·  Mantém a cena opcional disponível.";
+      }
+      break;
   }
   return "";
 }

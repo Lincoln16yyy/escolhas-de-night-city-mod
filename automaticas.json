@@ -749,5 +749,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_09_pier.scene.json",
+    "grupo": 1287,
+    "nivel": 1,
+    "id_opcao": "1902569637744197636",
+    "id_ancora": "1902570293347467264",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
