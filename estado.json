@@ -27,12 +27,12 @@
   "regras_existentes": 310,
   "regras_existentes_total": 310,
   "pendentes": 2015,
-  "revisado_por_missao": 1282,
+  "revisado_por_missao": 1284,
   "por_prioridade": {
-    "revisado_por_missao": 1282,
+    "revisado_por_missao": 1284,
     "1": 231,
     "2": 87,
-    "3": 415
+    "3": 413
   },
   "triagem_inofensiva": {
     "lotes": 7,
@@ -393,8 +393,24 @@
     "familias_restantes": 0,
     "por_resultado": {
       "fora_do_escopo": 510,
-      "estacionada": 223,
-      "sem_consequencia": 1
+      "estacionada": 221,
+      "sem_consequencia": 3
     }
+  },
+  "diagnostico_estacionados": {
+    "grupos": 223,
+    "missoes": 52,
+    "por_classe": {
+      "a": 0,
+      "b": 2,
+      "c": 130,
+      "d": 2,
+      "e": 89
+    },
+    "fechados": 2,
+    "candidatas": 132,
+    "com_ancora_proposta": 26,
+    "dicas_novas": 0,
+    "estacionados": 221
   }
 }

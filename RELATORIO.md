@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **48**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **2015**.
-Grupos com veredito de missão (sem prioridade): **1282**.
+Grupos com veredito de missão (sem prioridade): **1284**.
 Conferência: **2373 = 48 + 310 + 2015** (fecha).
 <!-- estado:fim -->
 
@@ -120,8 +120,8 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1282** (`revisado_por_missao`).
-- Prioridade 1: **231**; 2: **87**; 3: **415**; revisado_por_missao: **1282**.
+- Grupos marcados por veredito de missão: **1284** (`revisado_por_missao`).
+- Prioridade 1: **231**; 2: **87**; 3: **413**; revisado_por_missao: **1284**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -135,7 +135,7 @@ muda depois de descontado o roteamento de mensagens.
 | descartado | 4 |
 | sem escolha de diálogo | 4 |
 | 1 | 3 |
-| sem_consequencia | 1 |
+| sem_consequencia | 3 |
 
 | Missão | Grupos marcados |
 | --- | ---: |
@@ -149,11 +149,11 @@ muda depois de descontado o roteamento de mensagens.
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 22 |
 | Ghost Town | 21 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
+| Following the River | 20 |
 | I Fought the Law | 20 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
-| Following the River | 18 |
 | The Damned / You Know My Name | 18 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 17 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 17 |
@@ -516,7 +516,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 733 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 731 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -592,3 +592,13 @@ Os totais da passada estão em `estado.json`, na chave `passada_unica`.
 
 
 - Lote 239 — 31 revisadas / 1 sem_consequencia / 0 coberta / 0 dica_nova / 30 estacionada / 0 restantes.
+
+## Diagnóstico dos grupos estacionados
+
+Foram diagnosticados 223 grupos de 52 missões. 2 fecharam, 132 são candidatos, 221 continuam estacionados e nenhuma dica foi aplicada.
+
+Histograma a–e: a = 0, b = 2, c = 130, d = 2, e = 89.
+
+O diagnóstico registra efeitos por ID e leitores em recursos exportados. Referências literais nos binários de scripts e TweakDB são registradas sem atribuir um leitor. A busca estática não resolve referências dinâmicas ou hash sem nome. As âncoras propostas são pares exclusivos no índice e precisam de validação da regra e das variantes antes de uso.
+
+[Diagnóstico por grupo](estacionados-diagnostico.csv) · [Candidatas e âncoras propostas](estacionados-candidatas.csv)
