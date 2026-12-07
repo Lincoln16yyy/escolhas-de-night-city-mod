@@ -158,6 +158,136 @@ private func EDNC_KeepUniqueItem(choices: array<String>, text: String) -> String
         return "  ·  Mantém a negociação disponível.";
       }
       break;
+    case 82831534606ul:
+      if HasChoice(choices, 112853191046ul) {
+        return "  ·  Abre uma recompensa única, com risco de combate.";
+      }
+      break;
+    case 85707625516ul:
+      if HasChoice(choices, 87701901395ul) {
+        return "  ·  Opens a unique reward, with a risk of combat.";
+      }
+      break;
+    case 77994777419ul:
+      if HasChoice(choices, 58883198797ul) {
+        return "  ·  Permite investigar sem iniciar confronto.";
+      }
+      break;
+    case 107632344204ul:
+      if HasChoice(choices, 56710751161ul) {
+        return "  ·  Lets you investigate without starting a fight.";
+      }
+      break;
+    case 159744522528ul:
+      if HasChoice(choices, 86044809333ul) {
+        return "  ·  Permite investigar sem iniciar confronto.";
+      }
+      break;
+    case 160044800032ul:
+      if HasChoice(choices, 87187771859ul) {
+        return "  ·  Lets you investigate without starting a fight.";
+      }
+      break;
+    case 60955347723ul:
+      if HasChoice(choices, 206365683577ul) || HasChoice(choices, 93260505810ul) {
+        return "  ·  Mantém a investigação disponível.";
+      }
+      break;
+    case 59441197465ul:
+      if HasChoice(choices, 180711652479ul) || HasChoice(choices, 66356473402ul) {
+        return "  ·  Keeps the investigation available.";
+      }
+      break;
+    case 28161611218ul:
+      if HasChoice(choices, 116842278235ul) {
+        return "  ·  Mantém a missão em andamento.";
+      }
+      break;
+    case 36377142721ul:
+      if HasChoice(choices, 93261475774ul) {
+        return "  ·  Keeps the job going.";
+      }
+      break;
+    case 80683894394ul:
+      if HasChoice(choices, 171982499962ul) {
+        return "  ·  Mantém a missão em andamento.";
+      }
+      break;
+    case 93050465070ul:
+      if HasChoice(choices, 143935454131ul) {
+        return "  ·  Keeps the job going.";
+      }
+      break;
+    case 69489362288ul:
+      if HasChoice(choices, 143054331516ul) {
+        return "  ·  Mantém a missão em andamento.";
+      }
+      break;
+    case 51511497967ul:
+      if HasChoice(choices, 164510903990ul) {
+        return "  ·  Keeps the job going.";
+      }
+      break;
+    case 124253075736ul:
+      if HasChoice(choices, 79518949456ul) {
+        return "  ·  Mantém a cena opcional disponível.";
+      }
+      break;
+    case 148749813957ul:
+      if HasChoice(choices, 64646986671ul) {
+        return "  ·  Keeps the optional scene available.";
+      }
+      break;
+    case 107291737126ul:
+      if HasChoice(choices, 164453912873ul) {
+        return "  ·  Mantém a negociação disponível.";
+      }
+      break;
+    case 83797248966ul:
+      if HasChoice(choices, 112191975847ul) {
+        return "  ·  Keeps the negotiation available.";
+      }
+      break;
+    case 92312324943ul:
+      if HasChoice(choices, 43695311357ul) {
+        return "  ·  Mantém a negociação disponível.";
+      }
+      break;
+    case 95714015015ul:
+      if HasChoice(choices, 26297919263ul) {
+        return "  ·  Keeps the negotiation available.";
+      }
+      break;
+    case 140413501113ul:
+      if HasChoice(choices, 164453912873ul) {
+        return "  ·  Mantém a negociação disponível.";
+      }
+      break;
+    case 133799517219ul:
+      if HasChoice(choices, 112191975847ul) {
+        return "  ·  Keeps the negotiation available.";
+      }
+      break;
+    case 100222711351ul:
+      if HasChoice(choices, 164453912873ul) {
+        return "  ·  Mantém a negociação disponível.";
+      }
+      break;
+    case 90062612414ul:
+      if HasChoice(choices, 112191975847ul) {
+        return "  ·  Keeps the negotiation available.";
+      }
+      break;
+    case 76928127199ul:
+      if HasChoice(choices, 87563478918ul) {
+        return "  ·  Mantém um encontro opcional disponível.";
+      }
+      break;
+    case 66162646559ul:
+      if HasChoice(choices, 73446358588ul) {
+        return "  ·  Keeps an optional meeting available.";
+      }
+      break;
   }
   return "";
 }
@@ -2790,7 +2920,57 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
   return "";
 }
 
+private func EDNC_StoryDecisionById(choices: array<String>, text: String) -> String {
+  switch TDBID.ToNumber(TDBID.Create(text)) {
+    case 83409440909ul:
+      if HasChoice(choices, 183123560229ul) {
+        return "  ·  Escolha de história";
+      }
+      break;
+    case 66421585056ul:
+      if HasChoice(choices, 143807147992ul) {
+        return "  ·  Story choice";
+      }
+      break;
+    case 183123560229ul:
+      if HasChoice(choices, 83409440909ul) {
+        return "  ·  Escolha de história";
+      }
+      break;
+    case 143807147992ul:
+      if HasChoice(choices, 66421585056ul) {
+        return "  ·  Story choice";
+      }
+      break;
+    case 233344014819ul:
+      if HasChoice(choices, 190713642338ul) {
+        return "  ·  Escolha de história";
+      }
+      break;
+    case 179697199848ul:
+      if HasChoice(choices, 122762361932ul) {
+        return "  ·  Story choice";
+      }
+      break;
+    case 190713642338ul:
+      if HasChoice(choices, 233344014819ul) {
+        return "  ·  Escolha de história";
+      }
+      break;
+    case 122762361932ul:
+      if HasChoice(choices, 179697199848ul) {
+        return "  ·  Story choice";
+      }
+      break;
+  }
+  return "";
+}
+
 private func EDNC_StoryDecision(choices: array<String>, text: String) -> String {
+  let indexedHint = EDNC_StoryDecisionById(choices, text);
+  if NotEquals(indexedHint, "") {
+    return indexedHint;
+  }
   let route = FirestarterRoute(text);
   if route != 0 {
     for choice in choices {

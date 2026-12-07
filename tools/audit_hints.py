@@ -15,8 +15,10 @@ CASE = re.compile(rf'^\s*case\s+({STRING})\s*:\s*$')
 RETURN = re.compile(rf'(?:if\s+(.+?)\s*\{{\s*)?return\s+({STRING});', re.DOTALL)
 TOKEN = re.compile(rf'HasChoice\(choices,\s*({STRING})\)|&&|\|\||[!()]|\s+')
 FUNCTION = re.compile(r'^private func (\w+)\(')
+CAPTION_ID_GUARD = r"HasChoice\(choices, (\d+)ul\)"
+CAPTION_ID_TERM = CAPTION_ID_GUARD.replace("(\\d+)", "(?:\\d+)")
 CAPTION_ID_RULE = re.compile(
-    rf'case (\d+)ul:\s+if HasChoice\(choices, (\d+)ul\) \{{\s+'
+    rf'case (\d+)ul:\s+if ({CAPTION_ID_TERM}(?:\s*\|\|\s*{CAPTION_ID_TERM})*) \{{\s+'
     rf'return ({STRING});\s+\}}\s+break;'
 )
 
@@ -92,27 +94,33 @@ def scene_key(path):
 def caption_id_rules(path, captions):
     """Resolve caption IDs from the local extracts for the normal guard audit."""
     lines = path.read_text(encoding="utf-8")
-    function = re.search(r"^private func EDNC_KeepUniqueItem\([^\n]+\n(.*?)^}", lines,
-                         re.MULTILINE | re.DOTALL)
-    if not function:
-        return
-    body = function[1]
-    rules = list(CAPTION_ID_RULE.finditer(body))
-    if not rules or len(rules) != len(re.findall(r"^\s*case\b", body, re.MULTILINE)):
-        raise ValueError("Regra de opção por ID inválida")
     by_id = defaultdict(set)
     for caption in captions:
         raw = caption.encode("utf-8")
         by_id[zlib.crc32(raw) | ((len(raw) & 255) << 32)].add(caption)
-    for rule in rules:
-        option_id, anchor_id = map(int, rule.group(1, 2))
-        if len(by_id[option_id]) != 1 or len(by_id[anchor_id]) != 1:
-            raise ValueError(f"ID ausente ou ambíguo: {option_id}, {anchor_id}")
-        option = next(iter(by_id[option_id]))
-        anchor = next(iter(by_id[anchor_id]))
-        line = lines.count("\n", 0, function.start(1) + rule.start()) + 1
-        yield ("EDNC_KeepUniqueItem", [option], f"HasChoice(choices, {json.dumps(anchor)})",
-               json.loads(rule[3]), line)
+
+    def resolve(caption_id):
+        values = by_id[int(caption_id)]
+        if len(values) != 1:
+            raise ValueError(f"ID ausente ou ambíguo: {caption_id}")
+        return next(iter(values))
+
+    for name in ("EDNC_KeepUniqueItem", "EDNC_StoryDecisionById"):
+        function = re.search(rf"^private func {name}\([^\n]+\n(.*?)^}}", lines,
+                             re.MULTILINE | re.DOTALL)
+        if not function:
+            continue
+        body = function[1]
+        rules = list(CAPTION_ID_RULE.finditer(body))
+        if not rules or len(rules) != len(re.findall(r"^\s*case\b", body, re.MULTILINE)):
+            raise ValueError(f"Regra de opção por ID inválida em {name}")
+        for rule in rules:
+            option = resolve(rule[1])
+            condition = re.sub(CAPTION_ID_GUARD,
+                               lambda match: f"HasChoice(choices, {json.dumps(resolve(match[1]))})",
+                               rule[2])
+            line = lines.count("\n", 0, function.start(1) + rule.start()) + 1
+            yield (name, [option], condition, json.loads(rule[3]), line)
 
 
 @lru_cache(maxsize=None)
@@ -167,7 +175,7 @@ def main():
             continue
         for caption in captions:
             total += 1
-            if function == "DialogueRecommendation" and hint:
+            if function in {"DialogueRecommendation", "EDNC_KeepUniqueItem"}:
                 recommendations[caption].append(condition)
             places = by_text.get(caption, [])
             files = {scene for (scene, _), _, _ in places}

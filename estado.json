@@ -23,16 +23,16 @@
     "gameJournalPhoneChoiceGroup": 793
   },
   "fatos_com_referencia": 14322,
-  "automaticas": 53,
+  "automaticas": 69,
   "regras_existentes": 310,
   "regras_existentes_total": 310,
-  "pendentes": 2010,
+  "pendentes": 1994,
   "revisado_por_missao": 1457,
   "por_prioridade": {
     "revisado_por_missao": 1457,
-    "1": 178,
-    "2": 63,
-    "3": 312
+    "1": 173,
+    "2": 57,
+    "3": 307
   },
   "triagem_inofensiva": {
     "lotes": 7,
@@ -424,8 +424,8 @@
     },
     "rastreio_de_continuacoes": {
       "revisados": 217,
-      "fechados": 173,
-      "estacionados_restantes": 42
+      "fechados": 189,
+      "estacionados_restantes": 26
     },
     "rodada_de_dicas": {
       "dicas_novas": 5,
@@ -437,16 +437,24 @@
         "rota_local": 12,
         "objetivo_opcional": 1,
         "custo_comum": 7,
-        "candidata_neutra": 2,
         "aguardando": 2,
-        "candidata": 14,
         "fora_do_escopo": 1,
         "efeito_temporario": 1,
-        "recompensa_comum": 3
+        "recompensa_comum": 3,
+        "destaque_aplicado": 14,
+        "aviso_aplicado": 2
       },
       "grupos_com_ancora_bilingue": 16,
       "somente_ancora_condicional": 1,
-      "estacionados_restantes": 42
+      "estacionados_restantes": 26
+    },
+    "aplicacao_de_dicas": {
+      "dicas_novas": 15,
+      "grupos_cobertos": 16,
+      "destaques": 14,
+      "avisos_neutros": 2,
+      "pendentes_de_teste_em_jogo": 20,
+      "estacionados_restantes": 26
     }
   }
 }

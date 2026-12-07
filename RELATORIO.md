@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **53**.
+Grupos com nova dica automática: **69**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **2010**.
+Grupos em `pendentes.csv`: **1994**.
 Grupos com veredito de missão (sem prioridade): **1457**.
-Conferência: **2373 = 53 + 310 + 2010** (fecha).
+Conferência: **2373 = 69 + 310 + 1994** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1457** (`revisado_por_missao`).
-- Prioridade 1: **178**; 2: **63**; 3: **312**; revisado_por_missao: **1457**.
+- Prioridade 1: **173**; 2: **57**; 3: **307**; revisado_por_missao: **1457**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -341,7 +341,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **2010** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **1994** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -422,29 +422,29 @@ Primeiros **100** de **2010** grupos, do maior para o menor risco: primeiro reco
 | 75 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2264` | fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done, q201_panam_call |
 | 76 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2273` | fato lido: holo_v_calls_victor_end_activate, q201_victor_call |
 | 77 | revisado_por_missao | cena | q201_06_cabin_day_8_to_29.scene.json · `2407` | fato lido: q201_mirror_on |
-| 78 | 1 | cena | q201_08_cabin_day_30_takemura.scene.json · `154` | fato lido: q201_earth |
-| 79 | revisado_por_missao | cena | q203_04_delamain.scene.json · `120` | fato lido: q203_fact_begin_emmerick_texting |
-| 80 | revisado_por_missao | cena | q203_04_delamain.scene.json · `44` | fato lido: q203_v_departs_with_delamain |
-| 81 | revisado_por_missao | cena | q204_05_buying_guitar.scene.json · `16` | item |
-| 82 | revisado_por_missao | cena | q204_05_buying_guitar.scene.json · `17` | item |
-| 83 | revisado_por_missao | cena | q204_08_farewell.scene.json · `9` | item |
-| 84 | revisado_por_missao | cena | q204_09_bus_station.scene.json · `138` | fato lido: q204_02_sad_words |
-| 85 | revisado_por_missao | cena | q101_05_after_crash.scene.json · `300` | fato lido: holo_v_calls_delamain_end_activate, holo_v_calls_delamain_start_activate |
-| 86 | 1 | cena | q101_08_takemura_v_room.scene.json · `711` | fato lido: q101_08_takemura_hmm |
-| 87 | revisado_por_missao | cena | q101_08_takemura_v_room.scene.json · `775` | fato lido: tv_on |
-| 88 | revisado_por_missao | cena | q103_05_panam_call.scene.json · `24` | fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done |
-| 89 | revisado_por_missao | cena | q103_06_meet_panam.scene.json · `360` | fato lido: q103_panam_met |
-| 90 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `10` | fato lido: q103_kill_quest |
-| 91 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `146` | fato lido: q103_kill_quest |
-| 92 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `421` | fato lido: q103_kill_quest |
-| 93 | 1 | cena | q104_01b_calibration.scene.json · `1915` | fato lido: q104_plant_surpressed_safe |
-| 94 | revisado_por_missao | cena | q104_07_gas_station_chats.scene.json · `31` | fato lido: q104_owner_told_about_anders |
-| 95 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1419` | fato lido: sq032_sickness_glitch |
-| 96 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1687` | item |
-| 97 | revisado_por_missao | cena | q105_chicken.scene.json · `100` | fato lido: q105_dollhouse_hostile |
-| 98 | revisado_por_missao | cena | q105_chicken.scene.json · `179` | fato lido: q105_dollhouse_hostile |
-| 99 | revisado_por_missao | cena | q105_chicken.scene.json · `267` | fato lido: q105_03_knows_about_tom, q105_dollhouse_tom |
-| 100 | revisado_por_missao | cena | q105_chicken.scene.json · `296` | item |
+| 78 | revisado_por_missao | cena | q203_04_delamain.scene.json · `120` | fato lido: q203_fact_begin_emmerick_texting |
+| 79 | revisado_por_missao | cena | q203_04_delamain.scene.json · `44` | fato lido: q203_v_departs_with_delamain |
+| 80 | revisado_por_missao | cena | q204_05_buying_guitar.scene.json · `16` | item |
+| 81 | revisado_por_missao | cena | q204_05_buying_guitar.scene.json · `17` | item |
+| 82 | revisado_por_missao | cena | q204_08_farewell.scene.json · `9` | item |
+| 83 | revisado_por_missao | cena | q204_09_bus_station.scene.json · `138` | fato lido: q204_02_sad_words |
+| 84 | revisado_por_missao | cena | q101_05_after_crash.scene.json · `300` | fato lido: holo_v_calls_delamain_end_activate, holo_v_calls_delamain_start_activate |
+| 85 | 1 | cena | q101_08_takemura_v_room.scene.json · `711` | fato lido: q101_08_takemura_hmm |
+| 86 | revisado_por_missao | cena | q101_08_takemura_v_room.scene.json · `775` | fato lido: tv_on |
+| 87 | revisado_por_missao | cena | q103_05_panam_call.scene.json · `24` | fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done |
+| 88 | revisado_por_missao | cena | q103_06_meet_panam.scene.json · `360` | fato lido: q103_panam_met |
+| 89 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `10` | fato lido: q103_kill_quest |
+| 90 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `146` | fato lido: q103_kill_quest |
+| 91 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `421` | fato lido: q103_kill_quest |
+| 92 | 1 | cena | q104_01b_calibration.scene.json · `1915` | fato lido: q104_plant_surpressed_safe |
+| 93 | revisado_por_missao | cena | q104_07_gas_station_chats.scene.json · `31` | fato lido: q104_owner_told_about_anders |
+| 94 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1419` | fato lido: sq032_sickness_glitch |
+| 95 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1687` | item |
+| 96 | revisado_por_missao | cena | q105_chicken.scene.json · `100` | fato lido: q105_dollhouse_hostile |
+| 97 | revisado_por_missao | cena | q105_chicken.scene.json · `179` | fato lido: q105_dollhouse_hostile |
+| 98 | revisado_por_missao | cena | q105_chicken.scene.json · `267` | fato lido: q105_03_knows_about_tom, q105_dollhouse_tom |
+| 99 | revisado_por_missao | cena | q105_chicken.scene.json · `296` | item |
+| 100 | revisado_por_missao | cena | q105_chicken.scene.json · `306` | fato lido: q001_wakako_reward_given |
 <!-- pendentes:fim -->
 
 ## Auditoria dos DESCARTADO
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 553 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 537 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -677,3 +677,13 @@ Os vereditos, os IDs e as âncoras bilíngues estão no [rastreio de continuaç�
 Foram confirmados 14 candidatos a destaque e 2 para aviso neutro. A análise também registrou 23 diferenças locais, objetivos opcionais, custos ou recompensas comuns. 3 grupos ainda exigem evidência de resultado e um SMS foi movido para fora do escopo. Permanecem 42 grupos estacionados.
 
 Dos três casos antes inconclusivos, a oferta de Fred ficou classificada como condição de pagamento comum: ouvir a proposta dá acesso à escolha posterior, e o prêmio da vitória continua o mesmo. Em Heroes, o registro mantém o prêmio sem detalhar as concessões. Em Every Breath You Take, o socket vazio da opção de silêncio exige observação em jogo. Restam dois casos sem resultado completo e 42 grupos estacionados. [Guia da luta](https://www.powerpyx.com/cyberpunk-2077-beat-on-the-brat-walkthrough/)
+
+## Aplicação do lote de destaques
+
+As 14 candidatas a destaque e as 2 candidatas a aviso neutro da triagem receberam regra em `DialogueHints.reds`, em PT-BR e EN, com guarda pela opção alternativa do mesmo menu. São 15 dicas cobrindo 16 grupos: a conversa com Jago usa uma única regra nos menus 47 e 640, porque as opções são as mesmas nos dois nós.
+
+Em Beat on the Brat de Arroyo, o menu 137 passa a destacar a provocação após a vitória, que abre o combate da saída 34 e a arma icônica; a família ficou registrada como nível 2, por item único. Em Every Breath You Take, os menus 804 e 810 destacam as perguntas que mantêm a investigação aberta, enquanto sacar arma força o confronto antes de confirmar o suspeito. Em Raymond Chandler Evening, o menu 104 destaca ouvir a proposta com guarda em OR, porque a recusa definitiva só acontece na etapa seguinte. Em The Hunt, os menus 127 e 305 destacam aceitar e permanecer no jantar; a recusa encerra o trecho e chega à entrada Failed. Em Boat Drinks, o menu 11 destaca aceitar o convite do cruzero, cuja recusa usa End_no_go e aciona a falha no porto.
+
+Em Pyramid Song, o menu 841 destaca ficar, que segue por 842/927 e abre o objetivo de dormir. Em Gig: Treating Symptoms, os menus 15/536/583/629 destacam manter a negociação, porque encerrar inicia o combate no nó 214 e bloqueia a via que preserva a missão posterior. Em Run This Town, os menus 47 e 640 destacam pedir prova a Jago, que grava mq304_know_where_bennett_meeting e libera o encontro opcional. Where is My Mind? no menu 154 e Run This Town no menu 65 receberam o aviso neutro Escolha de história: as opções gravam fatos de apoio diferentes, sem recompensa demonstrável.
+
+Os 16 grupos saíram de `pendentes.csv` e entraram em `automaticas.json`, e as 13 famílias correspondentes passaram de `estacionada` para `dica_nova`. O rastreio de continuações fica em 189 fechados e 26 grupos estacionados, com a fila em prioridade 173/57/307 e a conferência fechando em 2373 = 69 + 310 + 1994. Continuam aguardando observação em jogo dois casos: o prêmio de Padre em Heroes e a opção de silêncio em Every Breath You Take. As 15 dicas novas somam-se às 5 já publicadas e ficam como 20 pendentes de teste em jogo, em PT-BR e EN.

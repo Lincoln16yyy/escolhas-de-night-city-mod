@@ -775,5 +775,213 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_08_cabin_day_30_takemura.scene.json",
+    "grupo": 154,
+    "nivel": 1,
+    "id_opcao": "2004116216085450752",
+    "id_ancora": "2004116216085450764",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/mq025_03_arroyo.scene.json",
+    "grupo": 137,
+    "nivel": 2,
+    "id_opcao": "1908133206226685956",
+    "id_ancora": "1908134495941611520",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/minor_quests/mq028/scenes/mq028_02_park.scene.json",
+    "grupo": 804,
+    "nivel": 1,
+    "id_opcao": "1867496011742748676",
+    "id_ancora": "1871943042253246464",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/minor_quests/mq028/scenes/mq028_02_park.scene.json",
+    "grupo": 810,
+    "nivel": 1,
+    "id_opcao": "1867512219691032576",
+    "id_ancora": "1867503052636987396",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/mq040_01_bar.scene.json",
+    "grupo": 104,
+    "nivel": 1,
+    "id_opcao": "1803948831447068676",
+    "id_ancora": "1803950634326700032",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq021/scenes/sq021_05_bbq.scene.json",
+    "grupo": 127,
+    "nivel": 1,
+    "id_opcao": "1600710286301642756",
+    "id_ancora": "1600711198948638720",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq021/scenes/sq021_05_bbq.scene.json",
+    "grupo": 305,
+    "nivel": 1,
+    "id_opcao": "1838624776010207236",
+    "id_ancora": "1838625098250194944",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq028/scenes/sq028_02_welcome_aboard.scene.json",
+    "grupo": 11,
+    "nivel": 1,
+    "id_opcao": "1367407942776655872",
+    "id_ancora": "1367408027770032128",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_09_pier.scene.json",
+    "grupo": 841,
+    "nivel": 1,
+    "id_opcao": "1844657970289008644",
+    "id_ancora": "1936020058776076288",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_final_scene.scene.json",
+    "grupo": 15,
+    "nivel": 1,
+    "id_opcao": "2760678434448990212",
+    "id_ancora": "3013029409338224640",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_final_scene.scene.json",
+    "grupo": 536,
+    "nivel": 1,
+    "id_opcao": "3275256283296866308",
+    "id_ancora": "3275256545944182784",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_final_scene.scene.json",
+    "grupo": 583,
+    "nivel": 1,
+    "id_opcao": "3284177346428837888",
+    "id_ancora": "3013029409338224640",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_final_scene.scene.json",
+    "grupo": 629,
+    "nivel": 1,
+    "id_opcao": "3282800801105747968",
+    "id_ancora": "3013029409338224640",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_03_jago.scene.json",
+    "grupo": 47,
+    "nivel": 1,
+    "id_opcao": "3236061312876580868",
+    "id_ancora": "3236061845167312896",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_03_jago.scene.json",
+    "grupo": 640,
+    "nivel": 1,
+    "id_opcao": "3236061312876580868",
+    "id_ancora": "3236061845167312896",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_05_bennett.scene.json",
+    "grupo": 65,
+    "nivel": 1,
+    "id_opcao": "3241663428353626116",
+    "id_ancora": "3241664141318197248",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
