@@ -424,8 +424,8 @@
     },
     "rastreio_de_continuacoes": {
       "revisados": 217,
-      "fechados": 189,
-      "estacionados_restantes": 26
+      "fechados": 191,
+      "estacionados_restantes": 24
     },
     "rodada_de_dicas": {
       "dicas_novas": 5,
@@ -437,16 +437,17 @@
         "rota_local": 12,
         "objetivo_opcional": 1,
         "custo_comum": 7,
-        "aguardando": 2,
+        "aguardando": 0,
         "fora_do_escopo": 1,
         "efeito_temporario": 1,
         "recompensa_comum": 3,
         "destaque_aplicado": 14,
-        "aviso_aplicado": 2
+        "aviso_aplicado": 2,
+        "sem_consequencia": 2
       },
       "grupos_com_ancora_bilingue": 16,
       "somente_ancora_condicional": 1,
-      "estacionados_restantes": 26
+      "estacionados_restantes": 24
     },
     "aplicacao_de_dicas": {
       "dicas_novas": 15,
@@ -454,7 +455,19 @@
       "destaques": 14,
       "avisos_neutros": 2,
       "pendentes_de_teste_em_jogo": 20,
-      "estacionados_restantes": 26
+      "estacionados_restantes": 24
+    },
+    "encerramento_triagem": {
+      "aguardando_encerrados": 2,
+      "mantidos_sem_dica": 24,
+      "por_veredito": {
+        "rota_local": 12,
+        "custo_comum": 7,
+        "recompensa_comum": 3,
+        "objetivo_opcional": 1,
+        "efeito_temporario": 1
+      },
+      "decisao": "Os dois casos aguardando foram fechados sem consequência. Os 24 mantidos têm consequência local, custo, recompensa comum, objetivo opcional ou efeito temporário; nenhum fecha conteúdo, recompensa ou rota posterior, então não recebem dica."
     }
   }
 }
