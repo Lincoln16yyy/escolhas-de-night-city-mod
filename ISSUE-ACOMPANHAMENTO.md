@@ -3,18 +3,20 @@
 <!-- estado:inicio -->
 | Origem | LIVRE | COSMÉTICO | DESCARTADO | REVISAR | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| cena | 1559 | 37 | 7704 | 2299 | 11599 |
+| cena | 1559 | 44 | 7704 | 2292 | 11599 |
 | sms | 530 | 3 | 179 | 81 | 793 |
-| Total | 2089 | 40 | 7883 | 2380 | 12392 |
+| Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **0**.
+Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **2070**.
-Grupos com veredito de missão (sem prioridade): **42**.
-Conferência: **2380 = 0 + 310 + 2070** (fecha).
+Grupos em `pendentes.csv`: **1992**.
+Grupos com veredito de missão (sem prioridade): **1457**.
+Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
-Nenhuma dica automática nova foi aplicada nesta fase.
+A fase atual acrescentou duas dicas novas: o preço do romance com a Panam em
+Queen of the Highway e a recusa que encerra Sinnerman. Também detalhou os
+avisos já existentes de Last Login e Eye for an Eye.
 
 O backlog está agrupado por missão em [issues-futuras.md](issues-futuras.md), e a
 fila completa está em [pendentes.csv](pendentes.csv). As candidatas de prioridade

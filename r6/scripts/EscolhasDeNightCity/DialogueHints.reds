@@ -376,6 +376,30 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Queen of the Highway: asking for payment closes Panam's romance.
+    case "Not doing it for free.":
+      if HasChoice(choices, "Wanna see how it plays out.") {
+        return "  ·  Asking for payment closes Panam's romance.";
+      }
+      break;
+    case "Não tô fazendo de graça.":
+      if HasChoice(choices, "Quero ver onde isso vai dar.") {
+        return "  ·  Cobrar fecha o romance com a Panam.";
+      }
+      break;
+
+    // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
+    case "Not about to go anywhere with you.":
+      if HasChoice(choices, "Why me?") {
+        return "  ·  Refusing ends this job and its follow-ups.";
+      }
+      break;
+    case "Não vou pra lugar nenhum com você.":
+      if HasChoice(choices, "Por que eu?") {
+        return "  ·  Recusar encerra esta missão e as continuações.";
+      }
+      break;
+
     // No Easy Way Out: the opening bout has a fixed winner.
     case "[Pay] Fine. Bettin' on Aaron.":
       if HasChoice(choices, "[Pay] My money's on Will.") {
@@ -1269,15 +1293,16 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Last Login: reading the mail opens the bribe for a permanent discount.
     case "I read your mail.":
       if HasChoice(choices, "I believe you.") {
-        return "icon";
+        return "  ·  Opens a permanent 20% discount with this ripperdoc.";
       }
       break;
 
     case "Eu li seus e-mails.":
       if HasChoice(choices, "Eu acredito em você.") {
-        return "icon";
+        return "  ·  Abre um desconto permanente de 20% com este ripperdoc.";
       }
       break;
 
@@ -1295,7 +1320,7 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
 
     case "Fechado.":
       if HasChoice(choices, "Vai à merda.") {
-        return "icon";
+        return "  ·  Aceitar dá um desconto permanente de 20%.";
       }
       break;
 
@@ -1696,7 +1721,7 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
         return "  ·  Keeps another ending available.";
       }
       if HasChoice(choices, "Fuck you.") {
-        return "icon";
+        return "  ·  Accepting gives a permanent 20% discount.";
       }
       if HasChoice(choices, "Fine, but I don't want your money.") {
         return "  ·  Recommended: Completes the contract with an extra payment.";
@@ -3242,23 +3267,23 @@ private func EDNC_StoryDecision(choices: array<String>, text: String) -> String 
     case "Fine.":
     case "Fine. I can live with that.":
       if HasChoice(choices, "You're not going anywhere.") {
-        return "  ·  Story choice";
+        return "  ·  Taking the deal opens the safe and locked rooms.";
       }
       break;
     case "Fechou.":
     case "Tá bom. Dá pra viver com isso.":
       if HasChoice(choices, "Você não vai a lugar nenhum.") {
-        return "  ·  Escolha de história";
+        return "  ·  Aceitar o acordo abre o cofre e as salas trancadas.";
       }
       break;
     case "You're not going anywhere.":
       if HasChoice(choices, "Fine.") || HasChoice(choices, "Fine. I can live with that.") {
-        return "  ·  Story choice";
+        return "  ·  Refusing leaves the rooms locked.";
       }
       break;
     case "Você não vai a lugar nenhum.":
       if HasChoice(choices, "Fechou.") || HasChoice(choices, "Tá bom. Dá pra viver com isso.") {
-        return "  ·  Escolha de história";
+        return "  ·  Recusar mantém as salas trancadas.";
       }
       break;
     case "[Incapacitate agent] Convo's going nowhere.":

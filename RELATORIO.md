@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **69**.
+Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1994**.
+Grupos em `pendentes.csv`: **1992**.
 Grupos com veredito de missão (sem prioridade): **1457**.
-Conferência: **2373 = 69 + 310 + 1994** (fecha).
+Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -341,7 +341,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **1994** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **1992** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 537 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 535 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -695,3 +695,15 @@ As duas pendências de observação em jogo foram resolvidas por dados do própr
 Em Every Breath You Take, menu 1180 de `mq028_02_park`, a opção de silêncio tem socket de saída vazio, como os encerramentos de conversa do corpus: o ramo termina sem gravar fato. A outra opção grava `mq028_wrong_target=1` e reativa objetivos que outros nós da mesma cena já ativam. Em `mq028_finished`, os ramos True e False do fato levam à mesma sequência `mq028_dead` e convergem em `mq028_dead_08_stalker`, mudando apenas a primeira mensagem telefônica (`06_ch_wrong` / `06b_ch_whaat`). O grupo fecha sem consequência.
 
 Com isso, nenhum grupo aguarda decisão. Os 24 grupos mantidos têm veredito de consequência local, custo, recompensa comum, objetivo opcional ou efeito temporário; nenhum fecha conteúdo, recompensa ou rota posterior, então não recebem dica. O rastreio fica em 217 revisados, 191 fechados e 24 mantidos sem dica.
+
+## Romance da Panam e continuação de Sinnerman
+
+Dois grupos prioritários receberam regra nova em `DialogueHints.reds`, em PT-BR e EN, com guarda pela alternativa do mesmo menu.
+
+Em Queen of the Highway, menu 603 de `sq027_04_preparations_panam`, a resposta "Not doing it for free." / "Não tô fazendo de graça." grava `sq027_04_reward=1`. Esse fato esconde as opções de romance do menu 395 de `sq027_04a_camping`, inclusive "[Scooch closer] Gotten kinda cold." / "[Achegar-se.] Tô meio com frio.". A dica avisa que cobrar fecha o romance com a Panam e só aparece quando "Wanna see how it plays out." / "Quero ver onde isso vai dar." está no mesmo menu.
+
+Em Sinnerman, menu 26 de `sq023_11_01a_after_chase`, a recusa "Not about to go anywhere with you." / "Não vou pra lugar nenhum com você." não ativa o objetivo `14_join_joshua` e encerra a missão. A dica avisa que recusar encerra a missão e suas continuações, com guarda em "Why me?" / "Por que eu?".
+
+Também foram detalhadas regras que já existiam em duas missões. Em Last Login, os menus 106 e 113 agora explicam o desconto permanente de 20% com o ripperdoc, em vez de mostrar apenas o ícone. Em Eye for an Eye, os menus 22 e 69 agora explicam que aceitar o acordo abre o cofre e as salas trancadas. Essas missões já estavam contadas como regras existentes; apenas os textos ficaram explícitos.
+
+Os dois grupos novos saíram de `pendentes.csv` e entraram em `automaticas.json`, e as famílias `08a5f8253ef4` e `038522eee413` passaram de `fora_do_escopo` para `dica_nova`. A conferência fica em 2373 = 71 + 310 + 1992, com a fila em prioridade 171/57/307.

@@ -251,7 +251,7 @@ dizer que a exportação não as cobre, não que o texto esteja errado.
 | Missão | Resultado da revisão de escolhas |
 | --- | --- |
 | Dogtown Saints | A sequência de mediação já tem destaques. O desfecho pacífico mantém os dois envolvidos vivos. |
-| Eye for an Eye | Mantido o aviso neutro. O acordo dá acesso ao cofre, com contrapartida no encerramento. |
+| Eye for an Eye | Os avisos agora explicam que o acordo abre o cofre e as salas trancadas. |
 | Fixer, Merc, Soldier, Spy | O bônus depende da furtividade durante o resgate do caco. |
 | Flight of the Cheetah | Usar o carro de Hwangbo é opcional e o capítulo indica a mesma recompensa. |
 | For My Son | O rastreador já avisa sobre preservar a luta de Rhino antes do confronto. |
@@ -263,7 +263,7 @@ dizer que a exportação não as cobre, não que o texto esteja errado.
 | Heaviest of Hearts | Mantido o aviso neutro. O acordo e a exclusão do depoimento têm contrapartidas. |
 | Hippocratic Oath | Sinalizada a opção de avaliar o paciente. O rastreador já orienta o atendimento. |
 | Jeopardy | O capítulo descreve coleta e rota de entrada, sem bifurcação de diálogo documentada. |
-| Last Login | Sinalizadas a abertura da negociação e a aceitação do desconto. A opção de usar o e-mail tem prioridade quando disponível. |
+| Last Login | Sinalizadas a abertura da negociação e a aceitação do desconto permanente de 20%. A opção de usar o e-mail tem prioridade quando disponível. |
 | Life’s Work | O carro posterior depende da conclusão. O capítulo não confirma diferença de pagamento pela condição do veículo. |
 
 ## Triagem do lote 4
@@ -334,7 +334,7 @@ dizer que a exportação não as cobre, não que o texto esteja errado.
 | Send in the Clowns | A recompensa e o encontro posterior dependem da conclusão da missão. |
 | Shoot to Thrill | O prêmio depende do resultado no estande. Já há lembrete no rastreador. |
 | Shot by Both Sides | A oferta dos dados a Hands já está marcada. A decisão de confronto exige identificar a interação de combate. |
-| Sinnerman | O aceite que mantém a sequência aberta já está marcado. |
+| Sinnerman | O aceite que mantém a sequência aberta já está marcado; a recusa no menu 26 avisa que encerra a missão e as continuações. |
 | Somewhat Damaged | A bifurcação tem aviso neutro. Os itens perdíveis têm lembretes no rastreador. |
 | Spellbound | Marcados o desconto de Corpo com R3n0 e as opções de pagamento majorado e triplo na entrega do livro para Nix. |
 | Spider and the Fly | A coleta do núcleo ocorre no início da missão seguinte, onde já existe aviso. |

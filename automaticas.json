@@ -983,5 +983,31 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_04_preparations_panam.scene.json",
+    "grupo": 603,
+    "nivel": 1,
+    "id_opcao": "1774941920615010304",
+    "id_ancora": "1774941209244274688",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_11_01a_after_chase.scene.json",
+    "grupo": 26,
+    "nivel": 1,
+    "id_opcao": "1959291299083018256",
+    "id_ancora": "1959291299083018240",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
