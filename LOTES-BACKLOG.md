@@ -4698,3 +4698,15 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | Cena sem código de missão | `joss_default.scene.json` · `354` | 1921436089602510848, 1937577636801941504 | sem consequência | As duas respostas alcançam o mesmo conjunto de nós e ações, incluindo os nós 409/411/415/456/462/522 e a saída `holo_out`. |
 
 `holo_v_calls_joss_end_activate` é gravado pela cena ao terminar a conversa e lido apenas pelas pausas de `joss_holocall.questphase`, que escolhem a variante da chamada; `holo_v_calls_joss_end_done` é zerado por `holocall_bugfixing.questphase`. Nenhum dos dois abre conteúdo persistente.
+
+## Lote 241 — balcão do food shop de Kabuki
+
+3 grupos fechados sem consequência. O menu do balcão oferece beber, sentar, conversar com Jotaro ou pedir braindance, e todas as opções alcançam o mesmo conjunto de nós e ações.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Cena sem código de missão | `wat_kab_foodshop_04.scene.json` · `5` | 1865123873840451584, 4115800971752124416, 1865123873991446528 | sem consequência | "Need a drink", sentar no balcão e "Something feels different" alcançam os nós 8/178/179 e as mesmas ações de saída. |
+| Cena sem código de missão | `wat_kab_foodshop_04.scene.json` · `20` | 1895150163161661440, 1895150163161661456, 1895150163161661472, 4115800971752124416 | sem consequência | Falar com Jotaro, pedir braindance, beber ou sentar alcançam o mesmo conjunto de nós (22/129/159–172/219–224) e ações. |
+| Cena sem código de missão | `wat_kab_foodshop_04.scene.json` · `532` | 4108572562814808064, 1865123873991446528, 4108571656794812416 | sem consequência | Beber, "Something feels different" e sair do balcão alcançam os nós 8/178/179 e as mesmas ações. |
+
+`wat_kab_04_drinking_active` é lido só pela pausa de `kabuki_vendors.questphase` que controla a bebida no balcão; não abre loja, item ou contrato.

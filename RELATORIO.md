@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1462**.
+Grupos com veredito de missão (sem prioridade): **1465**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1462** (`revisado_por_missao`).
-- Prioridade 1: **166**; 2: **57**; 3: **307**; revisado_por_missao: **1462**.
+- Grupos marcados por veredito de missão: **1465** (`revisado_por_missao`).
+- Prioridade 1: **163**; 2: **57**; 3: **307**; revisado_por_missao: **1465**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1002 |
+| sem consequência | 1005 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -140,7 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 190 |
+| Cena sem código de missão | 193 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 53 |
 | I Fought the Law | 41 |
@@ -402,10 +402,10 @@ Primeiros **100** de **1992** grupos, do maior para o menor risco: primeiro reco
 | 55 | 1 | cena | elcoyote_barman_default.scene.json · `7` | fato lido: holo_v_calls_pepe_end_activate |
 | 56 | 1 | cena | wat_kab_foodshop_02.scene.json · `21` | fato lido: q004_meet_evelyn_scene |
 | 57 | 1 | cena | wat_kab_foodshop_02.scene.json · `76` | recompensa |
-| 58 | 1 | cena | wat_kab_foodshop_04.scene.json · `20` | fato lido: wat_kab_04_drinking_active |
+| 58 | revisado_por_missao | cena | wat_kab_foodshop_04.scene.json · `20` | fato lido: wat_kab_04_drinking_active |
 | 59 | revisado_por_missao | cena | wat_kab_foodshop_04.scene.json · `394` | fato lido: wat_kab_04_drinking_active |
-| 60 | 1 | cena | wat_kab_foodshop_04.scene.json · `5` | fato lido: wat_kab_04_drinking_active |
-| 61 | 1 | cena | wat_kab_foodshop_04.scene.json · `532` | fato lido: wat_kab_04_drinking_active |
+| 60 | revisado_por_missao | cena | wat_kab_foodshop_04.scene.json · `5` | fato lido: wat_kab_04_drinking_active |
+| 61 | revisado_por_missao | cena | wat_kab_foodshop_04.scene.json · `532` | fato lido: wat_kab_04_drinking_active |
 | 62 | 1 | cena | wat_kab_netrunner_01.scene.json · `183` | fato lido: q305_yoko_despawn_block |
 | 63 | revisado_por_missao | cena | wat_kab_netrunner_01.scene.json · `44` | fato lido: codex_yoko, q001_vendor_tbug_line_active |
 | 64 | 1 | cena | wat_kab_netrunner_01.scene.json · `779` | item; fato lido: q305_yoko_despawn_block |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 530 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 527 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -733,6 +733,16 @@ arquivos de cena e não tem leitor em nenhuma fase exportada.
 `holo_v_calls_joss_end_done` é zerado por `holocall_bugfixing.questphase`.
 As famílias `ef06f963aa23` e `4e286f83b744` passaram de `fora_do_escopo`
 para `sem_consequencia`, e a fila cai para 166 grupos em prioridade 1.
+
+## Balcão do food shop de Kabuki
+
+O lote 241 fechou três grupos de `wat_kab_foodshop_04.scene.json` (nós 5,
+20 e 532). O menu alterna beber, sentar no balcão, conversar com Jotaro
+e pedir braindance, mas todas as opções alcançam o mesmo conjunto de nós
+e ações. `wat_kab_04_drinking_active` é lido apenas pela pausa de
+`kabuki_vendors.questphase` que controla a bebida no balcão. As famílias
+`667dc4503a4e` e `d47982528492` passaram de `fora_do_escopo` para
+`sem_consequencia`, e a fila cai para 163 grupos em prioridade 1.
 
 ## Cruzamento do catálogo
 
