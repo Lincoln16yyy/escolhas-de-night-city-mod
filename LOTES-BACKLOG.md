@@ -4723,3 +4723,12 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | Automatic Love | `q105_03a_dollhouse_doll_02.scene.json` · `799` | 1682332399497338880, 1682332399497338896, 1682332399497338912 | sem consequência | Tom, o ataque ao cliente e o local convergem em `End1`/`doll_done`; a pergunta sobre o ataque também grava o fato de conhecimento. |
 
 Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o XOR de encerramento da fase das bonecas e sua saída `True` está desconectada. `q105_evelyn_accident` e `q105_doll_hostile_woodman` não têm leitor em `wkit-all-phases`.
+
+## Lote 243 — interrogatório de Fingers
+
+2 grupos fechados sem consequência. Pressionar Fingers ou esperar leva à mesma saída `interrogation`; a espera só é liberada pela pausa que lê `q105_06a_wait`.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Automatic Love | `q105_06a_fingers_escape.scene.json` · `439` | 1615764371673096192, 1637384723169501184, 1702978348094533632 | sem consequência | Perguntar por Evelyn ou esperar termina em `interrogation`. `q105_06a_wait` só libera a pausa da fala seguinte; `q105_06a_asked_evelyn` e `q105_06a_prostitute_facial_start` não têm leitor. |
+| Automatic Love | `q105_06a_fingers_escape.scene.json` · `787` | 1709975315051917316, 1709975425747988480 | sem consequência | "No time for games" e "I'll wait" alcançam `interrogation`; a espera apenas satisfaz a pausa `GreaterOrEqual` de `q105_fingers.questphase`. |

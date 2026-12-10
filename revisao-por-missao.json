@@ -1,12 +1,12 @@
 {
-  "marcados": 1469,
+  "marcados": 1471,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 195,
-    "sem consequência": 1009,
+    "sem consequência": 1011,
     "já coberta": 12,
     "descartado": 4,
     "3": 10,
@@ -27,13 +27,13 @@
     "rastreio de continuação": 173
   },
   "prioridade_original": {
-    "1": 390,
+    "1": 392,
     "2": 176,
     "3": 903
   },
   "por_prioridade": {
-    "revisado_por_missao": 1469,
-    "1": 159,
+    "revisado_por_missao": 1471,
+    "1": 157,
     "2": 57,
     "3": 307
   },
@@ -48,7 +48,7 @@
     },
     {
       "missao": "Automatic Love",
-      "grupos": 57
+      "grupos": 59
     },
     {
       "missao": "I Fought the Law",
