@@ -49,8 +49,8 @@ As evidências, os nós e os motivos de espera estão na [revisão por missão](
 | 10 | História principal, rotas finais | já coberta por `EDNC_StoryDecision` nos menus de final e pelo mod complementar na rota secreta |
 | 11 | Cadeia de Joshua, jantar e gravação | já coberta por `DialogueRecommendation` nos pontos de continuidade |
 | 12 | Phantom Liberty, variantes dos confrontos | fechado |
-| 13 | Demais gigs por fixer | aguardando |
-| 14 | Capítulos fora da fila | aguardando |
+| 13 | Demais gigs por fixer | fechado |
+| 14 | Capítulos fora da fila | fechado |
 | 15 | Revisão de cobertura e duplicação | fechado |
 
 Na revisão seguinte, os nós `q306_10_finale#3308/#5110` de

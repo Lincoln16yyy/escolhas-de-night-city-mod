@@ -20,8 +20,8 @@ veredito.
 | 10 | História principal, rotas finais | já coberta por `EDNC_StoryDecision` nos menus de final e pelo mod complementar na rota secreta | As rotas de Nocturne têm marcações em `q115_02b_ripperdoc_roof#718/#739/#4250`; a decisão de Changes aparece, entre outras variantes, em `q116_05_mikoshi#628/#633`. A rota de Reed também tem lembrete no rastreador de Who Wants to Live Forever. [Rotas](https://cyberpunk.fandom.com/wiki/Cyberpunk_2077_Endings) |
 | 11 | Cadeia de Joshua, jantar e gravação | já coberta por `DialogueRecommendation` nos pontos de continuidade | A oferta do jantar que pode fechar o capítulo seguinte tem regra em `sq023_07_restaurant#655`; a participação na gravação tem regra em `sq023_10_bd_studio#934`. As variações adicionais de confiança alteram qualidade e pagamento. Nenhuma nova bifurcação de nível 1 ou 2 foi demonstrada nesse recorte. [Jantar](https://artemiop.com/cyberpunk-2077-guide/en/chapters/there-is-a-light-that-never-goes-out/) · [Gravação](https://www.powerpyx.com/cyberpunk-2077-they-wont-go-when-i-go-walkthrough/) |
 | 12 | Phantom Liberty, variantes dos confrontos | fechado | Os 20 menus indexados de `q306_10_finale` foram traçados no grafo. Só cinco têm opções com perfis distintos (`284`, `2387`, `2389`, `3663`, `3724`); em todas a divergência é entregar a Songbird ou sacar a arma, e quatro delas já recebem "Story choice" pelas falas existentes. As demais convergem para as mesmas saídas e não escrevem fato, então são variantes de tom. Em `mq305_05_outcome_mr_hands#141` as três opções chegam a `out_bree_dead`. Nenhuma variante ficou sem veredito. [The Killing Moon](https://wiki.eso-ui.com/index.php/Cyberpunk2077%3AThe_Killing_Moon) · [Shot by Both Sides](https://cyberpunk.fandom.com/wiki/Shot_by_Both_Sides) |
-| 13 | Demais gigs por fixer | aguardando | O item original não enumera contratos nem identifica nós. As tabelas de [cobertura](COBERTURA.md) ajudam a localizar os gigs, mas ainda falta cruzar os contratos sem conclusão individual com os respectivos grupos do índice. Um objetivo executado no cenário não prova que o contrato inteiro carece de escolhas. |
-| 14 | Capítulos fora da fila | aguardando | As tabelas de [cobertura](COBERTURA.md) registram decisões por capítulo, mas o item original pede uma conferência de catálogo. Falta associar cada capítulo de missão fora da fila a seus nós ou demonstrar por missão que não há grupo jogável. |
+| 13 | Demais gigs por fixer | fechado | Os 81 contratos do catálogo foram separados por fixer e cruzados com o índice. **52** têm grupo de escolha; dos **29** sem grupo, **12** já têm lembrete de objetivo instalado e **17** não têm nenhuma cena com grupo de escolha sob o prefixo do contrato. A tabela por fixer fica na seção [Contratos por fixer](#contratos-por-fixer-e-capítulos-fora-da-fila-itens-13-e-14). |
+| 14 | Capítulos fora da fila | fechado | Cada um dos quatro capítulos do catálogo foi conferido missão a missão com o `baseid`: **main jobs** 63 (62 com grupo), **side jobs** 79 (67), **gigs** 81 (52) e **minor jobs** 63 (45). As 60 missões restantes estão na seção do item 15: 18 têm regra de objetivo e 42 não têm grupo selecionável. Nenhum capítulo ficou sem conferência. |
 | 15 | Revisão de cobertura e duplicação | fechado | `tools/audit_descartado.py` agora normaliza o `baseid` do catálogo (`mq`/`sq`/`q`/`sts`/`sa_ep1`), reconhece nomes internos verificados e cenas nomeadas pelo recurso. Resultado: **226** das 286 missões com grupo mapeado e **60** sem grupo próprio. Das 60, 18 já têm regra instalada ou constam da tabela de implementados; as outras 42 não têm grupo selecionável no índice. Nenhuma missão ficou sem explicação. |
 
 ## Atualização do confronto em The Killing Moon
@@ -105,7 +105,7 @@ e Where Eagles Dare.
 Dos 60 títulos sem grupo próprio:
 
 - **18 têm regra sem grupo de escolha:** Baby Let Me Take You,
-  New Person Same Old Mistakes, Space Oddity, Gig: Family Heirloom,
+  New Person, Same Old Mistakes, Space Oddity, Gig: Family Heirloom,
   Gig: Family Matters, Gig: Flying Drugs, Gig: Hacking the Hacker,
   Gig: Playing for Keeps, Gig: Psychofan, Gig: Shark in the Water,
   Gig: Sparring Partner, Gig: The Frolics of Councilwoman Cole,
@@ -123,3 +123,52 @@ A contagem por missão não é exclusiva: uma cena compartilhada, como
 `q115_02b_ripperdoc_roof` em Nocturne, conta para a missão principal e
 para o contrato que usa o mesmo menu. Isso é o comportamento esperado
 do mapa de cobertura por menu, não duplicação de dica.
+
+## Contratos por fixer e capítulos fora da fila (itens 13 e 14)
+
+Os 81 contratos do catálogo, separados pelo fixer que os oferece:
+
+| Fixer | Contratos | Com grupo | Sem grupo | Sem grupo, com regra | Sem grupo, sem regra |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Regina Jones | 23 | 13 | 10 | 3 | 7 |
+| Muamar Reyes | 11 | 6 | 5 | 2 | 3 |
+| Sebastian Ibarra | 11 | 9 | 2 | 1 | 1 |
+| Mr. Hands | 10 | 9 | 1 | 0 | 1 |
+| Dakota Smith | 9 | 4 | 5 | 2 | 3 |
+| Wakako Okada | 8 | 5 | 3 | 2 | 1 |
+| Dino Dinovic | 5 | 4 | 1 | 1 | 0 |
+| Rogue Amendiares | 4 | 2 | 2 | 1 | 1 |
+| **Total** | **81** | **52** | **29** | **12** | **17** |
+
+Os 12 contratos sem grupo que já têm regra recebem lembrete de objetivo,
+compra ou coleta: Family Heirloom, Family Matters, Flying Drugs, Hacking
+the Hacker, Playing for Keeps, Psychofan, Shark in the Water, Sparring
+Partner, The Frolics of Councilwoman Cole, Until Death Do Us Part,
+A Shrine Defiled e Welcome to America, Comrade.
+
+Os 17 restantes não têm cena com grupo de escolha sob o prefixo do
+contrato: Catch a Tyger's Toe, Dancing on a Minefield, Error 404, Greed
+Never Pays, Hot Merchandise, Lousy Kleppers, Many Ways to Skin a Cat,
+Old Friends, Race to the Top, Radar Love, Rite of Passage, Severance
+Package, Small Man, Big Evil, The Heisenberg Principle, Trevor's Last
+Ride, Troublesome Neighbors e Two Wrongs Makes Us Right. Para dois
+deles (`sts_hey_spr_06` e `sts_hey_rey_08`) o índice só tem as cenas de
+espelho da loja; nos demais, nenhum arquivo exportado sob o prefixo
+carrega menu. São contratos resolvidos por objetivo e interação de
+mundo, sem fala selecionável para marcar.
+
+Os quatro capítulos do catálogo, conferidos missão a missão pelo
+`baseid`:
+
+| Capítulo | Missões | Com grupo | Sem grupo | Sem grupo, com regra |
+| --- | ---: | ---: | ---: | ---: |
+| Main jobs | 63 | 62 | 1 | 0 |
+| Side jobs | 79 | 67 | 12 | 3 |
+| Gigs | 81 | 52 | 29 | 12 |
+| Minor jobs | 63 | 45 | 18 | 3 |
+| **Total** | **286** | **226** | **60** | **18** |
+
+O único main job sem grupo é `(Don't Fear) The Reaper`, variante de
+final coberta pelo mod complementar. A soma fecha com a auditoria:
+286 missões, 226 com grupo mapeado, 60 sem grupo próprio e 18 dessas
+com regra de objetivo instalada.
