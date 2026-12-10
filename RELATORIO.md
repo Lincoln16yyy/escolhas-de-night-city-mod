@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1473**.
+Grupos com veredito de missão (sem prioridade): **1474**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1473** (`revisado_por_missao`).
-- Prioridade 1: **155**; 2: **57**; 3: **307**; revisado_por_missao: **1473**.
+- Grupos marcados por veredito de missão: **1474** (`revisado_por_missao`).
+- Prioridade 1: **154**; 2: **57**; 3: **307**; revisado_por_missao: **1474**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1013 |
+| sem consequência | 1014 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -221,7 +221,7 @@ muda depois de descontado o roteamento de mensagens.
 | Corpo of the Month | 4 |
 | Dogtown Saints | 4 |
 | Gig: Talent Academy / Talent Academy | 4 |
-| Last Caress / Totalimmortal | 4 |
+| Last Caress / Totalimmortal | 5 |
 | Phantom Liberty (quest) | 4 |
 | mq009 | 4 |
 | q201 | 4 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 519 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 518 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -778,6 +778,15 @@ carro termina na mesma saída e passa pelo nó 670, que grava
 diário, e `q000_asked_cargo` não tem leitor. A família `b2344b90a3f6`
 passou de `fora_do_escopo` para `sem_consequencia`, e a fila cai para 155
 grupos em prioridade 1.
+
+## Brinde no AV de Last Caress
+
+O lote 245 fechou o grupo 38 de `q113_05_av_flight.scene.json`. Terminar
+o champanhe, largar a taça ou perguntar se algo é reversível termina em
+`q113_05_flight_out`; `player_drunk` só controla os efeitos de embriaguez
+em `persistent_content.questphase` e `q113_fligt_fluff_done` não tem
+leitor. A família `3a3fb42dcea3` passou de `fora_do_escopo` para
+`sem_consequencia`, e a fila cai para 154 grupos em prioridade 1.
 
 ## Cruzamento do catálogo
 

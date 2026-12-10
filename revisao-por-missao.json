@@ -1,12 +1,12 @@
 {
-  "marcados": 1473,
+  "marcados": 1474,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 195,
-    "sem consequência": 1013,
+    "sem consequência": 1014,
     "já coberta": 12,
     "descartado": 4,
     "3": 10,
@@ -27,13 +27,13 @@
     "rastreio de continuação": 173
   },
   "prioridade_original": {
-    "1": 394,
+    "1": 395,
     "2": 176,
     "3": 903
   },
   "por_prioridade": {
-    "revisado_por_missao": 1473,
-    "1": 155,
+    "revisado_por_missao": 1474,
+    "1": 154,
     "2": 57,
     "3": 307
   },
@@ -364,7 +364,7 @@
     },
     {
       "missao": "Last Caress / Totalimmortal",
-      "grupos": 4
+      "grupos": 5
     },
     {
       "missao": "Phantom Liberty (quest)",

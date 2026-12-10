@@ -4743,3 +4743,11 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | `q000_nomad_03_jackie.scene.json` · `355` | 1908384195072249860, 1908395807422304256 | sem consequência | Carregar ou perguntar o que há dentro alcança o mesmo conjunto de nós e a mesma saída. |
 
 `q000_jackie_char_entry` só é lido por `character_entries.questphase` para registrar a entrada de Jackie no diário, e `q000_asked_cargo` não tem leitor.
+
+## Lote 245 — brinde no AV de Last Caress
+
+1 grupo fechado sem consequência. Terminar o champanhe, largar a taça ou perguntar se algo é reversível muda só a conversa e o nível de embriaguez.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Last Caress / Totalimmortal | `q113_05_av_flight.scene.json` · `38` | 1825611203411316740, 1825612911348682752, 1825613395589468160 | sem consequência | As três respostas terminam em `q113_05_flight_out`. `player_drunk` só controla os efeitos de embriaguez em `persistent_content.questphase`, e `q113_fligt_fluff_done` não tem leitor. |
