@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1458**.
+Grupos com veredito de missão (sem prioridade): **1462**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1458** (`revisado_por_missao`).
-- Prioridade 1: **170**; 2: **57**; 3: **307**; revisado_por_missao: **1458**.
+- Grupos marcados por veredito de missão: **1462** (`revisado_por_missao`).
+- Prioridade 1: **166**; 2: **57**; 3: **307**; revisado_por_missao: **1462**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 998 |
+| sem consequência | 1002 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -140,7 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 186 |
+| Cena sem código de missão | 190 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 53 |
 | I Fought the Law | 41 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 534 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 530 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -719,6 +719,20 @@ os cabos em 1046 e não fecha as outras entradas. A família
 `6e1f7193bde4` passou de `estacionada` para `sem_consequencia`, e o
 rastreio de continuações fica em 218 revisados, 192 fechados e 23
 grupos estacionados.
+
+## Conversa padrão de Joss
+
+O lote 240 fechou quatro grupos de `joss_default.scene.json` (nós 6, 195,
+249 e 354) como sem consequência. É a conversa padrão de Joss depois da
+holochamada: todas as opções terminam na saída `holo_out` e só gravam os
+fatos de controle da chamada. A resposta "Must be hard for you alone" do
+nó 195 grava ainda `sq021_dd_joss_turned`, fato que só aparece nos
+arquivos de cena e não tem leitor em nenhuma fase exportada.
+`holo_v_calls_joss_end_activate` é lido apenas pelas pausas de
+`joss_holocall.questphase`, que escolhem a variante da chamada, e
+`holo_v_calls_joss_end_done` é zerado por `holocall_bugfixing.questphase`.
+As famílias `ef06f963aa23` e `4e286f83b744` passaram de `fora_do_escopo`
+para `sem_consequencia`, e a fila cai para 166 grupos em prioridade 1.
 
 ## Cruzamento do catálogo
 

@@ -4685,3 +4685,16 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 - Lote 238 — 50 revisadas / 0 sem_consequencia / 0 coberta / 0 dica_nova / 50 estacionada / 31 restantes.
 
 - Lote 239 — 31 revisadas / 1 sem_consequencia / 0 coberta / 0 dica_nova / 30 estacionada / 0 restantes.
+
+## Lote 240 — conversa padrão de Joss
+
+4 grupos fechados sem consequência. O menu é a conversa padrão de Joss em `joss_default`; todas as opções terminam na saída `holo_out` e gravam apenas os fatos de controle da holochamada.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Cena sem código de missão | `joss_default.scene.json` · `6` | 1921436089602510848, 1921436089602510864, 1937457110540488704, 1963568882162733056, 2005702499139457024, 1937577636801941504 | sem consequência | As seis opções alcançam o mesmo conjunto de nós e ações. As condições de `sq021_river_dead`, `sq021_randy_saved` e `sq029_02_dark_story` só escolhem quais falas aparecem, sem abrir contrato, objetivo ou recompensa. |
+| Cena sem código de missão | `joss_default.scene.json` · `195` | 1921436089602510848, 1937577636801941504 | sem consequência | A resposta sobre a vida difícil passa pelos nós 236–242 e grava `sq021_dd_joss_turned`; esse fato só existe nos arquivos de cena, sem nenhum leitor em `wkit-all-phases`. As duas opções terminam em `holo_out` e gravam os mesmos fatos de holochamada. |
+| Cena sem código de missão | `joss_default.scene.json` · `249` | 1921436089602510848, 1937577636801941504 | sem consequência | As duas respostas alcançam o mesmo conjunto de nós e ações, incluindo os nós 409/411/415/438/473/522 e a saída `holo_out`. |
+| Cena sem código de missão | `joss_default.scene.json` · `354` | 1921436089602510848, 1937577636801941504 | sem consequência | As duas respostas alcançam o mesmo conjunto de nós e ações, incluindo os nós 409/411/415/456/462/522 e a saída `holo_out`. |
+
+`holo_v_calls_joss_end_activate` é gravado pela cena ao terminar a conversa e lido apenas pelas pausas de `joss_holocall.questphase`, que escolhem a variante da chamada; `holo_v_calls_joss_end_done` é zerado por `holocall_bugfixing.questphase`. Nenhum dos dois abre conteúdo persistente.
