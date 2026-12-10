@@ -4784,3 +4784,11 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | Missão | Cena · nó | IDs das opções | Veredito | Evidência |
 | --- | --- | --- | --- | --- |
 | Cena sem código de missão | `takemura_default.scene.json` · `6` | 1951904610263048196, 1951904927167881216, 1951905708180840448, 1953303342045011968, 1953310512694239232, 1954633385270648832, 1954645338936385536, 1975353812439605248 | sem consequência | Os sete assuntos alcançam os mesmos nós e terminam em `End 0`; "Talk to you later" apenas encerra. `q112_wakako_drive_talked` controla só a conversa no carro e a flag de holochamada só escolhe a variante da ligação. |
+
+## Lote 250 — balcão do El Coyote Cojo
+
+1 grupo fechado sem consequência. Bebida, fofocas e conversa sobre Jackie e Mama Welles retornam ao mesmo menu.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Cena sem código de missão | `elcoyote_barman_default.scene.json` · `7` | 1744239399464247296, 1744239399464247312, 1744239399464247328, 1979537645208674304, 2239064557236699136, 2531772248306356224, 4115800971752124416 | sem consequência | Os assuntos alcançam os mesmos nós e terminam em `Holocall_out`; "Gotta run" só encerra. A fase de Pepe apenas grava os fatos de início e fim da holochamada. |

@@ -1,12 +1,12 @@
 {
-  "marcados": 1479,
+  "marcados": 1480,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 195,
-    "sem consequência": 1019,
+    "sem consequência": 1020,
     "já coberta": 12,
     "descartado": 4,
     "3": 10,
@@ -27,20 +27,20 @@
     "rastreio de continuação": 173
   },
   "prioridade_original": {
-    "1": 400,
+    "1": 401,
     "2": 176,
     "3": 903
   },
   "por_prioridade": {
-    "revisado_por_missao": 1479,
-    "1": 149,
+    "revisado_por_missao": 1480,
+    "1": 148,
     "2": 57,
     "3": 307
   },
   "missoes": [
     {
       "missao": "Cena sem código de missão",
-      "grupos": 198
+      "grupos": 199
     },
     {
       "missao": "I Really Want to Stay at Your House",

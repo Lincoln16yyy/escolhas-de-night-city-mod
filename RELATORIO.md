@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1479**.
+Grupos com veredito de missão (sem prioridade): **1480**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1479** (`revisado_por_missao`).
-- Prioridade 1: **149**; 2: **57**; 3: **307**; revisado_por_missao: **1479**.
+- Grupos marcados por veredito de missão: **1480** (`revisado_por_missao`).
+- Prioridade 1: **148**; 2: **57**; 3: **307**; revisado_por_missao: **1480**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1019 |
+| sem consequência | 1020 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -140,7 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 198 |
+| Cena sem código de missão | 199 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 59 |
 | I Fought the Law | 41 |
@@ -399,7 +399,7 @@ Primeiros **100** de **1992** grupos, do maior para o menor risco: primeiro reco
 | 52 | revisado_por_missao | cena | sts_wbr_jpn_09_netrunner.scene.json · `82` | fato lido: jpn_09_situation_known |
 | 53 | 1 | cena | sts_wbr_jpn_09_netrunner.scene.json · `89` | fato lido: jpn_09_procedure_started, jpn_09_redirection_implemented |
 | 54 | 1 | cena | cct_dtn_food_02.scene.json · `51` | fato lido: dtn_02_find |
-| 55 | 1 | cena | elcoyote_barman_default.scene.json · `7` | fato lido: holo_v_calls_pepe_end_activate |
+| 55 | revisado_por_missao | cena | elcoyote_barman_default.scene.json · `7` | fato lido: holo_v_calls_pepe_end_activate |
 | 56 | 1 | cena | wat_kab_foodshop_02.scene.json · `21` | fato lido: q004_meet_evelyn_scene |
 | 57 | 1 | cena | wat_kab_foodshop_02.scene.json · `76` | recompensa |
 | 58 | revisado_por_missao | cena | wat_kab_foodshop_04.scene.json · `20` | fato lido: wat_kab_04_drinking_active |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 513 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 512 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -823,6 +823,15 @@ opção de despedida apenas encerrando a conversa. `q112_wakako_drive_talked`
 controla a conversa no carro e a flag de holochamada só escolhe a variante
 da ligação. A família `15965c72da59` passou de `fora_do_escopo` para
 `sem_consequencia`, e a fila cai para 149 grupos em prioridade 1.
+
+## Balcão do El Coyote Cojo
+
+O lote 250 fechou o grupo 7 de `elcoyote_barman_default.scene.json`.
+Bebida, fofocas e conversa sobre Jackie e Mama Welles retornam ao mesmo
+menu e terminam em `Holocall_out`; a fase de Pepe apenas grava os fatos de
+início e fim da holochamada. A família `3e4b0a862b60` passou de
+`fora_do_escopo` para `sem_consequencia`, e a fila cai para 148 grupos em
+prioridade 1.
 
 ## Cruzamento do catálogo
 
