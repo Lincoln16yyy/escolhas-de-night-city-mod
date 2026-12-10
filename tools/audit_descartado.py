@@ -11,6 +11,31 @@ CATEGORY_PAGES = {
     "Cyberpunk 2077 Gigs", "Cyberpunk 2077 Minor Jobs",
 }
 
+# The wiki infobox sometimes uses an internal resource name instead of the
+# quest code that the exported scenes carry. These titles were checked against
+# the scene that owns the dialogue:
+#   Nocturne Op55N1  -> q115_02b_ripperdoc_roof (final choice)
+#   Beat on the Brat -> mq025_03_arroyo / _06_pacifica / _05_glen
+#   Small Man, Big Mouth -> mq017 (Kirk Sawyer)
+#   Ezekiel Saw the Wheel -> mq022_01_diner (diner robbery)
+#   The Beast In Me / The Distance -> sq024 (Claire's races)
+#   Coin Operated Boy -> mq037_01_brendan_scenes (Brendan, not Sinnerman)
+#   Phantom Liberty (quest) -> mq300 (LOTES-BACKLOG, lote 239)
+#   Only Pain -> mq005 (comment in DialogueHints)
+MANUAL_CODES = {
+    "Nocturne Op55N1": {"q115"},
+    "Beat on the Brat: Arroyo": {"mq025"},
+    "Beat on the Brat: Pacifica": {"mq025"},
+    "Beat on the Brat: Rancho Coronado": {"mq025"},
+    "Small Man, Big Mouth": {"mq017"},
+    "Ezekiel Saw the Wheel": {"mq022"},
+    "The Beast In Me": {"sq024"},
+    "The Distance": {"sq024"},
+    "Coin Operated Boy": {"mq037"},
+    "Phantom Liberty (quest)": {"mq300"},
+    "Only Pain": {"mq005"},
+}
+
 
 def key(row):
     return row["tipo"], row["arquivo"], str(row["grupo"])
@@ -18,9 +43,11 @@ def key(row):
 
 def aliases(baseid):
     found = {baseid}
-    match = re.match(r"^(q\d+)_", baseid)
-    if match:
-        found.add(match.group(1))
+    for pattern in (r"^(q\d+)_", r"^(mq\d+)_", r"^(sq\d+)_",
+                    r"^(sts_[a-z0-9]+(?:_[a-z0-9]+)*)", r"^(sa_ep1_\d+)"):
+        match = re.match(pattern, baseid)
+        if match:
+            found.add(match.group(1))
     return found
 
 
@@ -73,16 +100,30 @@ def main():
     for item in records:
         baseid = (item.get("infobox") or {}).get("baseid") or ""
         candidates = aliases(baseid) if baseid else set()
+        candidates |= MANUAL_CODES.get(item["title"], set())
         mapped = []
+        seen = set()
         if candidates:
             for row in scenes:
                 group = group_index.get((row["arquivo"], row["grupo"]))
-                if group and group.get("quest_id") in candidates:
+                if group and group.get("quest_id") in candidates and key(row) not in seen:
                     mapped.append(row)
+                    seen.add(key(row))
             for row in sms:
                 segments = set(re.split(r"[/_]", row["grupo"]))
-                if segments & candidates or (baseid and baseid in row["grupo"]):
+                if (segments & candidates or (baseid and baseid in row["grupo"])) \
+                        and key(row) not in seen:
                     mapped.append(row)
+                    seen.add(key(row))
+        if baseid:
+            name = baseid + "_"
+            for row in scenes:
+                # Resource names such as dlc6_apart_*_interactions are not a
+                # quest code, but the filename still identifies the mission.
+                if row["arquivo"].rsplit("/", 1)[-1].startswith(name) \
+                        and key(row) not in seen:
+                    mapped.append(row)
+                    seen.add(key(row))
         if not mapped:
             for row in scenes:
                 group = group_index.get((row["arquivo"], row["grupo"]))

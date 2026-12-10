@@ -459,8 +459,8 @@ Primeiros **100** de **1992** grupos, do maior para o menor risco: primeiro reco
 ### Missões do catálogo
 
 - Missões na lista de 286 itens: **286**.
-- Missões com pelo menos um grupo mapeado: **207**.
-- Missões sem grupo de escolha mapeado: **79**.
+- Missões com pelo menos um grupo mapeado: **226**.
+- Missões sem grupo de escolha mapeado: **60**.
 - Missões com todos os grupos mapeados em DESCARTADO: **0**.
 
 ### Amostra de grupos sem alcance
@@ -707,3 +707,33 @@ Em Sinnerman, menu 26 de `sq023_11_01a_after_chase`, a recusa "Not about to go a
 Também foram detalhadas regras que já existiam em duas missões. Em Last Login, os menus 106 e 113 agora explicam o desconto permanente de 20% com o ripperdoc, em vez de mostrar apenas o ícone. Em Eye for an Eye, os menus 22 e 69 agora explicam que aceitar o acordo abre o cofre e as salas trancadas. Essas missões já estavam contadas como regras existentes; apenas os textos ficaram explícitos.
 
 Os dois grupos novos saíram de `pendentes.csv` e entraram em `automaticas.json`, e as famílias `08a5f8253ef4` e `038522eee413` passaram de `fora_do_escopo` para `dica_nova`. A conferência fica em 2373 = 71 + 310 + 1992, com a fila em prioridade 171/57/307.
+
+## Cruzamento do catálogo
+
+O item 15 de [missões abertas](missoes-abertas.md) foi fechado com uma
+correção na conta, não com uma nova varredura de cenas. O `baseid` do
+catálogo não é sempre o código da missão: há nomes internos
+(`02_sickness`, `07_nc_underground`, `courier_intro`) e sufixos
+(`mq062_clampdown`, `sts_wbr_jpn_03`). A auditoria agora extrai os
+prefixos `q`, `mq`, `sq`, `sts` e `sa_ep1`, aplica uma tabela curta de
+nomes internos conferidos e também aceita cenas nomeadas pelo `baseid`.
+
+O resultado passa de 207 para **226** missões com grupo mapeado e de 79
+para **60** sem grupo próprio. Os 19 títulos que saíram da lista são
+Beat on the Brat (três variantes), Clampdown, Coin Operated Boy, Ezekiel
+Saw the Wheel, Freedom, Motorbreath, Nocturne Op55N1, Only Pain, Phantom
+Liberty, Small Man Big Mouth, The Beast In Me, The Distance, os quatro
+Welcome Home e Where Eagles Dare.
+
+Dos 60 restantes, 18 já têm regra instalada ou constam da tabela de
+implementados (lembretes de objetivo, compra ou coleta) e 42 não têm
+grupo selecionável no índice. Nenhuma missão ficou sem explicação. A
+contagem é por menu: a cena `q115_02b_ripperdoc_roof`, por exemplo, conta
+para Nocturne e para o contrato que usa o mesmo grupo.
+
+Reprodução:
+
+```
+python3 tools/audit_descartado.py <relatório> ../cyberpunk_choice_groups.json cyberpunk_quests_choices_db.json
+python3 tools/render_status.py estado.json README.md RELATORIO.md FILA-DE-COBERTURA.md ISSUE-ACOMPANHAMENTO.md INVENTARIO.md
+```

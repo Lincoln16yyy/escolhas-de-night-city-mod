@@ -48,15 +48,17 @@ As evidências, os nós e os motivos de espera estão na [revisão por missão](
 | 9 | Fortunate Son | já coberta por `DialogueRecommendation` no teste e `Takemura.reds` na alternativa |
 | 10 | História principal, rotas finais | já coberta por `EDNC_StoryDecision` nos menus de final e pelo mod complementar na rota secreta |
 | 11 | Cadeia de Joshua, jantar e gravação | já coberta por `DialogueRecommendation` nos pontos de continuidade |
-| 12 | Phantom Liberty, variantes dos confrontos | aguardando |
+| 12 | Phantom Liberty, variantes dos confrontos | fechado |
 | 13 | Demais gigs por fixer | aguardando |
 | 14 | Capítulos fora da fila | aguardando |
-| 15 | Revisão de cobertura e duplicação | aguardando |
+| 15 | Revisão de cobertura e duplicação | fechado |
 
 Na revisão seguinte, os nós `q306_10_finale#3308/#5110` de
 The Killing Moon receberam dicas de nível 1 para manter um final
-adicional disponível. O item 12 ainda inclui outras variantes
-pendentes. [Evidências da revisão](missoes-abertas.md#atualização-do-confronto-em-the-killing-moon)
+adicional disponível. As variantes restantes do confronto foram
+traçadas no grafo: 15 dos 20 menus convergem para as mesmas saídas e
+os outros cinco usam a decisão de história já marcada. [Evidências da
+revisão](missoes-abertas.md#atualização-do-confronto-em-the-killing-moon)
 
 A confirmação final de The Killing Moon também tem dica no nó
 `q306_10_finale#3370`. A guarda em inglês distingue a confirmação
