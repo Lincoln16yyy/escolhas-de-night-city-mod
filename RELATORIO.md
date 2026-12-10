@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1481**.
+Grupos com veredito de missão (sem prioridade): **1483**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1481** (`revisado_por_missao`).
-- Prioridade 1: **147**; 2: **57**; 3: **307**; revisado_por_missao: **1481**.
+- Grupos marcados por veredito de missão: **1483** (`revisado_por_missao`).
+- Prioridade 1: **145**; 2: **57**; 3: **307**; revisado_por_missao: **1483**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1021 |
+| sem consequência | 1023 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -140,7 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 200 |
+| Cena sem código de missão | 201 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 59 |
 | I Fought the Law | 41 |
@@ -152,7 +152,7 @@ muda depois de descontado o roteamento de mensagens.
 | Pyramid Song | 24 |
 | Ghost Town | 23 |
 | Who Wants to Live Forever | 23 |
-| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 24 |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | 25 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 20 |
 | Dream On | 20 |
 | I Walk the Line / M'ap Tann Pèlen / Transmission | 19 |
@@ -356,7 +356,7 @@ Primeiros **100** de **1992** grupos, do maior para o menor risco: primeiro reco
 | 9 | revisado_por_missao | cena | ue_metro_02_station_v3.scene.json · `3` | fato lido: ue_metro_enable_line_section_ui, ue_metro_track_reverse, ue_metro_track_selected |
 | 10 | revisado_por_missao | cena | ue_metro_02_stations.scene.json · `9` | fato lido: ue_metro_active_station, ue_metro_track_selected |
 | 11 | revisado_por_missao | cena | ue_metro_02_stations_v2.scene.json · `16` | fato lido: ue_metro_track_reverse, ue_metro_track_selected |
-| 12 | 1 | cena | thepassenger.scene.json · `1826` | fato lido: passenger_johnnyisaway |
+| 12 | revisado_por_missao | cena | thepassenger.scene.json · `1826` | fato lido: passenger_johnnyisaway |
 | 13 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `10` | fato lido: player_drunk |
 | 14 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `12` | fato lido: player_drunk |
 | 15 | 1 | cena | dan_default.scene.json · `6` | fato lido: hil_06_car |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 511 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 509 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -841,6 +841,17 @@ braço, irmão e bebida alcançam o mesmo conjunto de nós e a saída
 `persistent_content.questphase` e `sts_tiny_mike_whisky_sips` só conta os
 goles. A família `58fce1d356d4` passou de `fora_do_escopo` para
 `sem_consequencia`, e a fila cai para 147 grupos em prioridade 1.
+
+## Tutorial de VR e passageiro
+
+O lote 252 fechou dois grupos: `q000_vr_tutorial` (nó 10439) e
+`thepassenger` (nó 1826). Aceitar ou pular o aquecimento de VR só decide
+se o tutorial roda — `q000_vr_tutorial_skipped` é lido apenas por
+`bugfixing` e `tutorial_replay` — e as respostas ao Johnny no carro
+encerram o assunto, com `passenger_johnnyisaway` lido só pela fase do
+passageiro. As famílias `825b23a32db2` e `72cb4da84921` passaram de
+`fora_do_escopo` para `sem_consequencia`, e a fila cai para 145 grupos em
+prioridade 1.
 
 ## Cruzamento do catálogo
 

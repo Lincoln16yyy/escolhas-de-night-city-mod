@@ -4800,3 +4800,12 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | Missão | Cena · nó | IDs das opções | Veredito | Evidência |
 | --- | --- | --- | --- | --- |
 | Cena sem código de missão | `tiny_mike_default.scene.json` · `4` | 1953435230038257668, 1979390421684817920, 1979426136971907072, 1979429885924708352 | sem consequência | As quatro respostas alcançam o mesmo conjunto de nós e terminam em `bye_v_out`. `player_drunk` só controla a embriaguez em `persistent_content.questphase` e `sts_tiny_mike_whisky_sips` só conta os goles. |
+
+## Lote 252 — tutorial de VR e passageiro
+
+2 grupos fechados sem consequência. Pular o tutorial de VR e dispensar o Johnny no carro não alteram conteúdo da campanha.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | `q000_vr_tutorial.scene.json` · `10439` | 2177742921837596676, 4871519578092949504, 2177743165795094528 | sem consequência | Aceitar o aquecimento ou pular só escolhe se o tutorial roda; `q000_vr_tutorial_skipped` é lido apenas por `bugfixing` e `tutorial_replay`. |
+| Cena sem código de missão | `thepassenger.scene.json` · `1826` | 4887395993500151812, 4887397288231464960 | sem consequência | "Get lost, Johnny" e "Nevermind" encerram o assunto; `passenger_johnnyisaway` só é lido pela fase do passageiro. |
