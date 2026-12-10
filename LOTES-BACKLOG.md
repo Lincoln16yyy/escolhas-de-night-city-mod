@@ -4792,3 +4792,11 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | Missão | Cena · nó | IDs das opções | Veredito | Evidência |
 | --- | --- | --- | --- | --- |
 | Cena sem código de missão | `elcoyote_barman_default.scene.json` · `7` | 1744239399464247296, 1744239399464247312, 1744239399464247328, 1979537645208674304, 2239064557236699136, 2531772248306356224, 4115800971752124416 | sem consequência | Os assuntos alcançam os mesmos nós e terminam em `Holocall_out`; "Gotta run" só encerra. A fase de Pepe apenas grava os fatos de início e fim da holochamada. |
+
+## Lote 251 — conversa padrão do Tiny Mike
+
+1 grupo fechado sem consequência. Ajuda, braço, irmão e bebida convergem para a mesma saída.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Cena sem código de missão | `tiny_mike_default.scene.json` · `4` | 1953435230038257668, 1979390421684817920, 1979426136971907072, 1979429885924708352 | sem consequência | As quatro respostas alcançam o mesmo conjunto de nós e terminam em `bye_v_out`. `player_drunk` só controla a embriaguez em `persistent_content.questphase` e `sts_tiny_mike_whisky_sips` só conta os goles. |

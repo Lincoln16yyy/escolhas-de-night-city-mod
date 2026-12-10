@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1480**.
+Grupos com veredito de missão (sem prioridade): **1481**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1480** (`revisado_por_missao`).
-- Prioridade 1: **148**; 2: **57**; 3: **307**; revisado_por_missao: **1480**.
+- Grupos marcados por veredito de missão: **1481** (`revisado_por_missao`).
+- Prioridade 1: **147**; 2: **57**; 3: **307**; revisado_por_missao: **1481**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1020 |
+| sem consequência | 1021 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -140,7 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 199 |
+| Cena sem código de missão | 200 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 59 |
 | I Fought the Law | 41 |
@@ -360,7 +360,7 @@ Primeiros **100** de **1992** grupos, do maior para o menor risco: primeiro reco
 | 13 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `10` | fato lido: player_drunk |
 | 14 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `12` | fato lido: player_drunk |
 | 15 | 1 | cena | dan_default.scene.json · `6` | fato lido: hil_06_car |
-| 16 | 1 | cena | tiny_mike_default.scene.json · `4` | fato lido: player_drunk |
+| 16 | revisado_por_missao | cena | tiny_mike_default.scene.json · `4` | fato lido: player_drunk |
 | 17 | revisado_por_missao | cena | sts_bls_ina_06_01_hostage.scene.json · `21` | fato lido: #ina_06_objective_to_pick_up |
 | 18 | revisado_por_missao | cena | sts_cct_dtn_03_main_scene.scene.json · `8` | item |
 | 19 | 1 | cena | sts_cct_dtn_04_target_elimination.scene.json · `27` | fato lido: sts_cct_dtn_04_koch_run_away, sts_cct_dtn_04_koch_run_off |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 512 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 511 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -832,6 +832,15 @@ menu e terminam em `Holocall_out`; a fase de Pepe apenas grava os fatos de
 início e fim da holochamada. A família `3e4b0a862b60` passou de
 `fora_do_escopo` para `sem_consequencia`, e a fila cai para 148 grupos em
 prioridade 1.
+
+## Conversa padrão do Tiny Mike
+
+O lote 251 fechou o grupo 4 de `tiny_mike_default.scene.json`. Ajuda,
+braço, irmão e bebida alcançam o mesmo conjunto de nós e a saída
+`bye_v_out`; `player_drunk` só controla a embriaguez em
+`persistent_content.questphase` e `sts_tiny_mike_whisky_sips` só conta os
+goles. A família `58fce1d356d4` passou de `fora_do_escopo` para
+`sem_consequencia`, e a fila cai para 147 grupos em prioridade 1.
 
 ## Cruzamento do catálogo
 
