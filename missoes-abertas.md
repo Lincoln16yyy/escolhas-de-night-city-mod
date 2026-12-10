@@ -21,8 +21,8 @@ veredito.
 | 11 | Cadeia de Joshua, jantar e gravação | já coberta por `DialogueRecommendation` nos pontos de continuidade | A oferta do jantar que pode fechar o capítulo seguinte tem regra em `sq023_07_restaurant#655`; a participação na gravação tem regra em `sq023_10_bd_studio#934`. As variações adicionais de confiança alteram qualidade e pagamento. Nenhuma nova bifurcação de nível 1 ou 2 foi demonstrada nesse recorte. [Jantar](https://artemiop.com/cyberpunk-2077-guide/en/chapters/there-is-a-light-that-never-goes-out/) · [Gravação](https://www.powerpyx.com/cyberpunk-2077-they-wont-go-when-i-go-walkthrough/) |
 | 12 | Phantom Liberty, variantes dos confrontos | fechado | Os 20 menus indexados de `q306_10_finale` foram traçados no grafo. Só cinco têm opções com perfis distintos (`284`, `2387`, `2389`, `3663`, `3724`); em todas a divergência é entregar a Songbird ou sacar a arma, e quatro delas já recebem "Story choice" pelas falas existentes. As demais convergem para as mesmas saídas e não escrevem fato, então são variantes de tom. Em `mq305_05_outcome_mr_hands#141` as três opções chegam a `out_bree_dead`. Nenhuma variante ficou sem veredito. [The Killing Moon](https://wiki.eso-ui.com/index.php/Cyberpunk2077%3AThe_Killing_Moon) · [Shot by Both Sides](https://cyberpunk.fandom.com/wiki/Shot_by_Both_Sides) |
 | 13 | Demais gigs por fixer | fechado | Os 81 contratos do catálogo foram separados por fixer e cruzados com o índice. **52** têm grupo de escolha; dos **29** sem grupo, **12** já têm lembrete de objetivo instalado e **17** não têm nenhuma cena com grupo de escolha sob o prefixo do contrato. A tabela por fixer fica na seção [Contratos por fixer](#contratos-por-fixer-e-capítulos-fora-da-fila-itens-13-e-14). |
-| 14 | Capítulos fora da fila | fechado | Cada um dos quatro capítulos do catálogo foi conferido missão a missão com o `baseid`: **main jobs** 63 (62 com grupo), **side jobs** 79 (67), **gigs** 81 (52) e **minor jobs** 63 (45). As 60 missões restantes estão na seção do item 15: 18 têm regra de objetivo e 42 não têm grupo selecionável. Nenhum capítulo ficou sem conferência. |
-| 15 | Revisão de cobertura e duplicação | fechado | `tools/audit_descartado.py` agora normaliza o `baseid` do catálogo (`mq`/`sq`/`q`/`sts`/`sa_ep1`), reconhece nomes internos verificados e cenas nomeadas pelo recurso. Resultado: **226** das 286 missões com grupo mapeado e **60** sem grupo próprio. Das 60, 18 já têm regra instalada ou constam da tabela de implementados; as outras 42 não têm grupo selecionável no índice. Nenhuma missão ficou sem explicação. |
+| 14 | Capítulos fora da fila | fechado | Cada um dos quatro capítulos do catálogo foi conferido missão a missão com o `baseid`: **main jobs** 63 (62 com grupo), **side jobs** 79 (72), **gigs** 81 (52) e **minor jobs** 63 (45). As 55 missões restantes estão na seção do item 15: 17 têm regra de objetivo e 38 não têm grupo selecionável. Nenhum capítulo ficou sem conferência. |
+| 15 | Revisão de cobertura e duplicação | fechado | `tools/audit_descartado.py` normaliza o `baseid` do catálogo (`mq`/`sq`/`q`/`sts`/`sa_ep1`), lê também o campo `base_id` e o `baseid` embutido no template bruto, reconhece nomes internos verificados e cenas nomeadas pelo recurso. Resultado: **231** das 286 missões com grupo mapeado e **55** sem grupo próprio. Das 55, 17 já têm regra instalada ou constam da tabela de implementados; as outras 38 não têm grupo selecionável no índice. As 55 foram conferidas nas cenas exportadas e nenhuma tem menu com duas opções. Nenhuma missão ficou sem explicação. |
 
 ## Atualização do confronto em The Killing Moon
 
@@ -102,10 +102,23 @@ Phantom Liberty, Small Man Big Mouth, The Beast In Me, The Distance,
 Welcome Home (quatro apartamentos, menus de decoração fora do escopo de dica)
 e Where Eagles Dare.
 
-Dos 60 títulos sem grupo próprio:
+A conferência das missões restantes apontou mais cinco que também têm
+código no índice (60 → 55): Over the Edge, I Can See Clearly Now,
+One Way or Another, Space Oddity e Spray Paint. Elas escapavam porque o
+catálogo grava `base_id` (com underscore) em quatro dessas entradas, e em
+Addicted To Chaos o template ficou fora do dicionário `infobox`, com o
+`baseid = wst_ep1_04` apenas no texto do `overview`. A auditoria passou
+a ler os dois formatos e a extrair o campo do template bruto. Os códigos
+conferidos são `mq003` (Space Oddity), `mq037` (Spray Paint e
+I Can See Clearly Now, cadeia de Brendan), `sts_ep1_07` (One Way or
+Another) e `mq049` (Over the Edge). Addicted To Chaos recupera o código
+`wst_ep1_04`, mas continua na lista por não ter cena exportada: o
+esconderijo é resolvido por objetivo e terminal.
 
-- **18 têm regra sem grupo de escolha:** Baby Let Me Take You,
-  New Person, Same Old Mistakes, Space Oddity, Gig: Family Heirloom,
+Dos 55 títulos sem grupo próprio:
+
+- **17 têm regra sem grupo de escolha:** Baby Let Me Take You,
+  New Person, Same Old Mistakes, Gig: Family Heirloom,
   Gig: Family Matters, Gig: Flying Drugs, Gig: Hacking the Hacker,
   Gig: Playing for Keeps, Gig: Psychofan, Gig: Shark in the Water,
   Gig: Sparring Partner, Gig: The Frolics of Councilwoman Cole,
@@ -113,11 +126,48 @@ Dos 60 títulos sem grupo próprio:
   Gig: Welcome to America, Comrade, Nitro (Youth Energy), Paid in Full e
   Push It to the Limit. São lembretes de objetivo, compra ou coleta, não
   menus de diálogo.
-- **42 não têm grupo selecionável:** nenhuma cena do índice começa pelo
+- **38 não têm grupo selecionável:** nenhuma cena do índice começa pelo
   `baseid` nem contém o título. São gigs e trabalhos menores resolvidos
   por objetivo e interação de mundo, além de `(Don't Fear) The Reaper`,
   variante de final coberta pelo mod complementar. A lista completa fica
   em `auditoria-descartado.json`, em `sem_grupos_titulos`.
+
+### Fechamento das missões sem grupo
+
+As 55 restantes foram conferidas também nas cenas exportadas em
+`wkit-json/scenes`, não só no índice. Nenhuma tem menu com duas ou mais
+opções:
+
+| Situação no corpus extraído | Missões |
+| --- | ---: |
+| Cena com nós de escolha, todos de opção única | 6 |
+| Cena sem nenhum nó de escolha | 26 |
+| Sem cena exportada sob o prefixo | 23 |
+| **Total** | **55** |
+
+As seis cenas com nó de escolha de opção única são
+`sts_bls_ina_07_comments` (Dancing on a Minefield), `sts_std_rcr_05_clues`
+(Family Matters), `sts_hey_gle_03_scene` (Psychofan),
+`sts_bls_ina_11_robot_fake_scene` (Sparring Partner), `wst_ep1_08_scene`
+(Money For Nothing) e `mq060_connecttoterminal`/`mq060_identify`
+(Nitro). Em todas, `options` tem exatamente um item — por exemplo,
+`Chase away` em `wst_ep1_08_scene#14` e `purchase` em
+`mq060_identify#15` —, então são continuações automáticas de interação,
+não escolha do jogador.
+
+As 23 sem cena são as cinco recompensas de fixer (`badlands_reward`,
+`city_center_reward`, `heywood_reward`, `watson_reward` e
+`westbrook_reward`), as variantes de veículo do Autofixer
+(`mq044_jakes_vehicle`, `mq045_viktor_debt`, `mq046_cave_vehicle`,
+`mq047_ad_vehicle` e `santo_domingo_reward`), os títulos de epílogo ou
+notificação (`Baby Let Me Take You`, `New Person, Same Old Mistakes`,
+`Go Your Own Way`, `Career Opportunities`, `Just Another Story`) e as
+entradas cujo código não tem cena exportada: `(Don't Fear) The Reaper`,
+Addicted To Chaos, The Gift, The Gig, The Gun,
+Houses In Motion: Makeovers, Psycho Killer e Push It to the Limit.
+Nenhuma delas carrega diálogo com opção no corpus; as que têm regra usam
+lembrete de objetivo, e as demais são resolvidas por objetivo e
+interação de mundo.
 
 A contagem por missão não é exclusiva: uma cena compartilhada, como
 `q115_02b_ripperdoc_roof` em Nocturne, conta para a missão principal e
@@ -163,12 +213,12 @@ Os quatro capítulos do catálogo, conferidos missão a missão pelo
 | Capítulo | Missões | Com grupo | Sem grupo | Sem grupo, com regra |
 | --- | ---: | ---: | ---: | ---: |
 | Main jobs | 63 | 62 | 1 | 0 |
-| Side jobs | 79 | 67 | 12 | 3 |
+| Side jobs | 79 | 72 | 7 | 2 |
 | Gigs | 81 | 52 | 29 | 12 |
 | Minor jobs | 63 | 45 | 18 | 3 |
-| **Total** | **286** | **226** | **60** | **18** |
+| **Total** | **286** | **231** | **55** | **17** |
 
 O único main job sem grupo é `(Don't Fear) The Reaper`, variante de
 final coberta pelo mod complementar. A soma fecha com a auditoria:
-286 missões, 226 com grupo mapeado, 60 sem grupo próprio e 18 dessas
+286 missões, 231 com grupo mapeado, 55 sem grupo próprio e 17 dessas
 com regra de objetivo instalada.

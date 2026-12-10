@@ -22,7 +22,18 @@ CATEGORY_PAGES = {
 #   Coin Operated Boy -> mq037_01_brendan_scenes (Brendan, not Sinnerman)
 #   Phantom Liberty (quest) -> mq300 (LOTES-BACKLOG, lote 239)
 #   Only Pain -> mq005 (comment in DialogueHints)
+# The wiki has no baseid for these entries, so the resource name comes from
+# COBERTURA.md (alias table) and from the chain each mission belongs to:
+#   Space Oddity -> mq003
+#   Over the Edge -> mq049 (Edgerunners, braindance only)
+#   One Way or Another -> sts_ep1_07 (Nele Springer, Dogtown)
+#   Spray Paint / I Can See Clearly Now -> mq037 (Brendan chain)
 MANUAL_CODES = {
+    "Space Oddity": {"mq003"},
+    "Over the Edge": {"mq049"},
+    "One Way or Another": {"sts_ep1_07"},
+    "Spray Paint": {"mq037"},
+    "I Can See Clearly Now": {"mq037"},
     "Nocturne Op55N1": {"q115"},
     "Beat on the Brat: Arroyo": {"mq025"},
     "Beat on the Brat: Pacifica": {"mq025"},
@@ -98,7 +109,15 @@ def main():
                if item.get("title") not in CATEGORY_PAGES]
     missions = []
     for item in records:
-        baseid = (item.get("infobox") or {}).get("baseid") or ""
+        infobox = item.get("infobox") or {}
+        # Some infoboxes use base_id, and a few templates were not parsed into
+        # the infobox dict, so the raw overview still carries the field.
+        baseid = infobox.get("baseid") or infobox.get("base_id") or ""
+        if not baseid:
+            match = re.search(r"\bbaseid\s*=\s*([A-Za-z0-9_]+)",
+                              item.get("overview") or "")
+            if match:
+                baseid = match.group(1)
         candidates = aliases(baseid) if baseid else set()
         candidates |= MANUAL_CODES.get(item["title"], set())
         mapped = []

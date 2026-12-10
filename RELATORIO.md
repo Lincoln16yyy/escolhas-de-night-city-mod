@@ -459,8 +459,8 @@ Primeiros **100** de **1992** grupos, do maior para o menor risco: primeiro reco
 ### Missões do catálogo
 
 - Missões na lista de 286 itens: **286**.
-- Missões com pelo menos um grupo mapeado: **226**.
-- Missões sem grupo de escolha mapeado: **60**.
+- Missões com pelo menos um grupo mapeado: **231**.
+- Missões sem grupo de escolha mapeado: **55**.
 - Missões com todos os grupos mapeados em DESCARTADO: **0**.
 
 ### Amostra de grupos sem alcance
@@ -718,18 +718,25 @@ catálogo não é sempre o código da missão: há nomes internos
 prefixos `q`, `mq`, `sq`, `sts` e `sa_ep1`, aplica uma tabela curta de
 nomes internos conferidos e também aceita cenas nomeadas pelo `baseid`.
 
-O resultado passa de 207 para **226** missões com grupo mapeado e de 79
-para **60** sem grupo próprio. Os 19 títulos que saíram da lista são
-Beat on the Brat (três variantes), Clampdown, Coin Operated Boy, Ezekiel
-Saw the Wheel, Freedom, Motorbreath, Nocturne Op55N1, Only Pain, Phantom
-Liberty, Small Man Big Mouth, The Beast In Me, The Distance, os quatro
-Welcome Home e Where Eagles Dare.
+O resultado passa de 207 para **231** missões com grupo mapeado e de 79
+para **55** sem grupo próprio. Os 19 títulos que saíram primeiro da lista
+são Beat on the Brat (três variantes), Clampdown, Coin Operated Boy,
+Ezekiel Saw the Wheel, Freedom, Motorbreath, Nocturne Op55N1, Only Pain,
+Phantom Liberty, Small Man Big Mouth, The Beast In Me, The Distance, os
+quatro Welcome Home e Where Eagles Dare. Uma segunda conferência leu o
+campo `base_id` (com underscore) e o `baseid` embutido no template bruto
+e retirou mais cinco: Over the Edge, I Can See Clearly Now,
+One Way or Another, Space Oddity e Spray Paint (60 → 55). Addicted To
+Chaos recuperou o código `wst_ep1_04`, mas continua na lista por não ter
+cena exportada.
 
-Dos 60 restantes, 18 já têm regra instalada ou constam da tabela de
-implementados (lembretes de objetivo, compra ou coleta) e 42 não têm
-grupo selecionável no índice. Nenhuma missão ficou sem explicação. A
-contagem é por menu: a cena `q115_02b_ripperdoc_roof`, por exemplo, conta
-para Nocturne e para o contrato que usa o mesmo grupo.
+Dos 55 restantes, 17 já têm regra instalada ou constam da tabela de
+implementados (lembretes de objetivo, compra ou coleta) e 38 não têm
+grupo selecionável no índice. As 55 foram conferidas também nas cenas
+exportadas: seis têm apenas nós de escolha de opção única, 26 têm cena
+sem nó de escolha e 23 não têm cena sob o prefixo. Nenhuma missão ficou
+sem explicação. A contagem é por menu: a cena `q115_02b_ripperdoc_roof`,
+por exemplo, conta para Nocturne e para o contrato que usa o mesmo grupo.
 
 Reprodução:
 

@@ -156,7 +156,7 @@ Escolha de história nas bifurcações mapeadas.
 | Missões secundárias | Revisar as falas do jantar e da gravação que reforçam ou abalam a confiança de Joshua. Pisces tem marcações no Highlighter de romance instalado. |
 | Phantom Liberty | Fechado: variantes do confronto de The Killing Moon e Shot by Both Sides conferidas no grafo; a sucessão de Run This Town continua na regra do velório. |
 | Contratos | Fechado: 81 contratos por fixer; 52 com grupo, 12 com lembrete de objetivo e 17 sem menu selecionável. |
-| Revisão de cobertura | Fechado: catálogo de 286 missões cruzado com o índice, 226 com grupo e 60 sem grupo próprio. |
+| Revisão de cobertura | Fechado: catálogo de 286 missões cruzado com o índice, 231 com grupo e 55 sem grupo próprio. As 55 sem grupo foram conferidas nas cenas exportadas: nenhuma tem menu com duas opções. |
 
 ## Cruzamento de cenas e legendas
 
