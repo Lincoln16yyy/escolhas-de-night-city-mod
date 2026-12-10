@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1489**.
+Grupos com veredito de missão (sem prioridade): **1490**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1489** (`revisado_por_missao`).
-- Prioridade 1: **139**; 2: **57**; 3: **307**; revisado_por_missao: **1489**.
+- Grupos marcados por veredito de missão: **1490** (`revisado_por_missao`).
+- Prioridade 1: **138**; 2: **57**; 3: **307**; revisado_por_missao: **1490**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1029 |
+| sem consequência | 1030 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -173,7 +173,7 @@ muda depois de descontado o roteamento de mensagens.
 | Riders on the Storm | 14 |
 | Where is My Mind? | 14 |
 | Down on the Street / Gimme Danger / Play It Safe / Search and Destroy | 13 |
-| The Information | 13 |
+| The Information | 14 |
 | The Pickup | 13 |
 | Heroes | 12 |
 | Path of Glory | 12 |
@@ -401,7 +401,7 @@ Primeiros **100** de **1992** grupos, do maior para o menor risco: primeiro reco
 | 54 | 1 | cena | cct_dtn_food_02.scene.json · `51` | fato lido: dtn_02_find |
 | 55 | revisado_por_missao | cena | elcoyote_barman_default.scene.json · `7` | fato lido: holo_v_calls_pepe_end_activate |
 | 56 | 1 | cena | wat_kab_foodshop_02.scene.json · `21` | fato lido: q004_meet_evelyn_scene |
-| 57 | 1 | cena | wat_kab_foodshop_02.scene.json · `76` | recompensa |
+| 57 | revisado_por_missao | cena | wat_kab_foodshop_02.scene.json · `76` | recompensa |
 | 58 | revisado_por_missao | cena | wat_kab_foodshop_04.scene.json · `20` | fato lido: wat_kab_04_drinking_active |
 | 59 | revisado_por_missao | cena | wat_kab_foodshop_04.scene.json · `394` | fato lido: wat_kab_04_drinking_active |
 | 60 | revisado_por_missao | cena | wat_kab_foodshop_04.scene.json · `5` | fato lido: wat_kab_04_drinking_active |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 503 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 502 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -888,6 +888,14 @@ conversas sobre as lutas alcançam o mesmo conjunto de nós, e os fatos de
 provocação do treinador não têm leitor. A família `a6f4aa5777eb` passou
 de `fora_do_escopo` para `sem_consequencia`, e a fila cai para 139 grupos
 em prioridade 1.
+
+## Suborno no bar de Lizzie
+
+O lote 257 fechou o grupo 76 de `wat_kab_foodshop_02.scene.json`. Subornar
+o atendente ou perguntar sobre Evelyn alcança o mesmo conjunto de nós, e o
+suborno é devolvido por `QuestRewards.q004_mateo_refund`, sem prejuízo
+persistente. A família `ec6bc0aee997` passou de `fora_do_escopo` para
+`sem_consequencia`, e a fila cai para 138 grupos em prioridade 1.
 
 ## Cruzamento do catálogo
 

@@ -465,7 +465,7 @@ eb5c58cde927,fato → judy_dd_romance,1,,1764913447628161024 / 17649168275828736
 eb7a8ce319fe,fato → wbr_jpn_food_01_service,1,,1883814451866910720 / 1883814451866910736,false,sem consequência,
 ebfb9a8ed729,fato → drinking_at_bar_sipp | fato → wbr_hil_01_drinking_active | fato → wbr_hil_foodshop_01_met,1,,1764923827777089536 / 1764924182615207936 / 4115800971752124416,false,fora_do_escopo,
 ec4f75217a40,fato → wat_nid_med_02_met,1,,1893796934479020036 / 1893799869032202240,false,sem consequência,
-ec6bc0aee997,recompensa → QuestRewards.q004_mateo_refund,1,,1824483066277408768 / 1824483066277408784,false,fora_do_escopo,
+ec6bc0aee997,recompensa → QuestRewards.q004_mateo_refund,1,,1824483066277408768 / 1824483066277408784,false,sem_consequencia,"Bar de Lizzie: subornar o atendente ou perguntar sobre Evelyn alcançam o mesmo conjunto de nós; o reembolso de q004_mateo_refund devolve o custo do suborno."
 eec854369f67,fato → ue_metro_active_station | fato → ue_metro_track_selected,1,,4085568493578113036 / 4085568495960477696 / 4097051490978385920 / 4097053099930177536 / 4097054137500323840,false,revisado_por_missao,
 ef06f963aa23,fato → holo_v_calls_joss_end_activate | fato → holo_v_calls_joss_end_done | fato → sq021_dd_joss_turned,1,,1921436089602510848 / 1937577636801941504,false,sem_consequencia,"Conversa padrão de Joss: a única ação exclusiva grava sq021_dd_joss_turned, fato sem leitor no corpus; as demais saídas alcançam as mesmas ações."
 f09aa3d3a543,fato → holo_v_calls_padre_end_activate | fato → holo_v_calls_padre_end_done,1,,1948679986532511748 / 1948680799120191488 / 1948680894096011264 / 1948680953621573632 / 1956127317200662528,false,sem consequência,

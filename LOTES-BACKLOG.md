@@ -4843,3 +4843,11 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | Missão | Cena · nó | IDs das opções | Veredito | Evidência |
 | --- | --- | --- | --- | --- |
 | Beat on the Brat | `wat_lch_melee_01.scene.json` · `3` | 1827117419435683840, 1827117419435683856, 1857609033614979072, 2212805136533700608 | sem consequência | As quatro opções alcançam os mesmos nós; `mq025_trainer_tease_done` e `mq025_talked_to_trainer_once` não têm leitor. |
+
+## Lote 257 — suborno no bar de Lizzie
+
+1 grupo fechado sem consequência. Subornar o atendente ou perguntar sobre Evelyn leva às mesmas informações.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| The Information | `wat_kab_foodshop_02.scene.json` · `76` | 1824483066277408768, 1824483066277408784 | sem consequência | As duas opções alcançam o mesmo conjunto de nós; o suborno é devolvido por `QuestRewards.q004_mateo_refund`. |

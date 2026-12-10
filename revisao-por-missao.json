@@ -1,12 +1,12 @@
 {
-  "marcados": 1489,
+  "marcados": 1490,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 195,
-    "sem consequência": 1029,
+    "sem consequência": 1030,
     "já coberta": 12,
     "descartado": 4,
     "3": 10,
@@ -27,13 +27,13 @@
     "rastreio de continuação": 173
   },
   "prioridade_original": {
-    "1": 410,
+    "1": 411,
     "2": 176,
     "3": 903
   },
   "por_prioridade": {
-    "revisado_por_missao": 1489,
-    "1": 139,
+    "revisado_por_missao": 1490,
+    "1": 138,
     "2": 57,
     "3": 307
   },
@@ -172,7 +172,7 @@
     },
     {
       "missao": "The Information",
-      "grupos": 13
+      "grupos": 14
     },
     {
       "missao": "The Pickup",
