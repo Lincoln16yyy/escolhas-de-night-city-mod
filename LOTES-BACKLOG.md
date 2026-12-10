@@ -4809,3 +4809,12 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | --- | --- | --- | --- | --- |
 | Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | `q000_vr_tutorial.scene.json` · `10439` | 2177742921837596676, 4871519578092949504, 2177743165795094528 | sem consequência | Aceitar o aquecimento ou pular só escolhe se o tutorial roda; `q000_vr_tutorial_skipped` é lido apenas por `bugfixing` e `tutorial_replay`. |
 | Cena sem código de missão | `thepassenger.scene.json` · `1826` | 4887395993500151812, 4887397288231464960 | sem consequência | "Get lost, Johnny" e "Nevermind" encerram o assunto; `passenger_johnnyisaway` só é lido pela fase do passageiro. |
+
+## Lote 253 — ligações padrão da Judy e do Kerry
+
+2 grupos fechados sem consequência. Encerrar a chamada ou conversar sobre os assuntos do Kerry leva à mesma saída.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Cena sem código de missão | `judy_default.scene.json` · `1543` | 1944414908434071556, 2314253418925121536 | sem consequência | Desligar ou dizer que precisa ir encerram a chamada; os fatos só controlam a variante e o fim da holochamada. |
+| Cena sem código de missão | `kerry_default.scene.json` · `61` | 1938651366342389764, 1938651616608120832, 1938651664070864896, 1938653786858450944, 1938668772183896064, 1938669534272155648, 2342903124070670336, 3447838100955197440 | sem consequência | Todos os assuntos, inclusive "[Kiss] How's things?", alcançam o mesmo conjunto de nós; só "Catch you later!" encerra antes. |

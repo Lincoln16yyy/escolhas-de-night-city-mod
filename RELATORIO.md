@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1483**.
+Grupos com veredito de missão (sem prioridade): **1485**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1483** (`revisado_por_missao`).
-- Prioridade 1: **145**; 2: **57**; 3: **307**; revisado_por_missao: **1483**.
+- Grupos marcados por veredito de missão: **1485** (`revisado_por_missao`).
+- Prioridade 1: **143**; 2: **57**; 3: **307**; revisado_por_missao: **1485**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1023 |
+| sem consequência | 1025 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -140,7 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 201 |
+| Cena sem código de missão | 203 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 59 |
 | I Fought the Law | 41 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 509 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 507 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -852,6 +852,16 @@ encerram o assunto, com `passenger_johnnyisaway` lido só pela fase do
 passageiro. As famílias `825b23a32db2` e `72cb4da84921` passaram de
 `fora_do_escopo` para `sem_consequencia`, e a fila cai para 145 grupos em
 prioridade 1.
+
+## Ligações padrão da Judy e do Kerry
+
+O lote 253 fechou dois grupos: `judy_default` (nó 1543) e `kerry_default`
+(nó 61). Na ligação da Judy, desligar ou dizer que precisa ir encerram a
+chamada. Na conversa do Kerry, todos os assuntos — inclusive o
+cumprimento com beijo — alcançam o mesmo conjunto de nós, e só a
+despedida encerra antes. As famílias `acba2e99cb42` e `26f1ed887708`
+passaram de `fora_do_escopo` para `sem_consequencia`, e a fila cai para
+143 grupos em prioridade 1.
 
 ## Cruzamento do catálogo
 
