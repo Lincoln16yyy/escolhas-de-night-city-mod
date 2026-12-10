@@ -4768,3 +4768,11 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | Missão | Cena · nó | IDs das opções | Veredito | Evidência |
 | --- | --- | --- | --- | --- |
 | Cena sem código de missão | `mama_welles_default.scene.json` · `4` | 1741494625166598144, 1741494625166598160, 1741494625166598176, 1954587924954423296, 2158885308640174080 | sem consequência | Todos os assuntos alcançam o mesmo conjunto de nós; "Gotta go" apenas encerra. `holo_v_calls_mama_welles_end_activate` só escolhe a variante da holochamada em `mama_welles_holocall.questphase`. |
+
+## Lote 248 — conversa padrão do Saul
+
+1 grupo fechado sem consequência. Os três assuntos alcançam o mesmo conjunto de nós e a mesma saída.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Cena sem código de missão | `saul_default.scene.json` · `9` | 1944776474148753412, 1944794446053527552, 2434857868263043072 | sem consequência | As três respostas alcançam os mesmos nós e terminam em `holo_out`. `saul_dd_in_call` só é lido por `default_dialogs.questphase` e o fato de holochamada só escolhe a variante da ligação. |

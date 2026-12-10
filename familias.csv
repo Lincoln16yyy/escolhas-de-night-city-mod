@@ -329,7 +329,7 @@ ff97d0b9836b,AddItem → Items.q204_electric_guitar_tensor_paradize | fato → q
 34b919a10881,fato → cz_con_medicstore_01_service,1,,3399913773401354240 / 3399913773401354260,false,sem consequência,
 35102df91947,fato → pac_cvi_medicstore_01_used,1,,1885214881622552576 / 1885214881622552592,false,sem consequência,
 351105efe665,fato → drinking_at_bar_sipp | fato → std_arr_foodshop_01_drinking_active,1,,1783748166439161860 / 4108571656794812416 / 4108572562814808064,false,sem consequência,
-358d3f871090,fato → holo_v_calls_saul_end_activate | fato → holo_v_calls_saul_end_done | fato → saul_dd_in_call | fato → saul_default_sant_more,1,,1944776474148753412 / 1944794446053527552 / 2434857868263043072,false,fora_do_escopo,
+358d3f871090,fato → holo_v_calls_saul_end_activate | fato → holo_v_calls_saul_end_done | fato → saul_dd_in_call | fato → saul_default_sant_more,1,,1944776474148753412 / 1944794446053527552 / 2434857868263043072,false,sem_consequencia,"Conversa padrão do Saul: as três respostas alcançam o mesmo conjunto de nós e a saída holo_out; os fatos só controlam a variante da holochamada e o estado de chamada."
 35e065a87c9a,fato → ue_metro_ncart_card_intro_done | fato → ue_metro_track_reverse,1,,4123227911790546956 / 4123227911790546972,false,revisado_por_missao,
 36a25158aa6c,fato → cz_foodshop_01_drinking_active | fato → cz_foodshop_01_talked | fato → cz_foodshop_hands_sides | fato → drinking_at_bar_sipp | fato → sts_ep1_06_drug_dealer_meeting,1,,2750627089116958720 / 2750627128761520128 / 2750627359465017344 / 4115800971752124416,false,fora_do_escopo,
 37b54f291fc2,fato → judy_dd_braindance | fato → judy_default_bd_base,1,,1944416917170143236 / 1944417205822144512 / 1944417354669604864 / 1944464546964946944,false,sem consequência,

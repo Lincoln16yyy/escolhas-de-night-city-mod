@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1477**.
+Grupos com veredito de missão (sem prioridade): **1478**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1477** (`revisado_por_missao`).
-- Prioridade 1: **151**; 2: **57**; 3: **307**; revisado_por_missao: **1477**.
+- Grupos marcados por veredito de missão: **1478** (`revisado_por_missao`).
+- Prioridade 1: **150**; 2: **57**; 3: **307**; revisado_por_missao: **1478**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1017 |
+| sem consequência | 1018 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -140,7 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 196 |
+| Cena sem código de missão | 197 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 59 |
 | I Fought the Law | 41 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 515 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 514 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -805,6 +805,15 @@ conversa; `holo_v_calls_mama_welles_end_activate` só escolhe a variante da
 holochamada em `mama_welles_holocall.questphase`. A família
 `07e627b4f414` passou de `fora_do_escopo` para `sem_consequencia`, e a
 fila cai para 151 grupos em prioridade 1.
+
+## Conversa padrão do Saul
+
+O lote 248 fechou o grupo 9 de `saul_default.scene.json`. As três
+respostas alcançam o mesmo conjunto de nós e a saída `holo_out`;
+`saul_dd_in_call` só é lido por `default_dialogs.questphase` e o fato de
+holochamada só escolhe a variante da ligação. A família `358d3f871090`
+passou de `fora_do_escopo` para `sem_consequencia`, e a fila cai para 150
+grupos em prioridade 1.
 
 ## Cruzamento do catálogo
 
