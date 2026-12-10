@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1476**.
+Grupos com veredito de missão (sem prioridade): **1477**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1476** (`revisado_por_missao`).
-- Prioridade 1: **152**; 2: **57**; 3: **307**; revisado_por_missao: **1476**.
+- Grupos marcados por veredito de missão: **1477** (`revisado_por_missao`).
+- Prioridade 1: **151**; 2: **57**; 3: **307**; revisado_por_missao: **1477**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1016 |
+| sem consequência | 1017 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -140,7 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 195 |
+| Cena sem código de missão | 196 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 59 |
 | I Fought the Law | 41 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 516 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 515 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -796,6 +796,15 @@ e terminam em `holo_end`; a escolha do naipe do grafite só libera a arte
 da parede em `mq033_tarot.questphase`, sem item, objetivo ou rota. As
 famílias `cc4ab109e61d` e `546357f29ae6` passaram de `fora_do_escopo`
 para `sem_consequencia`, e a fila cai para 152 grupos em prioridade 1.
+
+## Conversa padrão da Mama Welles
+
+O lote 247 fechou o grupo 4 de `mama_welles_default.scene.json`. Os
+assuntos do bar retornam ao mesmo menu e a saída `Holocall_out` encerra a
+conversa; `holo_v_calls_mama_welles_end_activate` só escolhe a variante da
+holochamada em `mama_welles_holocall.questphase`. A família
+`07e627b4f414` passou de `fora_do_escopo` para `sem_consequencia`, e a
+fila cai para 151 grupos em prioridade 1.
 
 ## Cruzamento do catálogo
 

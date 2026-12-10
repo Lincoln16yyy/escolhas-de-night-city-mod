@@ -4760,3 +4760,11 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | --- | --- | --- | --- | --- |
 | Cena sem código de missão | `misty_default.scene.json` · `4` | 1870782455670431748, 1870785637804990464, 1928621925881106432, 1946127030725451776, 1946139586257035264, 1946217395780395008, 1952084280103215104, 2281046080596844544, 3609159138269970432, 5104917154507943936, 5108671729052315648 | sem consequência | Todos os tópicos retornam ao mesmo menu e terminam em `holo_end`; a leitura de tarô apenas escolhe falas. |
 | Cena sem código de missão | `misty_default.scene.json` · `3407` | 5104951113287626756, 5104951405160853504, 5104951526812446720, 5104952927978418176, 5104952998912487424 | sem consequência | As respostas (Swords, Wands, Cups, Pentacles, "I'm not sure") convergem para o mesmo menu; o fato do naipe só libera a arte do grafite em `mq033_tarot.questphase`. |
+
+## Lote 247 — conversa padrão da Mama Welles
+
+1 grupo fechado sem consequência. Os assuntos do bar retornam ao mesmo menu e a saída `Holocall_out` encerra a conversa.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Cena sem código de missão | `mama_welles_default.scene.json` · `4` | 1741494625166598144, 1741494625166598160, 1741494625166598176, 1954587924954423296, 2158885308640174080 | sem consequência | Todos os assuntos alcançam o mesmo conjunto de nós; "Gotta go" apenas encerra. `holo_v_calls_mama_welles_end_activate` só escolhe a variante da holochamada em `mama_welles_holocall.questphase`. |
