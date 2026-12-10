@@ -4835,3 +4835,11 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | Missão | Cena · nó | IDs das opções | Veredito | Evidência |
 | --- | --- | --- | --- | --- |
 | Cena sem código de missão | `cz_con_gunsmith_01.scene.json` · `47` | 3369554393875976192, 3399899589137641472, 3399904322745249792 | sem consequência | As três opções alcançam os mesmos nós. `cz_con_gunsmith_01_guitar_destroyed` só pausa a animação do violão na fase de vendedores. |
+
+## Lote 256 — treinador de luta de Longshore
+
+1 grupo fechado sem consequência. Loja e conversas sobre as lutas alcançam o mesmo conjunto de nós.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Beat on the Brat | `wat_lch_melee_01.scene.json` · `3` | 1827117419435683840, 1827117419435683856, 1857609033614979072, 2212805136533700608 | sem consequência | As quatro opções alcançam os mesmos nós; `mq025_trainer_tease_done` e `mq025_talked_to_trainer_once` não têm leitor. |

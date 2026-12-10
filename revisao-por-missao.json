@@ -1,12 +1,12 @@
 {
-  "marcados": 1488,
+  "marcados": 1489,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 195,
-    "sem consequência": 1028,
+    "sem consequência": 1029,
     "já coberta": 12,
     "descartado": 4,
     "3": 10,
@@ -27,13 +27,13 @@
     "rastreio de continuação": 173
   },
   "prioridade_original": {
-    "1": 409,
+    "1": 410,
     "2": 176,
     "3": 903
   },
   "por_prioridade": {
-    "revisado_por_missao": 1488,
-    "1": 140,
+    "revisado_por_missao": 1489,
+    "1": 139,
     "2": 57,
     "3": 307
   },
@@ -272,7 +272,7 @@
     },
     {
       "missao": "Beat on the Brat",
-      "grupos": 6
+      "grupos": 7
     },
     {
       "missao": "Chippin’ In / Blistering Love",

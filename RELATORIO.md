@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1488**.
+Grupos com veredito de missão (sem prioridade): **1489**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1488** (`revisado_por_missao`).
-- Prioridade 1: **140**; 2: **57**; 3: **307**; revisado_por_missao: **1488**.
+- Grupos marcados por veredito de missão: **1489** (`revisado_por_missao`).
+- Prioridade 1: **139**; 2: **57**; 3: **307**; revisado_por_missao: **1489**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1028 |
+| sem consequência | 1029 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -198,7 +198,7 @@ muda depois de descontado o roteamento de mensagens.
 | Rota dos Aldecaldos | 7 |
 | Sacrum Profanum | 7 |
 | Shot by Both Sides | 7 |
-| Beat on the Brat | 6 |
+| Beat on the Brat | 7 |
 | Chippin’ In / Blistering Love | 6 |
 | Clampdown | 6 |
 | Interação de bar | 6 |
@@ -414,7 +414,7 @@ Primeiros **100** de **1992** grupos, do maior para o menor risco: primeiro reco
 | 67 | 1 | cena | wat_lch_foodshop_02.scene.json · `34` | item; fato lido: lch_05_alarm, lch_05_blackmaill, lch_05_have_eye (+1) |
 | 68 | 1 | cena | wat_lch_gunsmith_01.scene.json · `177` | item; fato lido: q001_wilson_shop_tutorial_seen |
 | 69 | 1 | cena | wat_lch_gunsmith_01.scene.json · `255` | item; fato lido: q001_wilson_shop_tutorial_seen |
-| 70 | 1 | cena | wat_lch_melee_01.scene.json · `3` | fato lido: mq025_quest_started |
+| 70 | revisado_por_missao | cena | wat_lch_melee_01.scene.json · `3` | fato lido: mq025_quest_started |
 | 71 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `1245` | fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done, q201_judy_call |
 | 72 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2190` | fato lido: holo_v_calls_river_end_activate, q201_river_call |
 | 73 | revisado_por_missao | cena | q201_05_cabin_day_7.scene.json · `2214` | fato lido: holo_v_calls_kerry_end_activate, q201_kerry_call |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 504 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 503 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -880,6 +880,14 @@ conjunto de nós; `cz_con_gunsmith_01_guitar_destroyed` só pausa a animação
 do violão na fase de vendedores. A família `bd715f545177` passou de
 `fora_do_escopo` para `sem_consequencia`, e a fila cai para 140 grupos em
 prioridade 1.
+
+## Treinador de luta de Longshore
+
+O lote 256 fechou o grupo 3 de `wat_lch_melee_01.scene.json`. Loja e
+conversas sobre as lutas alcançam o mesmo conjunto de nós, e os fatos de
+provocação do treinador não têm leitor. A família `a6f4aa5777eb` passou
+de `fora_do_escopo` para `sem_consequencia`, e a fila cai para 139 grupos
+em prioridade 1.
 
 ## Cruzamento do catálogo
 
