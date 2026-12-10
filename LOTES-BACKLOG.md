@@ -4732,3 +4732,14 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | --- | --- | --- | --- | --- |
 | Automatic Love | `q105_06a_fingers_escape.scene.json` · `439` | 1615764371673096192, 1637384723169501184, 1702978348094533632 | sem consequência | Perguntar por Evelyn ou esperar termina em `interrogation`. `q105_06a_wait` só libera a pausa da fala seguinte; `q105_06a_asked_evelyn` e `q105_06a_prostitute_facial_start` não têm leitor. |
 | Automatic Love | `q105_06a_fingers_escape.scene.json` · `787` | 1709975315051917316, 1709975425747988480 | sem consequência | "No time for games" e "I'll wait" alcançam `interrogation`; a espera apenas satisfaz a pausa `GreaterOrEqual` de `q105_fingers.questphase`. |
+
+## Lote 244 — encontro com Jackie no prólogo Nomad
+
+2 grupos fechados sem consequência. Carregar o carro, perguntar o que há dentro ou pedir um carro leva ao mesmo destino e ao mesmo registro de personagem.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | `q000_nomad_03_jackie.scene.json` · `305` | 1822528636008288256, 1908438020558704640, 1822548308250349568 | sem consequência | As três respostas terminam em `q000_nomad_03_jackie_out` e passam pelo nó 670, que grava `q000_jackie_char_entry`; as variantes intermediárias só acrescentam falas. |
+| Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid | `q000_nomad_03_jackie.scene.json` · `355` | 1908384195072249860, 1908395807422304256 | sem consequência | Carregar ou perguntar o que há dentro alcança o mesmo conjunto de nós e a mesma saída. |
+
+`q000_jackie_char_entry` só é lido por `character_entries.questphase` para registrar a entrada de Jackie no diário, e `q000_asked_cargo` não tem leitor.
