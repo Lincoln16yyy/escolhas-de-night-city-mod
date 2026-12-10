@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1474**.
+Grupos com veredito de missão (sem prioridade): **1476**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1474** (`revisado_por_missao`).
-- Prioridade 1: **154**; 2: **57**; 3: **307**; revisado_por_missao: **1474**.
+- Grupos marcados por veredito de missão: **1476** (`revisado_por_missao`).
+- Prioridade 1: **152**; 2: **57**; 3: **307**; revisado_por_missao: **1476**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1014 |
+| sem consequência | 1016 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -140,7 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 193 |
+| Cena sem código de missão | 195 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 59 |
 | I Fought the Law | 41 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 518 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 516 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -787,6 +787,15 @@ o champanhe, largar a taça ou perguntar se algo é reversível termina em
 em `persistent_content.questphase` e `q113_fligt_fluff_done` não tem
 leitor. A família `3a3fb42dcea3` passou de `fora_do_escopo` para
 `sem_consequencia`, e a fila cai para 154 grupos em prioridade 1.
+
+## Conversa padrão da Misty
+
+O lote 246 fechou dois grupos de `misty_default.scene.json` (nós 4 e
+3407). Os tópicos de conversa e a leitura de tarô retornam ao mesmo menu
+e terminam em `holo_end`; a escolha do naipe do grafite só libera a arte
+da parede em `mq033_tarot.questphase`, sem item, objetivo ou rota. As
+famílias `cc4ab109e61d` e `546357f29ae6` passaram de `fora_do_escopo`
+para `sem_consequencia`, e a fila cai para 152 grupos em prioridade 1.
 
 ## Cruzamento do catálogo
 

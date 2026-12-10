@@ -4751,3 +4751,12 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | Missão | Cena · nó | IDs das opções | Veredito | Evidência |
 | --- | --- | --- | --- | --- |
 | Last Caress / Totalimmortal | `q113_05_av_flight.scene.json` · `38` | 1825611203411316740, 1825612911348682752, 1825613395589468160 | sem consequência | As três respostas terminam em `q113_05_flight_out`. `player_drunk` só controla os efeitos de embriaguez em `persistent_content.questphase`, e `q113_fligt_fluff_done` não tem leitor. |
+
+## Lote 246 — conversa padrão da Misty
+
+2 grupos fechados sem consequência. O menu de tarô e a escolha do naipe do grafite só mudam falas e a arte da parede.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Cena sem código de missão | `misty_default.scene.json` · `4` | 1870782455670431748, 1870785637804990464, 1928621925881106432, 1946127030725451776, 1946139586257035264, 1946217395780395008, 1952084280103215104, 2281046080596844544, 3609159138269970432, 5104917154507943936, 5108671729052315648 | sem consequência | Todos os tópicos retornam ao mesmo menu e terminam em `holo_end`; a leitura de tarô apenas escolhe falas. |
+| Cena sem código de missão | `misty_default.scene.json` · `3407` | 5104951113287626756, 5104951405160853504, 5104951526812446720, 5104952927978418176, 5104952998912487424 | sem consequência | As respostas (Swords, Wands, Cups, Pentacles, "I'm not sure") convergem para o mesmo menu; o fato do naipe só libera a arte do grafite em `mq033_tarot.questphase`. |
