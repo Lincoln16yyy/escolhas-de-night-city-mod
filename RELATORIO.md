@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1465**.
+Grupos com veredito de missão (sem prioridade): **1469**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1465** (`revisado_por_missao`).
-- Prioridade 1: **163**; 2: **57**; 3: **307**; revisado_por_missao: **1465**.
+- Grupos marcados por veredito de missão: **1469** (`revisado_por_missao`).
+- Prioridade 1: **159**; 2: **57**; 3: **307**; revisado_por_missao: **1469**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1005 |
+| sem consequência | 1009 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -142,7 +142,7 @@ muda depois de descontado o roteamento de mensagens.
 | --- | ---: |
 | Cena sem código de missão | 193 |
 | I Really Want to Stay at Your House | 72 |
-| Automatic Love | 53 |
+| Automatic Love | 57 |
 | I Fought the Law | 41 |
 | Lucretia My Reflection | 36 |
 | Following the River | 34 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 527 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 523 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -743,6 +743,19 @@ e ações. `wat_kab_04_drinking_active` é lido apenas pela pausa de
 `kabuki_vendors.questphase` que controla a bebida no balcão. As famílias
 `667dc4503a4e` e `d47982528492` passaram de `fora_do_escopo` para
 `sem_consequencia`, e a fila cai para 163 grupos em prioridade 1.
+
+## Perguntas às bonecas do Dollhouse
+
+O lote 242 fechou quatro grupos de `q105_03a_dollhouse_doll_01` e
+`q105_03a_dollhouse_doll_02` (nós 1275, 1526, 723 e 799). Os menus
+perguntam sobre Tom, o incidente, o local e Woodman, mas as saídas de
+cada grupo convergem em `clear`/`doll_done` ou `clear2`/`hostile_done`.
+Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` só
+alimenta o XOR de encerramento da fase, e sua saída `True` está
+desconectada; `q105_evelyn_accident` e `q105_doll_hostile_woodman` não
+têm leitor. As famílias `27da01143648` e `711514114880` passaram de
+`fora_do_escopo` para `sem_consequencia`, e a fila cai para 159 grupos em
+prioridade 1.
 
 ## Cruzamento do catálogo
 

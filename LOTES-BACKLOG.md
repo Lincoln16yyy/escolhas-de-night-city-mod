@@ -4710,3 +4710,16 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | Cena sem código de missão | `wat_kab_foodshop_04.scene.json` · `532` | 4108572562814808064, 1865123873991446528, 4108571656794812416 | sem consequência | Beber, "Something feels different" e sair do balcão alcançam os nós 8/178/179 e as mesmas ações. |
 
 `wat_kab_04_drinking_active` é lido só pela pausa de `kabuki_vendors.questphase` que controla a bebida no balcão; não abre loja, item ou contrato.
+
+## Lote 242 — perguntas às bonecas do Dollhouse
+
+4 grupos fechados sem consequência. Os menus perguntam sobre Tom, o incidente, o local e Woodman; as saídas de cada grupo convergem (`clear`/`doll_done` ou `clear2`/`hostile_done`) e os fatos gravados não abrem conteúdo.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Automatic Love | `q105_03a_dollhouse_doll_01.scene.json` · `1275` | 1644442772363239424, 1644442772380016644, 1667984258572705792 | sem consequência | Perguntar sobre Tom, o incidente ou o local altera só as falas: as saídas `clear` e `doll_done` são as mesmas. |
+| Automatic Love | `q105_03a_dollhouse_doll_01.scene.json` · `1526` | 1664913169236082688, 1664913169236082704 | sem consequência | Woodman ou Tom convergem em `clear2`/`hostile_done`; a opção de Tom apenas grava `q105_03_knows_about_tom`. |
+| Automatic Love | `q105_03a_dollhouse_doll_02.scene.json` · `723` | 1664750910169923584, 1664751913782984704 | sem consequência | Woodman ou Tom convergem em `clear2`/`hostile_done`, sem ação exclusiva além do mesmo fato de conhecimento. |
+| Automatic Love | `q105_03a_dollhouse_doll_02.scene.json` · `799` | 1682332399497338880, 1682332399497338896, 1682332399497338912 | sem consequência | Tom, o ataque ao cliente e o local convergem em `End1`/`doll_done`; a pergunta sobre o ataque também grava o fato de conhecimento. |
+
+Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o XOR de encerramento da fase das bonecas e sua saída `True` está desconectada. `q105_evelyn_accident` e `q105_doll_hostile_woodman` não têm leitor em `wkit-all-phases`.
