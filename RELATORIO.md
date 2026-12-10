@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1485**.
+Grupos com veredito de missão (sem prioridade): **1487**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1485** (`revisado_por_missao`).
-- Prioridade 1: **143**; 2: **57**; 3: **307**; revisado_por_missao: **1485**.
+- Grupos marcados por veredito de missão: **1487** (`revisado_por_missao`).
+- Prioridade 1: **141**; 2: **57**; 3: **307**; revisado_por_missao: **1487**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1025 |
+| sem consequência | 1027 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -160,7 +160,7 @@ muda depois de descontado o roteamento de mensagens.
 | Play It Safe / Search and Destroy | 19 |
 | Belly of the Beast / Forward to Death / We Gotta Live Together | 18 |
 | I Really Want to Stay at Your House (quest) | 18 |
-| The Damned / You Know My Name | 18 |
+| The Damned / You Know My Name | 20 |
 | A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 17 |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | 17 |
 | I Walk the Line / Transmission | 17 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 507 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 505 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -862,6 +862,15 @@ cumprimento com beijo — alcançam o mesmo conjunto de nós, e só a
 despedida encerra antes. As famílias `acba2e99cb42` e `26f1ed887708`
 passaram de `fora_do_escopo` para `sem_consequencia`, e a fila cai para
 143 grupos em prioridade 1.
+
+## Conversa com Johnny em Nighthawks
+
+O lote 254 fechou dois grupos de `q303_02_nighthawks.scene.json` (nós
+7134 e 7140). As falas sobre amizade, dever e o passado dos soldados
+alcançam o mesmo conjunto de nós; só as saídas encerram a conversa.
+`q303_johnny_tree_talk_done` só é lido pelo metajournal e `radio_on` só
+alterna o rádio. A família `213e90fe3c1c` passou de `fora_do_escopo` para
+`sem_consequencia`, e a fila cai para 141 grupos em prioridade 1.
 
 ## Cruzamento do catálogo
 

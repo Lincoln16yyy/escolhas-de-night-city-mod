@@ -4818,3 +4818,12 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | --- | --- | --- | --- | --- |
 | Cena sem código de missão | `judy_default.scene.json` · `1543` | 1944414908434071556, 2314253418925121536 | sem consequência | Desligar ou dizer que precisa ir encerram a chamada; os fatos só controlam a variante e o fim da holochamada. |
 | Cena sem código de missão | `kerry_default.scene.json` · `61` | 1938651366342389764, 1938651616608120832, 1938651664070864896, 1938653786858450944, 1938668772183896064, 1938669534272155648, 2342903124070670336, 3447838100955197440 | sem consequência | Todos os assuntos, inclusive "[Kiss] How's things?", alcançam o mesmo conjunto de nós; só "Catch you later!" encerra antes. |
+
+## Lote 254 — conversa com Johnny em Nighthawks
+
+2 grupos fechados sem consequência. As falas sobre amizade e dever convergem; apenas a saída encerra a conversa.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| The Damned / You Know My Name | `q303_02_nighthawks.scene.json` · `7134` | 3300066416242331648, 3300122795254616064, 3300122967908945920, 3302873558062075904, 3481119463746703360 | sem consequência | As falas alcançam o mesmo conjunto de nós; só "I'm outta here" encerra. `q303_johnny_tree_talk_done` só é lido pelo metajournal e `radio_on` só alterna o rádio. |
+| The Damned / You Know My Name | `q303_02_nighthawks.scene.json` · `7140` | 3300068615701794820, 3300145048352591872, 3302888022740176896, 3302888385513918464, 3481122490926895104 | sem consequência | As quatro variações sobre amizade e dever alcançam os mesmos nós; só "We're getting nowhere here" encerra. |
