@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1478**.
+Grupos com veredito de missão (sem prioridade): **1479**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1478** (`revisado_por_missao`).
-- Prioridade 1: **150**; 2: **57**; 3: **307**; revisado_por_missao: **1478**.
+- Grupos marcados por veredito de missão: **1479** (`revisado_por_missao`).
+- Prioridade 1: **149**; 2: **57**; 3: **307**; revisado_por_missao: **1479**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1018 |
+| sem consequência | 1019 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -140,7 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 197 |
+| Cena sem código de missão | 198 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 59 |
 | I Fought the Law | 41 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 514 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 513 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -814,6 +814,15 @@ respostas alcançam o mesmo conjunto de nós e a saída `holo_out`;
 holochamada só escolhe a variante da ligação. A família `358d3f871090`
 passou de `fora_do_escopo` para `sem_consequencia`, e a fila cai para 150
 grupos em prioridade 1.
+
+## Conversa padrão do Takemura
+
+O lote 249 fechou o grupo 6 de `takemura_default.scene.json`. Os assuntos
+da ligação alcançam o mesmo conjunto de nós e terminam em `End 0`, com a
+opção de despedida apenas encerrando a conversa. `q112_wakako_drive_talked`
+controla a conversa no carro e a flag de holochamada só escolhe a variante
+da ligação. A família `15965c72da59` passou de `fora_do_escopo` para
+`sem_consequencia`, e a fila cai para 149 grupos em prioridade 1.
 
 ## Cruzamento do catálogo
 

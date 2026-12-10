@@ -4776,3 +4776,11 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | Missão | Cena · nó | IDs das opções | Veredito | Evidência |
 | --- | --- | --- | --- | --- |
 | Cena sem código de missão | `saul_default.scene.json` · `9` | 1944776474148753412, 1944794446053527552, 2434857868263043072 | sem consequência | As três respostas alcançam os mesmos nós e terminam em `holo_out`. `saul_dd_in_call` só é lido por `default_dialogs.questphase` e o fato de holochamada só escolhe a variante da ligação. |
+
+## Lote 249 — conversa padrão do Takemura
+
+1 grupo fechado sem consequência. Os assuntos da ligação alcançam o mesmo conjunto de nós e a mesma saída.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Cena sem código de missão | `takemura_default.scene.json` · `6` | 1951904610263048196, 1951904927167881216, 1951905708180840448, 1953303342045011968, 1953310512694239232, 1954633385270648832, 1954645338936385536, 1975353812439605248 | sem consequência | Os sete assuntos alcançam os mesmos nós e terminam em `End 0`; "Talk to you later" apenas encerra. `q112_wakako_drive_talked` controla só a conversa no carro e a flag de holochamada só escolhe a variante da ligação. |
