@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1457**.
+Grupos com veredito de missão (sem prioridade): **1458**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1457** (`revisado_por_missao`).
-- Prioridade 1: **173**; 2: **57**; 3: **307**; revisado_por_missao: **1457**.
+- Grupos marcados por veredito de missão: **1458** (`revisado_por_missao`).
+- Prioridade 1: **170**; 2: **57**; 3: **307**; revisado_por_missao: **1458**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 997 |
+| sem consequência | 998 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -144,7 +144,7 @@ muda depois de descontado o roteamento de mensagens.
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 53 |
 | I Fought the Law | 41 |
-| Lucretia My Reflection | 35 |
+| Lucretia My Reflection | 36 |
 | Following the River | 34 |
 | Tapeworm | 34 |
 | Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 26 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 535 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 534 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -707,6 +707,18 @@ Em Sinnerman, menu 26 de `sq023_11_01a_after_chase`, a recusa "Not about to go a
 Também foram detalhadas regras que já existiam em duas missões. Em Last Login, os menus 106 e 113 agora explicam o desconto permanente de 20% com o ripperdoc, em vez de mostrar apenas o ícone. Em Eye for an Eye, os menus 22 e 69 agora explicam que aceitar o acordo abre o cofre e as salas trancadas. Essas missões já estavam contadas como regras existentes; apenas os textos ficaram explícitos.
 
 Os dois grupos novos saíram de `pendentes.csv` e entraram em `automaticas.json`, e as famílias `08a5f8253ef4` e `038522eee413` passaram de `fora_do_escopo` para `dica_nova`. A conferência fica em 2373 = 71 + 310 + 1992, com a fila em prioridade 171/57/307.
+
+## Mensagens de Ronald em Lucretia My Reflection
+
+O menu `q302_05_bar#839` ficou fechado como sem consequência. Os tópicos
+de bairro gravam `q302_ronald_messages_enabled`, e a única leitura
+externa da flag é a pausa `1072` de `q302_ronald_tree.questphase`, que
+encaminha às mensagens de Ronald sem abrir contrato, objetivo ou
+recompensa. A pergunta paga do mesmo menu cobra 5 edinhos para seguir
+os cabos em 1046 e não fecha as outras entradas. A família
+`6e1f7193bde4` passou de `estacionada` para `sem_consequencia`, e o
+rastreio de continuações fica em 218 revisados, 192 fechados e 23
+grupos estacionados.
 
 ## Cruzamento do catálogo
 

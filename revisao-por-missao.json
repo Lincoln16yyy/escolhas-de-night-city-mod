@@ -1,12 +1,12 @@
 {
-  "marcados": 1457,
+  "marcados": 1458,
   "por_veredito": {
     "ação física": 16,
     "convergência": 21,
     "decisão do jogador": 19,
     "sem escolha de diálogo": 4,
     "revisado_por_missao": 195,
-    "sem consequência": 997,
+    "sem consequência": 998,
     "já coberta": 12,
     "descartado": 4,
     "3": 10,
@@ -27,13 +27,13 @@
     "rastreio de continuação": 173
   },
   "prioridade_original": {
-    "1": 378,
+    "1": 379,
     "2": 176,
     "3": 903
   },
   "por_prioridade": {
-    "revisado_por_missao": 1457,
-    "1": 173,
+    "revisado_por_missao": 1458,
+    "1": 170,
     "2": 57,
     "3": 307
   },
@@ -56,7 +56,7 @@
     },
     {
       "missao": "Lucretia My Reflection",
-      "grupos": 35
+      "grupos": 36
     },
     {
       "missao": "Following the River",
