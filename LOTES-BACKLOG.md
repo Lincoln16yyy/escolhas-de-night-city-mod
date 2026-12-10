@@ -4827,3 +4827,11 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | --- | --- | --- | --- | --- |
 | The Damned / You Know My Name | `q303_02_nighthawks.scene.json` · `7134` | 3300066416242331648, 3300122795254616064, 3300122967908945920, 3302873558062075904, 3481119463746703360 | sem consequência | As falas alcançam o mesmo conjunto de nós; só "I'm outta here" encerra. `q303_johnny_tree_talk_done` só é lido pelo metajournal e `radio_on` só alterna o rádio. |
 | The Damned / You Know My Name | `q303_02_nighthawks.scene.json` · `7140` | 3300068615701794820, 3300145048352591872, 3302888022740176896, 3302888385513918464, 3481122490926895104 | sem consequência | As quatro variações sobre amizade e dever alcançam os mesmos nós; só "We're getting nowhere here" encerra. |
+
+## Lote 255 — armaria de Corpo Plaza
+
+1 grupo fechado sem consequência. Comprar armas, conversar ou elogiar a música do vendedor levam ao mesmo conjunto de nós.
+
+| Missão | Cena · nó | IDs das opções | Veredito | Evidência |
+| --- | --- | --- | --- | --- |
+| Cena sem código de missão | `cz_con_gunsmith_01.scene.json` · `47` | 3369554393875976192, 3399899589137641472, 3399904322745249792 | sem consequência | As três opções alcançam os mesmos nós. `cz_con_gunsmith_01_guitar_destroyed` só pausa a animação do violão na fase de vendedores. |

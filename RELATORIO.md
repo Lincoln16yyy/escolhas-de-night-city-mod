@@ -10,7 +10,7 @@
 Grupos com nova dica automática: **71**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **1992**.
-Grupos com veredito de missão (sem prioridade): **1487**.
+Grupos com veredito de missão (sem prioridade): **1488**.
 Conferência: **2373 = 71 + 310 + 1992** (fecha).
 <!-- estado:fim -->
 
@@ -120,12 +120,12 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **1487** (`revisado_por_missao`).
-- Prioridade 1: **141**; 2: **57**; 3: **307**; revisado_por_missao: **1487**.
+- Grupos marcados por veredito de missão: **1488** (`revisado_por_missao`).
+- Prioridade 1: **140**; 2: **57**; 3: **307**; revisado_por_missao: **1488**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| sem consequência | 1027 |
+| sem consequência | 1028 |
 | revisado_por_missao | 195 |
 | sem_consequencia | 165 |
 | convergência | 21 |
@@ -140,7 +140,7 @@ muda depois de descontado o roteamento de mensagens.
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| Cena sem código de missão | 203 |
+| Cena sem código de missão | 204 |
 | I Really Want to Stay at Your House | 72 |
 | Automatic Love | 59 |
 | I Fought the Law | 41 |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 505 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 504 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -871,6 +871,15 @@ alcançam o mesmo conjunto de nós; só as saídas encerram a conversa.
 `q303_johnny_tree_talk_done` só é lido pelo metajournal e `radio_on` só
 alterna o rádio. A família `213e90fe3c1c` passou de `fora_do_escopo` para
 `sem_consequencia`, e a fila cai para 141 grupos em prioridade 1.
+
+## Armaria de Corpo Plaza
+
+O lote 255 fechou o grupo 47 de `cz_con_gunsmith_01.scene.json`. Comprar
+armas, conversar com o vendedor ou elogiar a música alcançam o mesmo
+conjunto de nós; `cz_con_gunsmith_01_guitar_destroyed` só pausa a animação
+do violão na fase de vendedores. A família `bd715f545177` passou de
+`fora_do_escopo` para `sem_consequencia`, e a fila cai para 140 grupos em
+prioridade 1.
 
 ## Cruzamento do catálogo
 
