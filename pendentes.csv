@@ -63,7 +63,6 @@ cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_000_setup.scene.json,5
 cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_000_setup.scene.json,530,revisado_por_missao,"fato lido: q112_rec_corrupt, q112_rec_trucks","[""2006939144154480640"", ""2006939144154480656"", ""2006939144154480672"", ""2006939144171257860""]","Play It Safe / Search and Destroy: revisado_por_missao (grafo de cena, Lote 38)",1,,
 cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_000_setup.scene.json,547,revisado_por_missao,fato lido: q112_market_upstairs,"[""2014217112217731072"", ""2014217435598569472""]","Play It Safe / Search and Destroy: revisado_por_missao (grafo de cena, Lote 38)",1,,
 cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_01_market_02.scene.json,420,1,fato lido: q112_skip_reconnaissance,"[""1711585098857463808"", ""1711585098924572684""]",,,fora_do_escopo,a3b52625c613
-cena,scenes/base/quest/main_quests/q112/scenes/q112_01_market_02.scene.json,1579,1,fato lido: q112_wakako_drive,"[""1979277855036555264"", ""1979277855053332480""]",,,fora_do_escopo,084683ec7bd6
 cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_03_reconnaissance.scene.json,1622,1,"fato lido: q112_rec_in_progress, q112_rec_trucks","[""1906771210339893252"", ""1906775303242399744""]",,,fora_do_escopo,7374bce0a7ee
 cena,scenes/base/quest/main_quests/part1/q112/scenes/q112_03_reconnaissance.scene.json,209,1,fato lido: q112_rec_in_progress,"[""1660313572861636612"", ""1660313878139858944""]",,,fora_do_escopo,bb6752fc300d
 cena,scenes/base/quest/main_quests/part1/q113/scenes/q113_05_av_flight.scene.json,14,1,fato lido: player_drunk,"[""1805365726107537412"", ""1805365991573426176""]",,,fora_do_escopo,62d74f7fc65e
@@ -260,8 +259,6 @@ cena,scenes/ep1/quest/main_quests/q303/scenes/q303_03_voodoo_boys.scene.json,364
 cena,scenes/ep1/quest/main_quests/q303/scenes/q303_03a_voodoo_baron.scene.json,1266,2,diário: diario,"[""3226495073194741764"", ""3263807565759385600""]",,,fora_do_escopo,e7bcae40cf27
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_01_briefing.scene.json,1421,2,diário: diario,"[""3239062000650862596"", ""3239062146310651904""]",,,fora_do_escopo,4b4fb365ee56
 cena,scenes/ep1/quest/main_quests/q304/scenes/q304_01_briefing.scene.json,1433,2,diário: diario,"[""3239106614455877632"", ""3239107512204705792""]",,,fora_do_escopo,4b4fb365ee56
-cena,scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json,1522,2,diário: diario,"[""3028702049639354368"", ""3028702049639354380"", ""3028702049639354392""]",,,fora_do_escopo,96a6e89764f2
-cena,scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json,1817,2,diário: diario,"[""3051896884474957824"", ""3051896884491735048"", ""3051896884491735060""]",,,fora_do_escopo,96a6e89764f2
 cena,scenes/ep1/quest/main_quests/q305/scenes/q305_02d_chang.scene.json,29,2,diário: diario,"[""3065481389814976512"", ""3065480947936661508"", ""3102940282410602496""]",,,fora_do_escopo,713275dd521b
 cena,scenes/ep1/quest/main_quests/q305/scenes/q305_02e_sandra.scene.json,35,2,diário: diario,"[""3068503358651109380"", ""3068503456210620416""]",,,fora_do_escopo,dbb02f415f3f
 cena,scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json,4241,2,diário: diario,"[""3456633426872758276"", ""3456634898939244544""]",,,fora_do_escopo,3573d92c3119

@@ -7,12 +7,12 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 9082 | 1174 | 12392 |
 
-Grupos com nova dica automática: **129**.
+Grupos com nova dica automática: **131**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **735**.
+Grupos em `pendentes.csv`: **732**.
 Grupos descartados persistentemente após revisão: **1199**.
 Grupos com veredito de missão (sem prioridade): **298**.
-Conferência: **1174 = 129 + 310 + 735** (fecha).
+Conferência: **1174 = 131 + 310 + 732** (não fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -122,7 +122,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **298** (`revisado_por_missao`).
-- Prioridade 1: **83**; 2: **53**; 3: **301**; revisado_por_missao: **298**.
+- Prioridade 1: **82**; 2: **51**; 3: **301**; revisado_por_missao: **298**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -230,7 +230,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **735** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **732** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -298,42 +298,42 @@ Primeiros **100** de **735** grupos, do maior para o menor risco: primeiro recom
 | 62 | revisado_por_missao | cena | q112_000_setup.scene.json · `530` | fato lido: q112_rec_corrupt, q112_rec_trucks |
 | 63 | revisado_por_missao | cena | q112_000_setup.scene.json · `547` | fato lido: q112_market_upstairs |
 | 64 | 1 | cena | q112_01_market_02.scene.json · `420` | fato lido: q112_skip_reconnaissance |
-| 65 | 1 | cena | q112_01_market_02.scene.json · `1579` | fato lido: q112_wakako_drive |
-| 66 | 1 | cena | q112_03_reconnaissance.scene.json · `1622` | fato lido: q112_rec_in_progress, q112_rec_trucks |
-| 67 | 1 | cena | q112_03_reconnaissance.scene.json · `209` | fato lido: q112_rec_in_progress |
-| 68 | 1 | cena | q113_05_av_flight.scene.json · `14` | fato lido: player_drunk |
-| 69 | revisado_por_missao | cena | q114_03b_training.scene.json · `939` | fato lido: player_drunk |
-| 70 | 1 | cena | q115_02b_ripperdoc_roof.scene.json · `16` | fato lido: judy_default_on, kerry_default_on, panam_default_on (+2) |
-| 71 | revisado_por_missao | cena | q003_00_call_jackie.scene.json · `133` | fato lido: q003_maelstrom_first |
-| 72 | revisado_por_missao | cena | q003_01a_militech.scene.json · `1839` | recompensa; fato lido: encoded_shard_tutorial, q003_01_corpo_takejob, q003_militech_refused |
-| 73 | revisado_por_missao | cena | q003_07a_final_corp.scene.json · `2143` | fato lido: q003_sold_signatures |
-| 74 | 1 | cena | q003_07aa_final_traitor.scene.json · `9` | fato lido: q003_anthony_intimidated |
-| 75 | revisado_por_missao | cena | q004_06_see_you_later_evelyn.scene.json · `241` | recompensa; fato lido: evelyn_default_on |
-| 76 | revisado_por_missao | cena | q005_01_plan.scene.json · `3224` | fato lido: q005_tele_to_delamain |
-| 77 | 1 | cena | mq000_01_apartment.scene.json · `1246` | fato lido: mq000_hairdresser_used |
-| 78 | revisado_por_missao | cena | mq007_01_gun_found.scene.json · `28` | fato lido: mq007_opt_A |
-| 79 | revisado_por_missao | cena | mq007_03_skippy_about_killing.scene.json · `19` | fato lido: mq007_skippy_annoyed, mq007_skippy_frown |
-| 80 | revisado_por_missao | cena | mq007_04_skippy_return.scene.json · `38` | recompensa |
-| 81 | 1 | cena | mq014_05_third.scene.json · `7` | fato lido: mq014_roundabout |
-| 82 | revisado_por_missao | cena | mq015_01_hook.scene.json · `16` | fato lido: nix_default_on |
-| 83 | revisado_por_missao | cena | mq016_02_afterlife.scene.json · `40` | fato lido: nix_default_on |
-| 84 | 1 | cena | mq017_streetkid_03_confront_thugs.scene.json · `305` | fato lido: mq017_kirk_briefing_ended |
-| 85 | revisado_por_missao | cena | mq018_02_fortuneteller.scene.json · `64` | fato lido: mq018_swedenborg_disabled, mq018_swedenborg_trolled |
-| 86 | revisado_por_missao | cena | mq024_02_meet_sandra.scene.json · `8` | item |
-| 87 | 1 | cena | mq025_08_finale.scene.json · `253` | fato lido: mq025_razor_walks |
-| 88 | revisado_por_missao | cena | mq026_03_nomad.scene.json · `315` | fato lido: mq026_prophet_beaten |
-| 89 | revisado_por_missao | cena | mq035_ozob_dialogues.scene.json · `55` | recompensa |
-| 90 | revisado_por_missao | cena | mq036_stefan_dialogues.scene.json · `31` | item; fato lido: mq036_offer_refused |
-| 91 | revisado_por_missao | cena | mq038_02_ending.scene.json · `38` | item |
-| 92 | 1 | cena | sq011_08b_denny_henry.scene.json · `261` | fato lido: sq011_talk_later_denny |
-| 93 | 1 | cena | sq017_06_capitan_caliente.scene.json · `1196` | fato lido: sq017_us_cracks_char_entry |
-| 94 | 1 | cena | sq017_09_club_inside.scene.json · `98` | fato lido: sq017_backstage_reached |
-| 95 | 1 | cena | sq017_10_us_crack_intro.scene.json · `583` | recompensa; fato lido: sq017_backstage_usc_savelock, sq017_us_cracks_char_entry |
-| 96 | revisado_por_missao | cena | sq018_03_funeral.scene.json · `321` | fato lido: player_drunk |
-| 97 | 1 | cena | sq018_03_funeral.scene.json · `551` | item; fato lido: sq018_03_ball_ofrenda, sq018_03_belt_ofrenda, sq018_03_book_ofrenda (+1) |
-| 98 | revisado_por_missao | cena | sq023_00_chicken.scene.json · `9` | fato lido: sq023_restaurant_scene_on |
-| 99 | 1 | cena | sq023_03_call.scene.json · `41` | fato lido: holo_wakako_calls_v_end_activate, holo_wakako_calls_v_end_done |
-| 100 | 1 | cena | sq023_04_glorias_house.scene.json · `467` | fato lido: sq023_joshua_doubting |
+| 65 | 1 | cena | q112_03_reconnaissance.scene.json · `1622` | fato lido: q112_rec_in_progress, q112_rec_trucks |
+| 66 | 1 | cena | q112_03_reconnaissance.scene.json · `209` | fato lido: q112_rec_in_progress |
+| 67 | 1 | cena | q113_05_av_flight.scene.json · `14` | fato lido: player_drunk |
+| 68 | revisado_por_missao | cena | q114_03b_training.scene.json · `939` | fato lido: player_drunk |
+| 69 | 1 | cena | q115_02b_ripperdoc_roof.scene.json · `16` | fato lido: judy_default_on, kerry_default_on, panam_default_on (+2) |
+| 70 | revisado_por_missao | cena | q003_00_call_jackie.scene.json · `133` | fato lido: q003_maelstrom_first |
+| 71 | revisado_por_missao | cena | q003_01a_militech.scene.json · `1839` | recompensa; fato lido: encoded_shard_tutorial, q003_01_corpo_takejob, q003_militech_refused |
+| 72 | revisado_por_missao | cena | q003_07a_final_corp.scene.json · `2143` | fato lido: q003_sold_signatures |
+| 73 | 1 | cena | q003_07aa_final_traitor.scene.json · `9` | fato lido: q003_anthony_intimidated |
+| 74 | revisado_por_missao | cena | q004_06_see_you_later_evelyn.scene.json · `241` | recompensa; fato lido: evelyn_default_on |
+| 75 | revisado_por_missao | cena | q005_01_plan.scene.json · `3224` | fato lido: q005_tele_to_delamain |
+| 76 | 1 | cena | mq000_01_apartment.scene.json · `1246` | fato lido: mq000_hairdresser_used |
+| 77 | revisado_por_missao | cena | mq007_01_gun_found.scene.json · `28` | fato lido: mq007_opt_A |
+| 78 | revisado_por_missao | cena | mq007_03_skippy_about_killing.scene.json · `19` | fato lido: mq007_skippy_annoyed, mq007_skippy_frown |
+| 79 | revisado_por_missao | cena | mq007_04_skippy_return.scene.json · `38` | recompensa |
+| 80 | 1 | cena | mq014_05_third.scene.json · `7` | fato lido: mq014_roundabout |
+| 81 | revisado_por_missao | cena | mq015_01_hook.scene.json · `16` | fato lido: nix_default_on |
+| 82 | revisado_por_missao | cena | mq016_02_afterlife.scene.json · `40` | fato lido: nix_default_on |
+| 83 | 1 | cena | mq017_streetkid_03_confront_thugs.scene.json · `305` | fato lido: mq017_kirk_briefing_ended |
+| 84 | revisado_por_missao | cena | mq018_02_fortuneteller.scene.json · `64` | fato lido: mq018_swedenborg_disabled, mq018_swedenborg_trolled |
+| 85 | revisado_por_missao | cena | mq024_02_meet_sandra.scene.json · `8` | item |
+| 86 | 1 | cena | mq025_08_finale.scene.json · `253` | fato lido: mq025_razor_walks |
+| 87 | revisado_por_missao | cena | mq026_03_nomad.scene.json · `315` | fato lido: mq026_prophet_beaten |
+| 88 | revisado_por_missao | cena | mq035_ozob_dialogues.scene.json · `55` | recompensa |
+| 89 | revisado_por_missao | cena | mq036_stefan_dialogues.scene.json · `31` | item; fato lido: mq036_offer_refused |
+| 90 | revisado_por_missao | cena | mq038_02_ending.scene.json · `38` | item |
+| 91 | 1 | cena | sq011_08b_denny_henry.scene.json · `261` | fato lido: sq011_talk_later_denny |
+| 92 | 1 | cena | sq017_06_capitan_caliente.scene.json · `1196` | fato lido: sq017_us_cracks_char_entry |
+| 93 | 1 | cena | sq017_09_club_inside.scene.json · `98` | fato lido: sq017_backstage_reached |
+| 94 | 1 | cena | sq017_10_us_crack_intro.scene.json · `583` | recompensa; fato lido: sq017_backstage_usc_savelock, sq017_us_cracks_char_entry |
+| 95 | revisado_por_missao | cena | sq018_03_funeral.scene.json · `321` | fato lido: player_drunk |
+| 96 | 1 | cena | sq018_03_funeral.scene.json · `551` | item; fato lido: sq018_03_ball_ofrenda, sq018_03_belt_ofrenda, sq018_03_book_ofrenda (+1) |
+| 97 | revisado_por_missao | cena | sq023_00_chicken.scene.json · `9` | fato lido: sq023_restaurant_scene_on |
+| 98 | 1 | cena | sq023_03_call.scene.json · `41` | fato lido: holo_wakako_calls_v_end_activate, holo_wakako_calls_v_end_done |
+| 99 | 1 | cena | sq023_04_glorias_house.scene.json · `467` | fato lido: sq023_joshua_doubting |
+| 100 | 1 | cena | sq023_04_glorias_house.scene.json · `498` | fato lido: sq023_joshua_doubting |
 <!-- pendentes:fim -->
 
 ## Auditoria dos DESCARTADO
@@ -419,7 +419,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 437 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 434 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -904,3 +904,9 @@ No grupo 726 de `q306_04_meeting_contact`, desconectar grava `q306_fail_cell_bus
 ## Sinnerman: perguntar o que está acontecendo na casa da Gloria
 
 No grupo 420 de `sq023_04_glorias_house`, perguntar o que está acontecendo encerra a etapa: o grafo define `sq023_quest_time_ends` e `sq023_crew_gh_despawned` e registra o objetivo `sq023_fail_gh`. A dica PT-BR/EN avisa que a equipe do BD vai embora e a etapa falha. A família foi marcada como coberta para este grupo. A conferência fica em 2373 = 129 + 310 + 1934, com a fila em prioridade 95/53/301/1485. A tela do jogo não foi conferida.
+
+## Birds with Broken Wings: Murphy morre em dois menus
+
+Em `q304_07_deal`, escolher “Impossible.” no grupo `#1522` ou “I never worked for Petrochem.” no grupo `#1817` define `q304_07_murphy_kill=1`. O segundo ramo também grava `q304_07_speech_mistake=1`; ambos movem o diário para falar com Kurt e sair do estádio. Como as falas não revelam que Murphy será morto, as duas receberam a dica PT-BR/EN “Essa resposta mata Murphy.” / “This response gets Murphy killed.” As âncoras foram conferidas como únicas no índice.
+
+Os dois grupos saíram da fila e entraram em `automaticas.json`. A família `96a6e89764f2` só foi marcada como coberta depois de confirmar que os dois grupos nela tinham dica e nenhum irmão pendente. A tela do jogo não foi conferida.

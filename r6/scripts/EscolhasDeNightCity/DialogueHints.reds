@@ -1000,6 +1000,30 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Impossible.":
+      if HasChoice(choices, "We can manage that.") {
+        return "  ·  This response gets Murphy killed.";
+      }
+      break;
+    case "Impossível.":
+      if HasChoice(choices, "A gente dá um jeito.") {
+        return "  ·  Essa resposta mata Murphy.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "I never worked for Petrochem.":
+      if HasChoice(choices, "I remember buying my way out.") {
+        return "  ·  This response gets Murphy killed.";
+      }
+      break;
+    case "Nunca trabalhei pra Petrochem.":
+      if HasChoice(choices, "Eu me lembro de ter comprado a minha saída.") {
+        return "  ·  Essa resposta mata Murphy.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

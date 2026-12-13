@@ -1802,5 +1802,31 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json",
+    "grupo": 1522,
+    "nivel": 1,
+    "id_opcao": "3028702049639354392",
+    "id_ancora": "3028702049639354368",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json",
+    "grupo": 1817,
+    "nivel": 1,
+    "id_opcao": "3051896884474957824",
+    "id_ancora": "3051896884491735048",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

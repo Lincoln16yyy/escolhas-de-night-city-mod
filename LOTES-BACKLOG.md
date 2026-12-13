@@ -4852,3 +4852,9 @@ Em `q105_dollhouse_dolls.questphase`, `q105_03_knows_about_tom` alimenta só o X
 | Missão | Cena · nó | IDs das opções | Veredito | Evidência |
 | --- | --- | --- | --- | --- |
 | The Information | `wat_kab_foodshop_02.scene.json` · `76` | 1824483066277408768, 1824483066277408784 | sem consequência | As duas opções alcançam o mesmo conjunto de nós; o suborno é devolvido por `QuestRewards.q004_mateo_refund`. |
+
+## Lote 258 — Birds with Broken Wings: Murphy
+
+Dois menus de `q304_07_deal` contêm uma resposta que leva à morte de Murphy, apesar de a fala não indicar esse resultado. No grupo `#1522`, escolher “Impossible.” define `q304_07_murphy_kill=1`; no grupo `#1817`, escolher “I never worked for Petrochem.” define a mesma flag e `q304_07_speech_mistake=1`. Os ramos avançam para falar com Kurt e sair do estádio. As opções alternativas não definem a flag de morte nesses ramos.
+
+As duas dicas PT-BR/EN usam âncoras vizinhas únicas no índice e dizem “Essa resposta mata Murphy.” / “This response gets Murphy killed.” Os grupos saíram da fila e entraram em `automaticas.json`; após conferir que ambos os grupos da família `96a6e89764f2` receberam dica e não restam irmãos pendentes, a família foi marcada `dica_nova`. A tela do jogo não foi conferida.
