@@ -3517,7 +3517,7 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | f6416fd6603f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 49: cena:304, cena:590, menu:205, menu:49. Nós: sq023_02_ride_gloria.scene.json #49. |
 | f670ebc43561 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1071: menu:1512. Nós: q105_02_lizzy_meet_judy.scene.json #1071. |
 | f6d53ff27e66 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 770: menu:775, menu:792. Nós: sq023_07_restaurant.scene.json #770. |
-| f7826b6d495c | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 666: menu:666. Nós: q105_04c_braindance_dealer.scene.json #666. |
+| f7826b6d495c | 1 | dica_nova | #666: a compra do XBD clandestino dá a Judy uma pista para localizar o estúdio. |
 
 ## Lote 155 — famílias de consequência
 

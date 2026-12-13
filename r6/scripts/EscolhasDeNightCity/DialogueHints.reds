@@ -964,6 +964,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "[Browse items] What've you got?":
+      if HasChoice(choices, "Where do you get your goods?") {
+        return "  ·  Buying the XBD gives Judy a lead to the studio.";
+      }
+      break;
+    case "[Olhar artigos.] O que temos aqui?":
+      if HasChoice(choices, "Onde você consegue essas coisas?") {
+        return "  ·  Comprar o XBD dá à Judy uma pista do estúdio.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
