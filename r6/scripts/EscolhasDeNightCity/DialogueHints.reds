@@ -1123,12 +1123,12 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
     // fato lido (manual)
     case "[Take pic] Preem idea!":
       if HasChoice(choices, "Some other time.") {
-        return "Taking the picture adds attention points that the next phase reads.";
+        return "Taking the picture raises the guards' suspicion. At 5 points it closes the cameras-off option later.";
       }
       break;
     case "[Tirar foto.] Opa, bora lá!":
       if HasChoice(choices, "Talvez outra hora.") {
-        return "Tirar a foto soma pontos de atenção que a fase seguinte lê.";
+        return "Tirar a foto aumenta a suspeita dos seguranças. Com 5 pontos, fecha a opção de desligar as câmeras depois.";
       }
       break;
 
