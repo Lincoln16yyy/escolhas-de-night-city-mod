@@ -1303,6 +1303,63 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Black Steel In The Hour of Chaos: the netrunner you call decides what
+    // you get. Mr. Hands' runner is the only route to the MaxTac blades.
+    case "[Pay] Deal.":
+      if HasChoice(choices, "Need to give it a think.") {
+        return "  ·  Costs €$15,000. Unlocks the MaxTac Mantis Blades later.";
+      }
+      break;
+    case "[Pagar.] Fechado.":
+      if HasChoice(choices, "Preciso pensar um pouco.") {
+        return "  ·  Custa €$15.000. Libera as Lâminas Mantis da MaxTac depois.";
+      }
+      break;
+
+    case "You owe me.":
+      if HasChoice(choices, "Understood. Later.") {
+        return "  ·  Sandra delivers the data and asks for a trojan in MaxTac.";
+      }
+      break;
+    case "Você me deve uma.":
+      if HasChoice(choices, "Entendi. Tchau.") {
+        return "  ·  A Sandra entrega os dados e pede um trojan na MaxTac.";
+      }
+      break;
+
+    case "Need to hack an institution – MaxTac.":
+      if HasChoice(choices, "Know what? Call you back later.") {
+        return "  ·  Carol won't hand over the data – she sends a weapon or quickhack instead.";
+      }
+      break;
+    case "Preciso hackear uma instituição: a MAX-TAC.":
+      if HasChoice(choices, "Quer saber? Eu te ligo depois.") {
+        return "  ·  A Carol não entrega os dados — manda uma arma ou um quickhack.";
+      }
+      break;
+
+    case "Need sensitive data – from MaxTac.":
+      if HasChoice(choices, "Call you back later.") {
+        return "  ·  Chang delivers the data, but the hack costs him his speech.";
+      }
+      break;
+    case "Preciso de dados confidenciais — da MAX-TAC.":
+      if HasChoice(choices, "Eu te ligo depois.") {
+        return "  ·  O Chang entrega os dados, mas o hack deixa ele sem fala.";
+      }
+      break;
+
+    case "MaxTac, it's systems, need you to breach 'em..":
+      if HasChoice(choices, "Know what? Lemme call you back.") {
+        return "  ·  Nix delivers the data and a Legendary Self-ICE.";
+      }
+      break;
+    case "MAX-TAC. É pra invadir o sistema deles.":
+      if HasChoice(choices, "Quer saber? Eu te ligo depois.") {
+        return "  ·  O Nix entrega os dados e um Self-ICE lendário.";
+      }
+      break;
+
     // No Easy Way Out: intimidation is available only after the qualifying encounter.
     case "[Threaten] Got a better idea.":
       if HasChoice(choices, "A deal? With you? Gotta be kidding.") {

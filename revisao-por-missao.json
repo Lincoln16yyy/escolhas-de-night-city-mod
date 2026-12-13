@@ -33,7 +33,7 @@
   },
   "por_prioridade": {
     "revisado_por_missao": 1490,
-    "1": 135,
+    "1": 130,
     "2": 57,
     "3": 306
   },
@@ -913,5 +913,5 @@
       "prioridade": "1"
     }
   ],
-  "grupos_totais": 1988
+  "grupos_totais": 1983
 }

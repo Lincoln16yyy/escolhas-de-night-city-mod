@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **75**.
+Grupos com nova dica automática: **80**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1988**.
+Grupos em `pendentes.csv`: **1983**.
 Grupos com veredito de missão (sem prioridade): **1490**.
-Conferência: **2373 = 75 + 310 + 1988** (fecha).
+Conferência: **2373 = 80 + 310 + 1983** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1490** (`revisado_por_missao`).
-- Prioridade 1: **135**; 2: **57**; 3: **306**; revisado_por_missao: **1490**.
+- Prioridade 1: **130**; 2: **57**; 3: **306**; revisado_por_missao: **1490**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -341,7 +341,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **1988** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **1983** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 498 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 493 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -949,3 +949,17 @@ Em I Don't Wanna Hear It / Off the Leash, a conversa no terraço (`sq017_18_prem
 Os menus 204 e 458 oferecem o beijo como opção destacada e uma recusa no mesmo menu. As dicas novas, em PT-BR e EN, avisam o custo da recusa e usam como guarda o próprio beijo (`[Kiss Kerry] Yes.` / `[Beijar Kerry.] Sim.` e `[Kiss] Hold you to that.` / `[Beijar.] Assim espero.`), então só aparecem quando o romance está disponível — com V de corpo ou voz femininos Kerry recusa o beijo e o menu não exibe a opção.
 
 Os grupos 204 e 458 saíram de `pendentes.csv` e entraram em `automaticas.json`; a família `d31a5376dca4` passou para `dica_nova`. A conferência fica em 2373 = 75 + 310 + 1988, com a fila em prioridade 135/57/306.
+
+## Black Steel In The Hour of Chaos: qual trilha-rede você chama
+
+Na rota do Reed, a ligação para escolher o trilha-rede (`q305_01_holocalls_to_netrunner`) decide o que V recebe antes da emboscada. Cada contato tem um menu com aceitar e recusar no mesmo grupo, e a recusa é a guarda das dicas novas:
+
+- **Sandra Dorsett** (grupo 758): entrega os dados e pede um trojan plantado na MaxTac.
+- **Carol Emeka** (grupo 825): não entrega os dados; manda uma arma ou um quickhack, então ainda é preciso outro contato.
+- **Chang-Hoon Nam** (grupo 1369): entrega os dados, mas o hack deixa ele sem fala e ele sai de Night City.
+- **Nix** (grupo 389, `nix_default`): entrega os dados e um Self-ICE lendário (`Items.AdvancedSelfIceLegendary`).
+- **Mr. Hands / Yoko** (grupo 811): o pagamento de €$15.000 marca `q305_01_netrunner_picked_Mr_Hands` e abre o caminho das Lâminas Mantis da MaxTac, entregues depois da emboscada quando as coordenadas são enviadas.
+
+As dicas avisam o custo ou a recompensa de cada contato em PT-BR e EN, sem recomendar uma rota: a escolha depende de qual item o jogador quer. Os grupos 758, 825, 1369, 389 e 811 saíram de `pendentes.csv` e entraram em `automaticas.json`; as famílias `08fb5e6cc72d`, `ec0e6e59e082`, `e95be2b95f6c`, `82abb76dec85` e `fc120d0c3488` passaram para `dica_nova`. A conferência fica em 2373 = 80 + 310 + 1983, com a fila em prioridade 130/57/306.
+
+A auditoria continua sem vazamento, com 761 legendas conferidas e os dois conflitos já conhecidos em `mq040_01_bar`.

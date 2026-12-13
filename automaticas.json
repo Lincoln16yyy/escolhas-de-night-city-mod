@@ -1061,5 +1061,70 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/fixers/mr_hands/scenes/mr_hands_combat_zone_default.scene.json",
+    "grupo": 811,
+    "nivel": 1,
+    "id_opcao": "3227427919357669376",
+    "id_ancora": "3227427919357669392",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_01_holocalls_to_netrunner.scene.json",
+    "grupo": 825,
+    "nivel": 1,
+    "id_opcao": "3064735263751016452",
+    "id_ancora": "3064736397806931968",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_01_holocalls_to_netrunner.scene.json",
+    "grupo": 1369,
+    "nivel": 1,
+    "id_opcao": "3101251493588504576",
+    "id_ancora": "3101251493588504608",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/nix_default.scene.json",
+    "grupo": 389,
+    "nivel": 1,
+    "id_opcao": "3224447276327759872",
+    "id_ancora": "3224447276327759888",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_01_holocalls_to_netrunner.scene.json",
+    "grupo": 758,
+    "nivel": 1,
+    "id_opcao": "3064709063510986756",
+    "id_ancora": "3064709356676059136",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

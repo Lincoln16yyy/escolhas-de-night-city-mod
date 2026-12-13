@@ -109,7 +109,7 @@ Escolha de história nas bifurcações mapeadas.
 | Firestarter / Dirty Second Hands | Conferir o aviso durante a fuga e o custo da recuperação se sair sem as armas. |
 | Freedom | Conferir o aviso na perseguição e a perda do carro ao abandonar a missão. |
 | Firestarter | Conferir o aviso neutro quando as duas opções de rota aparecem juntas, nas duas variantes. |
-| Black Steel In The Hour of Chaos | Conferir os avisos ao pegar os dados da Yoko e a possibilidade de aceitar a proposta após ouvi-la. Conferir o lembrete ao enviar as coordenadas e a recompensa depois da emboscada. Conferir os avisos nas ligações para Nix e Sandra quando disponíveis. |
+| Black Steel In The Hour of Chaos | Conferir os avisos nas ligações: Sandra (dados e trojan), Carol (só arma ou quickhack, sem dados), Chang (dados ao custo da fala) e Nix (dados e Self-ICE lendário). Conferir o aviso ao pagar Mr. Hands (€$15.000, abre as Lâminas Mantis da MaxTac), ao pegar os dados da Yoko e a possibilidade de aceitar a proposta após ouvi-la. |
 | Somewhat Damaged | Conferir os lembretes dos projetos antes de entrar no Setor 3 e na busca da sala da rede neural, a coleta do componente antes de entrar no núcleo, e o aviso neutro nas variantes da decisão. |
 | This Corrosion | Conferir o aviso com os dois projetos disponíveis e sua ausência com um único projeto. Verificar o consumo do componente ao fabricar. |
 | Leave in Silence | Conferir a oferta da medalha e o recebimento do item com cada uma das duas falas. |
