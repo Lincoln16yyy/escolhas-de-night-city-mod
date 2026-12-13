@@ -141,10 +141,25 @@ def main():
     # full WKIT export hundreds of times.
     scenepath, found, seen = {}, [], set()
     scene_index = collections.defaultdict(list)
-    for path in glob.iglob(os.path.join(WORK, "wkit-raw", "**", "*.scene.json"),
-                           recursive=True):
-        rel = normalize(os.path.relpath(path, os.path.join(WORK, "wkit-raw")))
-        scene_index[rel].append(path)
+    for source in ("wkit-raw", "wkit-json"):
+        # Fallback source: scenes missing from wkit-raw may exist in wkit-json
+        # or flat in wkit-clampdown/verified. wkit-raw paths come first.
+        for path in glob.iglob(os.path.join(WORK, source, "**", "*.scene.json"),
+                               recursive=True):
+            rel = normalize(os.path.relpath(path, os.path.join(WORK, source)))
+            scene_index[rel].append(path)
+    flat_dir = os.path.join(WORK, "wkit-clampdown", "verified")
+    if os.path.isdir(flat_dir):
+        for path in glob.iglob(os.path.join(flat_dir, "*.scene.json")):
+            rel = normalize(os.path.basename(path))
+            scene_index["scenes/" + rel].append(path)
+            scene_index[rel].append(path)
+    def find_scene_path(scene):
+        exact = os.path.join(WORK, "wkit-raw", scene)
+        if os.path.isfile(exact):
+            return exact
+        paths = scene_index.get(scene, [])
+        return paths[0] if paths else ""
     for paths in scene_index.values():
         paths.sort(key=lambda path: ("/versions/" in path, path))
     ledger = load_discarded()
@@ -162,8 +177,8 @@ def main():
         if discard_key[0] != "cena":
             continue
         scene = normalize(record["arquivo"])
-        exact = os.path.join(WORK, "wkit-raw", scene)
-        if not os.path.isfile(exact):
+        exact = find_scene_path(scene)
+        if not exact:
             continue
         nodes = _load_cache(exact)
         current_hash = fingerprint(nodes, int(record["grupo"]))
@@ -228,9 +243,7 @@ def main():
         if ("cena", scene, str(row["grupo"])) in installed:
             continue
         if scene not in scenepath:
-            exact = os.path.join(WORK, "wkit-raw", scene)
-            paths = scene_index.get(scene, [])
-            scenepath[scene] = exact if os.path.isfile(exact) else (paths[0] if len(paths) == 1 else "")
+            scenepath[scene] = find_scene_path(scene)
         if not scenepath[scene]:
             continue
         try:

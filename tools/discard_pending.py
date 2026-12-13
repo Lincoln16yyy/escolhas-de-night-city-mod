@@ -25,6 +25,33 @@ def get_scene(scene, work):
     return path if path.is_file() else None
 
 
+def find_scene(scene, work):
+    """Find a scene file under the data root, primary source first.
+
+    Fallback sources keep the same relative layout as wkit-raw (for example
+    wkit-json/<scene>), or hold flat *.scene.json files (for example
+    wkit-clampdown/verified/<basename>). None means the scene was not
+    extracted anywhere.
+    """
+    path = get_scene(scene, work)
+    if path is not None:
+        return path
+    for source in ("wkit-json",):
+        path = work / source / scene
+        if path.is_file():
+            return path
+    scene = str(scene).replace("\\", "/")
+    name = Path(scene).name
+    for source in ("wkit-clampdown/verified", "wkit-verify"):
+        path = work / source / name
+        if path.is_file():
+            return path
+        path = work / source / scene
+        if path.is_file():
+            return path
+    return None
+
+
 def review_category(verdict, keys):
     text = (verdict or "").casefold()
     matches = [item for item in keys if item.casefold() in text]
@@ -77,7 +104,7 @@ def main():
                         help="record the current scanner candidates after manual review")
     parser.add_argument("--dry-run", action="store_true",
                         help="hash and count eligible rows without changing files")
-    parser.add_argument("--scene", help="single scene relative to wkit-raw")
+    parser.add_argument("--scene", help="single scene relative to wkit-raw (alternate extracted sources as fallback)")
     parser.add_argument("--group", help="single group ID")
     parser.add_argument("--reason", help="short evidence for a manually reviewed discard")
     parser.add_argument("--work", type=Path, default=Path(os.environ.get(
@@ -114,7 +141,7 @@ def main():
     additions, removed_keys = [], set()
     timestamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
     for row in targets:
-        scene_path = get_scene(row["arquivo"], args.work)
+        scene_path = find_scene(row["arquivo"], args.work)
         if not scene_path:
             print("mantido: cena ausente", row["arquivo"], file=sys.stderr)
             continue
