@@ -1633,5 +1633,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_04_city_race.scene.json",
+    "grupo": 323,
+    "nivel": 1,
+    "id_opcao": "1831257986732924928",
+    "id_ancora": "1831257630854619140",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

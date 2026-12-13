@@ -3359,7 +3359,7 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | Família | Grupos | Veredito | Evidência |
 | --- | ---: | --- | --- |
 | cf0ae4f02229 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 2330: menu:4534, menu:7094. Nós: q303_07_finale.scene.json #2330. |
-| cf89b60cab8d | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 323: cena:1435, menu:799. Nós: sq024_04_city_race.scene.json #323. |
+| cf89b60cab8d | 1 | dica_nova | #323: “Mine” usa o carro que V chamou para a corrida; fato `sq024_city_use_v_car` controla a rota da corrida de City Center. |
 | cf8b60e9eeaa | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 189: cena:2493, menu:235, menu:853. Nós: q307_01_pickup.scene.json #189. |
 | cfa5663f551c | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 22: cena:635, menu:22, menu:4, menu:91. Nós: sts_wbr_jpn_01_alex.scene.json #22. |
 | cfb42a8f1528 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1198: cena:1197, cena:1200. Nós: sq021_01_hook.scene.json #1198. |

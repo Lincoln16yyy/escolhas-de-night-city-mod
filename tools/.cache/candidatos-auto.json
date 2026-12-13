@@ -90,6 +90,44 @@
   "leitor": "padre.questphase.json"
  },
  {
+  "arquivo": "scenes/base/open_world/fixers/reggie/scenes/reggie_default.scene.json",
+  "grupo": 61,
+  "prioridade": "1",
+  "familia": "46ea8ff1c926",
+  "opcao_en": "Tell me about Watson.",
+  "opcao_pt": "Me conta sobre Watson.",
+  "guarda_en": "Royce – what do you know about him?",
+  "guarda_pt": "Royce — o que que você sabe dele?",
+  "string_opcao": "1956220983743279108",
+  "string_guarda": "1956225175463587840",
+  "fatos": [
+   "reggie_visited",
+   "reggie_visited"
+  ],
+  "numero_leitores": 1,
+  "leitor": "reggie.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/open_world/fixers/wakako/scenes/wakako_okada_default.scene.json",
+  "grupo": 24,
+  "prioridade": "1",
+  "familia": "232f814adaeb",
+  "opcao_en": "Tell me about Westbrook.",
+  "opcao_pt": "Fale sobre Westbrook.",
+  "guarda_en": "You still owe me for Sandra Dorsett.",
+  "guarda_pt": "Você ainda me deve pela Sandra Dorsett.",
+  "string_opcao": "1904295231772180484",
+  "string_guarda": "1904295473917739008",
+  "fatos": [
+   "q112_wakako_asked",
+   "q112_wakako_asked",
+   "wakako_visited",
+   "wakako_visited"
+  ],
+  "numero_leitores": 1,
+  "leitor": "wakako.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_station_v3.scene.json",
   "grupo": 1,
   "prioridade": "revisado_por_missao",
@@ -144,6 +182,23 @@
   "leitor": "thepassenger.questphase.json"
  },
  {
+  "arquivo": "scenes/base/open_world/scenes/sts_characters/dan_default.scene.json",
+  "grupo": 6,
+  "prioridade": "1",
+  "familia": "dad499b0cc25",
+  "opcao_en": "It's downstairs.",
+  "opcao_pt": "Tá lá embaixo.",
+  "guarda_en": "No, just the bootlegs.",
+  "guarda_pt": "Não, só as gravações.",
+  "string_opcao": "1895131979815612432",
+  "string_guarda": "1895131979815612416",
+  "fatos": [
+   "hil_06_car"
+  ],
+  "numero_leitores": 2,
+  "leitor": "sts_wbr_charter_hill.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/open_world/street_stories/badlands/inland_avenue/sts_bls_ina_06/scenes/sts_bls_ina_06_01_hostage.scene.json",
   "grupo": 21,
   "prioridade": "revisado_por_missao",
@@ -159,6 +214,23 @@
   ],
   "numero_leitores": 2,
   "leitor": "sts_bls_ina_06_ow.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_04/scenes/sts_cct_dtn_04_target_elimination.scene.json",
+  "grupo": 27,
+  "prioridade": "1",
+  "familia": "0e5aac61e17b",
+  "opcao_en": "OK, but no tricks.",
+  "opcao_pt": "Tá, mas sem sacanagem.",
+  "guarda_en": "You die here and now.",
+  "guarda_pt": "Você vai morrer aqui e agora.",
+  "string_opcao": "1409723906617798656",
+  "string_guarda": "1409724778462605312",
+  "fatos": [
+   "sts_cct_dtn_04_koch_run_off"
+  ],
+  "numero_leitores": 2,
+  "leitor": "sts_cct_downtown.questphase.json"
  },
  {
   "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_01/scenes/sts_hey_gle_01_tucker.scene.json",
@@ -228,6 +300,24 @@
   ],
   "numero_leitores": 3,
   "leitor": "sts_hey_rey_06_openworld.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/open_world/street_stories/heywood/wellsprings/sts_hey_spr_01/scenes/sts_hey_spr_01_padre_fixer_conversation.scene.json",
+  "grupo": 234,
+  "prioridade": "1",
+  "familia": "b87828496a08",
+  "opcao_en": "Nope.",
+  "opcao_pt": "Não.",
+  "guarda_en": "Arasaka.",
+  "guarda_pt": "A Arasaka.",
+  "string_opcao": "1924626993678487552",
+  "string_guarda": "1924626100610502660",
+  "fatos": [
+   "holo_v_calls_padre_end_activate",
+   "holo_v_calls_padre_end_done"
+  ],
+  "numero_leitores": 4,
+  "leitor": "padre.questphase.json"
  },
  {
   "arquivo": "scenes/base/open_world/street_stories/pacifica/west_wind_estates/sts_pac_wwd_05/scenes/sts_pac_wwd_05_bouncer.scene.json",
@@ -381,6 +471,23 @@
   ],
   "numero_leitores": 2,
   "leitor": "sts_std_rancho_corronado.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_01/scenes/sts_wat_kab_01_dirtboys.scene.json",
+  "grupo": 21,
+  "prioridade": "1",
+  "familia": "904beb52187a",
+  "opcao_en": "You playing me?",
+  "opcao_pt": "Tá me enrolando?",
+  "guarda_en": "Not giving you shit.",
+  "guarda_pt": "Não vou te dar porra nenhuma.",
+  "string_opcao": "1496775353758486528",
+  "string_guarda": "1496780679215943680",
+  "fatos": [
+   "kab_01_entry_hinted"
+  ],
+  "numero_leitores": 1,
+  "leitor": "sts_wat_kab_01_openworld.questphase.json"
  },
  {
   "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_01/scenes/sts_wat_kab_01_tiny_mike.scene.json",
@@ -683,6 +790,23 @@
   "leitor": "sts_wbr_jpn_09_openworld.questphase.json"
  },
  {
+  "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_09/scenes/sts_wbr_jpn_09_netrunner.scene.json",
+  "grupo": 89,
+  "prioridade": "1",
+  "familia": "1f152af5b951",
+  "opcao_en": "All right. Let's get moving.",
+  "opcao_pt": "Certo. Vamos indo.",
+  "guarda_en": "How is this virus linked up to its coder?",
+  "guarda_pt": "Como o vírus se conecta com o programador?",
+  "string_opcao": "1734580252290371584",
+  "string_guarda": "1734580252290371600",
+  "fatos": [
+   "jpn_09_procedure_started"
+  ],
+  "numero_leitores": 1,
+  "leitor": "sts_wbr_jpn_09_openworld.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_05_cabin_day_7.scene.json",
   "grupo": 1245,
   "prioridade": "revisado_por_missao",
@@ -847,6 +971,23 @@
   ],
   "numero_leitores": 2,
   "leitor": "default_dialogs.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/main_quests/part1/q101/scenes/q101_08_takemura_v_room.scene.json",
+  "grupo": 711,
+  "prioridade": "1",
+  "familia": "c1d8f6386659",
+  "opcao_en": "No idea.",
+  "opcao_pt": "Não faço ideia.",
+  "guarda_en": "Think so, yeah.",
+  "guarda_pt": "Acho que sim.",
+  "string_opcao": "1975314398951530496",
+  "string_guarda": "1975309848936996868",
+  "fatos": [
+   "q101_08_takemura_hmm"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q101_p2_meet_takemura.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/main_quests/part1/q101/scenes/q101_08_takemura_v_room.scene.json",
@@ -1022,6 +1163,23 @@
   "leitor": "lizzies_location.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_02_lizzy_meet_judy.scene.json",
+  "grupo": 1235,
+  "prioridade": "1",
+  "familia": "d0629c1e7c5d",
+  "opcao_en": "Sure, give you a call.",
+  "opcao_pt": "Tá, te dou uma ligada.",
+  "guarda_en": "Sorry, no promises.",
+  "guarda_pt": "Desculpa, isso eu não prometo.",
+  "string_opcao": "1612948174113824768",
+  "string_guarda": "1612948591799394304",
+  "fatos": [
+   "q105_02_judy_promise"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q105_fingers.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_doll_01.scene.json",
   "grupo": 1275,
   "prioridade": "revisado_por_missao",
@@ -1126,6 +1284,24 @@
  },
  {
   "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03b_dollhouse_tom.scene.json",
+  "grupo": 896,
+  "prioridade": "1",
+  "familia": "2f658f17ef37",
+  "opcao_en": "Relax, not gonna hurt you.",
+  "opcao_pt": "Relaxa, não vou te machucar.",
+  "guarda_en": "Shut up.",
+  "guarda_pt": "Cala a boca.",
+  "string_opcao": "1666315250857656324",
+  "string_guarda": "1666315785916628992",
+  "fatos": [
+   "q105_dollhouse_tom",
+   "q105_dollhouse_room_tom"
+  ],
+  "numero_leitores": 4,
+  "leitor": "ep1.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03b_dollhouse_tom.scene.json",
   "grupo": 901,
   "prioridade": "revisado_por_missao",
   "familia": "",
@@ -1142,6 +1318,25 @@
   ],
   "numero_leitores": 4,
   "leitor": "ep1.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+  "grupo": 367,
+  "prioridade": "1",
+  "familia": "efc31a1f1afe",
+  "opcao_en": "Name and address.",
+  "opcao_pt": "Nome e endereço.",
+  "guarda_en": "Why'd you do that?",
+  "guarda_pt": "Por que você faria isso?",
+  "string_opcao": "1505444361715474436",
+  "string_guarda": "1505444735025307648",
+  "fatos": [
+   "q105_03c_woodman_failed",
+   "q105_03c_woodman_succeeded",
+   "q105_woodman_fight_engaged"
+  ],
+  "numero_leitores": 3,
+  "leitor": "q105_dollhouse_combat.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_04a_judy_holocall.scene.json",
@@ -1173,6 +1368,23 @@
   "guarda_pt": "O que você tá vendendo?",
   "string_opcao": "1611225998480547844",
   "string_guarda": "1642916299516477440",
+  "fatos": [
+   "q105_blackmarket_braindance_found"
+  ],
+  "numero_leitores": 3,
+  "leitor": "q105_finding_studio.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_04c_braindance_dealer.scene.json",
+  "grupo": 666,
+  "prioridade": "1",
+  "familia": "f7826b6d495c",
+  "opcao_en": "[Browse items] What've you got?",
+  "opcao_pt": "[Olhar artigos.] O que temos aqui?",
+  "guarda_en": "No discount?",
+  "guarda_pt": "Sem desconto?",
+  "string_opcao": "1634468002540511236",
+  "string_guarda": "1634470384536084480",
   "fatos": [
    "q105_blackmarket_braindance_found"
   ],
@@ -1212,6 +1424,24 @@
   ],
   "numero_leitores": 1,
   "leitor": "q105_quest_bugfixes.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06c_finding_studio.scene.json",
+  "grupo": 466,
+  "prioridade": "1",
+  "familia": "7cea5f2ca95e",
+  "opcao_en": "I'll take a look around Jig-Jig Street.",
+  "opcao_pt": "Vou dar uma olhada pela Jig-Jig.",
+  "guarda_en": "I know a local fixer.",
+  "guarda_pt": "Conheço um canal da região.",
+  "string_opcao": "1753465613749411844",
+  "string_guarda": "1958869473331945472",
+  "fatos": [
+   "q105_06c_look_dealer",
+   "q105_06c_visit_shop"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q105_finding_studio.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06d_fixer_holocall.scene.json",
@@ -1453,6 +1683,23 @@
   "leitor": "q110_06_inside_mall.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_09c_confrontation.scene.json",
+  "grupo": 935,
+  "prioridade": "1",
+  "familia": "838983179fc7",
+  "opcao_en": "No. Rather check out my other options first.",
+  "opcao_pt": "Não. Prefiro ver as minhas alternativas antes.",
+  "guarda_en": "Then, after you.",
+  "guarda_pt": "Depois de você, então.",
+  "string_opcao": "1692401866018672640",
+  "string_guarda": "1692401179394330624",
+  "fatos": [
+   "q110_brigitte_char_entry"
+  ],
+  "numero_leitores": 1,
+  "leitor": "character_entries.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_00a_meeting_phonecall.scene.json",
   "grupo": 181,
   "prioridade": "revisado_por_missao",
@@ -1526,6 +1773,60 @@
   "leitor": "q112_01_market.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_03_reconnaissance.scene.json",
+  "grupo": 1622,
+  "prioridade": "1",
+  "familia": "7374bce0a7ee",
+  "opcao_en": "[Lean] Let's do this.",
+  "opcao_pt": "[Apoiar-se.] Vamos lá.",
+  "guarda_en": "Mind runnin' out, getting a pizza?",
+  "guarda_pt": "Que tal descer pra buscar uma pizza?",
+  "string_opcao": "1906771210339893252",
+  "string_guarda": "1906775303242399744",
+  "fatos": [
+   "q112_rec_in_progress",
+   "q112_rec_trucks",
+   "q112_reconaissance_talking",
+   "q112_reconaissance_talking"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q112_arasaka_industrial_combat.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_03_reconnaissance.scene.json",
+  "grupo": 209,
+  "prioridade": "1",
+  "familia": "bb6752fc300d",
+  "opcao_en": "Nothing more to do.",
+  "opcao_pt": "Não tem mais o que fazer.",
+  "guarda_en": "[Continue recon] Lemme look around some more.",
+  "guarda_pt": "[Continuar reconhecimento.] Deixa eu dar mais uma olhada.",
+  "string_opcao": "1660313572861636612",
+  "string_guarda": "1660313878139858944",
+  "fatos": [
+   "q112_rec_in_progress"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q112_arasaka_industrial_combat.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_05_av_flight.scene.json",
+  "grupo": 14,
+  "prioridade": "1",
+  "familia": "62d74f7fc65e",
+  "opcao_en": "[Accept drink] Sure, might clear my head.",
+  "opcao_pt": "[Aceitar a bebida.] Pode ser. Talvez me ajude a relaxar.",
+  "guarda_en": "No thanks. My hands are fine.",
+  "guarda_pt": "Não, valeu. Minhas mãos estão bem.",
+  "string_opcao": "1805365991573426176",
+  "string_guarda": "1805365726107537412",
+  "fatos": [
+   "player_drunk"
+  ],
+  "numero_leitores": 1,
+  "leitor": "persistent_content.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/main_quests/part1/q114/scenes/q114_02_saul_sitrep.scene.json",
   "grupo": 1959,
   "prioridade": "revisado_por_missao",
@@ -1594,6 +1895,23 @@
   ],
   "numero_leitores": 8,
   "leitor": "default_dialogs.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+  "grupo": 16,
+  "prioridade": "1",
+  "familia": "bfd4781450e5",
+  "opcao_en": "All right, let's go.",
+  "opcao_pt": "Beleza, vamos lá.",
+  "guarda_en": "Vik's had about enough of me anyway.",
+  "guarda_pt": "Acho que o Vik já cansou da minha cara.",
+  "string_opcao": "1756116010283311104",
+  "string_guarda": "1756116010300088324",
+  "fatos": [
+   "q305_haunted_weapon_commentary_01"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q305_12_haunted_weapon.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02c_holocalls.scene.json",
@@ -1913,6 +2231,23 @@
   "leitor": "q003_stout.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_07aa_final_traitor.scene.json",
+  "grupo": 9,
+  "prioridade": "1",
+  "familia": "69603f478faa",
+  "opcao_en": "So, you're the mole after all.",
+  "opcao_pt": "Então você é o traíra, afinal.",
+  "guarda_en": "What do you want?",
+  "guarda_pt": "O que você quer?",
+  "string_opcao": "1717332283180670976",
+  "string_guarda": "1336877988778283008",
+  "fatos": [
+   "q003_anthony_intimidated"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q003_stout.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/main_quests/prologue/q004/scenes/q004_01_meet_the_lizzies.scene.json",
   "grupo": 291,
   "prioridade": "revisado_por_missao",
@@ -2160,6 +2495,23 @@
   "leitor": "air_traffic.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_05_third.scene.json",
+  "grupo": 7,
+  "prioridade": "1",
+  "familia": "2583fa5ab79d",
+  "opcao_en": "Don't have time for this crap.",
+  "opcao_pt": "Não tenho tempo pra essa bosta.",
+  "guarda_en": "[Sit] I think I'm starting to get a hang of this.",
+  "guarda_pt": "[Sentar.] Acho que tô começando a pegar o jeito.",
+  "string_opcao": "1815503627748347936",
+  "string_guarda": "1815503627748347904",
+  "fatos": [
+   "mq014_roundabout"
+  ],
+  "numero_leitores": 2,
+  "leitor": "mq014.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/mq015_02_seller_holocall.scene.json",
   "grupo": 7,
   "prioridade": "revisado_por_missao",
@@ -2175,6 +2527,24 @@
   ],
   "numero_leitores": 1,
   "leitor": "mq015_01_hook.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/minor_quests/mq017/scenes/mq017_streetkid_03_confront_thugs.scene.json",
+  "grupo": 305,
+  "prioridade": "1",
+  "familia": "8f36daf7a883",
+  "opcao_en": "OK. I'm goin' in.",
+  "opcao_pt": "Beleza. Vou entrar.",
+  "guarda_en": "And you do what?",
+  "guarda_pt": "E você faz o quê?",
+  "string_opcao": "1922640049263136768",
+  "string_guarda": "1922640142947110912",
+  "fatos": [
+   "mq017_kirk_briefing_ended",
+   "mq017_kirkstreet_keepalive"
+  ],
+  "numero_leitores": 2,
+  "leitor": "mq017_quest_bugfixes.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/minor_quests/mq018/scenes/mq018_01_call.scene.json",
@@ -2503,6 +2873,24 @@
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_07b_thugs.scene.json",
+  "grupo": 1150,
+  "prioridade": "1",
+  "familia": "0090b5294609",
+  "opcao_en": "Kerry Eurodyne sent me.",
+  "opcao_pt": "O Kerry Eurodyne me mandou.",
+  "guarda_en": "Should up the security on the \"Ebunike.\"",
+  "guarda_pt": "Você podia melhorar a segurança no “Ebunike”.",
+  "string_opcao": "1845989793107562500",
+  "string_guarda": "1912799069431681024",
+  "fatos": [
+   "air_traffic_off",
+   "sq011_nancy_pulitzer"
+  ],
+  "numero_leitores": 91,
+  "leitor": "air_traffic.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_07b_thugs.scene.json",
   "grupo": 332,
   "prioridade": "revisado_por_missao",
   "familia": "",
@@ -2540,6 +2928,23 @@
   ],
   "numero_leitores": 91,
   "leitor": "air_traffic.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_08b_denny_henry.scene.json",
+  "grupo": 261,
+  "prioridade": "1",
+  "familia": "6b0e6e3273f6",
+  "opcao_en": "Let's play with Denny.",
+  "opcao_pt": "Vamos tocar com a Denny.",
+  "guarda_en": "Rather jam with Henry.",
+  "guarda_pt": "Prefiro tocar com o Henry.",
+  "string_opcao": "1798817209436037124",
+  "string_guarda": "1798818818572378112",
+  "fatos": [
+   "sq011_talk_later_denny"
+  ],
+  "numero_leitores": 1,
+  "leitor": "sq011_denny.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_00_phonecalls.scene.json",
@@ -2698,6 +3103,23 @@
   "leitor": "kerry_holocall.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_06_capitan_caliente.scene.json",
+  "grupo": 1196,
+  "prioridade": "1",
+  "familia": "52cefcf42fcb",
+  "opcao_en": "They really getting to you that bad?",
+  "opcao_pt": "Elas te incomodam tanto assim?",
+  "guarda_en": "Well, if they don't back out now, let me know.",
+  "guarda_pt": "Bom, se elas não derem pra trás agora, me avisa.",
+  "string_opcao": "1927237777056460804",
+  "string_guarda": "1927238432022196224",
+  "fatos": [
+   "sq017_us_cracks_char_entry"
+  ],
+  "numero_leitores": 1,
+  "leitor": "character_entries.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_07_phone_call_2.scene.json",
   "grupo": 6,
   "prioridade": "revisado_por_missao",
@@ -2733,6 +3155,44 @@
   "leitor": "sq017_02a_club_outside.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_09_club_inside.scene.json",
+  "grupo": 98,
+  "prioridade": "1",
+  "familia": "72c2ea6f538b",
+  "opcao_en": "[Show pass] Right here.",
+  "opcao_pt": "[Mostrar passe.] Aqui.",
+  "guarda_en": "Let us in or lose your job.",
+  "guarda_pt": "Deixa a gente entrar ou você perde o emprego.",
+  "string_opcao": "1344591638407680000",
+  "string_guarda": "1821643885346775040",
+  "fatos": [
+   "sq017_backstage_reached",
+   "sq017_kerry_guard_walk",
+   "sq017_kerry_guard_walk",
+   "sq017_kerry_on_place"
+  ],
+  "numero_leitores": 1,
+  "leitor": "sq017_02b_club_inside.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_10_us_crack_intro.scene.json",
+  "grupo": 583,
+  "prioridade": "1",
+  "familia": "264fd0309b7a",
+  "opcao_en": "[Snap picture] Sure. Smile!",
+  "opcao_pt": "[Tirar foto.] Claro. Cadê o sorriso?",
+  "guarda_en": "Let's get one with all of us.",
+  "guarda_pt": "Vamos tirar uma com todos nós.",
+  "string_opcao": "1833079932979900420",
+  "string_guarda": "1833082783227572224",
+  "fatos": [
+   "sq017_backstage_usc_savelock",
+   "sq017_us_cracks_char_entry"
+  ],
+  "numero_leitores": 2,
+  "leitor": "sq017.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_03_funeral.scene.json",
   "grupo": 321,
   "prioridade": "revisado_por_missao",
@@ -2745,6 +3205,23 @@
   "string_guarda": "1741399012064272384",
   "fatos": [
    "sq018_03_padre_onspot"
+  ],
+  "numero_leitores": 2,
+  "leitor": "sq018_03_funeral.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_03_funeral.scene.json",
+  "grupo": 551,
+  "prioridade": "1",
+  "familia": "b527ff726e2d",
+  "opcao_en": "[Set down ball] A Heywood kid with ambition...",
+  "opcao_pt": "[Colocar bola de basquete.] Uma criança de Heywood com ambição...",
+  "guarda_en": "[Set down tequila] He always wanted more out of life...",
+  "guarda_pt": "[Colocar tequila.] Ele sempre quis o máximo da vida...",
+  "string_opcao": "1856343144634568704",
+  "string_guarda": "1856343144634568720",
+  "fatos": [
+   "sq018_03_ball_ofrenda"
   ],
   "numero_leitores": 2,
   "leitor": "sq018_03_funeral.questphase.json"
@@ -2917,6 +3394,24 @@
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_03_call.scene.json",
+  "grupo": 41,
+  "prioridade": "1",
+  "familia": "c862eb01e323",
+  "opcao_en": "Got too much on my plate right now.",
+  "opcao_pt": "Tenho bastante coisa pra fazer agora.",
+  "guarda_en": "He's been proven guilty?",
+  "guarda_pt": "Provaram que ele é culpado?",
+  "string_opcao": "1937457931819651092",
+  "string_guarda": "1937457931819651072",
+  "fatos": [
+   "holo_wakako_calls_v_end_activate",
+   "holo_wakako_calls_v_end_done"
+  ],
+  "numero_leitores": 17,
+  "leitor": "q305_11_after_quest.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_03_call.scene.json",
   "grupo": 51,
   "prioridade": "revisado_por_missao",
   "familia": "",
@@ -2931,6 +3426,58 @@
   ],
   "numero_leitores": 1,
   "leitor": "character_entries.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_04_glorias_house.scene.json",
+  "grupo": 420,
+  "prioridade": "1",
+  "familia": "af07217db943",
+  "opcao_en": "Really wouldn't mind knowing what's going on.",
+  "opcao_pt": "Alguém podia me falar o que tá rolando.",
+  "guarda_en": "Nice to meet ya.",
+  "guarda_pt": "É um prazer.",
+  "string_opcao": "1811155094926286848",
+  "string_guarda": "1811139031480164356",
+  "fatos": [
+   "sq023_quest_time_ends",
+   "sq023_crew_gh_despawned"
+  ],
+  "numero_leitores": 4,
+  "leitor": "sq023_glorias_house.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_04_glorias_house.scene.json",
+  "grupo": 467,
+  "prioridade": "1",
+  "familia": "f50a53e954b2",
+  "opcao_en": "Still not buyin' it.",
+  "opcao_pt": "Ainda não tô engolindo.",
+  "guarda_en": "So it was all Divine Providence?",
+  "guarda_pt": "Então tudo isso foi uma divina providência?",
+  "string_opcao": "1811489986914574340",
+  "string_guarda": "1811490264359395328",
+  "fatos": [
+   "sq023_joshua_doubting"
+  ],
+  "numero_leitores": 2,
+  "leitor": "ch02_n54_entertainment.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_04_glorias_house.scene.json",
+  "grupo": 498,
+  "prioridade": "1",
+  "familia": "f50a53e954b2",
+  "opcao_en": "Whoa. Insane, that's what this is.",
+  "opcao_pt": "Caraca. Isso é maluquice da maior.",
+  "guarda_en": "Why the braindance? What do you hope to achieve?",
+  "guarda_pt": "Por que neurodança? O que você tá querendo ganhar?",
+  "string_opcao": "1811522415494717440",
+  "string_guarda": "1811542239067267072",
+  "fatos": [
+   "sq023_joshua_doubting"
+  ],
+  "numero_leitores": 2,
+  "leitor": "ch02_n54_entertainment.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_01a_claire_garage.scene.json",
@@ -2948,6 +3495,92 @@
   ],
   "numero_leitores": 1,
   "leitor": "character_entries.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_01a_claire_garage.scene.json",
+  "grupo": 209,
+  "prioridade": "1",
+  "familia": "7b6288c03bc3",
+  "opcao_en": "Yeah, I'm willin'. You have fun with it.",
+  "opcao_pt": "É, vou deixar, sim. Divirta-se.",
+  "guarda_en": "OK, fine. I'll be your driver.",
+  "guarda_pt": "Tá bom. Eu dirijo.",
+  "string_opcao": "1962023161584164864",
+  "string_guarda": "1962021937652703236",
+  "fatos": [
+   "#sq024_01a_claire_anim_done",
+   "sq024_claire_met"
+  ],
+  "numero_leitores": 4,
+  "leitor": "sq024.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_02_santo_domingo_race.scene.json",
+  "grupo": 411,
+  "prioridade": "1",
+  "familia": "cab39b78e640",
+  "opcao_en": "We'll use mine.",
+  "opcao_pt": "Eu dirijo o meu.",
+  "guarda_en": "Let's take Beast.",
+  "guarda_pt": "Traz a Fera.",
+  "string_opcao": "1832895208989138948",
+  "string_guarda": "1832895308293480448",
+  "fatos": [
+   "sq024_sd_v_car"
+  ],
+  "numero_leitores": 3,
+  "leitor": "sq024_02_msg_santo_domingo_race.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_04_city_race.scene.json",
+  "grupo": 323,
+  "prioridade": "1",
+  "familia": "cf89b60cab8d",
+  "opcao_en": "Mine.",
+  "opcao_pt": "O meu.",
+  "guarda_en": "Yours.",
+  "guarda_pt": "O seu.",
+  "string_opcao": "1831257986732924928",
+  "string_guarda": "1831257630854619140",
+  "fatos": [
+   "sq024_city_use_v_car"
+  ],
+  "numero_leitores": 5,
+  "leitor": "mq056.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_05_big_race.scene.json",
+  "grupo": 282,
+  "prioridade": "1",
+  "familia": "256250f1e0a9",
+  "opcao_en": "We'll take mine.",
+  "opcao_pt": "Vamos no meu.",
+  "guarda_en": "Beast it is.",
+  "guarda_pt": "Vamos na Fera.",
+  "string_opcao": "1834162228737089536",
+  "string_guarda": "1834162479187369984",
+  "fatos": [
+   "sq024_big_use_v_car"
+  ],
+  "numero_leitores": 2,
+  "leitor": "sq024_03_msg_big_race.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_05b_trauma_team.scene.json",
+  "grupo": 252,
+  "prioridade": "1",
+  "familia": "6a87d0a82dd7",
+  "opcao_en": "Yeah.",
+  "opcao_pt": "Tá bom.",
+  "guarda_en": "Nah, manage on my own. How about you?",
+  "guarda_pt": "Não, eu consigo me virar. E você?",
+  "string_opcao": "1883376874828079108",
+  "string_guarda": "1883377053455097856",
+  "fatos": [
+   "sq024_drive_with_claire_end"
+  ],
+  "numero_leitores": 3,
+  "leitor": "sq024.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq025/scenes/sq025_03_reception.scene.json",
@@ -2970,6 +3603,23 @@
   "leitor": "default_dialogs.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/side_quests/sq025/scenes/sq025_03_reception.scene.json",
+  "grupo": 30,
+  "prioridade": "1",
+  "familia": "1613f454fd57",
+  "opcao_en": "Don't mind at all.",
+  "opcao_pt": "Só se for agora.",
+  "guarda_en": "Don't have time now.",
+  "guarda_pt": "Sem tempo, irmão.",
+  "string_opcao": "1724128929710776324",
+  "string_guarda": "1741387240130650112",
+  "fatos": [
+   "delamain_briefing_talk"
+  ],
+  "numero_leitores": 1,
+  "leitor": "sq025_quest_bugfixes.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/side_quests/sq025/scenes/sq025_05_scan.scene.json",
   "grupo": 1000,
   "prioridade": "revisado_por_missao",
@@ -2986,6 +3636,24 @@
   ],
   "numero_leitores": 3,
   "leitor": "delamain_holocall.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq025/scenes/sq025_06_reward.scene.json",
+  "grupo": 13,
+  "prioridade": "1",
+  "familia": "a64a558f5c62",
+  "opcao_en": "Thanks, Del.",
+  "opcao_pt": "Valeu, Del.",
+  "guarda_en": "Why'd your personality split, why'd they run?",
+  "guarda_pt": "Por que suas personalidades se dividiram? Aonde elas foram?",
+  "string_opcao": "1730283129746399236",
+  "string_guarda": "1740126323413786624",
+  "fatos": [
+   "sq025_delamain_default",
+   "sq025_delamain_dd_reception"
+  ],
+  "numero_leitores": 2,
+  "leitor": "default_dialogs.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq025/scenes/sq025_10_resolution.scene.json",
@@ -3042,6 +3710,24 @@
   "leitor": "sq026_combat_dollhouse.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json",
+  "grupo": 731,
+  "prioridade": "1",
+  "familia": "93d4d088311d",
+  "opcao_en": "We kill the motherfucker.",
+  "opcao_pt": "A gente mata o filho da puta.",
+  "guarda_en": "We pay him no mind.",
+  "guarda_pt": "Deixa ele quieto pra lá.",
+  "string_opcao": "1908164962005532672",
+  "string_guarda": "1908165408329809920",
+  "fatos": [
+   "sq026_05a_combat_start_judy",
+   "sq026_05a_combat_start_woodman"
+  ],
+  "numero_leitores": 1,
+  "leitor": "sq026_combat_dollhouse.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_07_judys.scene.json",
   "grupo": 1104,
   "prioridade": "revisado_por_missao",
@@ -3077,6 +3763,93 @@
   "leitor": "default_dialogs_bugfixing.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_08_plan.scene.json",
+  "grupo": 1128,
+  "prioridade": "1",
+  "familia": "1cba8da75765",
+  "opcao_en": "[Stand] Got other things on my mind.",
+  "opcao_pt": "[Levantar.] Tenho outra coisas em mente.",
+  "guarda_en": "You can count on me.",
+  "guarda_pt": "Pode contar comigo.",
+  "string_opcao": "1772245040604626944",
+  "string_guarda": "1772237275236646916",
+  "fatos": [
+   "radio_on"
+  ],
+  "numero_leitores": 82,
+  "leitor": "final_boards.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_08_plan.scene.json",
+  "grupo": 970,
+  "prioridade": "1",
+  "familia": "dcf7de7325fc",
+  "opcao_en": "[Stand] Better be goin'.",
+  "opcao_pt": "[Levantar.] Acho que melhor eu ir.",
+  "guarda_en": "[Lean] Sure, thanks.",
+  "guarda_pt": "[Apoiar.] Claro, valeu.",
+  "string_opcao": "1735718756550688768",
+  "string_guarda": "1888087066154852352",
+  "fatos": [
+   "radio_on",
+   "judys_apartment_exploration"
+  ],
+  "numero_leitores": 82,
+  "leitor": "final_boards.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_01_phone_call.scene.json",
+  "grupo": 62,
+  "prioridade": "1",
+  "familia": "5115429284bb",
+  "opcao_en": "On my way.",
+  "opcao_pt": "Já tô indo.",
+  "guarda_en": "Can't now.",
+  "guarda_pt": "Agora não dá.",
+  "string_opcao": "1683551661761388544",
+  "string_guarda": "1683551998798880768",
+  "fatos": [
+   "holo_panam_calls_v_end_activate",
+   "holo_panam_calls_v_end_done"
+  ],
+  "numero_leitores": 5,
+  "leitor": "panam_holocall.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_02_panam_and_santiago.scene.json",
+  "grupo": 1077,
+  "prioridade": "1",
+  "familia": "29539235cb9d",
+  "opcao_en": "I'm riding with.",
+  "opcao_pt": "Vou com vocês.",
+  "guarda_en": "We'll meet there.",
+  "guarda_pt": "Nos vemos lá.",
+  "string_opcao": "1934249007584661508",
+  "string_guarda": "1934261405880176640",
+  "fatos": [
+   "sq027_declared_together"
+  ],
+  "numero_leitores": 3,
+  "leitor": "sq027_01_nomad_camp.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_02_panam_and_santiago.scene.json",
+  "grupo": 3893,
+  "prioridade": "1",
+  "familia": "29539235cb9d",
+  "opcao_en": "[Stand] I'm riding with.",
+  "opcao_pt": "[Levantar-se.] Vou contigo.",
+  "guarda_en": "[Stand] We'll meet there.",
+  "guarda_pt": "[Levantar-se.] Nos vemos lá.",
+  "string_opcao": "2429861517239545856",
+  "string_guarda": "2429861517239545880",
+  "fatos": [
+   "sq027_declared_together"
+  ],
+  "numero_leitores": 3,
+  "leitor": "sq027_01_nomad_camp.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_03a_holocall_panam_betrayed.scene.json",
   "grupo": 7,
   "prioridade": "revisado_por_missao",
@@ -3093,6 +3866,43 @@
   ],
   "numero_leitores": 5,
   "leitor": "panam_holocall.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_04_preparations_panam.scene.json",
+  "grupo": 1104,
+  "prioridade": "1",
+  "familia": "c9aa8f436d5b",
+  "opcao_en": "[Touch Panam's arm] Next time, try following that impulse.",
+  "opcao_pt": "[Tocar a mão da Panam.] Da próxima vez, é só seguir seu impulso.",
+  "guarda_en": "You're overthinking it.",
+  "guarda_pt": "Você tá pensando demais.",
+  "string_opcao": "1882354430614720516",
+  "string_guarda": "1882354973005336576",
+  "fatos": [
+   "sq027_prep_bob_mitch_override",
+   "sq027_prep_carol_override",
+   "sq027_prep_teddy_cassidy_override",
+   "sq027_towerscenedone"
+  ],
+  "numero_leitores": 2,
+  "leitor": "sq027_02_preparation.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_04a_camping.scene.json",
+  "grupo": 331,
+  "prioridade": "1",
+  "familia": "6740474ce854",
+  "opcao_en": "[Drink] Let's drink. To Scorpion.",
+  "opcao_pt": "[Beber.] Vamo beber. Ao Scorpion.",
+  "guarda_en": "Snake Nation? Saul was right.",
+  "guarda_pt": "Nação Cobra? O Saul tava certo.",
+  "string_opcao": "1805498382646841344",
+  "string_guarda": "1805498795500572672",
+  "fatos": [
+   "player_drunk"
+  ],
+  "numero_leitores": 1,
+  "leitor": "persistent_content.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_05a_transport_delivered.scene.json",
@@ -3514,6 +4324,23 @@
   "leitor": "mq033_tarot.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/victor_vector_default.scene.json",
+  "grupo": 9,
+  "prioridade": "1",
+  "familia": "39b9e6b6c303",
+  "opcao_en": "Why am I seeing his memories?",
+  "opcao_pt": "Por que tô vendo as memórias dele?",
+  "guarda_en": "What do I do if he tries to kill me?",
+  "guarda_pt": "O que eu faço se ele tentar me matar?",
+  "string_opcao": "1805318553593868288",
+  "string_guarda": "1995633727714648064",
+  "fatos": [
+   "mq033_vic_dialogue_off"
+  ],
+  "numero_leitores": 1,
+  "leitor": "mq033_tarot.questphase.json"
+ },
+ {
   "arquivo": "scenes/ep1/openworld/fixers/mr_hands/scenes/mr_hands_combat_zone_default.scene.json",
   "grupo": 1205,
   "prioridade": "revisado_por_missao",
@@ -3552,6 +4379,24 @@
   ],
   "numero_leitores": 20,
   "leitor": "mq304_hook.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/openworld/fixers/mr_hands/scenes/mr_hands_combat_zone_default.scene.json",
+  "grupo": 1558,
+  "prioridade": "1",
+  "familia": "959e6593e8a3",
+  "opcao_en": "Gotta go.",
+  "opcao_pt": "Tenho que ir.",
+  "guarda_en": "Trade in Pacifica – how'd you wind up controlling it?",
+  "guarda_pt": "Como você assumiu o controle dos trampos em Pacifica?",
+  "string_opcao": "3395501878337728536",
+  "string_guarda": "3395501878304174092",
+  "fatos": [
+   "holo_v_calls_mr_hands_end_activate",
+   "holo_v_calls_mr_hands_end_done"
+  ],
+  "numero_leitores": 10,
+  "leitor": "mq304.questphase.json"
  },
  {
   "arquivo": "scenes/ep1/openworld/fixers/mr_hands/scenes/mr_hands_combat_zone_default.scene.json",
@@ -3607,6 +4452,24 @@
   ],
   "numero_leitores": 2,
   "leitor": "officer_daniels_holocall.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/openworld/sandbox_activities/courier_spot/outro_quest/outro_dock/scenes/muammar_start_holocall/sa_ep1_courier_outro_muammar_start.scene.json",
+  "grupo": 52,
+  "prioridade": "1",
+  "familia": "8a89635d3423",
+  "opcao_en": "What's the gig?",
+  "opcao_pt": "Qual é o serviço?",
+  "guarda_en": "Uh, \"your majesty\"?",
+  "guarda_pt": "O quê?… “Majestade”?",
+  "string_opcao": "3520390938525798404",
+  "string_guarda": "3520391428588277760",
+  "fatos": [
+   "holo_muamar_calls_v_end_activate",
+   "holo_muamar_calls_v_end_done"
+  ],
+  "numero_leitores": 19,
+  "leitor": "el_capitan.questphase.json"
  },
  {
   "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_01/scenes/sts_ep1_01_anderson_saved.scene.json",
@@ -3847,6 +4710,24 @@
    "sts_ep1_13_fiona_mail_found"
   ],
   "numero_leitores": 2,
+  "leitor": "sts_ep1_13_combat.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
+  "grupo": 395,
+  "prioridade": "1",
+  "familia": "edd0b09cd2b6",
+  "opcao_en": "[Stand] They already checked me at the entrance.",
+  "opcao_pt": "[Levantar-se.] Eles já me conferiram na entrada.",
+  "guarda_en": "[Draw weapon] Fuck this.",
+  "guarda_pt": "[Sacar arma.] Que se foda.",
+  "string_opcao": "3194193640257814532",
+  "string_guarda": "3194200597098201088",
+  "fatos": [
+   "sts_ep1_13_doors_reset",
+   "sts_ep1_13_scan_hand"
+  ],
+  "numero_leitores": 1,
   "leitor": "sts_ep1_13_combat.questphase.json"
  },
  {
@@ -4159,6 +5040,43 @@
   "leitor": "final_boards.questphase.json"
  },
  {
+  "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_03_voodoo_boys.scene.json",
+  "grupo": 1545,
+  "prioridade": "1",
+  "familia": "349505d13de7",
+  "opcao_en": "Gotta be another way in. Let's look.",
+  "opcao_pt": "Deve ter outra entrada. Vamos procurar.",
+  "guarda_en": "Let's just chat 'em up.",
+  "guarda_pt": "Vamos conversar com eles.",
+  "string_opcao": "3205827525159575552",
+  "string_guarda": "3205824141161553920",
+  "fatos": [
+   "q303_vdb_reed_audio_call_active",
+   "q303_vdb_combat_with_intro_guards"
+  ],
+  "numero_leitores": 2,
+  "leitor": "q303_03_voodoo_boys.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_03a_voodoo_baron.scene.json",
+  "grupo": 2198,
+  "prioridade": "1",
+  "familia": "ded6e3e6dac8",
+  "opcao_en": "[Stand] Wasn't that good after all.",
+  "opcao_pt": "[Levantar-se.] Acho que ele não era tão bom assim.",
+  "guarda_en": "[Stand] Our fault he's dead.",
+  "guarda_pt": "[Levantar-se.] Ele ter morrido é culpa nossa.",
+  "string_opcao": "3246732529714204672",
+  "string_guarda": "3246732016599830532",
+  "fatos": [
+   "av_traffic_kurts_av_variant_enabled",
+   "q303_03_baron_done",
+   "codex_slider"
+  ],
+  "numero_leitores": 6,
+  "leitor": "ep1_air_traffic.questphase.json"
+ },
+ {
   "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_06_paradise.scene.json",
   "grupo": 375,
   "prioridade": "revisado_por_missao",
@@ -4174,6 +5092,23 @@
   ],
   "numero_leitores": 2,
   "leitor": "q303_06_paradise.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_08_reed_conversation.scene.json",
+  "grupo": 4111,
+  "prioridade": "1",
+  "familia": "024f0222211d",
+  "opcao_en": "Your friends – easy prey.",
+  "opcao_pt": "Seus amigos foram presas fáceis.",
+  "guarda_en": "Know what it's like to lose a friend.",
+  "guarda_pt": "Sei como é perder um amigo.",
+  "string_opcao": "3376476428116795392",
+  "string_guarda": "3376476428133572616",
+  "fatos": [
+   "q303_lobby_combat_provoked_tech_guy"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q303_07b_lobby_combat.questphase.json"
  },
  {
   "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_09_reed_summary.scene.json",
@@ -4211,6 +5146,59 @@
   ],
   "numero_leitores": 8,
   "leitor": "q301_bugfixing.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_02b_car_rental.scene.json",
+  "grupo": 13,
+  "prioridade": "1",
+  "familia": "405df75bee6a",
+  "opcao_en": "Let's get it done.",
+  "opcao_pt": "Bora nessa.",
+  "guarda_en": "One more'll be enough?",
+  "guarda_pt": "Só mais uma vai bastar?",
+  "string_opcao": "3217513495515910148",
+  "string_guarda": "3217513656761733120",
+  "fatos": [
+   "holo_v_calls_alex_end_activate"
+  ],
+  "numero_leitores": 1,
+  "leitor": "alex_holocall.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_03_songbird_meeting.scene.json",
+  "grupo": 1696,
+  "prioridade": "1",
+  "familia": "c298031e3526",
+  "opcao_en": "Talk later.",
+  "opcao_pt": "Depois a gente se fala.",
+  "guarda_en": "All set to to track the netrunners' car.",
+  "guarda_pt": "Tudo certo para rastrear o carro dos trilha-redes.",
+  "string_opcao": "3222868577157664768",
+  "string_guarda": "3222866452004491264",
+  "fatos": [
+   "holo_v_calls_reed_end_activate",
+   "holo_v_calls_reed_end_done"
+  ],
+  "numero_leitores": 4,
+  "leitor": "q303_04_mr_hands.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_03_songbird_meeting.scene.json",
+  "grupo": 1719,
+  "prioridade": "1",
+  "familia": "c298031e3526",
+  "opcao_en": "Still waiting on that.",
+  "opcao_pt": "Ainda tô esperando.",
+  "guarda_en": "Song contacted me..",
+  "guarda_pt": "A Song falou comigo…",
+  "string_opcao": "3222884541098119172",
+  "string_guarda": "3222896400945664000",
+  "fatos": [
+   "holo_v_calls_reed_end_activate",
+   "holo_v_calls_reed_end_done"
+  ],
+  "numero_leitores": 4,
+  "leitor": "q303_04_mr_hands.questphase.json"
  },
  {
   "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_03_songbird_meeting.scene.json",
@@ -4301,6 +5289,148 @@
   "leitor": "q304_06_pre_deal.questphase.json"
  },
  {
+  "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07b_lab.scene.json",
+  "grupo": 862,
+  "prioridade": "1",
+  "familia": "463e08d72388",
+  "opcao_en": "[BETRAY SONGBIRD] One more second...",
+  "opcao_pt": "[TRAIR A SONGBIRD.] Espera um pouco.",
+  "guarda_en": "[BETRAY REED] I'm with you.",
+  "guarda_pt": "[TRAIR O REED.] Tô contigo.",
+  "string_opcao": "3273911667800428544",
+  "string_guarda": "3273911667817205772",
+  "fatos": [
+   "holo_songbird_calls_v_end_done",
+   "audio_songbird_calls_v_end_activate"
+  ],
+  "numero_leitores": 8,
+  "leitor": "q301_bugfixing.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_01_holocalls_to_netrunner.scene.json",
+  "grupo": 1377,
+  "prioridade": "1",
+  "familia": "40d51c96c217",
+  "opcao_en": "Good. Yeah, let's do it.",
+  "opcao_pt": "Ok. É isso, bora lá.",
+  "guarda_en": "Still need to think.",
+  "guarda_pt": "Preciso pensar um pouco.",
+  "string_opcao": "3101251502715310080",
+  "string_guarda": "3101251502732087300",
+  "fatos": [
+   "holo_v_calls_chang_hoon_nam_end_activate",
+   "holo_v_calls_chang_hoon_nam_end_done"
+  ],
+  "numero_leitores": 2,
+  "leitor": "chang_hoon_nam_holocall.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_02e_sandra.scene.json",
+  "grupo": 29,
+  "prioridade": "1",
+  "familia": "500ad3e0b191",
+  "opcao_en": "Best not get into specifics, I say.",
+  "opcao_pt": "Acho melhor não entrar nos detalhes.",
+  "guarda_en": "OK, all ears.",
+  "guarda_pt": "Tá, pode falar.",
+  "string_opcao": "3283861882795847680",
+  "string_guarda": "3068502731535552516",
+  "fatos": [
+   "q305_sandra_cool_line_used"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q305_11_after_quest.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_12_johnny.scene.json",
+  "grupo": 884,
+  "prioridade": "1",
+  "familia": "cd9e5f99c11e",
+  "opcao_en": "Let's table this for now.",
+  "opcao_pt": "Depois a gente discute isso.",
+  "guarda_en": "You always run when things get complicated.",
+  "guarda_pt": "Você sempre foge quando a situação complica.",
+  "string_opcao": "3508321837089951744",
+  "string_guarda": "3363324541261770752",
+  "fatos": [
+   "disable_tutorials"
+  ],
+  "numero_leitores": 13,
+  "leitor": "ep1.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_13_reed_epilogue.scene.json",
+  "grupo": 295,
+  "prioridade": "1",
+  "familia": "257a138985ec",
+  "opcao_en": "OK, well, see you around, Sol.",
+  "opcao_pt": "Bom. Então te vejo por aí, Reed.",
+  "guarda_en": "Hope she'll be OK. Promised her that.",
+  "guarda_pt": "Espero que ela fique bem. Prometemos isso.",
+  "string_opcao": "3111216302036021248",
+  "string_guarda": "3109992701521752068",
+  "fatos": [
+   "sa_ep1_courier_force_despawn_and_block",
+   "sa_ep1_117_toggledoff_force"
+  ],
+  "numero_leitores": 9,
+  "leitor": "courier_main_generic_phase.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_13_reed_epilogue.scene.json",
+  "grupo": 303,
+  "prioridade": "1",
+  "familia": "257a138985ec",
+  "opcao_en": "Gotta go. See ya, Sol.",
+  "opcao_pt": "Tenho que ir. Até mais, Reed.",
+  "guarda_en": "So, your next move?",
+  "guarda_pt": "E qual é o próximo passo?",
+  "string_opcao": "3110039463028518912",
+  "string_guarda": "3109996710236188676",
+  "fatos": [
+   "sa_ep1_courier_force_despawn_and_block",
+   "sa_ep1_117_toggledoff_force"
+  ],
+  "numero_leitores": 9,
+  "leitor": "courier_main_generic_phase.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_13_reed_epilogue.scene.json",
+  "grupo": 348,
+  "prioridade": "1",
+  "familia": "257a138985ec",
+  "opcao_en": "Good luck, Reed. Gotta go.",
+  "opcao_pt": "Boa sorte, Reed. Tenho que ir.",
+  "guarda_en": "Whaddaya mean?",
+  "guarda_pt": "Como assim?",
+  "string_opcao": "3111294687990968320",
+  "string_guarda": "3111294531694424064",
+  "fatos": [
+   "sa_ep1_courier_force_despawn_and_block",
+   "sa_ep1_117_toggledoff_force"
+  ],
+  "numero_leitores": 9,
+  "leitor": "courier_main_generic_phase.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_13_reed_epilogue.scene.json",
+  "grupo": 757,
+  "prioridade": "1",
+  "familia": "257a138985ec",
+  "opcao_en": "All I wanted to hear. Be in touch.",
+  "opcao_pt": "Era tudo que eu queria ouvir. A gente se fala.",
+  "guarda_en": "How's So Mi feelin'?",
+  "guarda_pt": "Como vai a Song?",
+  "string_opcao": "3272149292395196420",
+  "string_guarda": "3272150192996151296",
+  "fatos": [
+   "sa_ep1_courier_force_despawn_and_block",
+   "sa_ep1_117_toggledoff_force"
+  ],
+  "numero_leitores": 9,
+  "leitor": "courier_main_generic_phase.questphase.json"
+ },
+ {
   "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_01_ride_to_spaceport.scene.json",
   "grupo": 4515,
   "prioridade": "revisado_por_missao",
@@ -4316,6 +5446,142 @@
   ],
   "numero_leitores": 1,
   "leitor": "q306_01_meeting.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_04_meeting_contact.scene.json",
+  "grupo": 726,
+  "prioridade": "1",
+  "familia": "b5095a8b400d",
+  "opcao_en": "[Jack out] Thanks.",
+  "opcao_pt": "[Desplugar.] Valeu.",
+  "guarda_en": "Cams can be powered down.",
+  "guarda_pt": "Dá pra desligar as câmeras.",
+  "string_opcao": "3243282371563323396",
+  "string_guarda": "3277181479906541568",
+  "fatos": [
+   "q306_fail_cell_busted"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q306_cmbt_corridor.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+  "grupo": 2347,
+  "prioridade": "1",
+  "familia": "9308ee3da395",
+  "opcao_en": "[Draw weapon] Not afraid of you.",
+  "opcao_pt": "[Sacar a arma.] Não tenho medo de você.",
+  "guarda_en": "Won't be able to forgive yourself.",
+  "guarda_pt": "Você não vai conseguir seu perdão.",
+  "string_opcao": "3334353666702393344",
+  "string_guarda": "3334353666702393360",
+  "fatos": [
+   "q306_launchpad_retreated_scenario"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q306_06_epilogues.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+  "grupo": 2438,
+  "prioridade": "1",
+  "familia": "594a0c77c095",
+  "opcao_en": "[Draw weapon] Not givin' 'er up to you.",
+  "opcao_pt": "[Sacar a arma.] Não vou entregá-la para você.",
+  "guarda_en": "Pawns – that's how Myers treats you.",
+  "guarda_pt": "A Myers trata vocês como meros peões.",
+  "string_opcao": "3334386975079743512",
+  "string_guarda": "3334389974946627584",
+  "fatos": [
+   "q306_launchpad_retreated_scenario"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q306_06_epilogues.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+  "grupo": 2448,
+  "prioridade": "1",
+  "familia": "9308ee3da395",
+  "opcao_en": "[Draw weapon] No way either you or me'll come around…",
+  "opcao_pt": "[Sacar a arma.] Não vai ter acordo entre nós…",
+  "guarda_en": "Sure as hell responsible for Songbird.",
+  "guarda_pt": "Você é responsável pela Songbird.",
+  "string_opcao": "3334386981773852672",
+  "string_guarda": "3334386981790629896",
+  "fatos": [
+   "q306_launchpad_retreated_scenario"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q306_06_epilogues.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+  "grupo": 2462,
+  "prioridade": "1",
+  "familia": "6ca5c5c717dd",
+  "opcao_en": "[Draw weapon] Nope, not takin' her anywhere.",
+  "opcao_pt": "[Sacar a arma.] Não, você não vai levá-la.",
+  "guarda_en": "Solomon Reed – loyal soldier of the NUSA.",
+  "guarda_pt": "Solomon Reed — o leal soldado dos NEUA.",
+  "string_opcao": "3334535571284508672",
+  "string_guarda": "3334386994876858368",
+  "fatos": [
+   "q306_launchpad_retreated_scenario"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q306_06_epilogues.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+  "grupo": 2502,
+  "prioridade": "1",
+  "familia": "6ca5c5c717dd",
+  "opcao_en": "[Draw weapon] Enough o' this.",
+  "opcao_pt": "[Sacar a arma.] Chega disso tudo.",
+  "guarda_en": "Really rather not kill you.",
+  "guarda_pt": "Prefiro não ter que te matar.",
+  "string_opcao": "3334416647867940864",
+  "string_guarda": "3334412790735650816",
+  "fatos": [
+   "q306_launchpad_retreated_scenario"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q306_06_epilogues.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+  "grupo": 2510,
+  "prioridade": "1",
+  "familia": "59f6e71ed707",
+  "opcao_en": "[Holster weapon] She's yours. Take her.",
+  "opcao_pt": "[Guardar a arma.] Ela é toda sua. Pode levá-la.",
+  "guarda_en": "Can't give you So Mi. Won't.",
+  "guarda_pt": "Não posso te entregar a So Mi. Não mesmo.",
+  "string_opcao": "3334412797798858752",
+  "string_guarda": "3334412797798858768",
+  "fatos": [
+   "q306_launchpad_retreated_scenario"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q306_06_epilogues.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_13_epilogue.scene.json",
+  "grupo": 365,
+  "prioridade": "1",
+  "familia": "62d74f7fc65e",
+  "opcao_en": "[Drink] To Reed.",
+  "opcao_pt": "[Beber.] Ao Reed.",
+  "guarda_en": "[Drink] To Jackie.",
+  "guarda_pt": "[Beber.] Ao Jackie.",
+  "string_opcao": "3103186411618545664",
+  "string_guarda": "3103185571801444352",
+  "fatos": [
+   "player_drunk"
+  ],
+  "numero_leitores": 1,
+  "leitor": "persistent_content.questphase.json"
  },
  {
   "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_00_pickup_holocall.scene.json",
@@ -4444,6 +5710,23 @@
   ],
   "numero_leitores": 82,
   "leitor": "final_boards.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_01_hook.scene.json",
+  "grupo": 556,
+  "prioridade": "1",
+  "familia": "c04db1cb82e8",
+  "opcao_en": "Can't wait. This oughta be fun.",
+  "opcao_pt": "Mal posso esperar. Vai ser divertido.",
+  "guarda_en": "Better have a good explanation.",
+  "guarda_pt": "É melhor ter uma boa explicação.",
+  "string_opcao": "3293437106453237760",
+  "string_guarda": "3293434413106089984",
+  "fatos": [
+   "mq303_tool_freed"
+  ],
+  "numero_leitores": 2,
+  "leitor": "mq303_linas_mansion.questphase.json"
  },
  {
   "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_06_vendor.scene.json",
@@ -4589,6 +5872,23 @@
  },
  {
   "arquivo": "scenes/ep1/quest/tertiary_characters/default_dialogs/bill_default/sts_10_bill_default.scene.json",
+  "grupo": 30,
+  "prioridade": "1",
+  "familia": "0dedd2c9cd68",
+  "opcao_en": "Whole new man in a clean uniform.",
+  "opcao_pt": "Outro homem com um uniforme novo.",
+  "guarda_en": "Where's Charlie?",
+  "guarda_pt": "Cadê o Charlie?",
+  "string_opcao": "3302799688569233412",
+  "string_guarda": "3302801722924113920",
+  "fatos": [
+   "wst_ep1_11_ncpd_start"
+  ],
+  "numero_leitores": 1,
+  "leitor": "wst_ep1_11.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/tertiary_characters/default_dialogs/bill_default/sts_10_bill_default.scene.json",
   "grupo": 38,
   "prioridade": "revisado_por_missao",
   "familia": "",
@@ -4622,6 +5922,23 @@
   "leitor": "sts_04_hasan_default.questphase.json"
  },
  {
+  "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+  "grupo": 454,
+  "prioridade": "2",
+  "familia": "fc1092a17221",
+  "opcao_en": "Looking for Evelyn Parker.",
+  "opcao_pt": "Tô procurando a Evelyn Parker.",
+  "guarda_en": "You look like a reasonable man – let's make a deal.",
+  "guarda_pt": "Você parece ser um homem esperto — vamos negociar.",
+  "string_opcao": "1609891962040598532",
+  "string_guarda": "1609892256413630464",
+  "fatos": [
+   "q105_03c_woodman_started"
+  ],
+  "numero_leitores": 3,
+  "leitor": "q105_dollhouse_dolls.questphase.json"
+ },
+ {
   "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_14_alt.scene.json",
   "grupo": 1020,
   "prioridade": "revisado_por_missao",
@@ -4634,6 +5951,23 @@
   "string_guarda": "1954940866643382272",
   "fatos": [
    "q110_made_contact_with_alt"
+  ],
+  "numero_leitores": 1,
+  "leitor": "ep1.questphase.json"
+ },
+ {
+  "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_corpo_02_to_elevators.scene.json",
+  "grupo": 12,
+  "prioridade": "2",
+  "familia": "d168a6214bd6",
+  "opcao_en": "I'm in a rush.",
+  "opcao_pt": "Tô com pressa.",
+  "guarda_en": "I remember you. How've you been?",
+  "guarda_pt": "Lembro de você. Como anda a vida?",
+  "string_opcao": "1660604454624206848",
+  "string_guarda": "1660589052871483396",
+  "fatos": [
+   "q000_corpo_02_choice_02_done"
   ],
   "numero_leitores": 1,
   "leitor": "ep1.questphase.json"
@@ -4722,23 +6056,6 @@
   ],
   "numero_leitores": 1,
   "leitor": "q105_complete.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03b_dollhouse_tom.scene.json",
-  "grupo": 653,
-  "prioridade": "3",
-  "familia": "67e39171d7f9",
-  "opcao_en": "I wanna talk to Evelyn.",
-  "opcao_pt": "Quero falar com a Evelyn.",
-  "guarda_en": "I'm not a customer.",
-  "guarda_pt": "Não sou cliente.",
-  "string_opcao": "1937299944786427904",
-  "string_guarda": "1557633851842347016",
-  "fatos": [
-   "q105_dollhouse_tom"
-  ],
-  "numero_leitores": 4,
-  "leitor": "ep1.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03b_dollhouse_tom.scene.json",

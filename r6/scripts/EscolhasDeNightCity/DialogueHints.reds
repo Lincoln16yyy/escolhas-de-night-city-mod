@@ -844,6 +844,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Mine.":
+      if HasChoice(choices, "Yours.") {
+        return "  ·  Uses the car you called for the race.";
+      }
+      break;
+    case "O meu.":
+      if HasChoice(choices, "O seu.") {
+        return "  ·  Usa na corrida o carro que você chamou.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
