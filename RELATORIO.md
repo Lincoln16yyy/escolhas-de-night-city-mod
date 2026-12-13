@@ -3,16 +3,16 @@
 <!-- estado:inicio -->
 | Origem | LIVRE | COSMÉTICO | DESCARTADO | REVISAR | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| cena | 1559 | 44 | 9571 | 425 | 11599 |
+| cena | 1559 | 44 | 9577 | 419 | 11599 |
 | sms | 530 | 3 | 179 | 81 | 793 |
-| Total | 2089 | 47 | 9750 | 506 | 12392 |
+| Total | 2089 | 47 | 9756 | 500 | 12392 |
 
 Grupos com nova dica automática: **156**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **46**.
-Grupos descartados persistentemente após revisão: **1863**.
-Grupos com veredito de missão (sem prioridade): **34**.
-Conferência: **506 = 156 + 310 + 46** (não fecha).
+Grupos em `pendentes.csv`: **40**.
+Grupos descartados persistentemente após revisão: **1869**.
+Grupos com veredito de missão (sem prioridade): **28**.
+Conferência: **500 = 156 + 310 + 40** (não fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,20 +121,19 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **34** (`revisado_por_missao`).
-- Prioridade 1: **7**; 2: **1**; 3: **4**; revisado_por_missao: **34**.
+- Grupos marcados por veredito de missão: **28** (`revisado_por_missao`).
+- Prioridade 1: **7**; 2: **1**; 3: **4**; revisado_por_missao: **28**.
 
 | Veredito | Grupos |
 | --- | ---: |
 | decisão do jogador | 18 |
-| sem consequência | 13 |
+| sem consequência | 7 |
 | revisado_por_missao | 3 |
 
 | Missão | Grupos marcados |
 | --- | ---: |
 | I Really Want to Stay at Your House | 20 |
 | Following the River | 7 |
-| Clampdown | 6 |
 | Boat Drinks | 1 |
 
 Grupos não marcados, por motivo: código de missão ambíguo (12); lote de triagem aponta mais de uma missão (605); missão não identificada no caminho (915); missão sem veredito de fechamento (496).
@@ -158,7 +157,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **46** de **46** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **40** de **40** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -198,16 +197,10 @@ Primeiros **46** de **46** grupos, do maior para o menor risco: primeiro recompe
 | 34 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_4/07_ch_nomad` | fato lido: sq029_partner4_romantic |
 | 35 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_4/08_ch_sk` | fato lido: sq029_partner4_romantic |
 | 36 | 2 | sms | cooked_journal.journal.json · `contacts/lizzy_wizzy/mq019_01_took_job/02_ch_no_trouble` | diário: diario |
-| 37 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `120` | continuação ou evidência incompleta |
-| 38 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `135` | continuação ou evidência incompleta |
-| 39 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `183` | continuação ou evidência incompleta |
-| 40 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `192` | continuação ou evidência incompleta |
-| 41 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `388` | continuação ou evidência incompleta |
-| 42 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `460` | continuação ou evidência incompleta |
-| 43 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/09a_ch_immortality` | continuação ou evidência incompleta |
-| 44 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/09b_ch_sane` | continuação ou evidência incompleta |
-| 45 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/17_ch_got_it` | continuação ou evidência incompleta |
-| 46 | 3 | sms | cooked_journal.journal.json · `contacts/marianne/mq058_00_hook/04a_v1` | continuação ou evidência incompleta |
+| 37 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/09a_ch_immortality` | continuação ou evidência incompleta |
+| 38 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/09b_ch_sane` | continuação ou evidência incompleta |
+| 39 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/17_ch_got_it` | continuação ou evidência incompleta |
+| 40 | 3 | sms | cooked_journal.journal.json · `contacts/marianne/mq058_00_hook/04a_v1` | continuação ou evidência incompleta |
 <!-- pendentes:fim -->
 
 ## Auditoria dos DESCARTADO

@@ -37219,6 +37219,126 @@
       "motivo": "varredura de sinais revisado_por_missao: ramos ate a fase seguinte juntam no mesmo caminho ou so trocam conversa, rota local, servico ou estado cosmetico; sinais isolados sao menu de setup/depuracao sem texto visivel ao jogador ou MovePuppet local; sem combate, spawn ou fato exclusivo que prove pulo de jogabilidade manual",
       "registrado_em": "2026-12-13T18:47:19+00:00",
       "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+      "grupo": "120",
+      "hash_do_grafo": "c1fd9a7a8f5809b00cc44c9935132b07c5f2f2203ec9720e37d73cef6ef05215",
+      "linha_fila": {
+        "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+        "familia_id": "",
+        "grupo": "120",
+        "ids_das_opcoes": "[\"5436539809713516544\", \"5436540687413571584\", \"5436540773547798528\", \"5436540849817022464\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Clampdown: sem consequência. Evidência em LOTES-BACKLOG.md, lote 6."
+      },
+      "motivo": "mq062 Clampdown (fonte wkit-clampdown): ramos ate a fase seguinte juntam quase por completo (139/140, 114-124 nos, 47/48, 22/23, 173/174, 157/158); todos iguais: 0 combate, mesmos spawns, mesmas pausas e mesmos fatos mq062_01_V_Stand/travelling_merchant_lives, mesmo journal objective_05_alt; so troca conversa; sem pulo de jogabilidade manual",
+      "registrado_em": "2026-12-13T18:49:09+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+      "grupo": "135",
+      "hash_do_grafo": "5c298b0ab7660568889aee1f31383450f89ffddcc1df523c2c484315b074e4df",
+      "linha_fila": {
+        "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+        "familia_id": "",
+        "grupo": "135",
+        "ids_das_opcoes": "[\"5436547586691330052\", \"5436548612534202368\", \"5436548695480758272\", \"5436548963144462336\", \"5436549252836651008\", \"5436549418461327360\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Clampdown: sem consequência. Evidência em LOTES-BACKLOG.md, lote 6."
+      },
+      "motivo": "mq062 Clampdown (fonte wkit-clampdown): ramos ate a fase seguinte juntam quase por completo (139/140, 114-124 nos, 47/48, 22/23, 173/174, 157/158); todos iguais: 0 combate, mesmos spawns, mesmas pausas e mesmos fatos mq062_01_V_Stand/travelling_merchant_lives, mesmo journal objective_05_alt; so troca conversa; sem pulo de jogabilidade manual",
+      "registrado_em": "2026-12-13T18:49:09+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+      "grupo": "183",
+      "hash_do_grafo": "4e2243e46f4a851d472be03ac0c13811fba3807018bcf257c4dbc994fb853b54",
+      "linha_fila": {
+        "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+        "familia_id": "",
+        "grupo": "183",
+        "ids_das_opcoes": "[\"5436571907363074048\", \"5436572634353397760\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Clampdown: sem consequência. Evidência em LOTES-BACKLOG.md, lote 6."
+      },
+      "motivo": "mq062 Clampdown (fonte wkit-clampdown): ramos ate a fase seguinte juntam quase por completo (139/140, 114-124 nos, 47/48, 22/23, 173/174, 157/158); todos iguais: 0 combate, mesmos spawns, mesmas pausas e mesmos fatos mq062_01_V_Stand/travelling_merchant_lives, mesmo journal objective_05_alt; so troca conversa; sem pulo de jogabilidade manual",
+      "registrado_em": "2026-12-13T18:49:10+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+      "grupo": "192",
+      "hash_do_grafo": "41ec19b7683f35be4e564e8cea4fe3b279d5e0c3e9c4fb6507dc2a7d92c2317e",
+      "linha_fila": {
+        "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+        "familia_id": "",
+        "grupo": "192",
+        "ids_das_opcoes": "[\"5436577018525151236\", \"5436577405172871168\", \"5436577614451863552\", \"5436577913858060288\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Clampdown: sem consequência. Evidência em LOTES-BACKLOG.md, lote 6."
+      },
+      "motivo": "mq062 Clampdown (fonte wkit-clampdown): ramos ate a fase seguinte juntam quase por completo (139/140, 114-124 nos, 47/48, 22/23, 173/174, 157/158); todos iguais: 0 combate, mesmos spawns, mesmas pausas e mesmos fatos mq062_01_V_Stand/travelling_merchant_lives, mesmo journal objective_05_alt; so troca conversa; sem pulo de jogabilidade manual",
+      "registrado_em": "2026-12-13T18:49:10+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+      "grupo": "388",
+      "hash_do_grafo": "ee479243de69591107680ce7e2dc345d71a66bb6848e40244ed88d43a67e75fa",
+      "linha_fila": {
+        "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+        "familia_id": "",
+        "grupo": "388",
+        "ids_das_opcoes": "[\"5475897827261313028\", \"5475898727375728640\", \"5475898790911045632\", \"5475898880887255040\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Clampdown: sem consequência. Evidência em LOTES-BACKLOG.md, lote 6."
+      },
+      "motivo": "mq062 Clampdown (fonte wkit-clampdown): ramos ate a fase seguinte juntam quase por completo (139/140, 114-124 nos, 47/48, 22/23, 173/174, 157/158); todos iguais: 0 combate, mesmos spawns, mesmas pausas e mesmos fatos mq062_01_V_Stand/travelling_merchant_lives, mesmo journal objective_05_alt; so troca conversa; sem pulo de jogabilidade manual",
+      "registrado_em": "2026-12-13T18:49:10+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+      "grupo": "460",
+      "hash_do_grafo": "2f2c771c729f547e6a35584ce166853736c3bd22e900cf95ec1f0d5aaaa1e171",
+      "linha_fila": {
+        "arquivo": "scenes/mq062_10492932285078170726.scene.json",
+        "familia_id": "",
+        "grupo": "460",
+        "ids_das_opcoes": "[\"5489113944813367300\", \"5489115152991023104\", \"5489115618458103808\", \"5489115831579078656\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Clampdown: sem consequência. Evidência em LOTES-BACKLOG.md, lote 6."
+      },
+      "motivo": "mq062 Clampdown (fonte wkit-clampdown): ramos ate a fase seguinte juntam quase por completo (139/140, 114-124 nos, 47/48, 22/23, 173/174, 157/158); todos iguais: 0 combate, mesmos spawns, mesmas pausas e mesmos fatos mq062_01_V_Stand/travelling_merchant_lives, mesmo journal objective_05_alt; so troca conversa; sem pulo de jogabilidade manual",
+      "registrado_em": "2026-12-13T18:49:11+00:00",
+      "tipo": "cena"
     }
   ],
   "version": 1
