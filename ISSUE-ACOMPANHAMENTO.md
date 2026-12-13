@@ -3,16 +3,16 @@
 <!-- estado:inicio -->
 | Origem | LIVRE | COSMÉTICO | DESCARTADO | REVISAR | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| cena | 1559 | 44 | 9058 | 938 | 11599 |
+| cena | 1559 | 44 | 9328 | 668 | 11599 |
 | sms | 530 | 3 | 179 | 81 | 793 |
-| Total | 2089 | 47 | 9237 | 1019 | 12392 |
+| Total | 2089 | 47 | 9507 | 749 | 12392 |
 
 Grupos com nova dica automática: **156**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **559**.
-Grupos descartados persistentemente após revisão: **1350**.
+Grupos em `pendentes.csv`: **289**.
+Grupos descartados persistentemente após revisão: **1620**.
 Grupos com veredito de missão (sem prioridade): **277**.
-Conferência: **1019 = 156 + 310 + 559** (não fecha).
+Conferência: **749 = 156 + 310 + 289** (não fecha).
 <!-- estado:fim -->
 
 A fase atual acrescentou duas dicas novas: o preço do romance com a Panam em

@@ -3,16 +3,16 @@
 <!-- estado:inicio -->
 | Origem | LIVRE | COSMÉTICO | DESCARTADO | REVISAR | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| cena | 1559 | 44 | 9058 | 938 | 11599 |
+| cena | 1559 | 44 | 9328 | 668 | 11599 |
 | sms | 530 | 3 | 179 | 81 | 793 |
-| Total | 2089 | 47 | 9237 | 1019 | 12392 |
+| Total | 2089 | 47 | 9507 | 749 | 12392 |
 
 Grupos com nova dica automática: **156**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **559**.
-Grupos descartados persistentemente após revisão: **1350**.
+Grupos em `pendentes.csv`: **289**.
+Grupos descartados persistentemente após revisão: **1620**.
 Grupos com veredito de missão (sem prioridade): **277**.
-Conferência: **1019 = 156 + 310 + 559** (não fecha).
+Conferência: **749 = 156 + 310 + 289** (não fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -122,7 +122,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **277** (`revisado_por_missao`).
-- Prioridade 1: **7**; 2: **1**; 3: **274**; revisado_por_missao: **277**.
+- Prioridade 1: **7**; 2: **1**; 3: **4**; revisado_por_missao: **277**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -225,7 +225,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **559** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **289** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -414,7 +414,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 282 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 12 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -20,12 +20,12 @@
   "prioridade_original": {
     "1": 110,
     "2": 25,
-    "3": 424
+    "3": 154
   },
   "por_prioridade": {
     "1": 7,
     "2": 1,
-    "3": 274,
+    "3": 4,
     "revisado_por_missao": 277
   },
   "missoes": [
@@ -452,5 +452,5 @@
       "prioridade": "1"
     }
   ],
-  "grupos_totais": 559
+  "grupos_totais": 289
 }
