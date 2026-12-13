@@ -23,13 +23,13 @@
     "gameJournalPhoneChoiceGroup": 793
   },
   "fatos_com_referencia": 14322,
-  "automaticas": 127,
+  "automaticas": 128,
   "regras_existentes": 310,
   "regras_existentes_total": 310,
-  "pendentes": 1936,
+  "pendentes": 1935,
   "revisado_por_missao": 1490,
   "por_prioridade": {
-    "1": 97,
+    "1": 96,
     "2": 53,
     "3": 301,
     "revisado_por_missao": 1485

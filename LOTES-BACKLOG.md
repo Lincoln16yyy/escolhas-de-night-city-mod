@@ -3253,7 +3253,7 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | Família | Grupos | Veredito | Evidência |
 | --- | ---: | --- | --- |
 | b36908034044 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 77 → 77, 178. Nós: q110_08b_truck.scene.json #77. |
-| b5095a8b400d | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 726 → 527, 619, 673, 726, 743. Nós: q306_04_meeting_contact.scene.json #726. |
+| b5095a8b400d | 1 | dica_nova | #726: desconectar grava detecção e célula comprometida; desligar as câmeras é a alternativa. |
 | b527ff726e2d | 1 | aguardando | A ação sobre item exige distinguir concessão ou perda permanente de uso temporário ou processamento. Próximos nós: 551 → 321, 613, 702, 813, 2439. Nós: sq018_03_funeral.scene.json #551. |
 | b591e04f1991 | 1 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Próximos nós: 4820 → 62, 4820. Nós: q304_03_songbird_meeting.scene.json #4820. |
 | b6337b25523a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1477 → 839, 1477, 1481, 1746. Nós: q302_05_bar.scene.json #1477. |

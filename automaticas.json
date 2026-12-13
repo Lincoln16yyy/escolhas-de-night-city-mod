@@ -1776,5 +1776,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_04_meeting_contact.scene.json",
+    "grupo": 726,
+    "nivel": 1,
+    "id_opcao": "3243282371563323396",
+    "id_ancora": "3277181479906541568",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

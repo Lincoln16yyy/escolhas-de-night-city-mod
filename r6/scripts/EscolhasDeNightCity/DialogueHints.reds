@@ -976,6 +976,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "[Jack out] Thanks.":
+      if HasChoice(choices, "Cams can be powered down.") {
+        return "  ·  Jacking out triggers detection and busts the cell.";
+      }
+      break;
+    case "[Desplugar.] Valeu.":
+      if HasChoice(choices, "Dá pra desligar as câmeras.") {
+        return "  ·  Desplugar aciona a detecção e compromete a célula.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
