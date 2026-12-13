@@ -38,8 +38,17 @@ SKIP = ("smile", "frown", "cheer", "sad", "emo", "annoy", "shout",
 # Descarte só em p3 e revisados: bebida, contato já visitado, romance e carinho.
 # Em p1/p2 fica sem filtro: esses fatos podem abrir rota de final (q115).
 FILA_BAIXA = ("3", "revisado_por_missao")
-SKIP_BAIXA = ("drunk", "visited", "romance", "_sex", "sex_done", "kiss",
-              "relationship", "lover")
+SEM_VALOR = {"drunk", "visited", "romance", "lover", "sex", "kiss",
+             "relationship"}
+
+
+def descarte_baixa(nome):
+    """Fato sem efeito tangível, julgado pelo nome inteiro do fato."""
+    partes = nome.lower().split("_")
+    if "shop" in partes:
+        # sq012_fact_river_*_sex_shop é rota da missão, não romance.
+        return False
+    return any(p in SEM_VALOR for p in partes)
 
 
 def existing_cases():
@@ -121,9 +130,11 @@ def main():
             if (base, cap) in seen:
                 # A mesma cena repete o menu em outro nó; a dica sairia duas vezes.
                 break
-            skip = SKIP + (SKIP_BAIXA if row["prioridade"] in FILA_BAIXA else ())
+            baixa = row["prioridade"] in FILA_BAIXA
             only = [n for (n, _v) in sorted(facts - common)
-                    if not any(s in n.lower() for s in skip) and n in readers]
+                    if not any(s in n.lower() for s in SKIP)
+                    and not (baixa and descarte_baixa(n))
+                    and n in readers]
             if not only:
                 continue
             guards = [o for j, o in enumerate(opts) if j != i and o["text_en"]]
