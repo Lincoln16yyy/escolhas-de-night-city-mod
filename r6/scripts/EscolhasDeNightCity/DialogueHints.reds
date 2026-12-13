@@ -796,6 +796,30 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "[Get up] Talk later.":
+      if HasChoice(choices, "[Take Deep Dive] Gimme another puff of the Dive.") {
+        return "  ·  Refusing the Deep Dive ends the talk and keeps you out of the initiation";
+      }
+      break;
+    case "[Levantar-se.] A gente se fala.":
+      if HasChoice(choices, "[Dar um tapa no Deep Dive.] Dá mais uma bola dessa parada.") {
+        return "  ·  Recusar o Deep Dive encerra a conversa e te deixa fora da iniciação";
+      }
+      break;
+
+    // fato lido (manual)
+    case "[Shoot Bennett] Enough.":
+      if HasChoice(choices, "Control yourself.") {
+        return "  ·  Bennett dies and Jago takes over";
+      }
+      break;
+    case "[Atirar no Bennett.] Chega.":
+      if HasChoice(choices, "Se controla.") {
+        return "  ·  Bennett morre e o Jago assume o comando";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

@@ -78,7 +78,9 @@ def apply(args):
     pend = os.path.join(ROOT, "pendentes.csv")
     with open(pend, encoding="utf-8") as fh:
         rows = list(csv.reader(fh))
-    keep = [r for r in rows if not (len(r) > 2 and r[1] == scene and r[2] == str(grupo))]
+    # --scene pode vir só com o nome base; a fila guarda o caminho inteiro.
+    keep = [r for r in rows
+            if not (len(r) > 2 and r[1].endswith(scene) and r[2] == str(grupo))]
     if len(keep) == len(rows):
         # Grupo já saiu da fila: outra opção dele já recebeu dica.
         print("aviso: grupo %s já não estava em pendentes.csv" % grupo)

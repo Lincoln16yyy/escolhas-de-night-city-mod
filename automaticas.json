@@ -1581,5 +1581,31 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "mq301_02_initiation",
+    "grupo": 3390,
+    "nivel": 1,
+    "id_opcao": "1",
+    "id_ancora": "0",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "mq304_06_kurts_wake",
+    "grupo": 102,
+    "nivel": 1,
+    "id_opcao": "2",
+    "id_ancora": "0",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
