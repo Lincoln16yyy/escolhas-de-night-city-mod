@@ -10,7 +10,7 @@ Escolha de história nas bifurcações mapeadas.
 | Missão | O que testar |
 | --- | --- |
 | Meditações do mestre zen | Conferir o ícone na fala gratuita das quatro sessões, com as duas localizações. |
-| I Don't Wanna Hear It | Conferir os destaques da conversa diplomática e o acesso posterior à missão de Blue Moon. |
+| I Don't Wanna Hear It | Conferir os destaques da conversa diplomática, o beijo no terraço (recusar fecha o romance com o Kerry) e o acesso posterior à missão de Blue Moon. |
 | Birds with Broken Wings | Conferir o destaque ao recusar o primeiro preço pela dica. |
 | Dazed and Confused | Conferir o destaque na gravação que permite receber a recompensa extra. |
 | Only Pain | Conferir os destaques das respostas de Marginal nas duas variantes. |

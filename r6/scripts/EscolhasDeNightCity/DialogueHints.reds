@@ -423,6 +423,29 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // I Don't Wanna Hear It: kissing Kerry on the rooftop is the only trigger
+    // for his romance and the Boat Drinks date. Refusing closes it for good.
+    case "You'll be fine. Even without me.":
+      if HasChoice(choices, "[Kiss Kerry] Yes.") {
+        return "  ·  Refusing closes the Kerry romance.";
+      }
+      break;
+    case "Você vai ficar bem. Mesmo sem mim.":
+      if HasChoice(choices, "[Beijar Kerry.] Sim.") {
+        return "  ·  Recusar fecha o romance com o Kerry.";
+      }
+      break;
+    case "Should probably get back.":
+      if HasChoice(choices, "[Kiss] Hold you to that.") {
+        return "  ·  Refusing closes the Kerry romance.";
+      }
+      break;
+    case "Acho melhor a gente voltar.":
+      if HasChoice(choices, "[Beijar.] Assim espero.") {
+        return "  ·  Recusar fecha o romance com o Kerry.";
+      }
+      break;
+
     // No Easy Way Out: the opening bout has a fixed winner.
     case "[Pay] Fine. Bettin' on Aaron.":
       if HasChoice(choices, "[Pay] My money's on Will.") {

@@ -1035,5 +1035,31 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_18_premiere.scene.json",
+    "grupo": 204,
+    "nivel": 1,
+    "id_opcao": "1807175567479103504",
+    "id_ancora": "1807175567479103488",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_18_premiere.scene.json",
+    "grupo": 458,
+    "nivel": 1,
+    "id_opcao": "1835630646495145984",
+    "id_ancora": "1835630340696829956",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
