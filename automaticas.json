@@ -1880,5 +1880,70 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_06_disguise.scene.json",
+    "grupo": 2836,
+    "nivel": 1,
+    "id_opcao": "3131843073919700992",
+    "id_ancora": "3115804191671472144",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_12/scenes/sts_std_arr_12_pedro.scene.json",
+    "grupo": 313,
+    "nivel": 1,
+    "id_opcao": "1745974627052916736",
+    "id_ancora": "1653315919836188672",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
+    "grupo": 1941,
+    "nivel": 1,
+    "id_opcao": "3120415690880081924",
+    "id_ancora": "3456714363199418368",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_03_terminal_mood.scene.json",
+    "grupo": 633,
+    "nivel": 1,
+    "id_opcao": "3090019137457586176",
+    "id_ancora": "3090018362014662656",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_00_pickup_holocall.scene.json",
+    "grupo": 39,
+    "nivel": 1,
+    "id_opcao": "3252214657395630080",
+    "id_ancora": "3252213693880115204",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

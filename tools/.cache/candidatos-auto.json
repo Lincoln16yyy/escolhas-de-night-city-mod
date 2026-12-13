@@ -1,1 +1,307 @@
-[]
+[
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_06_disguise.scene.json",
+  "grupo": 2836,
+  "prioridade": "revisado_por_missao",
+  "familia": "",
+  "opcao_en": "Let's move.",
+  "opcao_pt": "Vamos nessa.",
+  "guarda_en": "You nervous?",
+  "guarda_pt": "Você tá nervoso?",
+  "string_opcao": "3131843073919700992",
+  "string_guarda": "3115804191671472144",
+  "fatos": [
+   "q304_06_netrunners_car_parked_front"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q304_car_retrieval_inner_garage.questphase.json",
+  "pontuacao": 5,
+  "leitores_externos": [
+   "q304_car_retrieval_inner_garage.questphase.json"
+  ],
+  "faixa": "revisao_manual",
+  "hash_do_grafo": "0189b04a758c7c32a06c134b6ab554d61f37a321ac47a4e691d051a741fd41d7",
+  "resumo_consequencias": {
+   "fatos_exclusivos_lidos_fora_da_missao": [
+    "q304_06_netrunners_car_parked_front"
+   ],
+   "itens": [],
+   "recompensas": [],
+   "objetivos_diario": [
+    "contacts/player",
+    "ep1/contacts/reed",
+    "ep1/quests/main_quest/q304_deal/04_entering_stadium/11_drive_to_the_stadium_driver",
+    "ep1/quests/main_quest/q304_deal/04_entering_stadium/11_drive_to_the_stadium_driver/q304_mp_stadium_garage_checkpoint",
+    "ep1/quests/main_quest/q304_deal/04_entering_stadium/11_drive_to_the_stadium_driver/q304_mp_stadium_garage_entance_gate",
+    "ep1/quests/main_quest/q304_deal/04_entering_stadium/11_drive_to_the_stadium_driver/q304_mp_stadium_garage_gate_part1",
+    "ep1/quests/main_quest/q304_deal/04_entering_stadium/11_drive_to_the_stadium_driver/q304_mp_stadium_garage_gate_part2",
+    "ep1/quests/main_quest/q304_deal/04_entering_stadium/11_drive_to_the_stadium_driver1",
+    "ep1/quests/main_quest/q304_deal/04_entering_stadium/11_get_out_of_the_car",
+    "ep1/quests/main_quest/q304_deal/04_entering_stadium/11_loose_enemies",
+    "ep1/quests/main_quest/q304_deal/04_entering_stadium/11b_id_check",
+    "ep1/quests/main_quest/q304_deal/04_entering_stadium/12_talk_to_alex",
+    "ep1/quests/main_quest/q304_deal/04_entering_stadium/12b_test_dossier",
+    "ep1/quests/main_quest/q304_deal/description",
+    "ep1/quests/main_quest/q304_netrunners"
+   ],
+   "sinais_nomeados": []
+  }
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
+  "grupo": 1931,
+  "prioridade": "3",
+  "familia": "a58f62646d0b",
+  "opcao_en": "Let's line up the turrets.",
+  "opcao_pt": "Vamos alinhar as torretas.",
+  "guarda_en": "Better spread the turrets around the site.",
+  "guarda_pt": "Prefiro espalhar as torretas pelo lugar.",
+  "string_opcao": "3120412559714705412",
+  "string_guarda": "3120413284876312576",
+  "fatos": [
+   "q305_turrets_alt_placement"
+  ],
+  "numero_leitores": 2,
+  "leitor": "q305_03_ambush.questphase.json",
+  "pontuacao": 3,
+  "leitores_externos": [
+   "q305_03_ambush.questphase.json",
+   "q305_03_ambush_combat.questphase.json"
+  ],
+  "faixa": "adiar",
+  "hash_do_grafo": "83a838e4e498d962525400accbea166e2464f327cef1b3a27ce80b262b73fffc",
+  "resumo_consequencias": {
+   "fatos_exclusivos_lidos_fora_da_missao": [
+    "q305_turrets_alt_placement"
+   ],
+   "itens": [],
+   "recompensas": [],
+   "objetivos_diario": [],
+   "sinais_nomeados": []
+  }
+ },
+ {
+  "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_12/scenes/sts_std_arr_12_pedro.scene.json",
+  "grupo": 313,
+  "prioridade": "revisado_por_missao",
+  "familia": "",
+  "opcao_en": "OK, I'll help.",
+  "opcao_pt": "Tá, eu vou ajudar.",
+  "guarda_en": "What's that gotta do with robbin' a truck?",
+  "guarda_pt": "E o que isso tem a ver com roubar um caminhão?",
+  "string_opcao": "1745974627052916736",
+  "string_guarda": "1653315919836188672",
+  "fatos": [
+   "arr_12_pickup_shard"
+  ],
+  "numero_leitores": 1,
+  "leitor": "sts_std_arr_12_ow.questphase.json",
+  "pontuacao": 3,
+  "leitores_externos": [
+   "sts_std_arr_12_ow.questphase.json"
+  ],
+  "faixa": "adiar",
+  "hash_do_grafo": "8b3b6157ad272e62ca3702c4bc28e6adbde5179346a9383576ae756e5c1dcf2e",
+  "resumo_consequencias": {
+   "fatos_exclusivos_lidos_fora_da_missao": [
+    "arr_12_pickup_shard"
+   ],
+   "itens": [],
+   "recompensas": [],
+   "objetivos_diario": [],
+   "sinais_nomeados": []
+  }
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_02b_car_rental.scene.json",
+  "grupo": 466,
+  "prioridade": "3",
+  "familia": "4ddab038eeb7",
+  "opcao_en": "Carjacking – let's talk.",
+  "opcao_pt": "Vamos falar do roubo do carro.",
+  "guarda_en": "Enny for your thoughts?",
+  "guarda_pt": "Me diz o que você acha disso tudo.",
+  "string_opcao": "3303933869874499588",
+  "string_guarda": "3303934752792268800",
+  "fatos": [
+   "q304_02b_alex_scene_started"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q304_02_briefing.questphase.json",
+  "pontuacao": 3,
+  "leitores_externos": [
+   "q304_02_briefing.questphase.json"
+  ],
+  "faixa": "adiar",
+  "hash_do_grafo": "f53c16b1ca8eafc9ddc90c5b907f086bfcac7fb9113b9c8e261bddffb5acde12",
+  "resumo_consequencias": {
+   "fatos_exclusivos_lidos_fora_da_missao": [
+    "q304_02b_alex_scene_started"
+   ],
+   "itens": [],
+   "recompensas": [],
+   "objetivos_diario": [],
+   "sinais_nomeados": []
+  }
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
+  "grupo": 1941,
+  "prioridade": "3",
+  "familia": "a58f62646d0b",
+  "opcao_en": "Stairs and hotel entrance – mines go there.",
+  "opcao_pt": "Na escadaria e na entrada do hotel. É lá que vamos colocar as minas.",
+  "guarda_en": "Road needs minin'.",
+  "guarda_pt": "É melhor colocar elas pela estrada.",
+  "string_opcao": "3120415690880081924",
+  "string_guarda": "3456714363199418368",
+  "fatos": [
+   "q305_mines_alt_placement"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q305_03_ambush.questphase.json",
+  "pontuacao": 3,
+  "leitores_externos": [
+   "q305_03_ambush.questphase.json"
+  ],
+  "faixa": "adiar",
+  "hash_do_grafo": "c3318e045874938e43bc591780c322045332328cd61e971257b67bb797d306a9",
+  "resumo_consequencias": {
+   "fatos_exclusivos_lidos_fora_da_missao": [
+    "q305_mines_alt_placement"
+   ],
+   "itens": [],
+   "recompensas": [],
+   "objetivos_diario": [],
+   "sinais_nomeados": []
+  }
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_03_terminal_mood.scene.json",
+  "grupo": 633,
+  "prioridade": "3",
+  "familia": "44b66279cf73",
+  "opcao_en": "[Take pic] Preem idea!",
+  "opcao_pt": "[Tirar foto.] Opa, bora lá!",
+  "guarda_en": "Some other time.",
+  "guarda_pt": "Talvez outra hora.",
+  "string_opcao": "3090019137457586176",
+  "string_guarda": "3090018362014662656",
+  "fatos": [
+   "q306_attention_points"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q306_02_espionage.questphase.json",
+  "pontuacao": 3,
+  "leitores_externos": [
+   "q306_02_espionage.questphase.json"
+  ],
+  "faixa": "adiar",
+  "hash_do_grafo": "73cc0aa4264100b18276ba865019c5851394c1c17b2bfb149b841ea7f7c62cd9",
+  "resumo_consequencias": {
+   "fatos_exclusivos_lidos_fora_da_missao": [
+    "q306_attention_points"
+   ],
+   "itens": [],
+   "recompensas": [],
+   "objetivos_diario": [],
+   "sinais_nomeados": []
+  }
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_03_terminal_mood.scene.json",
+  "grupo": 1994,
+  "prioridade": "3",
+  "familia": "932eb83d237a",
+  "opcao_en": "Sorry, grabbed the wrong bag.",
+  "opcao_pt": "Foi mal, peguei a bolsa errada.",
+  "guarda_en": "I'm with security.",
+  "guarda_pt": "Sou da segurança.",
+  "string_opcao": "3205780310533251076",
+  "string_guarda": "3205804296952520704",
+  "fatos": [
+   "q306_attention_points"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q306_02_espionage.questphase.json",
+  "pontuacao": 3,
+  "leitores_externos": [
+   "q306_02_espionage.questphase.json"
+  ],
+  "faixa": "adiar",
+  "hash_do_grafo": "c47aa898d8241ee5be58db5f3ddb2b6423bff98e9729b9c93f7a2323f3a8f6b1",
+  "resumo_consequencias": {
+   "fatos_exclusivos_lidos_fora_da_missao": [
+    "q306_attention_points"
+   ],
+   "itens": [],
+   "recompensas": [],
+   "objetivos_diario": [],
+   "sinais_nomeados": []
+  }
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_03_terminal_mood.scene.json",
+  "grupo": 2784,
+  "prioridade": "3",
+  "familia": "44b66279cf73",
+  "opcao_en": "Nuh-uh, that was your fuckin' fault.",
+  "opcao_pt": "Nada disso, você que é a culpada.",
+  "guarda_en": "Uh, sorry.",
+  "guarda_pt": "Ah, desculpa.",
+  "string_opcao": "3294459947802877952",
+  "string_guarda": "3294455517862879236",
+  "fatos": [
+   "q306_attention_points"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q306_02_espionage.questphase.json",
+  "pontuacao": 3,
+  "leitores_externos": [
+   "q306_02_espionage.questphase.json"
+  ],
+  "faixa": "adiar",
+  "hash_do_grafo": "cbe61dc2af985c9c044285820618e214c1e1f3688ebeee09d79f5485b09c5209",
+  "resumo_consequencias": {
+   "fatos_exclusivos_lidos_fora_da_missao": [
+    "q306_attention_points"
+   ],
+   "itens": [],
+   "recompensas": [],
+   "objetivos_diario": [],
+   "sinais_nomeados": []
+  }
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_00_pickup_holocall.scene.json",
+  "grupo": 39,
+  "prioridade": "revisado_por_missao",
+  "familia": "",
+  "opcao_en": "Still need to think.",
+  "opcao_pt": "Ainda preciso pensar.",
+  "guarda_en": "OK, yeah, I'm ready.",
+  "guarda_pt": "Sim. Tô pronta.",
+  "string_opcao": "3252214657395630080",
+  "string_guarda": "3252213693880115204",
+  "fatos": [
+   "q307_ready"
+  ],
+  "numero_leitores": 1,
+  "leitor": "q307_00_opt_in.questphase.json",
+  "pontuacao": 3,
+  "leitores_externos": [
+   "q307_00_opt_in.questphase.json"
+  ],
+  "faixa": "adiar",
+  "hash_do_grafo": "e30fa43f3ea8b462a171166944ac94e82bdf4df6326300852aa49be3b784d5d9",
+  "resumo_consequencias": {
+   "fatos_exclusivos_lidos_fora_da_missao": [
+    "q307_ready"
+   ],
+   "itens": [],
+   "recompensas": [],
+   "objetivos_diario": [],
+   "sinais_nomeados": []
+  }
+ }
+]

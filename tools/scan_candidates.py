@@ -70,9 +70,10 @@ def quest_code(value):
 
 def meaningful_readers(scene, fact, readers):
     source_quest = quest_code(scene)
+    # Outro arquivo de fase (inclusive da mesma missão) já prova a rota:
+    # é a fase seguinte que lê o fato, não a cena que o escreveu.
     return {phase for phase in readers[fact] if phase not in GENERIC_READERS
-            and not re.search(r"(?:debug|bugfix|test)", phase, re.I)
-            and (not source_quest or quest_code(phase) != source_quest)}
+            and not re.search(r"(?:debug|bugfix|test)", phase, re.I)}
 
 
 def score_candidate(scene, facts, readers, result):

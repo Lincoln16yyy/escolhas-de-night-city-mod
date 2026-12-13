@@ -1084,6 +1084,66 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Let's move.":
+      if HasChoice(choices, "You nervous?") {
+        return "Moving now parks the netrunners' car at the front for the later garage route.";
+      }
+      break;
+    case "Vamos nessa.":
+      if HasChoice(choices, "Você tá nervoso?") {
+        return "Ir agora deixa o carro dos netrunners na frente para a rota da garagem depois.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "OK, I'll help.":
+      if HasChoice(choices, "What's that gotta do with robbin' a truck?") {
+        return "Agreeing to help makes Pedro give you the shard to pick up.";
+      }
+      break;
+    case "Tá, eu vou ajudar.":
+      if HasChoice(choices, "E o que isso tem a ver com roubar um caminhão?") {
+        return "Aceitar ajudar faz o Pedro entregar o shard para você pegar.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Stairs and hotel entrance – mines go there.":
+      if HasChoice(choices, "Road needs minin'.") {
+        return "Choosing the stairs and hotel entrance puts the mines on the alternate ambush placement.";
+      }
+      break;
+    case "Na escadaria e na entrada do hotel. É lá que vamos colocar as minas.":
+      if HasChoice(choices, "É melhor colocar elas pela estrada.") {
+        return "Escolher a escadaria e a entrada do hotel coloca as minas na posição alternativa da emboscada.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "[Take pic] Preem idea!":
+      if HasChoice(choices, "Some other time.") {
+        return "Taking the picture adds attention points that the next phase reads.";
+      }
+      break;
+    case "[Tirar foto.] Opa, bora lá!":
+      if HasChoice(choices, "Talvez outra hora.") {
+        return "Tirar a foto soma pontos de atenção que a fase seguinte lê.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Still need to think.":
+      if HasChoice(choices, "OK, yeah, I'm ready.") {
+        return "Saying you need time ends the call as a refusal, even though you can still go later.";
+      }
+      break;
+    case "Ainda preciso pensar.":
+      if HasChoice(choices, "Sim. Tô pronta.") {
+        return "Dizer que precisa de tempo encerra a ligação como recusa, mesmo com a opção de ir depois.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
