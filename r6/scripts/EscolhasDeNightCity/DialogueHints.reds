@@ -490,6 +490,54 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido: mq303_combat_started, mq303_gangers_left_actors, mq303_gangers_left_sk
+    case "Does Lina Malina live here?":
+      if HasChoice(choices, "I'm from the studio. Your shoot's been canceled.") {
+        return "  ·  Asking about Lina starts the fight.";
+      }
+      break;
+    case "A Lina Malina mora aqui?":
+      if HasChoice(choices, "Eu sou do estúdio. A sua gravação foi cancelada.") {
+        return "  ·  Perguntar da Lina começa o combate.";
+      }
+      break;
+
+    // fato lido: mq303_lina_wants_cash
+    case "Found them like this.":
+      if HasChoice(choices, "Things got a little out of hand.") {
+        return "  ·  This makes Lina ask for cash.";
+      }
+      break;
+    case "Eles já tavam assim quando cheguei.":
+      if HasChoice(choices, "A situação saiu do controle.") {
+        return "  ·  Assim a Lina pede dinheiro.";
+      }
+      break;
+
+    // fato lido: q305_mines_alt_placement, q305_mines_alt_placement, q305_mines_option_chosen, q305_mines_option_chosen, q305_turrets_alt_placement, q305_turrets_alt_placement
+    case "Detes – walk me through 'em?":
+      if HasChoice(choices, "You folks do the prep, set up the baddest-ass trap you can.") {
+        return "  ·  This changes where the mines and turrets go.";
+      }
+      break;
+    case "Pode me contar os detalhes?":
+      if HasChoice(choices, "Vocês cuidam da preparação. Façam as melhores armadilhas que conseguirem.") {
+        return "  ·  Isso muda onde ficam as minas e as torres.";
+      }
+      break;
+
+    // fato lido: mq304_killed_bodguard
+    case "I am tired of talking.":
+      if HasChoice(choices, "Quickly.") {
+        return "  ·  Ending the talk kills the bodyguard.";
+      }
+      break;
+    case "Já cansei de conversar.":
+      if HasChoice(choices, "Então vai, rápido.") {
+        return "  ·  Encerrar a conversa mata o segurança.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

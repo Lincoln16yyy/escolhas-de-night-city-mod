@@ -56,6 +56,10 @@ def main():
     readers = fact_readers()
     scenepath, found = {}, []
     rows = list(csv.DictReader(open(os.path.join(ROOT, "pendentes.csv"), encoding="utf-8")))
+    only = sys.argv[1] if len(sys.argv) > 1 else ""
+    if only:
+        keep = set(only.split(","))
+        rows = [r for r in rows if r["prioridade"] in keep]
     for row in rows:
         scene = row["arquivo"]
         base = os.path.basename(scene).replace(".scene.json", "")

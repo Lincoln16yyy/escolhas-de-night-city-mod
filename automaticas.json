@@ -1230,5 +1230,57 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_02_linas_mansion.scene.json",
+    "grupo": 214,
+    "nivel": 1,
+    "id_opcao": "3237587013588717572",
+    "id_ancora": "3237617879572516864",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_02_linas_mansion.scene.json",
+    "grupo": 102,
+    "nivel": 1,
+    "id_opcao": "3236335897181917184",
+    "id_ancora": "3236333470676389892",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
+    "grupo": 1891,
+    "nivel": 1,
+    "id_opcao": "3120385768799232000",
+    "id_ancora": "3120384742218162180",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_03_jago.scene.json",
+    "grupo": 38,
+    "nivel": 1,
+    "id_opcao": "3236059568582987776",
+    "id_ancora": "3236058872513073156",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

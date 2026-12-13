@@ -1,0 +1,206 @@
+[
+ {
+  "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
+  "grupo": 369,
+  "prioridade": "1",
+  "familia": "24f7546d3f2f",
+  "opcao_en": "If he was that good, you'd remember.",
+  "opcao_pt": "Se ele fosse tão bom, você lembraria.",
+  "guarda_en": "Don't know you, pal.",
+  "guarda_pt": "Não te conheço, cara.",
+  "string_opcao": "3193928166466977792",
+  "string_guarda": "3193928228894998528",
+  "fatos": [
+   "sts_ep1_13_bar_bad_answer",
+   "sts_ep1_13_doors_reset",
+   "sts_ep1_13_scan_hand"
+  ],
+  "leitor": "sts_ep1_13_openworld.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
+  "grupo": 395,
+  "prioridade": "1",
+  "familia": "edd0b09cd2b6",
+  "opcao_en": "[Stand] They already checked me at the entrance.",
+  "opcao_pt": "[Levantar-se.] Eles já me conferiram na entrada.",
+  "guarda_en": "[Draw weapon] Fuck this.",
+  "guarda_pt": "[Sacar arma.] Que se foda.",
+  "string_opcao": "3194193640257814532",
+  "string_guarda": "3194200597098201088",
+  "fatos": [
+   "sts_ep1_13_doors_reset",
+   "sts_ep1_13_scan_hand"
+  ],
+  "leitor": "sts_ep1_13_combat.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q301/scenes/q301_00_holocall_hook.scene.json",
+  "grupo": 2515,
+  "prioridade": "1",
+  "familia": "1474113aa861",
+  "opcao_en": "Fine. Willin' to risk it.",
+  "opcao_pt": "Beleza. Eu topo arriscar.",
+  "guarda_en": "Nah, not convinced.",
+  "guarda_pt": "Você não me convenceu.",
+  "string_opcao": "3214382433891192832",
+  "string_guarda": "3492769001170640896",
+  "fatos": [
+   "q301_sb_agreed"
+  ],
+  "leitor": "q301_border.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_02b_car_rental.scene.json",
+  "grupo": 13,
+  "prioridade": "1",
+  "familia": "405df75bee6a",
+  "opcao_en": "One more'll be enough?",
+  "opcao_pt": "Só mais uma vai bastar?",
+  "guarda_en": "Let's get it done.",
+  "guarda_pt": "Bora nessa.",
+  "string_opcao": "3217513656761733120",
+  "string_guarda": "3217513495515910148",
+  "fatos": [
+   "q304_trasmitter_04_done"
+  ],
+  "leitor": "q304_02b_car_rental.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_03_songbird_meeting.scene.json",
+  "grupo": 1696,
+  "prioridade": "1",
+  "familia": "c298031e3526",
+  "opcao_en": "All set to to track the netrunners' car.",
+  "opcao_pt": "Tudo certo para rastrear o carro dos trilha-redes.",
+  "guarda_en": "Talked to Songbird.",
+  "guarda_pt": "Falei com a Songbird.",
+  "string_opcao": "3222866452004491264",
+  "string_guarda": "3222867271856705536",
+  "fatos": [
+   "holo_reed_calls_v_end_activate",
+   "holo_reed_calls_v_end_done"
+  ],
+  "leitor": "q302_08_call.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_03_songbird_meeting.scene.json",
+  "grupo": 1719,
+  "prioridade": "1",
+  "familia": "c298031e3526",
+  "opcao_en": "Song contacted me..",
+  "opcao_pt": "A Song falou comigo…",
+  "guarda_en": "Still waiting on that.",
+  "guarda_pt": "Ainda tô esperando.",
+  "string_opcao": "3222896400945664000",
+  "string_guarda": "3222884541098119172",
+  "fatos": [
+   "holo_reed_calls_v_end_activate",
+   "holo_reed_calls_v_end_done"
+  ],
+  "leitor": "q302_08_call.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_12_johnny.scene.json",
+  "grupo": 884,
+  "prioridade": "1",
+  "familia": "cd9e5f99c11e",
+  "opcao_en": "You always run when things get complicated.",
+  "opcao_pt": "Você sempre foge quando a situação complica.",
+  "guarda_en": "Demons from the past?",
+  "guarda_pt": "Demônios do passado?",
+  "string_opcao": "3363324541261770752",
+  "string_guarda": "3363325775142121472",
+  "fatos": [
+   "q305_johnny_scene_active"
+  ],
+  "leitor": "mq000.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_02_linas_mansion.scene.json",
+  "grupo": 102,
+  "prioridade": "1",
+  "familia": "7947f5911bab",
+  "opcao_en": "Found them like this.",
+  "opcao_pt": "Eles já tavam assim quando cheguei.",
+  "guarda_en": "Things got a little out of hand.",
+  "guarda_pt": "A situação saiu do controle.",
+  "string_opcao": "3236335897181917184",
+  "string_guarda": "3236333470676389892",
+  "fatos": [
+   "mq303_lina_wants_cash"
+  ],
+  "leitor": "mq303_messages.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_02_linas_mansion.scene.json",
+  "grupo": 214,
+  "prioridade": "1",
+  "familia": "17b9cbc55cf4",
+  "opcao_en": "Does Lina Malina live here?",
+  "opcao_pt": "A Lina Malina mora aqui?",
+  "guarda_en": "I'm from the studio. Your shoot's been canceled.",
+  "guarda_pt": "Eu sou do estúdio. A sua gravação foi cancelada.",
+  "string_opcao": "3237587013588717572",
+  "string_guarda": "3237617879572516864",
+  "fatos": [
+   "mq303_combat_started",
+   "mq303_gangers_left_actors",
+   "mq303_gangers_left_sk"
+  ],
+  "leitor": "mq303_consequences.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
+  "grupo": 1891,
+  "prioridade": "2",
+  "familia": "cd8458695858",
+  "opcao_en": "Detes – walk me through 'em?",
+  "opcao_pt": "Pode me contar os detalhes?",
+  "guarda_en": "You folks do the prep, set up the baddest-ass trap you can.",
+  "guarda_pt": "Vocês cuidam da preparação. Façam as melhores armadilhas que conseguirem.",
+  "string_opcao": "3120385768799232000",
+  "string_guarda": "3120384742218162180",
+  "fatos": [
+   "q305_mines_alt_placement",
+   "q305_mines_alt_placement",
+   "q305_mines_option_chosen",
+   "q305_mines_option_chosen",
+   "q305_turrets_alt_placement",
+   "q305_turrets_alt_placement"
+  ],
+  "leitor": "q305_03_ambush.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_02_terminal_recon.scene.json",
+  "grupo": 683,
+  "prioridade": "2",
+  "familia": "8d8d49745cd7",
+  "opcao_en": "\"Please present your ticket...\"",
+  "opcao_pt": "“Apresente a sua passagem…”?",
+  "guarda_en": "OK, you're full of shit. Wanna talk to your supervisor.",
+  "guarda_pt": "Tá de sacanagem. Quero falar com seu supervisor.",
+  "string_opcao": "3231998258797707280",
+  "string_guarda": "3231998258797707264",
+  "fatos": [
+   "q306_attention_points"
+  ],
+  "leitor": "q306_02_espionage.questphase.json"
+ },
+ {
+  "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_03_jago.scene.json",
+  "grupo": 38,
+  "prioridade": "2",
+  "familia": "bb4ae69159d8",
+  "opcao_en": "I am tired of talking.",
+  "opcao_pt": "Já cansei de conversar.",
+  "guarda_en": "Quickly.",
+  "guarda_pt": "Então vai, rápido.",
+  "string_opcao": "3236059568582987776",
+  "string_guarda": "3236058872513073156",
+  "fatos": [
+   "mq304_killed_bodguard"
+  ],
+  "leitor": "mq304_jago.questphase.json"
+ }
+]
