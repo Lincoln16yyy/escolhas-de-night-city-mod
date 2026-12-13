@@ -25,7 +25,7 @@ Escolha de história nas bifurcações mapeadas.
 | Paid in Full | Conferir a recomendação ao quitar a dívida e a abertura da loja depois do pagamento. |
 | Ghost Town | Conferir as variantes de aceitar o desvio. |
 | Nocturne Op55N1 | Conferir as três rotas e os ícones do Secret Ending Dialogue Highlighter com ambos os mods ativos. |
-| Chippin' In | Conferir a pista do carro ao poupar Grayson e os ícones do final secreto na conversa posterior. |
+| Chippin' In | Conferir a dica no túmulo: recusar a segunda chance nos menus 605/624 fecha Blistering Love, O Sol e o final secreto; e a pista do carro ao poupar Grayson. |
 | Where Is My Mind? | Conferir o par de escolhas do contrato. |
 | Changes | Conferir o objetivo no poço nas perspectivas de V e Johnny. Verificar as variantes da ponte. |
 | For Whom the Bell Tolls / Knockin' on Heaven's Door | Conferir o lembrete do fuzil na preparação e da pá na selva. |
@@ -625,7 +625,7 @@ O lote de respostas selecionáveis acrescenta as duas formas de aceitar a oferta
 | The Killing Moon | A mensagem de Songbird encaminha ao encontro. O acordo que determina o desfecho acontece mais tarde e já tem destaque. |
 | You Know My Name | A mensagem de Songbird fornece instruções. Resgatar os ganhos e conversar com Lizzy são decisões na festa e já têm dicas. |
 | Addicted to Chaos | A mensagem transmite o código da porta. A disponibilidade do esconderijo depende do desfecho do contrato anterior. |
-| Blistering Love | A mensagem de Rogue indica o horário do encontro. O acesso vem da decisão em Chippin' In. |
+| Blistering Love | A mensagem de Rogue indica o horário do encontro. O acesso vem da decisão em Chippin' In, agora avisada no túmulo. |
 | Epistrophy: North Oak | A mensagem de rescisão comunica o dano excessivo ao carro. O rastreador já sinaliza como preservar o veículo. |
 | Human Nature | As mensagens indicam o retorno do carro e a visita à sede de Delamain. |
 | No Easy Way Out | A mensagem de Fred inicia o contato; as de Aaron e Fred refletem o resultado da decisão no confronto. |

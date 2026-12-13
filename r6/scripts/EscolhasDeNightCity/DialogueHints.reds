@@ -400,6 +400,29 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Chippin' In: refusing Johnny's second chance sends you to Kerry and
+    // permanently closes Blistering Love, The Sun and the secret ending.
+    case "Too late. This was your second chance.":
+      if HasChoice(choices, "What do you want from me?") {
+        return "  ·  Refusing permanently closes the Rogue route and the secret ending.";
+      }
+      break;
+    case "Tarde demais. Essa foi a sua segunda chance.":
+      if HasChoice(choices, "O que você quer de mim?") {
+        return "  ·  Recusar fecha permanentemente a rota da Rogue e o final secreto.";
+      }
+      break;
+    case "It's not hate… Just had enough of you.":
+      if HasChoice(choices, "OK. But as second chances go, this is your last.") {
+        return "  ·  Refusing permanently closes the Rogue route and the secret ending.";
+      }
+      break;
+    case "Não é ódio... Eu só cansei de você.":
+      if HasChoice(choices, "Tá, mas essa vai ser a sua última segunda chance.") {
+        return "  ·  Recusar fecha permanentemente a rota da Rogue e o final secreto.";
+      }
+      break;
+
     // No Easy Way Out: the opening bout has a fixed winner.
     case "[Pay] Fine. Bettin' on Aaron.":
       if HasChoice(choices, "[Pay] My money's on Will.") {

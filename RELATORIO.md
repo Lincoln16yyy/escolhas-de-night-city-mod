@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **71**.
+Grupos com nova dica automática: **73**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1992**.
+Grupos em `pendentes.csv`: **1990**.
 Grupos com veredito de missão (sem prioridade): **1490**.
-Conferência: **2373 = 71 + 310 + 1992** (fecha).
+Conferência: **2373 = 73 + 310 + 1990** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1490** (`revisado_por_missao`).
-- Prioridade 1: **138**; 2: **57**; 3: **307**; revisado_por_missao: **1490**.
+- Prioridade 1: **137**; 2: **57**; 3: **306**; revisado_por_missao: **1490**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -341,7 +341,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **1992** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **1990** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 502 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 500 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -933,3 +933,11 @@ Reprodução:
 python3 tools/audit_descartado.py <relatório> ../cyberpunk_choice_groups.json cyberpunk_quests_choices_db.json
 python3 tools/render_status.py estado.json README.md RELATORIO.md FILA-DE-COBERTURA.md ISSUE-ACOMPANHAMENTO.md INVENTARIO.md
 ```
+
+## Túmulo do Johnny: rota da Rogue e final secreto
+
+A conversa no túmulo de Chippin' In (`sq031_05_grave`) decide se a rota da Rogue continua. Os menus 605 e 624 têm uma opção de recusa e uma de continuar; a recusa encerra a cena sem gravar `sq032_johnny_friend`, e é esse fato que libera o ramo "Let's hear this plan." → "[Attack Arasaka Tower]" no rooftop de `q115_02b_ripperdoc_roof`.
+
+Na prática, recusar a segunda chance de Johnny manda V para Kerry: Blistering Love não aparece, e os finais O Sol (com a Rogue) e o final secreto ficam fechados de forma permanente. As dicas novas avisam disso em PT-BR e EN, com guarda na opção de continuar do mesmo menu ("What do you want from me?" / "O que você quer de mim?" e "OK. But as second chances go, this is your last." / "Tá, mas essa vai ser a sua última segunda chance.").
+
+Os grupos 605 e 624 saíram de `pendentes.csv` e entraram em `automaticas.json`; as famílias `bd1cc738d25f` e `b67497d98da3` passaram para `dica_nova`. O grupo 676, que dividia a assinatura com 605, foi separado da família porque as duas opções convergem e ele segue na fila como continuação sem ação diferenciada. A conferência fica em 2373 = 73 + 310 + 1990, com a fila em prioridade 137/57/306.
