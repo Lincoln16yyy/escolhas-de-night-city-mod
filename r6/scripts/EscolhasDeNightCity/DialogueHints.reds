@@ -1253,50 +1253,14 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       break;
 
     // fato lido (manual)
-    case "[Stand] They already checked me at the entrance.":
-      if HasChoice(choices, "[Draw weapon] Fuck this.") {
-        return "Standing firm ends the check peacefully; drawing your weapon instead forces the violent way out.";
+    case "Evelyn needed help, you raped her.":
+      if HasChoice(choices, "Evelyn's dead.") {
+        return "Saying this starts the dollhouse fight at once; the other line keeps the talk going and skips that fight.";
       }
       break;
-    case "[Levantar-se.] Eles já me conferiram na entrada.":
-      if HasChoice(choices, "[Sacar arma.] Que se foda.") {
-        return "Ficar firme encerra a revista em paz; sacar a arma força a saída violenta.";
-      }
-      break;
-
-    // fato lido (manual)
-    case "Abandoned building on Elizabeth Kress.":
-      if HasChoice(choices, "Not gonna like this…") {
-        return "This address sends you on foot without Reed (keys secured, ambush ahead); the other answer keeps you riding with him.";
-      }
-      break;
-    case "Prédio abandonado na Elizabeth Kress.":
-      if HasChoice(choices, "Você não vai gostar disso…") {
-        return "Este endereço manda você a pé sem Reed (chaves garantidas, emboscada adiante); a outra resposta mantém você de carona com ele.";
-      }
-      break;
-
-    // fato lido (manual)
-    case "Bes Isis – mean anything to you?":
-      if HasChoice(choices, "You in charge around here?") {
-        return "This line opens the peaceful path with Patricia; the other line leads to the combat path.";
-      }
-      break;
-    case "Bes Isis — significa algo pra você?":
-      if HasChoice(choices, "Você que manda por aqui?") {
-        return "Esta fala abre o caminho pacífico com Patricia; a outra leva ao caminho de combate.";
-      }
-      break;
-
-    // fato lido (manual)
-    case "[Green Line: Japantown]":
-      if HasChoice(choices, "[Back]") {
-        return "This line opens the new Green Line loop to Japantown, a route the other lines do not add.";
-      }
-      break;
-    case "[Linha Verde: Japantown]":
-      if HasChoice(choices, "[Voltar.]") {
-        return "Esta linha abre o novo circuito da Linha Verde para Japantown, uma rota que as outras linhas não adicionam.";
+    case "A Evelyn precisava de ajuda e você estuprou ela.":
+      if HasChoice(choices, "A Evelyn está morta.") {
+        return "Falar isso começa a luta no dollhouse na hora; a outra fala mantém a conversa e pula essa luta.";
       }
       break;
 

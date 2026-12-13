@@ -2065,50 +2065,11 @@
   },
   {
     "tipo": "cena",
-    "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
-    "grupo": 395,
+    "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json",
+    "grupo": 1020,
     "nivel": 1,
-    "id_opcao": "3194193640257814532",
-    "id_ancora": "3194200597098201088",
-    "idiomas": [
-      "pt-BR",
-      "en-US"
-    ],
-    "testado_em_jogo": false
-  },
-  {
-    "tipo": "cena",
-    "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_06a_ride.scene.json",
-    "grupo": 2166,
-    "nivel": 1,
-    "id_opcao": "3225025070021050368",
-    "id_ancora": "3225025070021050388",
-    "idiomas": [
-      "pt-BR",
-      "en-US"
-    ],
-    "testado_em_jogo": false
-  },
-  {
-    "tipo": "cena",
-    "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_07b_thugs.scene.json",
-    "grupo": 359,
-    "nivel": 1,
-    "id_opcao": "1801620272530022404",
-    "id_ancora": "1801620548330676224",
-    "idiomas": [
-      "pt-BR",
-      "en-US"
-    ],
-    "testado_em_jogo": false
-  },
-  {
-    "tipo": "cena",
-    "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_station_v3.scene.json",
-    "grupo": 3,
-    "nivel": 1,
-    "id_opcao": "4146440676051013632",
-    "id_ancora": "4123227911924764696",
+    "id_opcao": "1915397926510354436",
+    "id_ancora": "1915399215822626816",
     "idiomas": [
       "pt-BR",
       "en-US"

@@ -6901,26 +6901,6 @@
       "tipo": "cena"
     },
     {
-      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json",
-      "grupo": "1020",
-      "hash_do_grafo": "d9576e0c8d0616ca7deee94605466b21c5720d540ebfade7a08628dfa3946129",
-      "linha_fila": {
-        "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json",
-        "familia_id": "",
-        "grupo": "1020",
-        "ids_das_opcoes": "[\"1915397926510354436\", \"1915399215822626816\"]",
-        "motivo": "fato lido: sq026_05a_combat_start_judy, sq026_05a_combat_start_woodman",
-        "prioridade": "revisado_por_missao",
-        "prioridade_original": "1",
-        "resultado_familia": "",
-        "tipo": "cena",
-        "veredito_missao": "Missões de Judy entre Both Sides, Now e Pisces: sem consequência (grafo de cena, Lote 68)"
-      },
-      "motivo": "veredito explícito de missão: Missões de Judy entre Both Sides, Now e Pisces: sem consequência (grafo de cena, Lote 68)",
-      "registrado_em": "2026-12-13T16:31:16+00:00",
-      "tipo": "cena"
-    },
-    {
       "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_07_judys.scene.json",
       "grupo": "1122",
       "hash_do_grafo": "c6697f86181fa5a2cca5ad1f41559f78b46a05cda79804a402009c0b40c452d1",
@@ -23918,6 +23898,86 @@
       },
       "motivo": "revisao manual: fato q304_02b_alex_scene_started lido como Equal 0 em q304_02_briefing junto com trigger de area; sem perda de rota, item, recompensa ou combate",
       "registrado_em": "2026-12-13T17:46:10+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
+      "grupo": "395",
+      "hash_do_grafo": "f6f3f5bff436d4430a1a9a948a2ce1a34278fd7a5acc6eef17f07608f05e3708",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
+        "familia_id": "edd0b09cd2b6",
+        "grupo": "395",
+        "ids_das_opcoes": "[\"3194193640257814532\", \"3194200597098201088\", \"3195648174284931072\"]",
+        "motivo": "fato lido: sts_ep1_13_doors_reset, sts_ep1_13_scan_hand",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita: ramos juntam no mesmo nó seguinte / sem pulo de jogabilidade demonstrável (ambos os caminhos com combate ou mesma rota)",
+      "registrado_em": "2026-12-13T18:11:38+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_06a_ride.scene.json",
+      "grupo": "2166",
+      "hash_do_grafo": "4023010257512337a4ae632700f69d9fc53876c5b54fe3cedf3ff2c12c0a78c6",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_06a_ride.scene.json",
+        "familia_id": "",
+        "grupo": "2166",
+        "ids_das_opcoes": "[\"3225025070021050368\", \"3225025070021050388\"]",
+        "motivo": "fato lido: q302_06a_player_car_secured",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Lucretia My Reflection: sem consequência. Evidência em LOTES-BACKLOG.md, lote 2."
+      },
+      "motivo": "revisão estrita: ramos juntam no mesmo nó seguinte / sem pulo de jogabilidade demonstrável (ambos os caminhos com combate ou mesma rota)",
+      "registrado_em": "2026-12-13T18:11:38+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_07b_thugs.scene.json",
+      "grupo": "359",
+      "hash_do_grafo": "513c8df910bb83d41649db649648c96ccb58fec2d1ac1e62d518d18c5bd9e10d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_07b_thugs.scene.json",
+        "familia_id": "",
+        "grupo": "359",
+        "ids_das_opcoes": "[\"1801620272530022404\", \"1801620548330676224\"]",
+        "motivo": "fato lido: air_traffic_off, sq011_nancy_pulitzer, sq011_patricia_combat_path (+4)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest): sem consequência (Lote 188, família 9b14245cf9f8)"
+      },
+      "motivo": "revisão estrita: ramos juntam no mesmo nó seguinte / sem pulo de jogabilidade demonstrável (ambos os caminhos com combate ou mesma rota)",
+      "registrado_em": "2026-12-13T18:11:38+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_station_v3.scene.json",
+      "grupo": "3",
+      "hash_do_grafo": "a9e5f923044ba55a7629ea119677eebeb2e08211c0bb7ac0c982f982d0b6ca9d",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_station_v3.scene.json",
+        "familia_id": "",
+        "grupo": "3",
+        "ids_das_opcoes": "[\"4123227911874433036\", \"4123227911891210248\", \"4123227911891210264\", \"4123227911891210280\", \"4123227911907987456\", \"4123227911907987472\", \"4123227911907987488\", \"4146440676051013632\", \"4123227911907987504\", \"4123227911924764680\", \"4123227911924764696\"]",
+        "motivo": "fato lido: ue_metro_enable_line_section_ui, ue_metro_track_reverse, ue_metro_track_selected",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: revisado_por_missao (Lote 226, família 22aff06971df)"
+      },
+      "motivo": "revisão estrita: ramos juntam no mesmo nó seguinte / sem pulo de jogabilidade demonstrável (ambos os caminhos com combate ou mesma rota)",
+      "registrado_em": "2026-12-13T18:11:39+00:00",
       "tipo": "cena"
     }
   ],
