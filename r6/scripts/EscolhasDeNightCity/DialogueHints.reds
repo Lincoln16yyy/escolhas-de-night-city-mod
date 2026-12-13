@@ -427,6 +427,19 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Nancy's story at the Totentanz: taking her files sets sq011_nancy_pulitzer,
+    // which the follow-up phase reads. Leaving now skips both.
+    case "[Step away] Let's leave, then. With a bang.":
+      if HasChoice(choices, "I'll get the data out, you distract 'em.") {
+        return "  ·  Leaving now skips Nancy's data and her follow-up.";
+      }
+      break;
+    case "[Afastar-se.] Então vamos embora. Com um estouro.":
+      if HasChoice(choices, "Eu tiro os dados, você distrai eles.") {
+        return "  ·  Sair agora perde os dados da Nancy e a continuação dela.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

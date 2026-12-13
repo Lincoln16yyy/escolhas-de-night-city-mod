@@ -1165,5 +1165,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_07a_royce.scene.json",
+    "grupo": 427,
+    "nivel": 1,
+    "id_opcao": "1546147467442741248",
+    "id_ancora": "1546146895910100996",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
