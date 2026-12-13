@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **81**.
+Grupos com nova dica automática: **82**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1982**.
+Grupos em `pendentes.csv`: **1981**.
 Grupos com veredito de missão (sem prioridade): **1490**.
-Conferência: **2373 = 81 + 310 + 1982** (fecha).
+Conferência: **2373 = 82 + 310 + 1981** (fecha).
 <!-- estado:fim -->
 
 A fase atual acrescentou duas dicas novas: o preço do romance com a Panam em
