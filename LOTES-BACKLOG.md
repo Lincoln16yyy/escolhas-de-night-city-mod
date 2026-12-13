@@ -2708,7 +2708,7 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | Família | Grupos | Veredito | Evidência |
 | --- | ---: | --- | --- |
 | 24f7546d3f2f | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 369 → 395, 913. Nós: sts_ep1_13_v_auction.scene.json #369. |
-| 256250f1e0a9 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 282 → 1125. Nós: sq024_05_big_race.scene.json #282. |
+| 256250f1e0a9 | 1 | dica_nova | #282: “We’ll take mine” seleciona o carro chamado por V para a corrida final; “Beast” usa o carro da Claire. |
 | 2583fa5ab79d | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 7 → 13, 88. Nós: mq014_05_third.scene.json #7. |
 | 25956f6b9ed3 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 3646 → 752. Nós: q303_03_voodoo_boys.scene.json #3646. |
 | 25ed37472881 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 178 → 172, 178, 621. Nós: q110_08b_truck.scene.json #178. |
@@ -3337,7 +3337,7 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | c8b3cb407ff1 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 942: cena:2, cena:82, menu:942. Nós: q110_09c_confrontation.scene.json #942. |
 | c9aa8f436d5b | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1104: cena:2161, cena:2450, cena:4285, cena:4290, cena:744, menu:3668. Nós: sq027_04_preparations_panam.scene.json #1104. |
 | ca6bdb54f36e | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 5: cena:2, menu:5. Nós: sq017_17_pachinko.scene.json #5. |
-| cab39b78e640 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 411: cena:1112, menu:670. Nós: sq024_02_santo_domingo_race.scene.json #411. |
+| cab39b78e640 | 1 | dica_nova | #411: “We’ll use mine” seleciona o carro chamado por V para a corrida de Santo Domingo; “Beast” usa o carro da Claire. |
 
 ## Lote 143 — famílias de consequência
 
@@ -3496,7 +3496,7 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | ef4f009b3790 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 130: cena:155, cena:156, cena:157, cena:161, cena:222. Nós: q304_09c_songbird_escape_combat.scene.json #130. |
 | ef6c33e4396f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 121: cena:30, cena:601, menu:135. Nós: sq012_00_phonecalls.scene.json #121. |
 | ef8f09b435f2 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1211: cena:16, menu:605, menu:812. Nós: sq017_06_capitan_caliente.scene.json #1211. |
-| efc31a1f1afe | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 367: cena:2378, cena:2476, cena:4345, cena:5076, cena:749, cena:820, cena:828 e outros. Nós: q105_03c_dollhouse_woodman.scene.json #367. |
+| efc31a1f1afe | 1 | dica_nova | #367: “Name and address” aciona o fato de confronto com Woodman; a dica avisa que inicia uma briga. |
 | f009a0731df3 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 15: cena:2, menu:84. Nós: sts_wat_lch_03_ricky_wu.scene.json #15. |
 | f088251e7bf7 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1075: cena:782. Nós: q301_01_border.scene.json #1075. |
 | f0b2079dc350 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 2349: cena:3119, cena:3253, cena:3263, cena:4256, menu:1073, menu:1075, menu:1185 e outros. Nós: q306_10_finale.scene.json #2349. |
@@ -4480,7 +4480,7 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | --- | ---: | --- | --- |
 | d1cbefb5ba01 | 1 | sem consequência | As respostas levam a 26 ou 33. As escritas diferenciais controlam a conversa e o telefone na cena. Os caminhos completos compartilham as ações de missão. Nós: sq023_11_01a_after_chase.scene.json #30. |
 | d71f267face0 | 1 | sem consequência | A pergunta retorna a 103. A alternativa que passa por 132 preserva as mesmas ações de missão e a saída 15. Nós: sq006_07a_final_choice.scene.json #103. |
-| efc31a1f1afe | 1 | aguardando | Uma opção chega diretamente às ações do confronto. Outra passa por 1178, e uma terceira retorna ao menu. Embora as ações alcançáveis coincidam, falta provar que as respostas preservam as mesmas rotas pacíficas em cada estado. Nós: q105_03c_dollhouse_woodman.scene.json #367. |
+| efc31a1f1afe | 1 | dica_nova | #367: “Name and address” aciona o fato de confronto com Woodman; a dica avisa que inicia uma briga. |
 | 0088152bc216 | 1 | sem consequência | O fato diferencial seleciona a variante de conversa no nó 409. As opções por 389 e 391 convergem na mesma continuação 322. Nós: nix_default.scene.json #387. |
 | 2a0c0d891899 | 1 | sem consequência | As falas em 104 escolhem tópicos da sessão de tarô. Os caminhos completos preservam as ações da sessão e as saídas 819 e 3326. Nós: misty_default.scene.json #104. |
 | d06fc033f3fc | 2 | aguardando | As opções alcançam os mesmos nós no recorte completo, mas os menus 1192 e 1221 aplicam condições distintas de entrada. Falta comparar quais rotas ficam disponíveis com essas condições. Nós: q105_03a_dollhouse_manager.scene.json #1192, q105_03a_dollhouse_manager.scene.json #1221. |
@@ -4494,7 +4494,7 @@ Família bf0abbc39c9f, Unfinished Sympathy, nó 618. O ID 3556541737126502400 re
 | Família | Grupos | Veredito | Evidência |
 | --- | ---: | --- | --- |
 | 92bbeadbf359 | 1 | sem consequência | Os tópicos passam por 1030, 1075 ou retornam a 1032. As continuações compartilham as mesmas ações até 1119. Nós: sts_ep1_13_fiona.scene.json #1032. |
-| efc31a1f1afe | 1 | aguardando | Há convergência no inventário de ações, mas o caminho direto pode escrever o fato de confronto com Woodman e a alternativa chega primeiro a 1178. Falta comparar a execução em estados concretos. Nós: q105_03c_dollhouse_woodman.scene.json #367. |
+| efc31a1f1afe | 1 | dica_nova | #367: “Name and address” aciona o fato de confronto com Woodman; a dica avisa que inicia uma briga. |
 | f861be3b99af | 1 | aguardando | Só uma resposta escreve o fato da demonstração no nó 174. A fase do cruzeiro também referencia o fato. Falta rastrear a leitura para verificar a repercussão posterior. Nós: sq028_04_destructive_tendencies.scene.json #19. |
 | 8e24a4e0e5d9 | 2 | sem consequência | As respostas de avanço de 684 compartilham a ação de ligação 1769. Os tópicos retornam ao próprio menu, e o avanço de 891 segue a 1663. Os caminhos completos preservam a saída 6. Nós: q001_03a_jackie_dex_intro.scene.json #684, q001_03a_jackie_dex_intro.scene.json #891. |
 | d06fc033f3fc | 2 | aguardando | Os dois menus compartilham a saída 2 ao considerar todas as ramificações. A leitura de condições antes de 587 difere. Falta verificar os estados de entrada para separar os caminhos efetivamente acessíveis. Nós: q105_03a_dollhouse_manager.scene.json #1192, q105_03a_dollhouse_manager.scene.json #1221. |

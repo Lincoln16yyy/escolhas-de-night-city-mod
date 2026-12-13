@@ -1698,5 +1698,44 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+    "grupo": 367,
+    "nivel": 1,
+    "id_opcao": "1505444361715474436",
+    "id_ancora": "1505444735025307648",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_02_santo_domingo_race.scene.json",
+    "grupo": 411,
+    "nivel": 1,
+    "id_opcao": "1832895208989138948",
+    "id_ancora": "1832895308293480448",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_05_big_race.scene.json",
+    "grupo": 282,
+    "nivel": 1,
+    "id_opcao": "1834162228737089536",
+    "id_ancora": "1834162479187369984",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

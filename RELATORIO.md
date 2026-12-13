@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **121**.
+Grupos com nova dica automática: **124**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1942**.
+Grupos em `pendentes.csv`: **1939**.
 Grupos com veredito de missão (sem prioridade): **1490**.
-Conferência: **2373 = 121 + 310 + 1942** (fecha).
+Conferência: **2373 = 124 + 310 + 1939** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1490** (`revisado_por_missao`).
-- Prioridade 1: **103**; 2: **53**; 3: **301**; revisado_por_missao: **1485**.
+- Prioridade 1: **100**; 2: **53**; 3: **301**; revisado_por_missao: **1485**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -341,7 +341,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **1942** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **1939** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 452 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 449 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -993,3 +993,8 @@ No grupo 454 de `q105_03c_dollhouse_woodman`, dizer que está procurando Evelyn 
 ## The Killing Moon: desafiar Reed no espaçoporto
 
 No grupo 1075 de `q306_10_finale`, responder “That an order?” escala o impasse com Reed. O grafo inclui ações de arma direcionadas a Reed, e há risco de Reed atirar em V se o confronto prosseguir. A dica descreve esse risco sem afirmar que a fala sozinha determina a morte. O grupo saiu da fila, separado da família de #284. A conferência fica em 2373 = 121 + 310 + 1942, com a fila em prioridade 103/53/301/1485. A tela do jogo não foi conferida.
+
+
+## Woodman e corridas da Claire — lote otimizado
+
+No grupo 367 de `q105_03c_dollhouse_woodman`, exigir “Name and address” grava `q105_woodman_fight_engaged` e inicia o confronto; a dica avisa a briga. Nos grupos 411 de `sq024_02_santo_domingo_race` e 282 de `sq024_05_big_race`, escolher o próprio carro define o veículo de V para as corridas de Santo Domingo e final; optar pela Beast usa o carro de Claire. Os três grupos saíram da fila e as famílias foram isoladas para estes nós. A conferência fica em 2373 = 124 + 310 + 1939, com a fila em prioridade 100/53/301/1485. A tela do jogo não foi conferida.

@@ -904,6 +904,42 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Name and address.":
+      if HasChoice(choices, "Why'd you do that?") {
+        return "  ·  Starts a fight with Woodman.";
+      }
+      break;
+    case "Nome e endereço.":
+      if HasChoice(choices, "Por que você faria isso?") {
+        return "  ·  Começa uma briga com o Woodman.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "We'll use mine.":
+      if HasChoice(choices, "Let's take Beast.") {
+        return "  ·  Uses V’s car for the Santo Domingo race.";
+      }
+      break;
+    case "Eu dirijo o meu.":
+      if HasChoice(choices, "Traz a Fera.") {
+        return "  ·  Usa o carro de V na corrida de Santo Domingo.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "We'll take mine.":
+      if HasChoice(choices, "Beast it is.") {
+        return "  ·  Uses V’s car for the final race.";
+      }
+      break;
+    case "Vamos no meu.":
+      if HasChoice(choices, "Vamos na Fera.") {
+        return "  ·  Usa o carro de V na corrida final.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
