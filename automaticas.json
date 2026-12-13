@@ -1464,5 +1464,31 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/minor_quests/mq028/scenes/mq028_02_park.scene.json",
+    "grupo": 1180,
+    "nivel": 1,
+    "id_opcao": "1915463148159279104",
+    "id_ancora": "1975313822573043712",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_02_nighthawks.scene.json",
+    "grupo": 6372,
+    "nivel": 1,
+    "id_opcao": "3002990520620195844",
+    "id_ancora": "3231968453771530240",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

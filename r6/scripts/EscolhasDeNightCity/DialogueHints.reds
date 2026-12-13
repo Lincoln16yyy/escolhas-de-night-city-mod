@@ -706,6 +706,30 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido: mq028_wrong_target
+    case "I killed your stalker.":
+      if HasChoice(choices, "[Say nothing]") {
+        return "  ·  Marks the kill as the wrong target";
+      }
+      break;
+    case "Eu matei seu perseguidor.":
+      if HasChoice(choices, "[Ficar em silêncio.]") {
+        return "  ·  Marca que você matou a pessoa errada";
+      }
+      break;
+
+    // fato lido: q303_02_v_disarmed_alex
+    case "[Disarm Alex]":
+      if HasChoice(choices, "[Show coin] We're workin' for Myers.") {
+        return "  ·  Changes Alex's messages later";
+      }
+      break;
+    case "[Desarmar a Alex.]":
+      if HasChoice(choices, "[Mostrar a moeda.] A gente trabalha pra Myers.") {
+        return "  ·  Muda as mensagens da Alex depois";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
