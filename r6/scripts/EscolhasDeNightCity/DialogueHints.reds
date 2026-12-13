@@ -414,6 +414,19 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Brendan: the threat makes the front desk clerk hostile. The bribe costs
+    // eddies, and "Brendan is special." also gets you in for free.
+    case "Let me in or regret it.":
+      if HasChoice(choices, "[Bribe] Make an exception for me?") {
+        return "  ·  The clerk turns hostile. Bribing him or naming Brendan gets you in.";
+      }
+      break;
+    case "Me deixa eu entrar ou vai se arrepender.":
+      if HasChoice(choices, "[Subornar.] Que tal abrir uma exceção?") {
+        return "  ·  O porteiro fica hostil. Subornar ou falar do Brendan abre a entrada.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

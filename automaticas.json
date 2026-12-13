@@ -1152,5 +1152,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/minor_quests/mq037/scenes/mq037_01_brendan_scenes.scene.json",
+    "grupo": 602,
+    "nivel": 1,
+    "id_opcao": "1984992282615361540",
+    "id_ancora": "1984993288979886080",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
