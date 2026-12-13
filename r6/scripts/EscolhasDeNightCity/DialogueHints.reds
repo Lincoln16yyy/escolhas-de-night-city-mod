@@ -610,6 +610,66 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "[Call] River.":
+      if HasChoice(choices, "Goodbyes – not my style.") {
+        return "  ·  Your romance appears in the ending";
+      }
+      break;
+    case "[Ligar.] River.":
+      if HasChoice(choices, "Adeus não é minha praia.") {
+        return "  ·  Seu romance aparece no final";
+      }
+      break;
+
+    // fato lido (manual)
+    case "[Call] Kerry.":
+      if HasChoice(choices, "Goodbyes – not my style.") {
+        return "  ·  Your romance appears in the ending";
+      }
+      break;
+    case "[Ligar.] Kerry.":
+      if HasChoice(choices, "Adeus não é minha praia.") {
+        return "  ·  Seu romance aparece no final";
+      }
+      break;
+
+    // fato lido (manual)
+    case "[Call] Judy.":
+      if HasChoice(choices, "Goodbyes – not my style.") {
+        return "  ·  Your romance appears in the ending";
+      }
+      break;
+    case "[Ligar.] Judy.":
+      if HasChoice(choices, "Adeus não é minha praia.") {
+        return "  ·  Seu romance aparece no final";
+      }
+      break;
+
+    // fato lido (manual)
+    case "[Call] Panam.":
+      if HasChoice(choices, "Goodbyes – not my style.") {
+        return "  ·  Your romance appears in the ending";
+      }
+      break;
+    case "[Ligar.] Panam.":
+      if HasChoice(choices, "Adeus não é minha praia.") {
+        return "  ·  Seu romance aparece no final";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Sure, I get it.":
+      if HasChoice(choices, "Not too early for 'runner retirement?") {
+        return "  ·  Turns Chang down for the job";
+      }
+      break;
+    case "Tudo bem, eu entendo.":
+      if HasChoice(choices, "Não é cedo demais pra se aposentar como trilha-rede?") {
+        return "  ·  Dispensa o Chang para o serviço";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

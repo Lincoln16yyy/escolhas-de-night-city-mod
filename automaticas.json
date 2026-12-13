@@ -1360,5 +1360,70 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+    "grupo": 201,
+    "nivel": 1,
+    "id_opcao": "1756119732040245248",
+    "id_ancora": "1793868418748649472",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+    "grupo": 201,
+    "nivel": 1,
+    "id_opcao": "1793866784782028800",
+    "id_ancora": "1793868418748649472",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+    "grupo": 201,
+    "nivel": 1,
+    "id_opcao": "1793866902893629440",
+    "id_ancora": "1793868418748649472",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+    "grupo": 201,
+    "nivel": 1,
+    "id_opcao": "1756119732057022480",
+    "id_ancora": "1793868418748649472",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_01_holocalls_to_netrunner.scene.json",
+    "grupo": 1420,
+    "nivel": 1,
+    "id_opcao": "3103023789224857600",
+    "id_ancora": "3103022874782699524",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

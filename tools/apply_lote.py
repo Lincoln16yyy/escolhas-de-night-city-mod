@@ -89,7 +89,7 @@ def apply(args):
         open(fpath, "w", encoding="utf-8").writelines(lines)
 
     estado = json.load(open(os.path.join(ROOT, "estado.json")))
-    estado["automaticas"] = len(autos)
+    estado["automaticas"] = len({(a["arquivo"], a["grupo"]) for a in autos})
     estado["pendentes"] = len(keep) - 1
     estado["por_prioridade"] = dict(sorted(
         {k: sum(1 for r in keep[1:] if len(r) > 3 and r[3] == k)
