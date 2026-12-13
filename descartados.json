@@ -23959,6 +23959,666 @@
       "motivo": "revisão estrita: ramos juntam no mesmo nó seguinte / sem pulo de jogabilidade demonstrável (ambos os caminhos com combate ou mesma rota)",
       "registrado_em": "2026-12-13T18:11:39+00:00",
       "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_05a_sex_shop.scene.json",
+      "grupo": "64",
+      "hash_do_grafo": "bfaf4a750dde220690d27d4b6b86a60c13e0d3a5ed7efa5d387a848a56ccc1d8",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_05a_sex_shop.scene.json",
+        "familia_id": "",
+        "grupo": "64",
+        "ids_das_opcoes": "[\"1811431432552828928\", \"1811431432552828944\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: revisado_por_missao. Evidência em LOTES-BACKLOG.md, lote 27."
+      },
+      "motivo": "varredura de sinais: mesmo texto e mesmo efeito do grupo 55 já publicados neste lote; ramo 1 mantém a conversa e remove a restrição de armas do mesmo modo que o grupo 55",
+      "registrado_em": "2026-12-13T18:24:45+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_stations_v2.scene.json",
+      "grupo": "16",
+      "hash_do_grafo": "51a46143fdb8aa31ae4bdc705fceb3c002887939c3889b3b4191a3d76e4f0cea",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_stations_v2.scene.json",
+        "familia_id": "",
+        "grupo": "16",
+        "ids_das_opcoes": "[\"4114427067611762692\", \"4114430477564137472\", \"4114431156974276608\", \"4114433203727519744\", \"4114433581097439232\", \"4114433898136489984\", \"4114434162226647040\", \"4114435236673114112\", \"4114435557117939712\", \"4114454045509308416\"]",
+        "motivo": "fato lido: ue_metro_track_reverse, ue_metro_track_selected",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: revisado_por_missao (Lote 226, família 56508300ea49)"
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r9]",
+      "registrado_em": "2026-12-13T18:24:54+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_04/scenes/sts_cct_dtn_04_target_elimination.scene.json",
+      "grupo": "27",
+      "hash_do_grafo": "ab5031a3abdebf5e6d9060d823dab022e7c0d2326e52c86c726eece6f9ca4903",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_04/scenes/sts_cct_dtn_04_target_elimination.scene.json",
+        "familia_id": "0e5aac61e17b",
+        "grupo": "27",
+        "ids_das_opcoes": "[\"1409723906617798656\", \"1409724778462605312\"]",
+        "motivo": "fato lido: sts_cct_dtn_04_koch_run_away, sts_cct_dtn_04_koch_run_off",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r1]",
+      "registrado_em": "2026-12-13T18:24:54+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/sts_wat_kab_08_food_courier.scene.json",
+      "grupo": "10",
+      "hash_do_grafo": "66861a0f065e313e1eccbbccbe225017932dec1e8450da68b8525e975633166a",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/sts_wat_kab_08_food_courier.scene.json",
+        "familia_id": "",
+        "grupo": "10",
+        "ids_das_opcoes": "[\"1142002049366859776\", \"1147471498068860928\", \"1142005569428103168\"]",
+        "motivo": "fato lido: sts_wat_kab_08_npc_persuaded",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Woman of La Mancha: revisado_por_missao. Evidência em LOTES-BACKLOG.md, lote 15."
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r2]",
+      "registrado_em": "2026-12-13T18:24:54+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/little_china/wat_lch_gunsmith_01/wat_lch_gunsmith_01.scene.json",
+      "grupo": "177",
+      "hash_do_grafo": "43d0fd5dde64e9c20b271f73f19c5cb9cb860a174f8251d0b4502ced4f56d846",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/little_china/wat_lch_gunsmith_01/wat_lch_gunsmith_01.scene.json",
+        "familia_id": "aaa5d1965b5f",
+        "grupo": "177",
+        "ids_das_opcoes": "[\"1744352629651304452\", \"1744363878506196992\"]",
+        "motivo": "item; fato lido: q001_wilson_shop_tutorial_seen",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:55+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_01_plan.scene.json",
+      "grupo": "3224",
+      "hash_do_grafo": "aff201820ca0ddccba05a213df44c06664e2a2f436f87645d8db9512c904a926",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_01_plan.scene.json",
+        "familia_id": "",
+        "grupo": "3224",
+        "ids_das_opcoes": "[\"1866390322153402368\", \"1866384261048578052\"]",
+        "motivo": "fato lido: q005_tele_to_delamain",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "The Heist: revisado_por_missao. Evidência em LOTES-BACKLOG.md, lote 3."
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:55+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq025/scenes/sq025_03_reception.scene.json",
+      "grupo": "30",
+      "hash_do_grafo": "d3ec4d11eac15ddbae8e5bc96fbe9711190a4e4cc618d3ad025d76a4dd2aaa6d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq025/scenes/sq025_03_reception.scene.json",
+        "familia_id": "1613f454fd57",
+        "grupo": "30",
+        "ids_das_opcoes": "[\"1724128929710776324\", \"1741387240130650112\"]",
+        "motivo": "fato lido: delamain_briefing_talk",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:55+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_08_plan.scene.json",
+      "grupo": "1128",
+      "hash_do_grafo": "16b657e3b2fb60f54b95f8aaa688164bddf96735869be8fbffc2a627db8558ab",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_08_plan.scene.json",
+        "familia_id": "1cba8da75765",
+        "grupo": "1128",
+        "ids_das_opcoes": "[\"1772237275236646916\", \"1772245040604626944\"]",
+        "motivo": "fato lido: radio_on, sq032_sickness_glitch, sq032_sickness_headache",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:56+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq028/scenes/sq028_05_sex.scene.json",
+      "grupo": "10",
+      "hash_do_grafo": "ab520a2c49260f67092c18886c1f55c428987d0a2310ffb4560ecf1f03420318",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq028/scenes/sq028_05_sex.scene.json",
+        "familia_id": "85a1e0617735",
+        "grupo": "10",
+        "ids_das_opcoes": "[\"1376445104495005696\", \"1376445224183664640\"]",
+        "motivo": "fato lido: sq028_kerry_sex",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "coberta",
+        "tipo": "cena",
+        "veredito_missao": "Boat Drinks: coberta (revisão em lote)"
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r0,pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:56+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_01_dam_meetup.scene.json",
+      "grupo": "37",
+      "hash_do_grafo": "50c638072a4beedeab0739081a73dd1adc6beb356550abda0650fa31bbdad173",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_01_dam_meetup.scene.json",
+        "familia_id": "",
+        "grupo": "37",
+        "ids_das_opcoes": "[\"1392428470733094912\", \"1392493040248012800\"]",
+        "motivo": "fato lido: sq030_refused_dive",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Pyramid Song: revisado_por_missao. Evidência em LOTES-BACKLOG.md, lote 21."
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r0,pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:57+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_11_morning.scene.json",
+      "grupo": "115",
+      "hash_do_grafo": "03a627b67e8861bc06dca9085834b32c857d8a44eb06136a42d125160b2bcd94",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_11_morning.scene.json",
+        "familia_id": "",
+        "grupo": "115",
+        "ids_das_opcoes": "[\"1751658319592800260\", \"1751658742043099136\"]",
+        "motivo": "fato lido: sq030_11_romance",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Pyramid Song: já coberta. Evidência em LOTES-BACKLOG.md, lote 22."
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r0,spawn_exclusive_r1]",
+      "registrado_em": "2026-12-13T18:24:57+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/little_china/wat_lch_gunsmith_01/wat_lch_gunsmith_01.scene.json",
+      "grupo": "145",
+      "hash_do_grafo": "f2dc8417713d5dae6d46e2ad64128f7e2b5794ccefde2179b0d640ad2f01b49a",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/little_china/wat_lch_gunsmith_01/wat_lch_gunsmith_01.scene.json",
+        "familia_id": "e60c9939c9c9",
+        "grupo": "145",
+        "ids_das_opcoes": "[\"1729872039636004868\", \"1729872524833091584\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:57+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_07_mikoshi.scene.json",
+      "grupo": "257",
+      "hash_do_grafo": "0615135c8db2fa69ac2cf8fabde9b8e6198a1654a106ce625910f513233b1c7e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_07_mikoshi.scene.json",
+        "familia_id": "7bb1a4621936",
+        "grupo": "257",
+        "ids_das_opcoes": "[\"1896458874057211908\", \"2008157582990843904\", \"1951816865171709952\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r2]",
+      "registrado_em": "2026-12-13T18:24:58+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq021/scenes/mq021_02_hospital_meeting.scene.json",
+      "grupo": "49",
+      "hash_do_grafo": "1b615ad5f43e817ad907d10a07515285c00e9674086233f9c86c9f04aaba09ec",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq021/scenes/mq021_02_hospital_meeting.scene.json",
+        "familia_id": "",
+        "grupo": "49",
+        "ids_das_opcoes": "[\"1795350143962079236\", \"1795350633705791488\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Fortunate Son: já coberta. Evidência em LOTES-BACKLOG.md, lote 4."
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:58+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/mq040_03_ripperdoc.scene.json",
+      "grupo": "182",
+      "hash_do_grafo": "2530e6a2576234fbc039b7ad5f1a20e6acd81fb3b0b2e1219db523a9bc542634",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq040/scenes/mq040_03_ripperdoc.scene.json",
+        "familia_id": "",
+        "grupo": "182",
+        "ids_das_opcoes": "[\"1914123870533898244\", \"1914124093586984960\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Raymond Chandler Evening: revisado_por_missao. Evidência em LOTES-BACKLOG.md, lote 5."
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:58+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_04_squot.scene.json",
+      "grupo": "3428",
+      "hash_do_grafo": "d8e4dda2e9142160cb8db09d59b82eb9c885b9c878583497491a6fd89378e578",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_04_squot.scene.json",
+        "familia_id": "",
+        "grupo": "3428",
+        "ids_das_opcoes": "[\"3196937565612929024\", \"3201403832327598080\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Lucretia My Reflection: revisado_por_missao. Evidência em LOTES-BACKLOG.md, lote 4."
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [combat_exclusive_r0,spawn_exclusive_r0,pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:59+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_stations.scene.json",
+      "grupo": "254",
+      "hash_do_grafo": "120bce5519d82e961a4cbaeee7f659150256449d4012d95f85680fa593cefef5",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_stations.scene.json",
+        "familia_id": "",
+        "grupo": "254",
+        "ids_das_opcoes": "[\"4104254536237993984\", \"4104255507219369984\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: 3 (Lote 226, família 9c2830c41c23)"
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:59+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_stations.scene.json",
+      "grupo": "278",
+      "hash_do_grafo": "07d949094c0b7f902c220748d14417286b94c0b3b5f4bfdf48f44c4d5f242a33",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_stations.scene.json",
+        "familia_id": "",
+        "grupo": "278",
+        "ids_das_opcoes": "[\"4110376994233929740\", \"4110376994233929756\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: 3 (Lote 226, família 9c2830c41c23)"
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:24:59+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_01/scenes/new_scenes/sts_std_arr_01_cleaner_new.scene.json",
+      "grupo": "10",
+      "hash_do_grafo": "fe0a497ff402f4df875dd147d3a10616d76174e2c1109ef459acca47e33c5b77",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_01/scenes/new_scenes/sts_std_arr_01_cleaner_new.scene.json",
+        "familia_id": "4ec0fa08e5ad",
+        "grupo": "10",
+        "ids_das_opcoes": "[\"1948865531084877824\", \"1948864779146833936\", \"1948865001361059840\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r2]",
+      "registrado_em": "2026-12-13T18:25:00+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_01/scenes/sts_wat_kab_01_tiny_mike_ground_floor.scene.json",
+      "grupo": "285",
+      "hash_do_grafo": "822a1cf08687a092c55acc6c2a44090b9211be27e534e92dbe24801ca0af15ee",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_01/scenes/sts_wat_kab_01_tiny_mike_ground_floor.scene.json",
+        "familia_id": "",
+        "grupo": "285",
+        "ids_das_opcoes": "[\"1511166813151928324\", \"1511167790307319808\", \"1511173868743008256\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Concrete Cage Trap: revisado_por_missao. Evidência em LOTES-BACKLOG.md, lote 15."
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:25:00+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/sts_wat_kab_08_prostitute.scene.json",
+      "grupo": "49",
+      "hash_do_grafo": "872fc2efe4f8cd145c816b978c4c4af3f5cee75171c589e8659fbe4c97890802",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/sts_wat_kab_08_prostitute.scene.json",
+        "familia_id": "15a61ee04121",
+        "grupo": "49",
+        "ids_das_opcoes": "[\"1622867221620822020\", \"1622867429071097856\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r1]",
+      "registrado_em": "2026-12-13T18:25:01+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/q103_10_escape.scene.json",
+      "grupo": "217",
+      "hash_do_grafo": "f4588f417c196465d56f866995e3eda0be2e476e95e3643193fe543d30f56c2d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/q103_10_escape.scene.json",
+        "familia_id": "575f289748e5",
+        "grupo": "217",
+        "ids_das_opcoes": "[\"1722672427949776900\", \"1722673005002121216\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:25:01+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_manager.scene.json",
+      "grupo": "1219",
+      "hash_do_grafo": "675fd499b2b0b6115a101bc3b6969e865635ded3b9b97e8111ea0aad2e2a1b16",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_manager.scene.json",
+        "familia_id": "2104c26a1896",
+        "grupo": "1219",
+        "ids_das_opcoes": "[\"1717397341081763844\", \"1717400643374743552\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:25:01+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06c_finding_studio.scene.json",
+      "grupo": "12",
+      "hash_do_grafo": "49abf566cf30166b520f674cb6eb676d507d2930c749ea643dd39eee4f677d62",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06c_finding_studio.scene.json",
+        "familia_id": "9e82964a3ff5",
+        "grupo": "12",
+        "ids_das_opcoes": "[\"1548705495184818176\", \"1548705495184818192\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r1]",
+      "registrado_em": "2026-12-13T18:25:02+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_00b_hanako.scene.json",
+      "grupo": "2147",
+      "hash_do_grafo": "52690384e547334fd397a0b402606c2b6de71d79c49eb1ca25f016fcce63fed8",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_00b_hanako.scene.json",
+        "familia_id": "f06e2492e54d",
+        "grupo": "2147",
+        "ids_das_opcoes": "[\"2066362249122439172\", \"2066362721484955648\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:25:02+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+      "grupo": "1256",
+      "hash_do_grafo": "0b46d6641d74bf5c244d8f4d19a050436c6ee7e4936fb4ac3007a3aaa8518549",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+        "familia_id": "",
+        "grupo": "1256",
+        "ids_das_opcoes": "[\"2015365315337134080\", \"2012728567754924036\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door: já coberta (Lote 223, família 1bc3f88e9a2a)"
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [failfact_r0:['sq027_failed']]",
+      "registrado_em": "2026-12-13T18:25:02+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq009/scenes/mq009_02_second_meeting.scene.json",
+      "grupo": "27",
+      "hash_do_grafo": "cd77c300cb62fd115c96d4fdcf5501b79f5b592a812c4f655fe817201d19a131",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq009/scenes/mq009_02_second_meeting.scene.json",
+        "familia_id": "0914a13c95a9",
+        "grupo": "27",
+        "ids_das_opcoes": "[\"1810945063964872708\", \"1810945491028905984\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:25:03+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq038/scenes/mq038_01_briefing.scene.json",
+      "grupo": "10",
+      "hash_do_grafo": "6db38b717b9748e077ef72d736565ce6a6920f20866bb8bae9050faf28420d4c",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq038/scenes/mq038_01_briefing.scene.json",
+        "familia_id": "",
+        "grupo": "10",
+        "ids_das_opcoes": "[\"1804130058010255364\", \"1804130418804285440\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Big in Japan: O lembrete de coleta cobre a katana. O capítulo descreve o transporte e a recompensa, sem escolha de diálogo adicional que os altere."
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r1]",
+      "registrado_em": "2026-12-13T18:25:03+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+      "grupo": "2317",
+      "hash_do_grafo": "0cdf987c9468f84b541de370f086b172bbc7b2aa9f5fe49f009d33bb435f74d7",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+        "familia_id": "",
+        "grupo": "2317",
+        "ids_das_opcoes": "[\"4134965987758247944\", \"4140242054198026240\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House: revisado_por_missao. Evidência em LOTES-BACKLOG.md, lote 17."
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r1]",
+      "registrado_em": "2026-12-13T18:25:04+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_08_club_outside.scene.json",
+      "grupo": "1720",
+      "hash_do_grafo": "0c866915b936fe6445a9c057c65b47ca197d1167c9e1a53722e6c17ae3a1705a",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_08_club_outside.scene.json",
+        "familia_id": "e2b76e8a9d2a",
+        "grupo": "1720",
+        "ids_das_opcoes": "[\"1812349760882470916\", \"1812351567419535360\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:25:04+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
+      "grupo": "337",
+      "hash_do_grafo": "2f7a524b9d92c71bd893c582b77dd1e5d66179ce0370d1c44af4de1fbe2709e4",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
+        "familia_id": "5e5cc4bb06a7",
+        "grupo": "337",
+        "ids_das_opcoes": "[\"3192949538925117444\", \"3192998714656489472\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [combat_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:25:04+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_03a_vdb_meeting.scene.json",
+      "grupo": "8",
+      "hash_do_grafo": "9ca3f2e0468080ef7ad856b28575a2c18283918d0e7e913412bdac46693df4a9",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_03a_vdb_meeting.scene.json",
+        "familia_id": "e6a4262f8547",
+        "grupo": "8",
+        "ids_das_opcoes": "[\"3234666391435251712\", \"3234667074234388480\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [pause_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:25:05+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/minor_quests/mq305/scenes/mq305_04_bunker.scene.json",
+      "grupo": "2890",
+      "hash_do_grafo": "665b086de59deb13a6dc7154b390083011dc9e6e92cb733eec99d2b2847b05c5",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/minor_quests/mq305/scenes/mq305_04_bunker.scene.json",
+        "familia_id": "",
+        "grupo": "2890",
+        "ids_das_opcoes": "[\"3388479328236486660\", \"3388485201369382912\", \"3388485364259373056\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "",
+        "tipo": "cena",
+        "veredito_missao": "Shot by Both Sides: revisado_por_missao. Evidência em LOTES-BACKLOG.md, lote 9."
+      },
+      "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r0]",
+      "registrado_em": "2026-12-13T18:25:05+00:00",
+      "tipo": "cena"
     }
   ],
   "version": 1

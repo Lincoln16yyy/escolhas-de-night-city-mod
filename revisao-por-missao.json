@@ -1,37 +1,37 @@
 {
-  "marcados": 295,
+  "marcados": 277,
   "por_veredito": {
-    "coberta": 11,
+    "coberta": 10,
     "decisão do jogador": 18,
     "descartado": 4,
-    "já coberta": 11,
-    "outro veredito": 46,
-    "revisado_por_missao": 189,
+    "já coberta": 8,
+    "outro veredito": 44,
+    "revisado_por_missao": 178,
     "sem consequência": 13,
-    "sem escolha de diálogo": 3
+    "sem escolha de diálogo": 2
   },
   "por_evidencia": {
-    "família": 63,
+    "família": 59,
     "grafo de SMS": 18,
     "grafo de cena": 32,
-    "outro": 178,
+    "outro": 164,
     "referências do grafo": 4
   },
   "prioridade_original": {
-    "1": 185,
-    "2": 78,
-    "3": 451
+    "1": 175,
+    "2": 72,
+    "3": 431
   },
   "por_prioridade": {
-    "1": 76,
-    "2": 51,
-    "3": 292,
-    "revisado_por_missao": 295
+    "1": 72,
+    "2": 48,
+    "3": 281,
+    "revisado_por_missao": 277
   },
   "missoes": [
     {
       "missao": "I Really Want to Stay at Your House",
-      "grupos": 72
+      "grupos": 71
     },
     {
       "missao": "Following the River",
@@ -50,16 +50,16 @@
       "grupos": 11
     },
     {
-      "missao": "Cena sem código de missão",
-      "grupos": 10
-    },
-    {
       "missao": "Rádio Growl",
       "grupos": 10
     },
     {
       "missao": "Heaviest of Hearts",
       "grupos": 8
+    },
+    {
+      "missao": "Cena sem código de missão",
+      "grupos": 7
     },
     {
       "missao": "Desperate Measures",
@@ -94,14 +94,6 @@
       "grupos": 4
     },
     {
-      "missao": "Pyramid Song",
-      "grupos": 4
-    },
-    {
-      "missao": "The Heist",
-      "grupos": 4
-    },
-    {
       "missao": "The Pickup",
       "grupos": 4
     },
@@ -110,19 +102,7 @@
       "grupos": 3
     },
     {
-      "missao": "Big in Japan",
-      "grupos": 3
-    },
-    {
-      "missao": "Boat Drinks",
-      "grupos": 3
-    },
-    {
       "missao": "Breaking News / Gig: Breaking News",
-      "grupos": 3
-    },
-    {
-      "missao": "I Fought the Law",
       "grupos": 3
     },
     {
@@ -130,15 +110,23 @@
       "grupos": 3
     },
     {
-      "missao": "Lucretia My Reflection",
-      "grupos": 3
-    },
-    {
       "missao": "Sinnerman",
       "grupos": 3
     },
     {
+      "missao": "The Heist",
+      "grupos": 3
+    },
+    {
       "missao": "Beat on the Brat",
+      "grupos": 2
+    },
+    {
+      "missao": "Big in Japan",
+      "grupos": 2
+    },
+    {
+      "missao": "Boat Drinks",
       "grupos": 2
     },
     {
@@ -170,11 +158,15 @@
       "grupos": 2
     },
     {
-      "missao": "Riders on the Storm",
+      "missao": "Lucretia My Reflection",
       "grupos": 2
     },
     {
-      "missao": "Shot by Both Sides",
+      "missao": "Pyramid Song",
+      "grupos": 2
+    },
+    {
+      "missao": "Riders on the Storm",
       "grupos": 2
     },
     {
@@ -206,10 +198,6 @@
       "grupos": 1
     },
     {
-      "missao": "Concrete Cage Trap",
-      "grupos": 1
-    },
-    {
       "missao": "Cuckoo's Nest",
       "grupos": 1
     },
@@ -219,14 +207,6 @@
     },
     {
       "missao": "Fixer, Merc, Soldier, Spy",
-      "grupos": 1
-    },
-    {
-      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
-      "grupos": 1
-    },
-    {
-      "missao": "Fortunate Son",
       "grupos": 1
     },
     {
@@ -243,6 +223,10 @@
     },
     {
       "missao": "Hippocratic Oath",
+      "grupos": 1
+    },
+    {
+      "missao": "I Fought the Law",
       "grupos": 1
     },
     {
@@ -266,10 +250,6 @@
       "grupos": 1
     },
     {
-      "missao": "Raymond Chandler Evening",
-      "grupos": 1
-    },
-    {
       "missao": "Rota de Songbird em Phantom Liberty",
       "grupos": 1
     },
@@ -283,6 +263,10 @@
     },
     {
       "missao": "Send in the Clowns",
+      "grupos": 1
+    },
+    {
+      "missao": "Shot by Both Sides",
       "grupos": 1
     },
     {
@@ -307,10 +291,6 @@
     },
     {
       "missao": "Where is My Mind?",
-      "grupos": 1
-    },
-    {
-      "missao": "Woman of La Mancha",
       "grupos": 1
     }
   ],
@@ -472,5 +452,5 @@
       "prioridade": "1"
     }
   ],
-  "grupos_totais": 714
+  "grupos_totais": 678
 }

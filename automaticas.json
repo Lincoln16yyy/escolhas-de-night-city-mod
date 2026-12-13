@@ -2088,5 +2088,44 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/minor_quests/mq028/scenes/mq028_03_resolution.scene.json",
+    "grupo": 53,
+    "nivel": 1,
+    "id_opcao": "1821195231184461824",
+    "id_ancora": "1821194990766956548",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_03_voodoo_boys.scene.json",
+    "grupo": 3646,
+    "nivel": 1,
+    "id_opcao": "3546353355696529408",
+    "id_ancora": "3546352693533368324",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_05a_sex_shop.scene.json",
+    "grupo": 55,
+    "nivel": 1,
+    "id_opcao": "1811429181872525312",
+    "id_ancora": "1811428710533419012",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

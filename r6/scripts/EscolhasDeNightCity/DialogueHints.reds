@@ -1276,6 +1276,42 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "I'm sorry.":
+      if HasChoice(choices, "Watch your tone.") {
+        return "Saying this avoids the fight; the other line starts combat at once.";
+      }
+      break;
+    case "Sinto muito.":
+      if HasChoice(choices, "Olha como você fala.") {
+        return "Falar isso evita a luta; a outra fala começa o combate na hora.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Okay, let’s go.":
+      if HasChoice(choices, "Fuck you.") {
+        return "Saying this keeps the escort going and avoids the guard fight; the other line starts combat at once.";
+      }
+      break;
+    case "Beleza. Vamos lá.":
+      if HasChoice(choices, "Vai à merda.") {
+        return "Falar isso mantém a escolta e evita a luta com os guardas; a outra fala começa o combate na hora.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Let's meet there.":
+      if HasChoice(choices, "Sure.") {
+        return "Saying this goes there at once and removes the weapon restriction on site.";
+      }
+      break;
+    case "A gente se encontra lá.":
+      if HasChoice(choices, "Claro.") {
+        return "Falar isso vai para lá na hora e remove a restrição de armas no local.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
