@@ -1165,5 +1165,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/q113/scenes/q113_11_top_atrium.scene.json",
+    "grupo": 294,
+    "nivel": 1,
+    "id_opcao": "2206833412344397828",
+    "id_ancora": "2206833981410787328",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

@@ -427,6 +427,19 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Arasaka atrium: the quiet route sets q113_atrium_takemura_stealth, which
+    // q113_atrium_combat reads to decide how the atrium assault starts.
+    case "Yeah. Too late to play nice.":
+      if HasChoice(choices, "No. Better to be sly and quiet.") {
+        return "  ·  Going loud leads to a straight fight in the atrium.";
+      }
+      break;
+    case "Sim, tarde demais pra ser legal.":
+      if HasChoice(choices, "Não. Melhor não fazer muito alarde.") {
+        return "  ·  Ir com tudo leva a um combate direto no átrio.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
