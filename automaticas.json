@@ -1685,5 +1685,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+    "grupo": 1075,
+    "nivel": 1,
+    "id_opcao": "3272447646949011456",
+    "id_ancora": "3479414496149192704",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

@@ -892,6 +892,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "That an order?":
+      if HasChoice(choices, "Don't come any closer.") {
+        return "  ·  Escalates the standoff with Reed; he may shoot V.";
+      }
+      break;
+    case "Isso é uma ordem?":
+      if HasChoice(choices, "Não chega perto.") {
+        return "  ·  Escala o confronto com Reed; ele pode atirar em V.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

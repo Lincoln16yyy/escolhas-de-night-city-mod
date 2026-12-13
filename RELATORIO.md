@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **120**.
+Grupos com nova dica automática: **121**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1943**.
+Grupos em `pendentes.csv`: **1942**.
 Grupos com veredito de missão (sem prioridade): **1490**.
-Conferência: **2373 = 120 + 310 + 1943** (fecha).
+Conferência: **2373 = 121 + 310 + 1942** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1490** (`revisado_por_missao`).
-- Prioridade 1: **103**; 2: **53**; 3: **302**; revisado_por_missao: **1485**.
+- Prioridade 1: **103**; 2: **53**; 3: **301**; revisado_por_missao: **1485**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -341,7 +341,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **1943** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **1942** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 453 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 452 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -989,3 +989,7 @@ No grupo 209 de `sq024_01a_claire_garage`, aceitar ser motorista registra o enco
 ## Disasterpiece: perguntar a Woodman por Evelyn
 
 No grupo 454 de `q105_03c_dollhouse_woodman`, dizer que está procurando Evelyn abre os objetivos de interrogatório de Woodman e avança a busca no diário. A dica só descreve esse avanço; não promete uma rota pacífica ou evita combate. O grupo saiu da fila e a família foi isolada. A conferência fica em 2373 = 120 + 310 + 1943, com a fila em prioridade 103/53/302/1485. A tela do jogo não foi conferida.
+
+## The Killing Moon: desafiar Reed no espaçoporto
+
+No grupo 1075 de `q306_10_finale`, responder “That an order?” escala o impasse com Reed. O grafo inclui ações de arma direcionadas a Reed, e há risco de Reed atirar em V se o confronto prosseguir. A dica descreve esse risco sem afirmar que a fala sozinha determina a morte. O grupo saiu da fila, separado da família de #284. A conferência fica em 2373 = 121 + 310 + 1942, com a fila em prioridade 103/53/301/1485. A tela do jogo não foi conferida.
