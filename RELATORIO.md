@@ -3,16 +3,16 @@
 <!-- estado:inicio -->
 | Origem | LIVRE | COSMÉTICO | DESCARTADO | REVISAR | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| cena | 1559 | 44 | 9328 | 668 | 11599 |
+| cena | 1559 | 44 | 9571 | 425 | 11599 |
 | sms | 530 | 3 | 179 | 81 | 793 |
-| Total | 2089 | 47 | 9507 | 749 | 12392 |
+| Total | 2089 | 47 | 9750 | 506 | 12392 |
 
 Grupos com nova dica automática: **156**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **289**.
-Grupos descartados persistentemente após revisão: **1620**.
-Grupos com veredito de missão (sem prioridade): **277**.
-Conferência: **749 = 156 + 310 + 289** (não fecha).
+Grupos em `pendentes.csv`: **46**.
+Grupos descartados persistentemente após revisão: **1863**.
+Grupos com veredito de missão (sem prioridade): **34**.
+Conferência: **506 = 156 + 310 + 46** (não fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,88 +121,21 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **277** (`revisado_por_missao`).
-- Prioridade 1: **7**; 2: **1**; 3: **4**; revisado_por_missao: **277**.
+- Grupos marcados por veredito de missão: **34** (`revisado_por_missao`).
+- Prioridade 1: **7**; 2: **1**; 3: **4**; revisado_por_missao: **34**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| revisado_por_missao | 178 |
-| outro veredito | 44 |
 | decisão do jogador | 18 |
 | sem consequência | 13 |
-| coberta | 10 |
-| já coberta | 8 |
-| descartado | 4 |
-| sem escolha de diálogo | 2 |
+| revisado_por_missao | 3 |
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| I Really Want to Stay at Your House | 71 |
-| Following the River | 20 |
-| Play It Safe / Search and Destroy | 15 |
-| Automatic Love | 13 |
-| Tapeworm | 11 |
-| Rádio Growl | 10 |
-| Heaviest of Hearts | 8 |
-| Cena sem código de missão | 7 |
-| Desperate Measures | 7 |
+| I Really Want to Stay at Your House | 20 |
+| Following the River | 7 |
 | Clampdown | 6 |
-| Interação de bar | 6 |
-| Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 5 |
-| Changes | 5 |
-| The Prophet's Song | 5 |
-| A Like Supreme (quest) / Holdin' On / Second Conflict (quest) | 4 |
-| Machine Gun | 4 |
-| The Pickup | 4 |
-| Balls to the Wall | 3 |
-| Breaking News / Gig: Breaking News | 3 |
-| Killing In The Name | 3 |
-| Sinnerman | 3 |
-| The Heist | 3 |
-| Beat on the Brat | 2 |
-| Big in Japan | 2 |
-| Boat Drinks | 2 |
-| Bring Me the Head of Gustavo Orta | 2 |
-| Conversa de bar | 2 |
-| Eye for an Eye / Gig: Eye for an Eye | 2 |
-| Ghost Town | 2 |
-| Gig: Talent Academy / Talent Academy | 2 |
-| Going-away Party | 2 |
-| Happy Together | 2 |
-| Lucretia My Reflection | 2 |
-| Pyramid Song | 2 |
-| Riders on the Storm | 2 |
-| Spellbound | 2 |
-| Sweet Dreams | 2 |
-| The Ballad of Buck Ravers | 2 |
-| Who Wants to Live Forever | 2 |
-| Backs Against the Wall | 1 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 1 |
-| Cadeia de Brendan | 1 |
-| Cuckoo's Nest | 1 |
-| Eye for an Eye | 1 |
-| Fixer, Merc, Soldier, Spy | 1 |
-| Full Disclosure | 1 |
-| Gig: Occupational Hazard / Occupational Hazard | 1 |
-| Heroes | 1 |
-| Hippocratic Oath | 1 |
-| I Fought the Law | 1 |
-| Jeopardy | 1 |
-| KOLD MIRAGE | 1 |
-| Love Rollercoaster | 1 |
-| No Easy Way Out | 1 |
-| Play It Safe | 1 |
-| Rota de Songbird em Phantom Liberty | 1 |
-| Rota dos Aldecaldos | 1 |
-| Run This Town | 1 |
-| Send in the Clowns | 1 |
-| Shot by Both Sides | 1 |
-| The Hunt | 1 |
-| The Information | 1 |
-| The Lord Giveth and Taketh Away | 1 |
-| War Pigs | 1 |
-| We Have Your Wife | 1 |
-| Where is My Mind? | 1 |
+| Boat Drinks | 1 |
 
 Grupos não marcados, por motivo: código de missão ambíguo (12); lote de triagem aponta mais de uma missão (605); missão não identificada no caminho (915); missão sem veredito de fechamento (496).
 <!-- prioridades:fim -->
@@ -225,110 +158,56 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **289** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **46** de **46** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
-| 1 | revisado_por_missao | cena | ue_metro_02_station_v3.scene.json · `1` | fato lido: ue_metro_track_reverse |
-| 2 | revisado_por_missao | cena | ue_metro_02_stations.scene.json · `9` | fato lido: ue_metro_active_station, ue_metro_track_selected |
-| 3 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `10` | fato lido: player_drunk |
-| 4 | revisado_por_missao | cena | aaron_mccarlson_default.scene.json · `12` | fato lido: player_drunk |
-| 5 | revisado_por_missao | cena | sts_hey_gle_01_tucker.scene.json · `4` | fato lido: gle_01_tucker_offer_refused |
-| 6 | revisado_por_missao | cena | sts_hey_rey_01_03_gustavo.scene.json · `122` | fato lido: rey_01_start_combat |
-| 7 | revisado_por_missao | cena | sts_hey_rey_06_receptionist.scene.json · `203` | fato lido: rey_06_go_to_the_morgue |
-| 8 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `478` | fato lido: arr_05_tracking_device |
-| 9 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `73` | fato lido: arr_05_tracking_device |
-| 10 | revisado_por_missao | cena | sts_std_arr_05_fox_talk.scene.json · `81` | fato lido: arr_05_tracking_device |
-| 11 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `318` | fato lido: arr_12_pickup_shard |
-| 12 | revisado_por_missao | cena | sts_std_arr_12_pedro.scene.json · `323` | fato lido: arr_12_pickup_shard |
-| 13 | revisado_por_missao | cena | sts_std_rcr_03_meeting_hayashi.scene.json · `240` | fato lido: #rcr_03_to_car |
-| 14 | revisado_por_missao | cena | sts_wat_kab_02_scene.scene.json · `867` | fato lido: sts_wat_kab_02_patient_dead |
-| 15 | revisado_por_missao | cena | sts_wat_kab_03_scene.scene.json · `727` | fato lido: kab_03_johnny, kab_03_peace |
-| 16 | revisado_por_missao | cena | sts_wat_nid_01_lizzie.scene.json · `110` | fato lido: nid_01_weak |
-| 17 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `10` | fato lido: q103_kill_quest |
-| 18 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `421` | fato lido: q103_kill_quest |
-| 19 | revisado_por_missao | cena | q105_chicken.scene.json · `100` | fato lido: q105_dollhouse_hostile |
-| 20 | revisado_por_missao | cena | q105_chicken.scene.json · `179` | fato lido: q105_dollhouse_hostile |
-| 21 | revisado_por_missao | cena | q105_chicken.scene.json · `267` | fato lido: q105_03_knows_about_tom, q105_dollhouse_tom |
-| 22 | revisado_por_missao | cena | q105_chicken.scene.json · `296` | item |
-| 23 | revisado_por_missao | cena | q105_chicken.scene.json · `306` | fato lido: q001_wakako_reward_given |
-| 24 | revisado_por_missao | cena | q105_chicken.scene.json · `321` | fato lido: q110_butcher_shop_done |
-| 25 | revisado_por_missao | cena | q105_chicken.scene.json · `322` | fato lido: q110_done |
-| 26 | revisado_por_missao | cena | q105_chicken.scene.json · `91` | fato lido: q105_testdef_dollhouse_male |
-| 27 | revisado_por_missao | cena | q112_000_setup.scene.json · `241` | fato lido: q112_reconnaissance_done, q112_skip_reconnaissance |
-| 28 | revisado_por_missao | cena | q112_000_setup.scene.json · `246` | fato lido: q112_rec_corrupt, q112_rec_trucks |
-| 29 | revisado_por_missao | cena | q112_000_setup.scene.json · `283` | fato lido: q112_takemura_dead |
-| 30 | revisado_por_missao | cena | q112_000_setup.scene.json · `290` | fato lido: q104_done, q104_haru_interrogated |
-| 31 | revisado_por_missao | cena | q112_000_setup.scene.json · `374` | fato lido: q112_setup_01_market, q112_setup_02_rec, q112_setup_03_infiltration |
-| 32 | revisado_por_missao | cena | q112_000_setup.scene.json · `457` | fato lido: q112_combatdebug |
-| 33 | revisado_por_missao | cena | q112_000_setup.scene.json · `463` | fato lido: q112_setup_skip_abduction |
-| 34 | revisado_por_missao | cena | q112_000_setup.scene.json · `469` | fato lido: q112_market_second_part, q112_market_security |
-| 35 | revisado_por_missao | cena | q112_000_setup.scene.json · `499` | fato lido: q112_safehouse_combat_test |
-| 36 | revisado_por_missao | cena | q112_000_setup.scene.json · `505` | fato lido: q112_setup_04_parade_start, q112_setup_05_parade_boss, q112_setup_06_parade_abduction (+1) |
-| 37 | revisado_por_missao | cena | q112_000_setup.scene.json · `527` | fato lido: q112_jump_to_takemura_scene, q112_rec_drive_together |
-| 38 | revisado_por_missao | cena | q112_000_setup.scene.json · `530` | fato lido: q112_rec_corrupt, q112_rec_trucks |
-| 39 | revisado_por_missao | cena | q112_000_setup.scene.json · `547` | fato lido: q112_market_upstairs |
-| 40 | revisado_por_missao | cena | q114_03b_training.scene.json · `939` | fato lido: player_drunk |
-| 41 | revisado_por_missao | cena | q003_00_call_jackie.scene.json · `133` | fato lido: q003_maelstrom_first |
-| 42 | revisado_por_missao | cena | q003_01a_militech.scene.json · `1839` | recompensa; fato lido: encoded_shard_tutorial, q003_01_corpo_takejob, q003_militech_refused |
-| 43 | revisado_por_missao | cena | q003_07a_final_corp.scene.json · `2143` | fato lido: q003_sold_signatures |
-| 44 | revisado_por_missao | cena | q004_06_see_you_later_evelyn.scene.json · `241` | recompensa; fato lido: evelyn_default_on |
-| 45 | revisado_por_missao | cena | mq007_01_gun_found.scene.json · `28` | fato lido: mq007_opt_A |
-| 46 | revisado_por_missao | cena | mq007_03_skippy_about_killing.scene.json · `19` | fato lido: mq007_skippy_annoyed, mq007_skippy_frown |
-| 47 | revisado_por_missao | cena | mq007_04_skippy_return.scene.json · `38` | recompensa |
-| 48 | revisado_por_missao | cena | mq015_01_hook.scene.json · `16` | fato lido: nix_default_on |
-| 49 | revisado_por_missao | cena | mq016_02_afterlife.scene.json · `40` | fato lido: nix_default_on |
-| 50 | revisado_por_missao | cena | mq018_02_fortuneteller.scene.json · `64` | fato lido: mq018_swedenborg_disabled, mq018_swedenborg_trolled |
-| 51 | revisado_por_missao | cena | mq024_02_meet_sandra.scene.json · `8` | item |
-| 52 | revisado_por_missao | cena | mq026_03_nomad.scene.json · `315` | fato lido: mq026_prophet_beaten |
-| 53 | revisado_por_missao | cena | mq035_ozob_dialogues.scene.json · `55` | recompensa |
-| 54 | revisado_por_missao | cena | mq036_stefan_dialogues.scene.json · `31` | item; fato lido: mq036_offer_refused |
-| 55 | revisado_por_missao | cena | mq038_02_ending.scene.json · `38` | item |
-| 56 | revisado_por_missao | cena | sq018_03_funeral.scene.json · `321` | fato lido: player_drunk |
-| 57 | revisado_por_missao | cena | sq023_00_chicken.scene.json · `9` | fato lido: sq023_restaurant_scene_on |
-| 58 | revisado_por_missao | cena | sq026_07_judys.scene.json · `1104` | fato lido: sq026_artichoke_pizza, sq026_pepperoni_pizza, sq026_tuna_pizza |
-| 59 | revisado_por_missao | cena | sq028_07_trashy_beach.scene.json · `59` | fato lido: sq028_kerry_dislike, sq028_kerry_relationship |
-| 60 | revisado_por_missao | cena | sq029_01a_phonecall.scene.json · `128` | fato lido: sq021_sobchak_friend |
-| 61 | revisado_por_missao | cena | sq029_01a_phonecall.scene.json · `133` | fato lido: sq021_sobchak_friend |
-| 62 | revisado_por_missao | cena | sq029_04a_dinner.scene.json · `404` | fato lido: sq029_river_had_sex |
-| 63 | revisado_por_missao | cena | sq029_04a_dinner.scene.json · `422` | fato lido: sq029_river_had_sex |
-| 64 | revisado_por_missao | cena | sq029_04a_dinner.scene.json · `424` | fato lido: player_drunk |
-| 65 | revisado_por_missao | cena | sq029_05_morning_after.scene.json · `138` | fato lido: sq021_sobchak_friend, sq029_river_lover |
-| 66 | revisado_por_missao | cena | sq029_05_morning_after.scene.json · `24` | fato lido: sq021_sobchak_friend, sq029_river_lover |
-| 67 | revisado_por_missao | cena | sq030_09_pier.scene.json · `649` | item; fato lido: sq030_gameplay_lock_on, sq030_sex_done |
-| 68 | revisado_por_missao | cena | sq030_09_pier.scene.json · `810` | item; fato lido: sq030_sex_done |
-| 69 | revisado_por_missao | cena | sts_ep1_13_fiona.scene.json · `1075` | fato lido: sts_ep1_13_tommie_scene_end |
-| 70 | revisado_por_missao | cena | sts_ep1_13_fiona.scene.json · `1105` | fato lido: sts_ep1_13_tommie_scene_end |
-| 71 | revisado_por_missao | cena | q302_04_squot.scene.json · `6754` | fato lido: q302_oath_pledged |
-| 72 | revisado_por_missao | cena | q306_13_epilogue.scene.json · `767` | fato lido: player_drunk |
-| 73 | revisado_por_missao | cena | mq301_01_fireplace.scene.json · `23` | fato lido: radio_on |
-| 74 | revisado_por_missao | cena | mq305_04_bunker.scene.json · `913` | recompensa |
-| 75 | revisado_por_missao | cena | mq306_04b_angie_meeting.scene.json · `15` | recompensa |
-| 76 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/02_car_model_ch` | fato lido: mq055_car_01, mq055_car_02, mq055_car_03 (+1) |
-| 77 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/02_flowers_color_ch` | fato lido: mq055_flowers_blue, mq055_flowers_pink |
-| 78 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/03_car_note_ch` | fato lido: mq055_note_generic, mq055_note_judy, mq055_note_kerry (+2) |
-| 79 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/04_delivery_ch` | fato lido: mq055_deliver_judy, mq055_deliver_kerry, mq055_deliver_panam |
-| 80 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/02_ch_intro` | fato lido: sq030_rom_ext_abuela_counter |
-| 81 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_corpo_ch_maiko` | fato lido: sq030_rom_ext_abuela_counter |
-| 82 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_street_ch_history` | fato lido: sq030_rom_ext_abuela_counter |
-| 83 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/05_ch_merc` | fato lido: sq030_rom_ext_abuela_counter |
-| 84 | 1 | sms | cooked_journal.journal.json · `contacts/jim/hunt/01_ride_ch` | fato lido: mws_jim_done |
-| 85 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 86 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/01_06b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 87 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/02_03_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 88 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/02_03b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 89 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 90 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/01_06b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 91 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/02_03_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 92 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/02_03b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 93 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/sq028_after_partner_3/sq028_07_ch_real_puzzle` | fato lido: sq028_kerry_vinyl |
-| 94 | 1 | sms | cooked_journal.journal.json · `contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_followup` | item/recompensa |
-| 95 | 1 | sms | cooked_journal.journal.json · `contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_negotiate` | item/recompensa |
-| 96 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 97 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/01_06b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 98 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/02_03_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 99 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/02_03b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 100 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
+| 1 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/02_car_model_ch` | fato lido: mq055_car_01, mq055_car_02, mq055_car_03 (+1) |
+| 2 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/02_flowers_color_ch` | fato lido: mq055_flowers_blue, mq055_flowers_pink |
+| 3 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/03_car_note_ch` | fato lido: mq055_note_generic, mq055_note_judy, mq055_note_kerry (+2) |
+| 4 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/04_delivery_ch` | fato lido: mq055_deliver_judy, mq055_deliver_kerry, mq055_deliver_panam |
+| 5 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/02_ch_intro` | fato lido: sq030_rom_ext_abuela_counter |
+| 6 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_corpo_ch_maiko` | fato lido: sq030_rom_ext_abuela_counter |
+| 7 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_street_ch_history` | fato lido: sq030_rom_ext_abuela_counter |
+| 8 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/05_ch_merc` | fato lido: sq030_rom_ext_abuela_counter |
+| 9 | 1 | sms | cooked_journal.journal.json · `contacts/jim/hunt/01_ride_ch` | fato lido: mws_jim_done |
+| 10 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
+| 11 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/01_06b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
+| 12 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/02_03_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
+| 13 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/02_03b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
+| 14 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
+| 15 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/01_06b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
+| 16 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/02_03_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
+| 17 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/02_03b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
+| 18 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/sq028_after_partner_3/sq028_07_ch_real_puzzle` | fato lido: sq028_kerry_vinyl |
+| 19 | 1 | sms | cooked_journal.journal.json · `contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_followup` | item/recompensa |
+| 20 | 1 | sms | cooked_journal.journal.json · `contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_negotiate` | item/recompensa |
+| 21 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
+| 22 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/01_06b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
+| 23 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/02_03_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
+| 24 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/02_03b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
+| 25 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
+| 26 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/mq055_invite/01_06b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
+| 27 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/mq055_invite/02_03_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
+| 28 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/mq055_invite/02_03b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
+| 29 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_2/13_ch_corpo` | fato lido: sq029_v_chooses_corpo |
+| 30 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_2/14_ch_nomad` | fato lido: sq029_v_chooses_nomad |
+| 31 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_2/15_ch_skid` | fato lido: sq029_v_chooses_sk |
+| 32 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_2/28_ch_choose` | fato lido: sq029_rom_ext_v_chose_1, sq029_rom_ext_v_chose_2 |
+| 33 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_4/06_ch_corpo` | fato lido: sq029_partner4_romantic |
+| 34 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_4/07_ch_nomad` | fato lido: sq029_partner4_romantic |
+| 35 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_4/08_ch_sk` | fato lido: sq029_partner4_romantic |
+| 36 | 2 | sms | cooked_journal.journal.json · `contacts/lizzy_wizzy/mq019_01_took_job/02_ch_no_trouble` | diário: diario |
+| 37 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `120` | continuação ou evidência incompleta |
+| 38 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `135` | continuação ou evidência incompleta |
+| 39 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `183` | continuação ou evidência incompleta |
+| 40 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `192` | continuação ou evidência incompleta |
+| 41 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `388` | continuação ou evidência incompleta |
+| 42 | revisado_por_missao | cena | mq062_10492932285078170726.scene.json · `460` | continuação ou evidência incompleta |
+| 43 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/09a_ch_immortality` | continuação ou evidência incompleta |
+| 44 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/09b_ch_sane` | continuação ou evidência incompleta |
+| 45 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/17_ch_got_it` | continuação ou evidência incompleta |
+| 46 | 3 | sms | cooked_journal.journal.json · `contacts/marianne/mq058_00_hook/04a_v1` | continuação ou evidência incompleta |
 <!-- pendentes:fim -->
 
 ## Auditoria dos DESCARTADO

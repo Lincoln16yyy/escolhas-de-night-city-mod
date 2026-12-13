@@ -1,68 +1,33 @@
 {
-  "marcados": 277,
+  "marcados": 34,
   "por_veredito": {
-    "coberta": 10,
     "decisão do jogador": 18,
-    "descartado": 4,
-    "já coberta": 8,
-    "outro veredito": 44,
-    "revisado_por_missao": 178,
-    "sem consequência": 13,
-    "sem escolha de diálogo": 2
+    "revisado_por_missao": 3,
+    "sem consequência": 13
   },
   "por_evidencia": {
-    "família": 59,
+    "família": 10,
     "grafo de SMS": 18,
-    "grafo de cena": 32,
-    "outro": 164,
-    "referências do grafo": 4
+    "outro": 6
   },
   "prioridade_original": {
-    "1": 110,
-    "2": 25,
-    "3": 154
+    "1": 35,
+    "2": 1,
+    "3": 10
   },
   "por_prioridade": {
     "1": 7,
     "2": 1,
     "3": 4,
-    "revisado_por_missao": 277
+    "revisado_por_missao": 34
   },
   "missoes": [
     {
       "missao": "I Really Want to Stay at Your House",
-      "grupos": 71
-    },
-    {
-      "missao": "Following the River",
       "grupos": 20
     },
     {
-      "missao": "Play It Safe / Search and Destroy",
-      "grupos": 15
-    },
-    {
-      "missao": "Automatic Love",
-      "grupos": 13
-    },
-    {
-      "missao": "Tapeworm",
-      "grupos": 11
-    },
-    {
-      "missao": "Rádio Growl",
-      "grupos": 10
-    },
-    {
-      "missao": "Heaviest of Hearts",
-      "grupos": 8
-    },
-    {
-      "missao": "Cena sem código de missão",
-      "grupos": 7
-    },
-    {
-      "missao": "Desperate Measures",
+      "missao": "Following the River",
       "grupos": 7
     },
     {
@@ -70,227 +35,7 @@
       "grupos": 6
     },
     {
-      "missao": "Interação de bar",
-      "grupos": 6
-    },
-    {
-      "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
-      "grupos": 5
-    },
-    {
-      "missao": "Changes",
-      "grupos": 5
-    },
-    {
-      "missao": "The Prophet's Song",
-      "grupos": 5
-    },
-    {
-      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
-      "grupos": 4
-    },
-    {
-      "missao": "Machine Gun",
-      "grupos": 4
-    },
-    {
-      "missao": "The Pickup",
-      "grupos": 4
-    },
-    {
-      "missao": "Balls to the Wall",
-      "grupos": 3
-    },
-    {
-      "missao": "Breaking News / Gig: Breaking News",
-      "grupos": 3
-    },
-    {
-      "missao": "Killing In The Name",
-      "grupos": 3
-    },
-    {
-      "missao": "Sinnerman",
-      "grupos": 3
-    },
-    {
-      "missao": "The Heist",
-      "grupos": 3
-    },
-    {
-      "missao": "Beat on the Brat",
-      "grupos": 2
-    },
-    {
-      "missao": "Big in Japan",
-      "grupos": 2
-    },
-    {
       "missao": "Boat Drinks",
-      "grupos": 2
-    },
-    {
-      "missao": "Bring Me the Head of Gustavo Orta",
-      "grupos": 2
-    },
-    {
-      "missao": "Conversa de bar",
-      "grupos": 2
-    },
-    {
-      "missao": "Eye for an Eye / Gig: Eye for an Eye",
-      "grupos": 2
-    },
-    {
-      "missao": "Ghost Town",
-      "grupos": 2
-    },
-    {
-      "missao": "Gig: Talent Academy / Talent Academy",
-      "grupos": 2
-    },
-    {
-      "missao": "Going-away Party",
-      "grupos": 2
-    },
-    {
-      "missao": "Happy Together",
-      "grupos": 2
-    },
-    {
-      "missao": "Lucretia My Reflection",
-      "grupos": 2
-    },
-    {
-      "missao": "Pyramid Song",
-      "grupos": 2
-    },
-    {
-      "missao": "Riders on the Storm",
-      "grupos": 2
-    },
-    {
-      "missao": "Spellbound",
-      "grupos": 2
-    },
-    {
-      "missao": "Sweet Dreams",
-      "grupos": 2
-    },
-    {
-      "missao": "The Ballad of Buck Ravers",
-      "grupos": 2
-    },
-    {
-      "missao": "Who Wants to Live Forever",
-      "grupos": 2
-    },
-    {
-      "missao": "Backs Against the Wall",
-      "grupos": 1
-    },
-    {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
-      "grupos": 1
-    },
-    {
-      "missao": "Cadeia de Brendan",
-      "grupos": 1
-    },
-    {
-      "missao": "Cuckoo's Nest",
-      "grupos": 1
-    },
-    {
-      "missao": "Eye for an Eye",
-      "grupos": 1
-    },
-    {
-      "missao": "Fixer, Merc, Soldier, Spy",
-      "grupos": 1
-    },
-    {
-      "missao": "Full Disclosure",
-      "grupos": 1
-    },
-    {
-      "missao": "Gig: Occupational Hazard / Occupational Hazard",
-      "grupos": 1
-    },
-    {
-      "missao": "Heroes",
-      "grupos": 1
-    },
-    {
-      "missao": "Hippocratic Oath",
-      "grupos": 1
-    },
-    {
-      "missao": "I Fought the Law",
-      "grupos": 1
-    },
-    {
-      "missao": "Jeopardy",
-      "grupos": 1
-    },
-    {
-      "missao": "KOLD MIRAGE",
-      "grupos": 1
-    },
-    {
-      "missao": "Love Rollercoaster",
-      "grupos": 1
-    },
-    {
-      "missao": "No Easy Way Out",
-      "grupos": 1
-    },
-    {
-      "missao": "Play It Safe",
-      "grupos": 1
-    },
-    {
-      "missao": "Rota de Songbird em Phantom Liberty",
-      "grupos": 1
-    },
-    {
-      "missao": "Rota dos Aldecaldos",
-      "grupos": 1
-    },
-    {
-      "missao": "Run This Town",
-      "grupos": 1
-    },
-    {
-      "missao": "Send in the Clowns",
-      "grupos": 1
-    },
-    {
-      "missao": "Shot by Both Sides",
-      "grupos": 1
-    },
-    {
-      "missao": "The Hunt",
-      "grupos": 1
-    },
-    {
-      "missao": "The Information",
-      "grupos": 1
-    },
-    {
-      "missao": "The Lord Giveth and Taketh Away",
-      "grupos": 1
-    },
-    {
-      "missao": "War Pigs",
-      "grupos": 1
-    },
-    {
-      "missao": "We Have Your Wife",
-      "grupos": 1
-    },
-    {
-      "missao": "Where is My Mind?",
       "grupos": 1
     }
   ],
@@ -452,5 +197,5 @@
       "prioridade": "1"
     }
   ],
-  "grupos_totais": 289
+  "grupos_totais": 46
 }
