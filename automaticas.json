@@ -2049,5 +2049,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_02b_car_rental.scene.json",
+    "grupo": 13,
+    "nivel": 1,
+    "id_opcao": "3282707900878835712",
+    "id_ancora": "3217513495515910148",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

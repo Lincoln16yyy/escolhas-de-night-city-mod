@@ -23999,26 +23999,6 @@
       "motivo": "revisao manual: fato q304_02b_alex_scene_started lido como Equal 0 em q304_02_briefing junto com trigger de area; sem perda de rota, item, recompensa ou combate",
       "registrado_em": "2026-12-13T17:46:10+00:00",
       "tipo": "cena"
-    },
-    {
-      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_02b_car_rental.scene.json",
-      "grupo": "13",
-      "hash_do_grafo": "03523b9a392fcb2764b5a414b4f1df40e3eb3c9d721a6ee8f36d8ba3130fb1f3",
-      "linha_fila": {
-        "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_02b_car_rental.scene.json",
-        "familia_id": "405df75bee6a",
-        "grupo": "13",
-        "ids_das_opcoes": "[\"3217513495515910148\", \"3217513656761733120\", \"3282707900878835712\"]",
-        "motivo": "fato lido: holo_v_calls_alex_end_activate, q304_trasmitter_04_done",
-        "prioridade": "1",
-        "prioridade_original": "",
-        "resultado_familia": "fora_do_escopo",
-        "tipo": "cena",
-        "veredito_missao": ""
-      },
-      "motivo": "revisao manual apos tracar o ramo True: q304_trasmitter_04_done>=1 em q304_02b_car_rental cond83 abre a fase inline 84 (mesmos efeitos de desligar o access point, fatos tracking_stations e variante #q304_pr_transmiter_04), mas o ramo False chega ao mesmo hub 85 via fase 50, que grava o mesmo fato no no 29 e aplica os mesmos efeitos; caminho alternativo para o mesmo resultado, sem perda de rota, item, recompensa ou combate",
-      "registrado_em": "2026-12-13T17:57:09+00:00",
-      "tipo": "cena"
     }
   ],
   "version": 1

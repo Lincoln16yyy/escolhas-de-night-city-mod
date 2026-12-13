@@ -1240,6 +1240,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Lemme try a remote link.":
+      if HasChoice(choices, "Let's get it done.") {
+        return "The remote link shuts the transmitter down at once, skipping the on-site tower climb, the fuse-box hazards, and the kids' encounter.";
+      }
+      break;
+    case "Deixa eu tentar usar um link remoto.":
+      if HasChoice(choices, "Bora nessa.") {
+        return "O link remoto desliga o transmissor na hora, pulando a subida à torre, os riscos da caixa de fusíveis e o encontro com os garotos.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
