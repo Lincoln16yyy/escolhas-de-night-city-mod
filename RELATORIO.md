@@ -7,12 +7,12 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 9083 | 1173 | 12392 |
 
-Grupos com nova dica automática: **149**.
+Grupos com nova dica automática: **153**.
 Grupos com regra existente identificada: **310**.
 Grupos em `pendentes.csv`: **714**.
-Grupos descartados persistentemente após revisão: **1200**.
+Grupos descartados persistentemente após revisão: **1196**.
 Grupos com veredito de missão (sem prioridade): **295**.
-Conferência: **1173 = 149 + 310 + 714** (fecha).
+Conferência: **1173 = 153 + 310 + 714** (não fecha).
 <!-- estado:fim -->
 
 ## O que mudou
