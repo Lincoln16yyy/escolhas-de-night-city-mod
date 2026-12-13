@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+python3 tools/render_status.py estado.json RELATORIO.md COBERTURA.md FILA-DE-COBERTURA.md INVENTARIO.md ISSUE-ACOMPANHAMENTO.md README.md --check
+git diff --cached --check
+work=${EDNC_DATA_ROOT:-"$root/../Documents/Codex/2026-11-29/eu-p/work"}
+index="$work/cyberpunk_choice_groups.json"
+if [ -f "$index" ]; then
+  python3 tools/audit_hints.py --index "$index"
+else
+  echo "Aviso: cyberpunk_choice_groups.json ausente; auditoria de legendas ignorada." >&2
+fi

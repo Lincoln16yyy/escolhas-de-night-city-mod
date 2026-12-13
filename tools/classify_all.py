@@ -11,6 +11,7 @@ from pathlib import Path
 from audit_phone_phases import reply_paths
 from index_choices import objects
 from trace_choices import destinations
+from discarded import by_key as discarded_by_key, fingerprint, load as load_discarded, save as save_discarded
 
 try:
     from orjson import loads as load_json
@@ -249,8 +250,10 @@ def scene_records(trace, exports, reads):
             ] == [opt["screenplay_option_id"] for opt in captions]
             outcomes = [walk(destinations(sock), edges, effects, stops, boundaries)
                         for sock in sockets[:len(captions)]] if matched else []
-            yield record("cena", scene, key, captions, outcomes,
+            row = record("cena", scene, key, captions, outcomes,
                          unreachable=matched and not any(destinations(s) for s in sockets[:len(captions)]))
+            row["_hash_do_grafo"] = fingerprint(nodes, key)
+            yield row
     for scene, groups in indexed.items():
         for group in groups:
             yield record("cena", scene, group["node_id"], group["choice_group"], [])
@@ -379,6 +382,8 @@ def main():
     parser.add_argument("--hints", type=Path,
                         default=Path("r6/scripts/EscolhasDeNightCity/PhoneHints.reds"),
                         help="PhoneHints.reds with hints already installed")
+    parser.add_argument("--discarded-ledger", type=Path,
+                        default=Path(__file__).resolve().parent.parent / "descartados.json")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     marked = frozenset()
@@ -398,6 +403,10 @@ def main():
                              o.get("$type", "").startswith("gameJournal") and "ChoiceGroup" in o["$type"])
     rows = list(scene_records(args.trace, args.scenes, reads))
     rows.extend(phone_records(args.phone, phone))
+    ledger = load_discarded(args.discarded_ledger)
+    discarded = discarded_by_key(ledger)
+    stale = set()
+    persistent_discarded = 0
     find_references = reference_finder(phase_references(args.phases),
                                        contact_references(journals))
     counts = defaultdict(Counter)
@@ -409,7 +418,16 @@ def main():
                 option["acoes"] = [{"tipo": kind, "dados": json.loads(payload)}
                                    for kind, payload in sorted(effects)]
                 option["limites"] = sorted(limits)
-            label, reason = classify(row, reads, find_references, marked)
+            hash_value = row.get("_hash_do_grafo")
+            key = (row["tipo"], row["arquivo"], str(row["grupo"]))
+            old = discarded.get(key)
+            if old and hash_value and old.get("hash_do_grafo") == hash_value:
+                label, reason = "DESCARTADO", "descarte persistente: " + old["motivo"]
+                persistent_discarded += 1
+            else:
+                if old:
+                    stale.add(key)
+                label, reason = classify(row, reads, find_references, marked)
             if label == "REVISAR" and reason.startswith("regra existente"):
                 priority, risk = 0, "dica instalada em SMS; conferir se a resposta muda objetivo ou recompensa"
             else:
@@ -417,6 +435,7 @@ def main():
                                   if label == "REVISAR" else (0, ""))
             counts[row["tipo"]][label] += 1
             row.pop("outcomes")
+            row.pop("_hash_do_grafo", None)
             detail.write(json.dumps(dict(row, classe=label, motivo=reason,
                                          prioridade=priority, motivo_prioridade=risk),
                                     ensure_ascii=False) + "\n")
@@ -438,7 +457,13 @@ def main():
                      for kind, tally in sorted(counts.items())},
         "grupos_no_diario_por_tipo": dict(sorted(journal_types.items())),
         "fatos_com_referencia": len(reads),
+        "descartadas_da_fila": persistent_discarded,
     }
+    if stale:
+        ledger["groups"] = [item for item in ledger["groups"]
+                            if (item.get("tipo", "cena"), item["arquivo"],
+                                str(item["grupo"])) not in stale]
+        save_discarded(ledger, args.discarded_ledger)
     (args.output / "estado.json").write_text(json.dumps(state, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(state, ensure_ascii=False, indent=2))
 

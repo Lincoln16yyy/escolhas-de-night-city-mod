@@ -2,15 +2,15 @@
   "classes": {
     "LIVRE": 2089,
     "COSMÉTICO": 47,
-    "DESCARTADO": 7883,
-    "REVISAR": 2373
+    "DESCARTADO": 8076,
+    "REVISAR": 2180
   },
   "por_tipo": {
     "cena": {
       "LIVRE": 1559,
       "COSMÉTICO": 44,
-      "DESCARTADO": 7704,
-      "REVISAR": 2292
+      "DESCARTADO": 7897,
+      "REVISAR": 2099
     },
     "sms": {
       "LIVRE": 530,
@@ -26,13 +26,13 @@
   "automaticas": 129,
   "regras_existentes": 310,
   "regras_existentes_total": 310,
-  "pendentes": 1934,
-  "revisado_por_missao": 1490,
+  "pendentes": 1741,
+  "revisado_por_missao": 1292,
   "por_prioridade": {
     "1": 95,
     "2": 53,
     "3": 301,
-    "revisado_por_missao": 1485
+    "revisado_por_missao": 1292
   },
   "triagem_inofensiva": {
     "lotes": 7,
@@ -469,5 +469,6 @@
       },
       "decisao": "Os dois casos aguardando foram fechados sem consequência. Os 24 mantidos têm consequência local, custo, recompensa comum, objetivo opcional ou efeito temporário; nenhum fecha conteúdo, recompensa ou rota posterior, então não recebem dica."
     }
-  }
+  },
+  "descartadas_da_fila": 193
 }

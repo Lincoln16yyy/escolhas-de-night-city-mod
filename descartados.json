@@ -1,0 +1,3865 @@
+{
+  "groups": [
+    {
+      "arquivo": "scenes/base/open_world/passenger/scenes/thepassenger.scene.json",
+      "grupo": "1826",
+      "hash_do_grafo": "0e3f075180a45f0e3f66e9a42ea6f8787b26e5499e1121ce20fc9e4fd2c4f28a",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/passenger/scenes/thepassenger.scene.json",
+        "familia_id": "72cb4da84921",
+        "grupo": "1826",
+        "ids_das_opcoes": "[\"4887395993500151812\", \"4887397288231464960\"]",
+        "motivo": "fato lido: passenger_johnnyisaway",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 252, família 72cb4da84921)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/scenes/sts_characters/tiny_mike_default.scene.json",
+      "grupo": "4",
+      "hash_do_grafo": "bb635d29be48b936fc627fd776e45c962e8ec093ba8a20d9b9f13b7c848afbcb",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/scenes/sts_characters/tiny_mike_default.scene.json",
+        "familia_id": "58fce1d356d4",
+        "grupo": "4",
+        "ids_das_opcoes": "[\"1953435230038257668\", \"1979426136971907072\", \"1979390421684817920\", \"1979429885924708352\"]",
+        "motivo": "fato lido: player_drunk",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 251, família 58fce1d356d4)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_03/scenes/sts_cct_dtn_03_main_scene.scene.json",
+      "grupo": "8",
+      "hash_do_grafo": "b42c13264a635d5dcc0ac9bd0f5d858ea27b8d3fbfeee1f4b913260a6e8cb1ac",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/city_center/downtown/sts_cct_dtn_03/scenes/sts_cct_dtn_03_main_scene.scene.json",
+        "familia_id": "bd720750f2fa",
+        "grupo": "8",
+        "ids_das_opcoes": "[\"1409693623708049408\", \"1409693745544192000\"]",
+        "motivo": "item",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: A Lack of Empathy: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/pacifica/west_wind_estates/sts_pac_wwd_05/scenes/sts_pac_wwd_05_bouncer.scene.json",
+      "grupo": "6",
+      "hash_do_grafo": "98191205526b0b25145fbff2ec21e0fa225b58eeb7ae27c906b77a15dbd7c48f",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/pacifica/west_wind_estates/sts_pac_wwd_05/scenes/sts_pac_wwd_05_bouncer.scene.json",
+        "familia_id": "3a1f7d1b5353",
+        "grupo": "6",
+        "ids_das_opcoes": "[\"1654845642969161728\", \"1650231885735370756\", \"1650232721693712384\", \"1650233595014914048\"]",
+        "motivo": "fato lido: wwd_05_logan_located",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: For My Son: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_01/scenes/new_scenes/sts_std_arr_01_recepctionist_new.scene.json",
+      "grupo": "19",
+      "hash_do_grafo": "664b7bbb6174aaab94ea7de6ce77c4537cd0f608f08e93f9e0be014292ae5934",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_01/scenes/new_scenes/sts_std_arr_01_recepctionist_new.scene.json",
+        "familia_id": "5bf18275a20e",
+        "grupo": "19",
+        "ids_das_opcoes": "[\"1947768140197867520\", \"1947768140197867536\"]",
+        "motivo": "fato lido: arr_01_talk_room",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Serious Side Effects: sem_consequencia (lote 239, família 5bf18275a20e)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_01/scenes/sts_wbr_jpn_01_alex.scene.json",
+      "grupo": "22",
+      "hash_do_grafo": "00b17d2320c3c7880f476cd6abae72d49cd9a2eaad48ac81bb21ab52d3baf4e1",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_01/scenes/sts_wbr_jpn_01_alex.scene.json",
+        "familia_id": "cfa5663f551c",
+        "grupo": "22",
+        "ids_das_opcoes": "[\"1656442229733236740\", \"1656445127510761472\", \"1656445308117491712\"]",
+        "motivo": "fato lido: jpn_01_know_alex, jpn_01_trunk_open",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Olive Branch: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/heywood/vista_del_rey/hey_rey_foodshop_01/elcoyote_barman_default.scene.json",
+      "grupo": "7",
+      "hash_do_grafo": "b254996bc7daa73187dc22886f15ccc348202b3f7794062f3c3db55ab52028f1",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/heywood/vista_del_rey/hey_rey_foodshop_01/elcoyote_barman_default.scene.json",
+        "familia_id": "3e4b0a862b60",
+        "grupo": "7",
+        "ids_das_opcoes": "[\"1744239399464247296\", \"4115800971752124416\", \"1744239399464247312\", \"1979537645208674304\", \"1744239399464247328\", \"2239064557236699136\", \"2531772248306356224\"]",
+        "motivo": "fato lido: holo_v_calls_pepe_end_activate",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 250, família 3e4b0a862b60)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_foodshop_02/wat_kab_foodshop_02.scene.json",
+      "grupo": "76",
+      "hash_do_grafo": "1222cf8fc1d0621fd0c20abdfeb1dfe9cdb1bf681f52a106febd01dc75fe5880",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_foodshop_02/wat_kab_foodshop_02.scene.json",
+        "familia_id": "ec6bc0aee997",
+        "grupo": "76",
+        "ids_das_opcoes": "[\"1824483066277408768\", \"1824483066277408784\"]",
+        "motivo": "recompensa",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Information: sem consequência (Lote 257, família ec6bc0aee997)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_foodshop_04/wat_kab_foodshop_04.scene.json",
+      "grupo": "20",
+      "hash_do_grafo": "155c1057fb80a4457837d0800bbe2f87eaad63601a232d4f2bb91184f445697e",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_foodshop_04/wat_kab_foodshop_04.scene.json",
+        "familia_id": "d47982528492",
+        "grupo": "20",
+        "ids_das_opcoes": "[\"1895150163161661440\", \"1895150163161661456\", \"1895150163161661472\", \"4115800971752124416\"]",
+        "motivo": "fato lido: wat_kab_04_drinking_active",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 241, família d47982528492)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_foodshop_04/wat_kab_foodshop_04.scene.json",
+      "grupo": "5",
+      "hash_do_grafo": "26394ec3d7bdb0d48a427825247cbd4aed049f4f138ebdfbc55a3550e1ab083f",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_foodshop_04/wat_kab_foodshop_04.scene.json",
+        "familia_id": "667dc4503a4e",
+        "grupo": "5",
+        "ids_das_opcoes": "[\"1865123873840451584\", \"4115800971752124416\", \"1865123873991446528\"]",
+        "motivo": "fato lido: wat_kab_04_drinking_active",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 241, família 667dc4503a4e)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_foodshop_04/wat_kab_foodshop_04.scene.json",
+      "grupo": "532",
+      "hash_do_grafo": "80672ad17f176f030da9c415ab08c9cf705362761bf3be661c6bef88cfcc545e",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_foodshop_04/wat_kab_foodshop_04.scene.json",
+        "familia_id": "667dc4503a4e",
+        "grupo": "532",
+        "ids_das_opcoes": "[\"4108572562814808064\", \"1865123873991446528\", \"4108571656794812416\"]",
+        "motivo": "fato lido: wat_kab_04_drinking_active",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 241, família 667dc4503a4e)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/little_china/wat_lch_melee_01/wat_lch_melee_01.scene.json",
+      "grupo": "3",
+      "hash_do_grafo": "0aaf0b9adee0c84fe772f88e922d8be36db0ad98caff130c6a2cdd7de2f7dce1",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/little_china/wat_lch_melee_01/wat_lch_melee_01.scene.json",
+        "familia_id": "a6f4aa5777eb",
+        "grupo": "3",
+        "ids_das_opcoes": "[\"1827117419435683840\", \"1857609033614979072\", \"2212805136533700608\", \"1827117419435683856\"]",
+        "motivo": "fato lido: mq025_quest_started",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Beat on the Brat: sem consequência (Lote 256, família a6f4aa5777eb)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_06_cabin_day_8_to_29.scene.json",
+      "grupo": "2407",
+      "hash_do_grafo": "36d1ac08741d1139ae18fa245bdb02ec0df0e4006c5aae495ca8cc688f2b96ed",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_06_cabin_day_8_to_29.scene.json",
+        "familia_id": "5660f54a3ae8",
+        "grupo": "2407",
+        "ids_das_opcoes": "[\"1714235703834939392\", \"1714237057840156672\"]",
+        "motivo": "fato lido: q201_mirror_on",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Where is My Mind?: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q204/scenes/q204_05_buying_guitar.scene.json",
+      "grupo": "16",
+      "hash_do_grafo": "f3944c7a23712c7a02f0f48b06c8e85c88431271079c06ca445d5f5a18a12763",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q204/scenes/q204_05_buying_guitar.scene.json",
+        "familia_id": "a6f2d1d24ff9",
+        "grupo": "16",
+        "ids_das_opcoes": "[\"1305347331008253952\", \"1305347331008253968\"]",
+        "motivo": "item",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "New Dawn Fades: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q204/scenes/q204_05_buying_guitar.scene.json",
+      "grupo": "17",
+      "hash_do_grafo": "f2cc21b2e0af05fcab175c6cd95b1e4bfced32332d52db8671c6793e2cee0202",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q204/scenes/q204_05_buying_guitar.scene.json",
+        "familia_id": "ff97d0b9836b",
+        "grupo": "17",
+        "ids_das_opcoes": "[\"1305347526462820352\", \"1305347526462820368\"]",
+        "motivo": "item",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "New Dawn Fades: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/q103_15_roadhouse_bar.scene.json",
+      "grupo": "146",
+      "hash_do_grafo": "be2252ed1b48344a9a546938ad9745258496a663dcbfebbdc1ab7aea69253437",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/q103_15_roadhouse_bar.scene.json",
+        "familia_id": "0de62e28be4b",
+        "grupo": "146",
+        "ids_das_opcoes": "[\"1672023892847882256\", \"1672023892864659464\"]",
+        "motivo": "fato lido: q103_kill_quest",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Ghost Town: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_doll_01.scene.json",
+      "grupo": "1275",
+      "hash_do_grafo": "0b7ce3031319a038b6845345a4150461b157820cb875e388b9a73b001178566a",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_doll_01.scene.json",
+        "familia_id": "27da01143648",
+        "grupo": "1275",
+        "ids_das_opcoes": "[\"1644442772363239424\", \"1644442772380016644\", \"1667984258572705792\"]",
+        "motivo": "fato lido: q105_03_knows_about_tom",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Automatic Love: sem consequência (Lote 242, família 27da01143648)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_doll_01.scene.json",
+      "grupo": "1526",
+      "hash_do_grafo": "ab5bc8efc04108cfc6a01d7b447af2af656aed6535620f18630affa25f5c9e74",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_doll_01.scene.json",
+        "familia_id": "711514114880",
+        "grupo": "1526",
+        "ids_das_opcoes": "[\"1664913169236082688\", \"1664913169236082704\"]",
+        "motivo": "fato lido: q105_03_knows_about_tom",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Automatic Love: sem consequência (Lote 242, família 711514114880)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_doll_02.scene.json",
+      "grupo": "723",
+      "hash_do_grafo": "450d2175af2f2eba5b6752dd3ee335e9d385d31bdf91ae37ec0350ff722d3c77",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_doll_02.scene.json",
+        "familia_id": "711514114880",
+        "grupo": "723",
+        "ids_das_opcoes": "[\"1664750910169923584\", \"1664751913782984704\"]",
+        "motivo": "fato lido: q105_03_knows_about_tom",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Automatic Love: sem consequência (Lote 242, família 711514114880)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_doll_02.scene.json",
+      "grupo": "799",
+      "hash_do_grafo": "28baea212494a1061ea8447df527cb46a0e4da8709e7b892c4e6b3a03f850995",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03a_dollhouse_doll_02.scene.json",
+        "familia_id": "27da01143648",
+        "grupo": "799",
+        "ids_das_opcoes": "[\"1682332399497338880\", \"1682332399497338896\", \"1682332399497338912\"]",
+        "motivo": "fato lido: q105_03_knows_about_tom",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Automatic Love: sem consequência (Lote 242, família 27da01143648)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06a_fingers_escape.scene.json",
+      "grupo": "439",
+      "hash_do_grafo": "7f04e99cb76cd2ca41ff450844da38cdd0f49e0664645adcd0701feaf471cfda",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06a_fingers_escape.scene.json",
+        "familia_id": "398dfe422469",
+        "grupo": "439",
+        "ids_das_opcoes": "[\"1615764371673096192\", \"1637384723169501184\", \"1702978348094533632\"]",
+        "motivo": "fato lido: q105_06a_wait",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Automatic Love: sem consequência (Lote 243, família 398dfe422469)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06a_fingers_escape.scene.json",
+      "grupo": "787",
+      "hash_do_grafo": "1917b2b967de22f191e588fc142cede4a0ea670f9e5ccf1260c8e6f3da00fded",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06a_fingers_escape.scene.json",
+        "familia_id": "20ab544aee79",
+        "grupo": "787",
+        "ids_das_opcoes": "[\"1709975315051917316\", \"1709975425747988480\"]",
+        "motivo": "fato lido: q105_06a_wait",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Automatic Love: sem consequência (Lote 243, família 20ab544aee79)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_05_av_flight.scene.json",
+      "grupo": "38",
+      "hash_do_grafo": "1bd67ea879273bfeae439bd48ba88826f9eda48a2d68c43ce95a05c0fdcb70ef",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_05_av_flight.scene.json",
+        "familia_id": "3a3fb42dcea3",
+        "grupo": "38",
+        "ids_das_opcoes": "[\"1825611203411316740\", \"1825612911348682752\", \"1825613395589468160\"]",
+        "motivo": "fato lido: player_drunk",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Last Caress / Totalimmortal: sem consequência (Lote 245, família 3a3fb42dcea3)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05a_ripperdoc_roof.scene.json",
+      "grupo": "156",
+      "hash_do_grafo": "dae47dc5ed83e14936375533beec2593f4f43eb996585f7ca684040b085ac316",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05a_ripperdoc_roof.scene.json",
+        "familia_id": "3c51d070f689",
+        "grupo": "156",
+        "ids_das_opcoes": "[\"2024290124517892100\", \"2024290656926064640\", \"2024437404533284864\"]",
+        "motivo": "fato lido: cyberspace_on",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Changes: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05a_ripperdoc_roof.scene.json",
+      "grupo": "344",
+      "hash_do_grafo": "e93fc4abe35a92bc27a0c74f016052398ae40c6301b12d6a49ffb6842f2dd6f1",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05a_ripperdoc_roof.scene.json",
+        "familia_id": "bbc24a8cb5a8",
+        "grupo": "344",
+        "ids_das_opcoes": "[\"2024289619154591748\", \"2024289801724256256\", \"2024291930685857792\"]",
+        "motivo": "fato lido: cyberspace_on",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Changes: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05a_ripperdoc_roof.scene.json",
+      "grupo": "608",
+      "hash_do_grafo": "a6c0a36ed5b68642204f59b655cb14b1146d8e0a132b7599b9ccc1e2b8eb4374",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05a_ripperdoc_roof.scene.json",
+        "familia_id": "bbc24a8cb5a8",
+        "grupo": "608",
+        "ids_das_opcoes": "[\"2292571945159081988\", \"2292572629770158080\", \"2292572670555570176\"]",
+        "motivo": "fato lido: cyberspace_on",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Changes: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05a_ripperdoc_roof.scene.json",
+      "grupo": "900",
+      "hash_do_grafo": "cf515c2fd761158b0fba6e00465b2f4f7fb0fd1be2cf9f3e18122bb6c4858cb4",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05a_ripperdoc_roof.scene.json",
+        "familia_id": "3c51d070f689",
+        "grupo": "900",
+        "ids_das_opcoes": "[\"2024290124517892100\", \"2024290656926064640\", \"2024437404533284864\"]",
+        "motivo": "fato lido: cyberspace_on",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Changes: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_nomad_03_jackie.scene.json",
+      "grupo": "305",
+      "hash_do_grafo": "6edf746e164e40d2e92f7f2ec7cad1ddba7557d27fe78bc501f95c0ee00fa367",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_nomad_03_jackie.scene.json",
+        "familia_id": "b2344b90a3f6",
+        "grupo": "305",
+        "ids_das_opcoes": "[\"1822528636008288256\", \"1908438020558704640\", \"1822548308250349568\"]",
+        "motivo": "fato lido: q000_jackie_char_entry",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid: sem consequência (Lote 244, família b2344b90a3f6)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_nomad_03_jackie.scene.json",
+      "grupo": "355",
+      "hash_do_grafo": "1c0e013d8907e0a37048562f0488d7962bc920bf24861e30ea3f694a3529ab6f",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_nomad_03_jackie.scene.json",
+        "familia_id": "b2344b90a3f6",
+        "grupo": "355",
+        "ids_das_opcoes": "[\"1908384195072249860\", \"1908395807422304256\"]",
+        "motivo": "fato lido: q000_jackie_char_entry",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid: sem consequência (Lote 244, família b2344b90a3f6)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_vr_tutorial.scene.json",
+      "grupo": "10439",
+      "hash_do_grafo": "5fe97940db7116ff12ad4c5d73b60ba953b5fff2b0e8f73145d711b7e9aafcc4",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_vr_tutorial.scene.json",
+        "familia_id": "825b23a32db2",
+        "grupo": "10439",
+        "ids_das_opcoes": "[\"2177742921837596676\", \"4871519578092949504\", \"2177743165795094528\"]",
+        "motivo": "fato lido: q000_vr_custom_savelock, q000_vr_tutorial_gyro_started, q000_vr_tutorial_skipped",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid: sem consequência (Lote 252, família 825b23a32db2)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/mq015_02_seller_holocall.scene.json",
+      "grupo": "7",
+      "hash_do_grafo": "d79800f3131afbc6db7ac0532cca31b19139f3daa6877a528364c75b37a31b84",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/mq015_02_seller_holocall.scene.json",
+        "familia_id": "661841bc523f",
+        "grupo": "7",
+        "ids_das_opcoes": "[\"1815753681951170560\", \"1842959193754357760\"]",
+        "motivo": "fato lido: mq015_02_coordinates",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Spellbound: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_01_megabuilding.scene.json",
+      "grupo": "391",
+      "hash_do_grafo": "b763319090c7ecd39b4a1abe87f80756ba79ddbcc46c8739d74a1deebc8f4681",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_01_megabuilding.scene.json",
+        "familia_id": "7049a3008d8d",
+        "grupo": "391",
+        "ids_das_opcoes": "[\"2318488737380474884\", \"2318489634374328320\", \"2318490007398948864\"]",
+        "motivo": "fato lido: tv_on",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/primary_characters/default_dialogues/takemura_default.scene.json",
+      "grupo": "6",
+      "hash_do_grafo": "902df4c3b1b83f4b9308984b370e6b60f1ee005b4efda87830d2657f808be134",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/primary_characters/default_dialogues/takemura_default.scene.json",
+        "familia_id": "15965c72da59",
+        "grupo": "6",
+        "ids_das_opcoes": "[\"1951904610263048196\", \"1951904927167881216\", \"1953310512694239232\", \"1951905708180840448\", \"1953303342045011968\", \"1975353812439605248\", \"1954633385270648832\", \"1954645338936385536\"]",
+        "motivo": "fato lido: holo_v_calls_takemura_end_activate, q112_wakako_drive_talked",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 249, família 15965c72da59)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/secondary_characters/default_dialogues/judy_default.scene.json",
+      "grupo": "1543",
+      "hash_do_grafo": "7ec70c34fc4192fb8b16671a4aa48084151dfa01fdb597c94fb1549198fbf19d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/secondary_characters/default_dialogues/judy_default.scene.json",
+        "familia_id": "acba2e99cb42",
+        "grupo": "1543",
+        "ids_das_opcoes": "[\"1944414908434071556\", \"2314253418925121536\"]",
+        "motivo": "fato lido: holo_v_calls_judy_end_activate, holo_v_calls_judy_end_done, judy_dd_holocall",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 253, família acba2e99cb42)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/secondary_characters/default_dialogues/saul_default.scene.json",
+      "grupo": "9",
+      "hash_do_grafo": "5b13d12208250490173a629dd8cc3add85a7b33118a02ef7401f0a42a9b0ae39",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/secondary_characters/default_dialogues/saul_default.scene.json",
+        "familia_id": "358d3f871090",
+        "grupo": "9",
+        "ids_das_opcoes": "[\"1944776474148753412\", \"1944794446053527552\", \"2434857868263043072\"]",
+        "motivo": "fato lido: holo_v_calls_saul_end_activate, saul_dd_in_call",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 248, família 358d3f871090)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq004/scenes/sq004_01_call.scene.json",
+      "grupo": "11",
+      "hash_do_grafo": "b81d13a9910238b464bcd3a1b10ce5a417de6f5619bb6799d3bdf13cc7f5f008",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq004/scenes/sq004_01_call.scene.json",
+        "familia_id": "a5342c49aa5b",
+        "grupo": "11",
+        "ids_das_opcoes": "[\"1345648313893933056\", \"1477634438474854400\", \"1345648698008293376\"]",
+        "motivo": "fato lido: holo_panam_calls_v_end_activate, holo_panam_calls_v_end_done, holo_v_calls_panam_end_activate (+1)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Riders on the Storm: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq004/scenes/sq004_08_farm.scene.json",
+      "grupo": "1682",
+      "hash_do_grafo": "d33b6da04a0d396154de522d512b9aa06742af2037a06db5fd43b8106e0e71c0",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq004/scenes/sq004_08_farm.scene.json",
+        "familia_id": "ed1759014b03",
+        "grupo": "1682",
+        "ids_das_opcoes": "[\"1965071426022473728\", \"1965071426022473744\", \"1965071426022473760\"]",
+        "motivo": "fato lido: player_drunk",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Riders on the Storm: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_02a_tour.scene.json",
+      "grupo": "6",
+      "hash_do_grafo": "be816e1a225388af56490cc2bcf52b9cc94754cb44d96cc143258eb912fc9f32",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_02a_tour.scene.json",
+        "familia_id": "ea4b66ea80e0",
+        "grupo": "6",
+        "ids_das_opcoes": "[\"1245787038511910912\", \"1245787294079242240\"]",
+        "motivo": "fato lido: sq006_fact_begin_tour",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Dream On: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_02b_investigation.scene.json",
+      "grupo": "505",
+      "hash_do_grafo": "285b2be39de63156a597b6f6446da1a639c78e013efae7f44f2d1584aad13880",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_02b_investigation.scene.json",
+        "familia_id": "ab0f37e02599",
+        "grupo": "505",
+        "ids_das_opcoes": "[\"1825773946382979076\", \"1825774043606945792\"]",
+        "motivo": "fato lido: sq006_fact_elizabeth_smoking",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Dream On: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_00_phonecalls.scene.json",
+      "grupo": "121",
+      "hash_do_grafo": "a6813b9b195e9f1263bc52e6cb709f90673ad9eb7216217fd5a13debce13db7c",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_00_phonecalls.scene.json",
+        "familia_id": "ef6c33e4396f",
+        "grupo": "121",
+        "ids_das_opcoes": "[\"1893985781453381636\", \"1894000523425308672\", \"1894000820130373632\"]",
+        "motivo": "fato lido: holo_v_calls_river_end_activate",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_04a_meet_river.scene.json",
+      "grupo": "74",
+      "hash_do_grafo": "d6ae7212613640d348c7ef71f30ab78465986d8e52532cbae082c4872c16d9d2",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_04a_meet_river.scene.json",
+        "familia_id": "cb15ba203713",
+        "grupo": "74",
+        "ids_das_opcoes": "[\"1745805693204156420\", \"1745806603166797824\", \"1934699234828443648\"]",
+        "motivo": "fato lido: sq012_river_met",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_07a_conclusions.scene.json",
+      "grupo": "75",
+      "hash_do_grafo": "e27ab09446723ce49df85dcd11eca9a6d705cf0c30af3b85363046015293cb09",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_07a_conclusions.scene.json",
+        "familia_id": "d02cfbbc3cca",
+        "grupo": "75",
+        "ids_das_opcoes": "[\"1750435921905963012\", \"1750436216094445568\"]",
+        "motivo": "fato lido: sq012_fact_warn_river",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_08a_peralez_apartment.scene.json",
+      "grupo": "58",
+      "hash_do_grafo": "552ce75898d63b2c5aae870d88cbc776fb456d3736e979cea87a0ba38f6114e5",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_08a_peralez_apartment.scene.json",
+        "familia_id": "03d929fe0b43",
+        "grupo": "58",
+        "ids_das_opcoes": "[\"1941780506256039940\", \"1941781073577598976\", \"1941785909559779328\"]",
+        "motivo": "recompensa; fato lido: sq012_fact_holt_killed_mayor",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (mesma recompensa e avanço)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_08a_peralez_apartment.scene.json",
+      "grupo": "66",
+      "hash_do_grafo": "d11ac4abcc61b494b0456143f21c7950eb1ea4399c41a49e6556779fa21d51a3",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_08a_peralez_apartment.scene.json",
+        "familia_id": "1f9469847e55",
+        "grupo": "66",
+        "ids_das_opcoes": "[\"1941832675680280580\", \"1941833239075971072\", \"1941833391194988544\"]",
+        "motivo": "fato lido: sq012_fact_holt_killed_mayor",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (mesma recompensa e avanço)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_08a_peralez_apartment.scene.json",
+      "grupo": "9",
+      "hash_do_grafo": "e9407bae756e25c349fdaea636b489ea1feec4f77c3a2bbe6b3997a5a3730977",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_08a_peralez_apartment.scene.json",
+        "familia_id": "c027854544cf",
+        "grupo": "9",
+        "ids_das_opcoes": "[\"1699885852018724868\", \"1941814770347499520\"]",
+        "motivo": "recompensa",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (mesma recompensa e avanço)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_03d_barman.scene.json",
+      "grupo": "7",
+      "hash_do_grafo": "37f796aa96d3685745942b0ecba3889b2058f3be198016bdc7825e46aca7dd2d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_03d_barman.scene.json",
+        "familia_id": "1e1fb9ee8c77",
+        "grupo": "7",
+        "ids_das_opcoes": "[\"1722537764551827456\", \"1744245844347887616\", \"1722537764568604700\", \"1857664473474441216\", \"2085373107847102464\"]",
+        "motivo": "fato lido: player_drunk",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Heroes: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/sq021_04_randys_room.scene.json",
+      "grupo": "198",
+      "hash_do_grafo": "6cc6f709c0adfcf610c093f322475678aafd6fc526c8c81ddfa2c6416ca4ecd1",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq021/scenes/sq021_04_randys_room.scene.json",
+        "familia_id": "c1130c8b7486",
+        "grupo": "198",
+        "ids_das_opcoes": "[\"1557663470660534276\", \"1557663716849401856\"]",
+        "motivo": "item/recompensa",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Hunt: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq028/scenes/sq028_04_destructive_tendencies.scene.json",
+      "grupo": "19",
+      "hash_do_grafo": "70334e62590896702c6c68405180cb90be3f28f088d4058bef8203327fca50e1",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq028/scenes/sq028_04_destructive_tendencies.scene.json",
+        "familia_id": "f861be3b99af",
+        "grupo": "19",
+        "ids_das_opcoes": "[\"1384828260552667136\", \"1384828852855500800\"]",
+        "motivo": "fato lido: sq028_decided_to_demo_with_kerry",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Boat Drinks: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq028/scenes/sq028_07_trashy_beach.scene.json",
+      "grupo": "49",
+      "hash_do_grafo": "af7b78c119e4da4429a258143e37ed4ac1ff53c68b5e1988472c4e0d9bbe3b7f",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq028/scenes/sq028_07_trashy_beach.scene.json",
+        "familia_id": "218529b0b559",
+        "grupo": "49",
+        "ids_das_opcoes": "[\"1701196881408978948\", \"1701197378836656128\"]",
+        "motivo": "fato lido: sq028_taxi_together",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Boat Drinks: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_01a_phonecall.scene.json",
+      "grupo": "81",
+      "hash_do_grafo": "87576da44c7bcbb56a6110488ba7bfcdd423be1d9dcc64bf63f2931232302d65",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_01a_phonecall.scene.json",
+        "familia_id": "8f8b6a22fca0",
+        "grupo": "81",
+        "ids_das_opcoes": "[\"1805450730859892736\", \"1805450730859892752\", \"1844310344715079680\"]",
+        "motivo": "fato lido: holo_river_calls_v_end_activate, holo_river_calls_v_end_done",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Following the River: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_05_morning_after.scene.json",
+      "grupo": "33",
+      "hash_do_grafo": "e6ef6749ab070f6a71edf8af1dcb6a00ae10073f1b48d68bb660d2784ed8f567",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_05_morning_after.scene.json",
+        "familia_id": "8ce9a2348dde",
+        "grupo": "33",
+        "ids_das_opcoes": "[\"1960480433223380992\", \"1960480433223381008\"]",
+        "motivo": "fato lido: sq029_river_knows_johnny",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Following the River: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_05_morning_after.scene.json",
+      "grupo": "36",
+      "hash_do_grafo": "0898f5030845b3c98ab4a0c795dc5482a6092effe248c33a6b61049c6153a04e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_05_morning_after.scene.json",
+        "familia_id": "8ce9a2348dde",
+        "grupo": "36",
+        "ids_das_opcoes": "[\"1960480433475039232\", \"1960480433491816456\"]",
+        "motivo": "fato lido: sq029_river_knows_johnny",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Following the River: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_00_holocall.scene.json",
+      "grupo": "203",
+      "hash_do_grafo": "eb993192bba0343d2f1aa9126c41932049b721fb03c4b6a910016835910d760e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_00_holocall.scene.json",
+        "familia_id": "7c7a4ea9cfc7",
+        "grupo": "203",
+        "ids_das_opcoes": "[\"1772138949157543940\", \"1772139864321122304\", \"1772140124653182976\", \"1772140322355896320\"]",
+        "motivo": "fato lido: holo_judy_calls_v_end_activate, holo_judy_calls_v_end_done",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Pyramid Song: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_05_lake_test.scene.json",
+      "grupo": "51",
+      "hash_do_grafo": "198cb4af60fd3cbce90abede42b3c138cca60b8f8d0a4167c55580e4a03be809",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_05_lake_test.scene.json",
+        "familia_id": "1cfdf62f5444",
+        "grupo": "51",
+        "ids_das_opcoes": "[\"1395441654498836480\", \"1395444193243938816\", \"1764996410860617728\", \"2066599565160296448\"]",
+        "motivo": "recompensa",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Pyramid Song: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/kerry_default.scene.json",
+      "grupo": "61",
+      "hash_do_grafo": "0c860373077528ec87aa1ec3ab3b759531af2c8b7fe73b0b184b6ef71cd63b01",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/kerry_default.scene.json",
+        "familia_id": "26f1ed887708",
+        "grupo": "61",
+        "ids_das_opcoes": "[\"1938651366342389764\", \"1938651616608120832\", \"1938653786858450944\", \"1938651664070864896\", \"1938669534272155648\", \"1938668772183896064\", \"3447838100955197440\", \"2342903124070670336\"]",
+        "motivo": "fato lido: holo_v_calls_kerry_end_activate",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 253, família 26f1ed887708)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/mama_welles_default.scene.json",
+      "grupo": "4",
+      "hash_do_grafo": "08b09894ad3a18403c9919a866e01505842125d3c30731619ac967ce7d4ffc89",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/mama_welles_default.scene.json",
+        "familia_id": "07e627b4f414",
+        "grupo": "4",
+        "ids_das_opcoes": "[\"1741494625166598144\", \"1741494625166598160\", \"1741494625166598176\", \"1954587924954423296\", \"2158885308640174080\"]",
+        "motivo": "fato lido: holo_v_calls_mama_welles_end_activate",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 247, família 07e627b4f414)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/misty_default.scene.json",
+      "grupo": "3407",
+      "hash_do_grafo": "570ff78b8f7f0e417a817c37032565d0e38c9c3cfc38d6823337bcff41fb5d61",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/misty_default.scene.json",
+        "familia_id": "546357f29ae6",
+        "grupo": "3407",
+        "ids_das_opcoes": "[\"5104951113287626756\", \"5104951405160853504\", \"5104951526812446720\", \"5104952927978418176\", \"5104952998912487424\"]",
+        "motivo": "fato lido: mq033_minor_grafitti_cups_reward, mq033_minor_grafitti_pentacles_reward, mq033_minor_grafitti_reward_choose (+2)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 246, família 546357f29ae6)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/misty_default.scene.json",
+      "grupo": "4",
+      "hash_do_grafo": "fb5c7487f8d846546434fbe9697b57e556495cab68c56587f193128d3b8bb767",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/misty_default.scene.json",
+        "familia_id": "cc4ab109e61d",
+        "grupo": "4",
+        "ids_das_opcoes": "[\"1870782455670431748\", \"1946127030725451776\", \"1946127030725451776\", \"1870785637804990464\", \"1946217395780395008\", \"1946139586257035264\", \"1952084280103215104\", \"1928621925881106432\", \"3609159138269970432\", \"2281046080596844544\", \"5104917154507943936\", \"5108671729052315648\"]",
+        "motivo": "fato lido: holo_v_calls_misty_end_activate, jackie_default_on",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 246, família cc4ab109e61d)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_01/scenes/sts_ep1_01_odel.scene.json",
+      "grupo": "44",
+      "hash_do_grafo": "7d589252c02b982c12270b9bfdfc315746a5e94f71b6dfbc7ed55d9e07d5cc7e",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_01/scenes/sts_ep1_01_odel.scene.json",
+        "familia_id": "28a14da4815b",
+        "grupo": "44",
+        "ids_das_opcoes": "[\"3263720045216309252\", \"3276654866989096960\", \"3425925419016167424\", \"3278178828759900160\", \"3334627529234751488\"]",
+        "motivo": "fato lido: codex_odel_bailey, sts_ep1_01_odel_scene_end, sts_ep1_01_office_mappin (+1)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Dogtown Saints: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_informer_deal.scene.json",
+      "grupo": "98",
+      "hash_do_grafo": "c523445ca005a47db8fb347eb9ce740fdd6b2e8d929c618e2880184c21f748a3",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_informer_deal.scene.json",
+        "familia_id": "6698d76c7c3e",
+        "grupo": "98",
+        "ids_das_opcoes": "[\"3217705298036101124\", \"3217711142563844096\", \"3217711946511257600\", \"3217712354717700096\", \"3258100093795274752\"]",
+        "motivo": "fato lido: sts_ep1_13_talked_to_hands_contact, sts_ep1_13_v_is_authorized",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Talent Academy: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
+      "grupo": "2450",
+      "hash_do_grafo": "02a7ec60a13ea5de31f57d1e43491aab6f393fb7f70be3e96d03f1eaa85f2033",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
+        "familia_id": "6b90ed677672",
+        "grupo": "2450",
+        "ids_das_opcoes": "[\"3931944857666027520\", \"3932020762874707968\", \"3932020954470514688\", \"3192943674617036800\", \"3363601927313395712\"]",
+        "motivo": "fato lido: sts_ep1_13_fiona_mail_found",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Talent Academy: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/vendors/container_zone/cz_con_gunsmith_01/cz_con_gunsmith_01.scene.json",
+      "grupo": "47",
+      "hash_do_grafo": "8124d8fb8f8db6b41a691034d483514c91f806f05d14d89e906166c7612a789c",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/vendors/container_zone/cz_con_gunsmith_01/cz_con_gunsmith_01.scene.json",
+        "familia_id": "bd715f545177",
+        "grupo": "47",
+        "ids_das_opcoes": "[\"3399899589137641472\", \"3399904322745249792\", \"3369554393875976192\"]",
+        "motivo": "fato lido: cz_con_gunsmith_01_guitar_destroyed",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Cena sem código de missão: sem consequência (Lote 255, família bd715f545177)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_05_bar.scene.json",
+      "grupo": "1420",
+      "hash_do_grafo": "67a8a08e7eeaca28b6852353557293cf67cc15af4b32163e2d41f7c0f5ce5079",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_05_bar.scene.json",
+        "familia_id": "06d4e573122d",
+        "grupo": "1420",
+        "ids_das_opcoes": "[\"3562023680307732480\", \"3562038891051851776\", \"3599776769780965376\", \"3599777640770134016\", \"3599776922940170240\", \"3562155781740929024\"]",
+        "motivo": "fato lido: q302_ronald_messages_enabled",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Lucretia My Reflection: sem consequência (tópicos de Ronald)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_05_bar.scene.json",
+      "grupo": "1481",
+      "hash_do_grafo": "215e4e614eecd6e738388b7cc7db8945eaa54e1fe680fc299967678beb89b5f2",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_05_bar.scene.json",
+        "familia_id": "2cbe01a4668e",
+        "grupo": "1481",
+        "ids_das_opcoes": "[\"3562067176280399872\", \"3599764987007950848\", \"3599765079450411008\", \"3562155781740929024\"]",
+        "motivo": "fato lido: q302_ronald_messages_enabled",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Lucretia My Reflection: sem consequência (tópicos de Ronald)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_05_bar.scene.json",
+      "grupo": "839",
+      "hash_do_grafo": "86f210fe3494d16aac24a30d8335153bfcc47d97ac9494379fce5dea0e93197a",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_05_bar.scene.json",
+        "familia_id": "6e1f7193bde4",
+        "grupo": "839",
+        "ids_das_opcoes": "[\"3346239708379586564\", \"3346253788171575296\", \"3346254611848994816\", \"3562010744637988864\", \"3562158427122016256\", \"3346391286365396996\"]",
+        "motivo": "fato lido: q302_ronald_messages_enabled",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Lucretia My Reflection: sem consequência (custos e mensagens de Ronald)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_06_basketball.scene.json",
+      "grupo": "2139",
+      "hash_do_grafo": "4c1ff0fe69990a691923b72a72f7adc80067e3a652939c18ea93a8316f4209a9",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_06_basketball.scene.json",
+        "familia_id": "7dd0a280c6e2",
+        "grupo": "2139",
+        "ids_das_opcoes": "[\"3362215114400178176\", \"3362215114416955408\", \"3362302854542237696\"]",
+        "motivo": "fato lido: q302_reed_interrogation_fail",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Lucretia My Reflection: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_02_nighthawks.scene.json",
+      "grupo": "7134",
+      "hash_do_grafo": "0d4202529beeb109e4ef014b9644b39a829b45b9230b323f8e123ff1ac5b3060",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_02_nighthawks.scene.json",
+        "familia_id": "213e90fe3c1c",
+        "grupo": "7134",
+        "ids_das_opcoes": "[\"3300066416242331648\", \"3300122795254616064\", \"3300122967908945920\", \"3302873558062075904\", \"3481119463746703360\"]",
+        "motivo": "fato lido: q303_johnny_tree_talk_done, radio_on",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Damned / You Know My Name: sem consequência (Lote 254, família 213e90fe3c1c)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_02_nighthawks.scene.json",
+      "grupo": "7140",
+      "hash_do_grafo": "cefafe66631f2ae3a3915450d514366e16086c4b08c28b0b344361f1ac40c332",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_02_nighthawks.scene.json",
+        "familia_id": "213e90fe3c1c",
+        "grupo": "7140",
+        "ids_das_opcoes": "[\"3300068615701794820\", \"3300145048352591872\", \"3302888022740176896\", \"3302888385513918464\", \"3481122490926895104\"]",
+        "motivo": "fato lido: q303_johnny_tree_talk_done, radio_on",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Damned / You Know My Name: sem consequência (Lote 254, família 213e90fe3c1c)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/minor_quests/mq305/scenes/mq305_04b_lab_exploration.scene.json",
+      "grupo": "1200",
+      "hash_do_grafo": "7456e71a41e32df28f9a2f1ba3a626ee09b5078b910c6beabcd38f6e5535a0f5",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/minor_quests/mq305/scenes/mq305_04b_lab_exploration.scene.json",
+        "familia_id": "cd28ca228268",
+        "grupo": "1200",
+        "ids_das_opcoes": "[\"3327782424117624832\", \"3327782424117624852\", \"3338009092480417792\"]",
+        "motivo": "fato lido: mq305_04b_told_about_max_jones",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Shot by Both Sides: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_01_motel.scene.json",
+      "grupo": "2352",
+      "hash_do_grafo": "3d83bd4535a6e76398affa9f48728b6a5d0430c2645edb7b436d2aa3b39bab51",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_01_motel.scene.json",
+        "familia_id": "04524375a531",
+        "grupo": "2352",
+        "ids_das_opcoes": "[\"1819758924038533124\", \"1821289883720347648\", \"1821293285938425856\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "All Along the Watchtower: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_01_motel.scene.json",
+      "grupo": "2406",
+      "hash_do_grafo": "ec6c8d3a9da3611661d90292e9bfaedc0e4bac456ead334964500e3ab54bf393",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_01_motel.scene.json",
+        "familia_id": "04524375a531",
+        "grupo": "2406",
+        "ids_das_opcoes": "[\"1824128143131799552\", \"1824128470925045760\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "All Along the Watchtower: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_01_motel.scene.json",
+      "grupo": "2428",
+      "hash_do_grafo": "b38a71faa68050a5313154514d5401d1a1e42e50c84a49c63c3b89674eb4d845",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_01_motel.scene.json",
+        "familia_id": "a5954a872ed6",
+        "grupo": "2428",
+        "ids_das_opcoes": "[\"1863172809663574016\", \"1863173418055757824\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "All Along the Watchtower: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_01_motel.scene.json",
+      "grupo": "2859",
+      "hash_do_grafo": "ddeca3cf4ee07a5b4052b552aadc12dbbd15bbe42122d32c90fe87ac756ca129",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_01_motel.scene.json",
+        "familia_id": "a5954a872ed6",
+        "grupo": "2859",
+        "ids_das_opcoes": "[\"2302316609861251076\", \"2302317016205422592\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "All Along the Watchtower: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_05_convoy.scene.json",
+      "grupo": "1203",
+      "hash_do_grafo": "ed1382479b52006f53fd38fa582ade43ed82995c251f7d7bf61b61eb921f380d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_05_convoy.scene.json",
+        "familia_id": "1b2d8bb5f7c2",
+        "grupo": "1203",
+        "ids_das_opcoes": "[\"1825591582756827140\", \"1825591891709259776\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "All Along the Watchtower: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_05_convoy.scene.json",
+      "grupo": "1235",
+      "hash_do_grafo": "4bd4715b3eeaf5deb643bdc80845fbdbcb63f9c8905ef306ba18cc63d366c4bb",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_05_convoy.scene.json",
+        "familia_id": "75477d2c5bcd",
+        "grupo": "1235",
+        "ids_das_opcoes": "[\"1825698199632474112\", \"2006998804860436480\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "All Along the Watchtower: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_05_convoy.scene.json",
+      "grupo": "951",
+      "hash_do_grafo": "e1251e45a5c134d01a43121e0f20fdc15f3fbbe32280ba24e1471ce2c4c73c8e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q202/scenes/q202_05_convoy.scene.json",
+        "familia_id": "5c9aec91bbda",
+        "grupo": "951",
+        "ids_das_opcoes": "[\"1714234858293481472\", \"1714234858293481488\", \"1751748719812595712\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "All Along the Watchtower: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+      "grupo": "4624",
+      "hash_do_grafo": "af39d402c3d0f6e03988557841c5db8ddde615bc468adef88793dd2623268f3c",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+        "familia_id": "0815c484234e",
+        "grupo": "4624",
+        "ids_das_opcoes": "[\"1643431393381343236\", \"1643432304937820160\", \"1643433081756475392\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Changes: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+      "grupo": "593",
+      "hash_do_grafo": "91afcf2676f9590de7c6e496e692c86a524aa28fd04c0e3cf7e190ce84fc60ad",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+        "familia_id": "0815c484234e",
+        "grupo": "593",
+        "ids_das_opcoes": "[\"1643431393381343236\", \"1643432304937820160\", \"1643433081756475392\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Changes: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+      "grupo": "595",
+      "hash_do_grafo": "1f8dc0cab7c2856aebb2692e1b2d8b0afa54d0729f4929d4b10042231f57415a",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q116/scenes/q116_05_mikoshi.scene.json",
+        "familia_id": "0815c484234e",
+        "grupo": "595",
+        "ids_das_opcoes": "[\"1643431523723534340\", \"1643438723011469312\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Changes: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+      "grupo": "126",
+      "hash_do_grafo": "7ac36eaa2fd330fc54b5b97d66792a5dfa8f73b68c74d487716a5ec0f8f9f163",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+        "familia_id": "1debcd9a72b6",
+        "grupo": "126",
+        "ids_das_opcoes": "[\"4138192685035360256\", \"4084413508428185604\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+      "grupo": "156",
+      "hash_do_grafo": "953565f53cd059290c7c96084a934c3bf41c2b5a93e5a4fed1ca29ce29056645",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+        "familia_id": "e69be067a4ac",
+        "grupo": "156",
+        "ids_das_opcoes": "[\"4138192929814941696\", \"4084413508428185604\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+      "grupo": "186",
+      "hash_do_grafo": "adf1af50227b4bb433c143bf7e238569d7cc0e6a05342aad2370be9db5f51876",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+        "familia_id": "361671ddb5bb",
+        "grupo": "186",
+        "ids_das_opcoes": "[\"4138192594773938176\", \"4084413508428185604\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+      "grupo": "84",
+      "hash_do_grafo": "998daec76dc3656e4e7f639114ede7fa921b4c8c98e21a7e17d5f9de4f642712",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+        "familia_id": "e188e54b212b",
+        "grupo": "84",
+        "ids_das_opcoes": "[\"4126225841147142148\", \"4084413508428185604\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_00_phonecalls.scene.json",
+      "grupo": "108",
+      "hash_do_grafo": "480a6a3f36fa748b9fd4d1ab5284c6b31b2baa4488ed5195059705805981b287",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_00_phonecalls.scene.json",
+        "familia_id": "3d3cd470efa9",
+        "grupo": "108",
+        "ids_das_opcoes": "[\"1892554973396033540\", \"1893829476470185984\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_01_mama_welles.scene.json",
+      "grupo": "29",
+      "hash_do_grafo": "40be42a4c79c265df1001aace1bbbf50df4b7a4e181c92f58fd7d0139c7613cb",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_01_mama_welles.scene.json",
+        "familia_id": "13a510f00a33",
+        "grupo": "29",
+        "ids_das_opcoes": "[\"1697948702516092932\", \"1722525784814297088\", \"1934506005374103552\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Heroes: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_02_storage.scene.json",
+      "grupo": "899",
+      "hash_do_grafo": "54da19c3d6d3d1f0bc9652a54ea97b3bd3738d5aad42b540b1f09f38937f95a8",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_02_storage.scene.json",
+        "familia_id": "92f7feb14652",
+        "grupo": "899",
+        "ids_das_opcoes": "[\"1943140999409606656\", \"1943141290460749824\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Heroes: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_06_lake_exploration.scene.json",
+      "grupo": "2541",
+      "hash_do_grafo": "0d0b2f9bb51849412004397d9e19b78dafd39434ea6c290dac3b34e3e5c3a7c8",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_06_lake_exploration.scene.json",
+        "familia_id": "f8064e4eadb6",
+        "grupo": "2541",
+        "ids_das_opcoes": "[\"1903871598896594944\", \"2069224746865340416\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Pyramid Song: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+      "grupo": "206",
+      "hash_do_grafo": "ff2578f46f2ae96cf78709c1aa369c2643891b9e039e5da8135013f3373607f6",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+        "familia_id": "cbd3e4364dba",
+        "grupo": "206",
+        "ids_das_opcoes": "[\"3221554281700716548\", \"3221554790218133504\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Corpo of the Month: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+      "grupo": "40",
+      "hash_do_grafo": "cab600295b206d3053c1629952c5ee8c8fbf311a1ce83f821fca3470804927cd",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+        "familia_id": "30adf8502c33",
+        "grupo": "40",
+        "ids_das_opcoes": "[\"2759288998083551236\", \"3283836512370073600\", \"3215719156295462912\", \"3275476898318557184\", \"2759351585705943040\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Corpo of the Month: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+      "grupo": "800",
+      "hash_do_grafo": "c3f20b4669064ac3d14dbf56caf48f62271700b96db9380007a6c24787b4a4a8",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+        "familia_id": "cbd3e4364dba",
+        "grupo": "800",
+        "ids_das_opcoes": "[\"3221554281700716548\", \"3221554790218133504\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Corpo of the Month: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+      "grupo": "802",
+      "hash_do_grafo": "228ec032e881343f683120ad654857aeb686b1e2948b7aa25d393374c5e0ad1f",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+        "familia_id": "30adf8502c33",
+        "grupo": "802",
+        "ids_das_opcoes": "[\"2759288998083551236\", \"3283836512370073600\", \"3215719156295462912\", \"3275476898318557184\", \"2759351585705943040\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Corpo of the Month: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/minor_quests/mq305/scenes/mq305_04b_lab_exploration.scene.json",
+      "grupo": "1191",
+      "hash_do_grafo": "ab92deb3d2419bfdc5bbab4a5d3baa87c08acf4ba5be61cda7f32e2c995b31ff",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/minor_quests/mq305/scenes/mq305_04b_lab_exploration.scene.json",
+        "familia_id": "9643e0d29abf",
+        "grupo": "1191",
+        "ids_das_opcoes": "[\"3327779320483659780\", \"3327779514461831168\"]",
+        "motivo": "diário: diario",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "2",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Shot by Both Sides: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_01/scenes/new_scenes/sts_std_arr_01_cleaner_new.scene.json",
+      "grupo": "31",
+      "hash_do_grafo": "fae7854f8e9f51b91b609850dabd4f73dd4b54b5dd27c9224eccea9f9ba8219a",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/santo_domingo/arroyo/sts_std_arr_01/scenes/new_scenes/sts_std_arr_01_cleaner_new.scene.json",
+        "familia_id": "4ec0fa08e5ad",
+        "grupo": "31",
+        "ids_das_opcoes": "[\"1953127216880627712\", \"1953127216880627744\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Serious Side Effects: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/sts_wat_kab_08_prostitute.scene.json",
+      "grupo": "3",
+      "hash_do_grafo": "8d8dbc0208491a768732dee99ccd3e4ae24a962ed30bab6b27b4cfd9ead6055a",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_08/scenes/sts_wat_kab_08_prostitute.scene.json",
+        "familia_id": "15a61ee04121",
+        "grupo": "3",
+        "ids_das_opcoes": "[\"1134546724388839424\", \"1134546978228117504\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Woman of La Mancha: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/watson/little_china/sts_wat_lch_03/scenes/sts_wat_lch_03_dojo_owner.scene.json",
+      "grupo": "462",
+      "hash_do_grafo": "3d68fd29ac1f716f804cd0b6f749cb80964043eac3a256ca46a18bbfe68d43e2",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/watson/little_china/sts_wat_lch_03/scenes/sts_wat_lch_03_dojo_owner.scene.json",
+        "familia_id": "98af84d77858",
+        "grupo": "462",
+        "ids_das_opcoes": "[\"1654601163615911940\", \"1654601562393559040\", \"1894012334100500480\", \"1894014680343826432\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Bloodsport: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/watson/little_china/sts_wat_lch_03/scenes/sts_wat_lch_03_dojo_owner.scene.json",
+      "grupo": "503",
+      "hash_do_grafo": "ef407a3aefb4db9ab854ae78144ffd345c2c4e7a5e812d48616646f790cb247d",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/watson/little_china/sts_wat_lch_03/scenes/sts_wat_lch_03_dojo_owner.scene.json",
+        "familia_id": "4f159ee9e894",
+        "grupo": "503",
+        "ids_das_opcoes": "[\"1894017630818586628\", \"1894017848653959168\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Bloodsport: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_03_cabin_day_1.scene.json",
+      "grupo": "55",
+      "hash_do_grafo": "3d76836d910e62e8eda403a3bb521180fb2a719e3068effc9cd5298ac89e4ae2",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_03_cabin_day_1.scene.json",
+        "familia_id": "8edf3668b913",
+        "grupo": "55",
+        "ids_das_opcoes": "[\"1679802216748703744\", \"1679802579019128832\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Where is My Mind?: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_07_cabin_day_30.scene.json",
+      "grupo": "974",
+      "hash_do_grafo": "95188cb53a98aa4a16212a0b1dd885e4eb2aeb99b4a0d05c6940c8b774fd1865",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_07_cabin_day_30.scene.json",
+        "familia_id": "9bcbdaff9be6",
+        "grupo": "974",
+        "ids_das_opcoes": "[\"1680514399786786816\", \"1683580861397098496\", \"1680514555311579136\", \"1680527260915359744\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Where is My Mind?: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_08_cabin_day_30_takemura.scene.json",
+      "grupo": "14",
+      "hash_do_grafo": "d6caf8cc32d588035f130ace5e7b57b8ddb3718011d23ecc27fd5a901b776e21",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_08_cabin_day_30_takemura.scene.json",
+        "familia_id": "9bcbdaff9be6",
+        "grupo": "14",
+        "ids_das_opcoes": "[\"2004115944781090816\", \"2004115944781090832\", \"2004115944797868040\", \"2004115944797868056\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Where is My Mind?: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_08_cabin_day_30_takemura.scene.json",
+      "grupo": "27",
+      "hash_do_grafo": "63af6bc38305a4ef618f2c23f7cedde7e2174e79804f3ceb85b7ea3897bdde77",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q201/scenes/q201_08_cabin_day_30_takemura.scene.json",
+        "familia_id": "9bcbdaff9be6",
+        "grupo": "27",
+        "ids_das_opcoes": "[\"2004115945284407296\", \"2004115945284407312\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Where is My Mind?: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q203/scenes/q203_04_delamain.scene.json",
+      "grupo": "229",
+      "hash_do_grafo": "70e7b1251c135ba28a143cd1fbe43ffd571f742531733fe8de35593caa57352b",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q203/scenes/q203_04_delamain.scene.json",
+        "familia_id": "29b4c85d5560",
+        "grupo": "229",
+        "ids_das_opcoes": "[\"2008307402556436496\", \"2303747886657236992\", \"2008307402573213708\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Path of Glory: sem consequência (rastreio de continuação)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q203/scenes/q203_04_delamain.scene.json",
+      "grupo": "437",
+      "hash_do_grafo": "de6bfb9333d1dece4bad8a7f0c76d03014422e0ff16ae6c13df48dc17dca88be",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q203/scenes/q203_04_delamain.scene.json",
+        "familia_id": "29b4c85d5560",
+        "grupo": "437",
+        "ids_das_opcoes": "[\"2017221175300190208\", \"2017221175300190224\", \"2303761319167455232\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Path of Glory: sem consequência (rastreio de continuação)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q203/scenes/q203_05_afterlife.scene.json",
+      "grupo": "393",
+      "hash_do_grafo": "1556e85b73115e64af20c95ff57377dc5c6a3dfe47bd11506244f5a937abfacc",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q203/scenes/q203_05_afterlife.scene.json",
+        "familia_id": "28f49d9c9937",
+        "grupo": "393",
+        "ids_das_opcoes": "[\"1795331219159379972\", \"1795331419982655488\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Path of Glory: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q203/scenes/q203_05_afterlife.scene.json",
+      "grupo": "778",
+      "hash_do_grafo": "82ceff084d1d94288756c662f2d6b7ba823a69d6301b1e73edcd86040d191e7f",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q203/scenes/q203_05_afterlife.scene.json",
+        "familia_id": "28f49d9c9937",
+        "grupo": "778",
+        "ids_das_opcoes": "[\"1795331219159379972\", \"1795331419982655488\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Path of Glory: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q204/scenes/q204_03b_after_dad.scene.json",
+      "grupo": "177",
+      "hash_do_grafo": "b899f9f07428363644f20e02f4ffd83e554dcf8efe2373e8ce35adb32a5e0f1f",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q204/scenes/q204_03b_after_dad.scene.json",
+        "familia_id": "9ac464dd758f",
+        "grupo": "177",
+        "ids_das_opcoes": "[\"1794049458768510980\", \"1794054569813147648\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "New Dawn Fades: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/epilogue/q204/scenes/q204_05_buying_guitar.scene.json",
+      "grupo": "5",
+      "hash_do_grafo": "ede90340fb25fcde0f98efe0f5405481bf6be56b630064ea6dd25cfa7c8fa27a",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/epilogue/q204/scenes/q204_05_buying_guitar.scene.json",
+        "familia_id": "fef3360f7c8f",
+        "grupo": "5",
+        "ids_das_opcoes": "[\"1305314734790168576\", \"1305318430508863488\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "New Dawn Fades: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/q103_15_roadhouse_bar.scene.json",
+      "grupo": "63",
+      "hash_do_grafo": "d757dacb5532660aff5681e964aef6774002979bb79cf8aa1491d20155713b4a",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q103/scenes/q103_15_roadhouse_bar.scene.json",
+        "familia_id": "916893a7fd54",
+        "grupo": "63",
+        "ids_das_opcoes": "[\"1671906528303116288\", \"1542977485895897092\", \"1683769677671165952\", \"1683763968820768768\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Ghost Town: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_04_exit.scene.json",
+      "grupo": "137",
+      "hash_do_grafo": "62f46e7040cfa99a9f8e939476c80032206d5fceaed8469c4ab54251a0e9dcca",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_04_exit.scene.json",
+        "familia_id": "abebbae5c949",
+        "grupo": "137",
+        "ids_das_opcoes": "[\"1628501127806128132\", \"1628504666775293952\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Never Fade Away (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_04_exit.scene.json",
+      "grupo": "146",
+      "hash_do_grafo": "dd65f81ef39648fd7e2ea4a684633f918448b931cad9b101d950c31e7e863a80",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_04_exit.scene.json",
+        "familia_id": "abebbae5c949",
+        "grupo": "146",
+        "ids_das_opcoes": "[\"1628574713648582660\", \"1628576327281217536\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Never Fade Away (quest): sem consequência (rastreio de continuação)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_04_exit.scene.json",
+      "grupo": "161",
+      "hash_do_grafo": "a1f704c3e325604b3b578e9551ae8e0a2c5cab1da233fcf6edd2df4c5da24b5a",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_04_exit.scene.json",
+        "familia_id": "afcdbaf2ca66",
+        "grupo": "161",
+        "ids_das_opcoes": "[\"1628691661984174084\", \"1628706073025515520\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Never Fade Away (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_04_exit.scene.json",
+      "grupo": "167",
+      "hash_do_grafo": "2c1cb71d8ac960ca1fd7a9e1bef4746b5bed513dcc9fbb19a448e75a43195da4",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_04_exit.scene.json",
+        "familia_id": "abebbae5c949",
+        "grupo": "167",
+        "ids_das_opcoes": "[\"1630420721932242948\", \"1630423282756161536\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Never Fade Away (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_04_exit.scene.json",
+      "grupo": "204",
+      "hash_do_grafo": "389115c0f7c75a904bc8c540d9432e6e4879cebb9ff837303a078eb8c7cdeefd",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_04_exit.scene.json",
+        "familia_id": "afcdbaf2ca66",
+        "grupo": "204",
+        "ids_das_opcoes": "[\"1630457508679454720\", \"1630454229639696388\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Never Fade Away (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_19_soulkiller.scene.json",
+      "grupo": "118",
+      "hash_do_grafo": "8fb633401d10881897322fd23957de7ce93869fbe7a776e734691a0a1c892215",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_19_soulkiller.scene.json",
+        "familia_id": "7d4b016dd3e7",
+        "grupo": "118",
+        "ids_das_opcoes": "[\"1735803789238808576\", \"1735804493194014720\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Never Fade Away (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_21_finale.scene.json",
+      "grupo": "147",
+      "hash_do_grafo": "c9a057c30e2a081bf1287150510be61b492672f326fc35ea4fb1af88df2f8033",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q108/scenes/q108_21_finale.scene.json",
+        "familia_id": "3bfb00db26eb",
+        "grupo": "147",
+        "ids_das_opcoes": "[\"1648982992342028288\", \"1648991982882983936\", \"1567824380808830980\", \"1689608265108500480\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Never Fade Away (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_01_plan.scene.json",
+      "grupo": "3385",
+      "hash_do_grafo": "5c9f3a4de20f30593361261ea99ea4e4126dfd75aaf4f0eb9687b548d73c18de",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_01_plan.scene.json",
+        "familia_id": "e904674d1697",
+        "grupo": "3385",
+        "ids_das_opcoes": "[\"1927049764729069568\", \"1927052855394246656\", \"1927115458233573376\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Heist: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_01_plan.scene.json",
+      "grupo": "3402",
+      "hash_do_grafo": "84493ecff83d3b18a5e47b548c9d76fe504741b67ffc93fcf1e621a627537d9f",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_01_plan.scene.json",
+        "familia_id": "117fffeb017f",
+        "grupo": "3402",
+        "ids_das_opcoes": "[\"1927129305812115460\", \"1927131811069894656\", \"1927133979978047488\", \"1927296417553784832\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Heist: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_01_plan.scene.json",
+      "grupo": "3441",
+      "hash_do_grafo": "d42483d3b80a4bfac1c9b540e37bb6cf0d3dbeb27d5e6bfb2007b140569c7439",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_01_plan.scene.json",
+        "familia_id": "117fffeb017f",
+        "grupo": "3441",
+        "ids_das_opcoes": "[\"1927330911140782084\", \"1927331602898952192\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Heist: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_01_plan.scene.json",
+      "grupo": "3545",
+      "hash_do_grafo": "f378035125f7978fc5cc260684be1e02101e9c9d0e25299d8422d2551bf4dda6",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_01_plan.scene.json",
+        "familia_id": "de16262be00a",
+        "grupo": "3545",
+        "ids_das_opcoes": "[\"1984922770834530304\", \"1984922770834530320\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Heist: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_05_hotel_fluff.scene.json",
+      "grupo": "104",
+      "hash_do_grafo": "505780a43b81235f9aa5374bb997c985e510364de092db467325a225a8d16d48",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_05_hotel_fluff.scene.json",
+        "familia_id": "c2554cbf8100",
+        "grupo": "104",
+        "ids_das_opcoes": "[\"1776540477192810500\", \"1776541417169891328\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Heist: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_05_hotel_fluff.scene.json",
+      "grupo": "81",
+      "hash_do_grafo": "4e88f11e538a641be718fa55f6dc04ef1ebb88c3b01e739becb1c1f5b02aeb8e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_05_hotel_fluff.scene.json",
+        "familia_id": "faa3ba9afe5e",
+        "grupo": "81",
+        "ids_das_opcoes": "[\"1776493427839348736\", \"1999709806917394432\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Heist: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_05_hotel_fluff.scene.json",
+      "grupo": "85",
+      "hash_do_grafo": "c15c760c25c91960945b42c96020702ff39b7e6b9971ff164853c3b5dbd68cc5",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_05_hotel_fluff.scene.json",
+        "familia_id": "d0f4e16b368b",
+        "grupo": "85",
+        "ids_das_opcoes": "[\"1776497293913894916\", \"1776497710710272000\", \"1990832635415175168\", \"1776498046204260352\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Heist: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq006/scenes/mq006_01_intro.scene.json",
+      "grupo": "44",
+      "hash_do_grafo": "cfc2e615fbea42a56850a133f1fc4dafa1f8253b98335a9de39c3ba0b22f1673",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq006/scenes/mq006_01_intro.scene.json",
+        "familia_id": "1acddfe7f84a",
+        "grupo": "44",
+        "ids_das_opcoes": "[\"1832768811439247364\", \"1917048750726729728\", \"1832772367470841856\", \"1922603558229528576\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Love Rollercoaster: sem consequência (rastreio de continuação)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/mq008_02_shooting_contest.scene.json",
+      "grupo": "325",
+      "hash_do_grafo": "85d7996958ff50533f3f5959bf97c839647417826830c02afb32e20e6b80e303",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq008/scenes/mq008_02_shooting_contest.scene.json",
+        "familia_id": "8b1936c2bdae",
+        "grupo": "325",
+        "ids_das_opcoes": "[\"1853002749290270720\", \"1853002334221946884\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Stadium Love: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq012/scenes/mq012_00_stud.scene.json",
+      "grupo": "244",
+      "hash_do_grafo": "347881c51cf5909b1ac3f0d512e38eb4a16c156fbd9fadb44667df24e9979ca1",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq012/scenes/mq012_00_stud.scene.json",
+        "familia_id": "a02aed01001f",
+        "grupo": "244",
+        "ids_das_opcoes": "[\"1813750255700680704\", \"1813750366950400000\", \"1813757060153614336\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Burning Desire: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq013/scenes/mq013_00_punks.scene.json",
+      "grupo": "503",
+      "hash_do_grafo": "4d74c4ab2e647dbc0e88fb222135d9911db6f05bced86bf9c09cc2f5d7003101",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq013/scenes/mq013_00_punks.scene.json",
+        "familia_id": "725f0c8aaa10",
+        "grupo": "503",
+        "ids_das_opcoes": "[\"1796409429362483204\", \"1796410020071481344\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "A Day In The Life: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq032/scenes/mq032_03_epilogue.scene.json",
+      "grupo": "54",
+      "hash_do_grafo": "b3d0e7a6c65073309f9a945706d25dfeab754f8ec66e4beadc8341924334ba1f",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq032/scenes/mq032_03_epilogue.scene.json",
+        "familia_id": "33da749e0bd6",
+        "grupo": "54",
+        "ids_das_opcoes": "[\"1915415326246027268\", \"1915415782837960704\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Sacrum Profanum: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq035/scenes/mq035_hook_call.scene.json",
+      "grupo": "31",
+      "hash_do_grafo": "f171c8440faa2acd20103f6b260e48407c91a72dfeb49bc7831aee8430e75399",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq035/scenes/mq035_hook_call.scene.json",
+        "familia_id": "b71146f9661a",
+        "grupo": "31",
+        "ids_das_opcoes": "[\"1885220469171605508\", \"1885221416480329728\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Send in the Clowns: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq037/scenes/mq037_01_brendan_scenes.scene.json",
+      "grupo": "161",
+      "hash_do_grafo": "cc01ebe9a8b9b8988b28fddf28f631f61b64acef41f0a05b0eb58f90de6da095",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq037/scenes/mq037_01_brendan_scenes.scene.json",
+        "familia_id": "7e5bf30b69f3",
+        "grupo": "161",
+        "ids_das_opcoes": "[\"1815843948270071812\", \"1815844544381333504\", \"1905309559971102720\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Sinnerman: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq037/scenes/mq037_01_brendan_scenes.scene.json",
+      "grupo": "353",
+      "hash_do_grafo": "1e2f424118eef52bd1da95cd32539663f05a0d4bdb78f2164b69b96c87963edd",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq037/scenes/mq037_01_brendan_scenes.scene.json",
+        "familia_id": "7e5bf30b69f3",
+        "grupo": "353",
+        "ids_das_opcoes": "[\"1861847946857529344\", \"1861847987122847744\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Sinnerman: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_01_megabuilding.scene.json",
+      "grupo": "3357",
+      "hash_do_grafo": "6ad47d61efd2831973a6a809b7cc330baa707753b6bd6b8cfd39e1415ed93be7",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_01_megabuilding.scene.json",
+        "familia_id": "08b1f4829f80",
+        "grupo": "3357",
+        "ids_das_opcoes": "[\"1938771702101184512\", \"1938772639041589248\", \"1938899768345497600\", \"1938995287830958080\", \"1939027458494959616\", \"1939027497317437440\", \"1976315387115692032\", \"1939028270243778560\", \"1940306564146663424\", \"3447823855773413376\", \"3491049618156687360\", \"2430427304218996744\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_01_megabuilding.scene.json",
+      "grupo": "4420",
+      "hash_do_grafo": "93a9bb6531f3fa4e2a2cd0e73ee1d28bad4f45f594879e6d9f311ba6b7658b4d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_01_megabuilding.scene.json",
+        "familia_id": "3aa058896879",
+        "grupo": "4420",
+        "ids_das_opcoes": "[\"1764913447628161024\", \"1764916827582873600\", \"1944429611818401792\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_01_megabuilding.scene.json",
+      "grupo": "603",
+      "hash_do_grafo": "0818db7ba6faaac8fab01b852ca44a681cf284705bdb11bce85b201100318063",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_01_megabuilding.scene.json",
+        "familia_id": "0aec6445ff9c",
+        "grupo": "603",
+        "ids_das_opcoes": "[\"1918257954544402436\", \"1918271157844295680\", \"1944427770133069824\", \"3457990635781357572\", \"1944430879202852864\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_02_northside.scene.json",
+      "grupo": "449",
+      "hash_do_grafo": "7a03127e01f66916ecafc39ff2eb3a43a654556e4ee17620a1f0e1f0d851b6ab",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_02_northside.scene.json",
+        "familia_id": "0d4f6ab8dbcb",
+        "grupo": "449",
+        "ids_das_opcoes": "[\"1918257954544402436\", \"1918271157844295680\", \"1944427770133069824\", \"1944430879202852864\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_02_northside.scene.json",
+      "grupo": "5049",
+      "hash_do_grafo": "8eb1d718a786323280b6bee4b2d7f80f1ae46d5811e797db401fe3abb3beb8e0",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_02_northside.scene.json",
+        "familia_id": "24e4d41b8384",
+        "grupo": "5049",
+        "ids_das_opcoes": "[\"1938771702101184512\", \"1938772639041589248\", \"1938899768345497600\", \"1938995287830958080\", \"1939027458494959616\", \"1939027497317437440\", \"1976315387115692032\", \"1939028270243778560\", \"1940306564146663424\", \"3447823855773413376\", \"3491049618156687360\", \"2430427304218996744\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+      "grupo": "1748",
+      "hash_do_grafo": "07ca6931c6a600bcb1d92cd72adf4c9ec3ea8ad56a80b1434e3e1cfb51bd23b9",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+        "familia_id": "8a9163d0f37c",
+        "grupo": "1748",
+        "ids_das_opcoes": "[\"1764913447628161024\", \"1764916827582873600\", \"1944429611818401792\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+      "grupo": "1893",
+      "hash_do_grafo": "6bdb8ddd5bc77c833d66cd37c79c40444c788e2a016bd86b290e1d14d8551b8a",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+        "familia_id": "6acef2a6d1ea",
+        "grupo": "1893",
+        "ids_das_opcoes": "[\"4134862965887000580\", \"4134863495996694528\", \"4134863805335003136\", \"4134864164837187584\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+      "grupo": "2304",
+      "hash_do_grafo": "cd2185cec20cb8622c13b1e640d6da53b5707dd8c052a0130d52b198bff85585",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+        "familia_id": "6acef2a6d1ea",
+        "grupo": "2304",
+        "ids_das_opcoes": "[\"4134862965887000580\", \"4140233390796005376\", \"4134863495996694528\", \"4140233764625932288\", \"4134863805335003136\", \"4140234063478480896\", \"4134864164837187584\", \"4140234297218654208\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+      "grupo": "4348",
+      "hash_do_grafo": "a5e6836219fbc5d2bc944e5b5f1860eeeda7a07e56c5e9f442ef0ce772cdacae",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_03_japantown.scene.json",
+        "familia_id": "fe25b561700d",
+        "grupo": "4348",
+        "ids_das_opcoes": "[\"1938771702101184512\", \"1938772639041589248\", \"1938899768345497600\", \"1938995287830958080\", \"1939027458494959616\", \"1939027497317437440\", \"1976315387115692032\", \"1939028270243778560\", \"1940306564146663424\", \"3447823855773413376\", \"3491049618156687360\", \"2430427304218996744\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_04_heywood.scene.json",
+      "grupo": "5158",
+      "hash_do_grafo": "15d19503f24c79a860e480a616f5ca65b8a33bf34a3acfc1d6dbf9f68e42e77c",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_04_heywood.scene.json",
+        "familia_id": "0d4f6ab8dbcb",
+        "grupo": "5158",
+        "ids_das_opcoes": "[\"4134862965887000580\", \"4134863495996694528\", \"4134863805335003136\", \"4134864164837187584\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_04_heywood.scene.json",
+      "grupo": "7370",
+      "hash_do_grafo": "f40ca35a917c93960ceaaddda029241ed3bb54d30a1ce312a5e53514ba5ceb7d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_04_heywood.scene.json",
+        "familia_id": "24e4d41b8384",
+        "grupo": "7370",
+        "ids_das_opcoes": "[\"1938771702101184512\", \"1938772639041589248\", \"1938899768345497600\", \"1938995287830958080\", \"1939027458494959616\", \"1939027497317437440\", \"1976315387115692032\", \"1939028270243778560\", \"1940306564146663424\", \"3447823855773413376\", \"3491049618156687360\", \"2430427304218996744\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_05_downtown.scene.json",
+      "grupo": "3304",
+      "hash_do_grafo": "2ab5cdbdada9eb5fac33948d6b3b9137fe083e042d2a7cc04b1bb76c581231b0",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_05_downtown.scene.json",
+        "familia_id": "24e4d41b8384",
+        "grupo": "3304",
+        "ids_das_opcoes": "[\"4134862965887000580\", \"4134863495996694528\", \"4134863805335003136\", \"4134864164837187584\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_05_downtown.scene.json",
+      "grupo": "7182",
+      "hash_do_grafo": "9a593070cdf796fb90951b8f74b604a9209044eea6b866d8ed40d45dc50ec21e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq055/scenes/mq055_05_downtown.scene.json",
+        "familia_id": "24e4d41b8384",
+        "grupo": "7182",
+        "ids_das_opcoes": "[\"1938771702101184512\", \"1938772639041589248\", \"1938899768345497600\", \"1938995287830958080\", \"1939027458494959616\", \"1939027497317437440\", \"1976315387115692032\", \"1939028270243778560\", \"1940306564146663424\", \"3447823855773413376\", \"3491049618156687360\", \"2430427304218996744\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Really Want to Stay at Your House (quest): sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq004/scenes/sq004_08_farm.scene.json",
+      "grupo": "811",
+      "hash_do_grafo": "428be8005beb7d098f5f6ba7e26ba861f33b164c7e81141a896af99a56f86103",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq004/scenes/sq004_08_farm.scene.json",
+        "familia_id": "114cb4277072",
+        "grupo": "811",
+        "ids_das_opcoes": "[\"1896559853789392896\", \"1896559853806170120\", \"1896559853806170136\", \"1896559853806170152\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Riders on the Storm: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq004/scenes/sq004_09_morning_after.scene.json",
+      "grupo": "383",
+      "hash_do_grafo": "90303b904ae9eca55561b288177bd09a2ecb54f770186c838fd7ba8ed21ba456",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq004/scenes/sq004_09_morning_after.scene.json",
+        "familia_id": "d4f7147e15ee",
+        "grupo": "383",
+        "ids_das_opcoes": "[\"1979196822726189056\", \"1979194220932308996\", \"1979194732570288128\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Riders on the Storm: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_00a_phonecall.scene.json",
+      "grupo": "45",
+      "hash_do_grafo": "b210f8547030ee49934b1a84182f5f46c262c4651bf82d6c06604b3ab6c59f4e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_00a_phonecall.scene.json",
+        "familia_id": "09491abea010",
+        "grupo": "45",
+        "ids_das_opcoes": "[\"1792455406216925188\", \"1792455746442088448\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Dream On: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_00a_phonecall.scene.json",
+      "grupo": "70",
+      "hash_do_grafo": "17ff252295232ecd754b8f14ccaf056fe59ee176d1d21f68cdafb466024e8a13",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_00a_phonecall.scene.json",
+        "familia_id": "09491abea010",
+        "grupo": "70",
+        "ids_das_opcoes": "[\"1792461933711577092\", \"1792462227245748224\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Dream On: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_01a_apartment_welcome.scene.json",
+      "grupo": "197",
+      "hash_do_grafo": "2c6258dc11e898941ba0ff11db202f86c4ed92d17546d6ca19a2a7928f29ac75",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_01a_apartment_welcome.scene.json",
+        "familia_id": "8b43f578939c",
+        "grupo": "197",
+        "ids_das_opcoes": "[\"1641297073994338304\", \"1641297073994338336\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Dream On: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_01a_apartment_welcome.scene.json",
+      "grupo": "207",
+      "hash_do_grafo": "d4d1155676cec61a98c8184bb4dbe865bec8170ba1b8889c0b39aa257db63284",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq006/scenes/sq006_01a_apartment_welcome.scene.json",
+        "familia_id": "e1ac1a7132ed",
+        "grupo": "207",
+        "ids_das_opcoes": "[\"1641393064684687360\", \"1641393064684687360\", \"1641393064684687376\", \"1641393064684687376\", \"1804164040127287296\", \"1804164040127287296\", \"1641393064684687392\", \"1641393064684687392\", \"1928756579315879936\", \"1969274872581459968\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Dream On: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_05b_market_interview.scene.json",
+      "grupo": "118",
+      "hash_do_grafo": "6e9d36d23ab1e942b283d656833ac4982602f0a8be61473de5bdd5ca0abea204",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_05b_market_interview.scene.json",
+        "familia_id": "e9e91af22146",
+        "grupo": "118",
+        "ids_das_opcoes": "[\"1811145919484776452\", \"1811146365943271424\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_05b_market_interview.scene.json",
+      "grupo": "131",
+      "hash_do_grafo": "02041812d9a205af59c84516b816c4b8b6b0193b4b480ba18fb7159d78591792",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_05b_market_interview.scene.json",
+        "familia_id": "e9e91af22146",
+        "grupo": "131",
+        "ids_das_opcoes": "[\"1811149093062955008\", \"1811149093079732224\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "164",
+      "hash_do_grafo": "42631dc2a63e44f98fe8d35c377a8d3a2b3713e44c36a420fc5b23fb72e99364",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+        "familia_id": "b645862363dd",
+        "grupo": "164",
+        "ids_das_opcoes": "[\"1940344516555530244\", \"1940347415155138560\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "174",
+      "hash_do_grafo": "64cd11e0074d43af2361ecf686b6038ee3ebff120d6d17733b2a52847c81e29b",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+        "familia_id": "b645862363dd",
+        "grupo": "174",
+        "ids_das_opcoes": "[\"1940369362790342656\", \"1940369362790342672\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "201",
+      "hash_do_grafo": "5db7c525644b049a1048b43c68812448b8d33804c3e55d7c2f8e9613a2898ebc",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+        "familia_id": "adc29b5ad0e0",
+        "grupo": "201",
+        "ids_das_opcoes": "[\"1940418493944651780\", \"1940448768179265536\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "203",
+      "hash_do_grafo": "a59d4e98d3e172f6feb2c390afd895a83c66fbc270ae559b371c316272ad9f88",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+        "familia_id": "adc29b5ad0e0",
+        "grupo": "203",
+        "ids_das_opcoes": "[\"1940436943849086980\", \"1940437918286569472\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "249",
+      "hash_do_grafo": "789500953ac5fe36d4cfde4bdc9b773b05f387bf343553aaa9515d72a326eb40",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+        "familia_id": "adc29b5ad0e0",
+        "grupo": "249",
+        "ids_das_opcoes": "[\"2034614146821640192\", \"2034614146821640208\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "257",
+      "hash_do_grafo": "5b2a9e0791baf827965791f6f74bab24b0df1452e969a7ca6d02cbc3df9ca62c",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+        "familia_id": "adc29b5ad0e0",
+        "grupo": "257",
+        "ids_das_opcoes": "[\"2034615078192009216\", \"2034615078208786432\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "69",
+      "hash_do_grafo": "f91182f27ee71eee5f09c985b572c87359218640e19505d4626ceca3774a4413",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+        "familia_id": "adc29b5ad0e0",
+        "grupo": "69",
+        "ids_das_opcoes": "[\"1869300585284096004\", \"1869306435197325312\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "796",
+      "hash_do_grafo": "c618ba5092a52c90c2a5a50214a66d3c785a96d53d440251f5017f329570f418",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+        "familia_id": "adc29b5ad0e0",
+        "grupo": "796",
+        "ids_das_opcoes": "[\"2309881229138944000\", \"2309881229155721228\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "798",
+      "hash_do_grafo": "5b56fb4c4e0fc6d88e0f862446db99df2abcf234c094e5464652875dcb0fa870",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+        "familia_id": "adc29b5ad0e0",
+        "grupo": "798",
+        "ids_das_opcoes": "[\"2309881229810032640\", \"2309881229826809864\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "806",
+      "hash_do_grafo": "615ceabc7cf88b38eb989e1486eca229bb45783cbb2e70db42fd152742237105",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+        "familia_id": "adc29b5ad0e0",
+        "grupo": "806",
+        "ids_das_opcoes": "[\"2309881232729268224\", \"2309881232729268248\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+      "grupo": "808",
+      "hash_do_grafo": "8a25c51a1b7edcdf1c484082f8fb4a72c0e72b7f84f0435402a5bfa3d7312db0",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_06b_rqr_investigation.scene.json",
+        "familia_id": "adc29b5ad0e0",
+        "grupo": "808",
+        "ids_das_opcoes": "[\"2309881232829931520\", \"2309881232846708736\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_07a_conclusions.scene.json",
+      "grupo": "8",
+      "hash_do_grafo": "fe0747b3674a7cd81ad105fd2ffaa4724bad84607ac2f07aad4cab607d2b4f62",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_07a_conclusions.scene.json",
+        "familia_id": "3978d5fc6fca",
+        "grupo": "8",
+        "ids_das_opcoes": "[\"1740225881123180544\", \"1740226496360468480\", \"1740226781287927808\", \"1740227028701532160\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "I Fought the Law: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_04b_valentinos_el_coyote.scene.json",
+      "grupo": "104",
+      "hash_do_grafo": "8da2b10d308231b7fcc44a07b44511734a2c2448a89618bb513905aad0a79e4d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_04b_valentinos_el_coyote.scene.json",
+        "familia_id": "79d66a9c3226",
+        "grupo": "104",
+        "ids_das_opcoes": "[\"1863331986268803072\", \"1705379851139981312\", \"1705379851139981328\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Heroes: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_04b_valentinos_el_coyote.scene.json",
+      "grupo": "80",
+      "hash_do_grafo": "5fc0e8e23e1badb90b3039d21213dd1c2accd3a33948f6176b4a39bc3b04ab22",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_04b_valentinos_el_coyote.scene.json",
+        "familia_id": "79d66a9c3226",
+        "grupo": "80",
+        "ids_das_opcoes": "[\"1863314373312565248\", \"1705378385532723200\", \"1705380306876276736\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Heroes: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq021/scenes/sq021_01_hook.scene.json",
+      "grupo": "1198",
+      "hash_do_grafo": "95b64df60f41477366a7f4d2a453211823834e14a4075393a86f95694e9e5796",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq021/scenes/sq021_01_hook.scene.json",
+        "familia_id": "cfb42a8f1528",
+        "grupo": "1198",
+        "ids_das_opcoes": "[\"1915671961130733572\", \"1915676050526801920\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "The Hunt: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_01a_phonecall.scene.json",
+      "grupo": "30",
+      "hash_do_grafo": "a5c4dc8e6937abf9e9fd5db0950204f3682cbd77eb517f6f6f9d7466878e6438",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_01a_phonecall.scene.json",
+        "familia_id": "59a881e45300",
+        "grupo": "30",
+        "ids_das_opcoes": "[\"1467566442427310080\", \"1467566442444087308\", \"1844364048432500736\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Following the River: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_02a_arrival.scene.json",
+      "grupo": "1125",
+      "hash_do_grafo": "5e4a0464aa92bd59c6eb77f2f6764a24af2e812e7dc0d8d6fa3925833112330a",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_02a_arrival.scene.json",
+        "familia_id": "e844b05c234d",
+        "grupo": "1125",
+        "ids_das_opcoes": "[\"1978190352219918340\", \"1978191222168899584\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Following the River: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_04a_dinner.scene.json",
+      "grupo": "311",
+      "hash_do_grafo": "03d7c87a0c5151406f9c1f1e025f8a5b1cf71837b506e522a8b66cd397a2bd85",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_04a_dinner.scene.json",
+        "familia_id": "6d65f59b75d0",
+        "grupo": "311",
+        "ids_das_opcoes": "[\"1846267123325865984\", \"1846267527841320960\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Following the River: sem consequência (diagnóstico, classe b)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_04a_dinner.scene.json",
+      "grupo": "329",
+      "hash_do_grafo": "9e67a4174153a641fa928e64fbd4dd0f7f111284f42233ba4fb5b9825c022b5e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_04a_dinner.scene.json",
+        "familia_id": "6d65f59b75d0",
+        "grupo": "329",
+        "ids_das_opcoes": "[\"1846295256301178880\", \"1846295256301178896\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Following the River: sem consequência (diagnóstico, classe b)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_06_lake_exploration.scene.json",
+      "grupo": "3497",
+      "hash_do_grafo": "28448ab8e7e8a7c15d57efbe04968d2ac39009b1ebd94a2c83a469813eecce3b",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_06_lake_exploration.scene.json",
+        "familia_id": "6328f2208496",
+        "grupo": "3497",
+        "ids_das_opcoes": "[\"1993932412566880256\", \"1993932412583657476\", \"2069448688574083072\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Pyramid Song: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_09_pier.scene.json",
+      "grupo": "1268",
+      "hash_do_grafo": "ad8a3e57b6e8b3236cb83c90aba8b1cb8a0136bab4749a1946c39430d9c807c1",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_09_pier.scene.json",
+        "familia_id": "9dd05d524608",
+        "grupo": "1268",
+        "ids_das_opcoes": "[\"1902560002169618432\", \"1902560002186395652\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Pyramid Song: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_09_pier.scene.json",
+      "grupo": "1846",
+      "hash_do_grafo": "5c3c80e19ea1d759f2024ecd770f84ba29876ca9bdf7cc3f67399723a6385b1e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_09_pier.scene.json",
+        "familia_id": "9dd05d524608",
+        "grupo": "1846",
+        "ids_das_opcoes": "[\"2064997410624569348\", \"2065056016845832192\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Pyramid Song: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_11_morning.scene.json",
+      "grupo": "347",
+      "hash_do_grafo": "179ce07f0def1055914fe92d688ee80572bf0af165094c8fce93af6339f71ccc",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_11_morning.scene.json",
+        "familia_id": "290cdb1079ba",
+        "grupo": "347",
+        "ids_das_opcoes": "[\"1837495541293604868\", \"1837496711454089216\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Pyramid Song: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_04_fourth_episode.scene.json",
+      "grupo": "186",
+      "hash_do_grafo": "ce1c88c1e225dd77abe8711a85b8ab4394dc48e9ec06290c608583f9d19b8605",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_04_fourth_episode.scene.json",
+        "familia_id": "1ecf7bd03262",
+        "grupo": "186",
+        "ids_das_opcoes": "[\"1927171184027971584\", \"1974599145618092032\", \"2169476719585210368\", \"2169476977081921536\", \"1927170022239318020\", \"1927170936564035584\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Tapeworm: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_04_fourth_episode.scene.json",
+      "grupo": "36",
+      "hash_do_grafo": "270e6dfe2142edffdc7d74171f565b4e62b9dd53a6e4d431f6d150cf0643a3da",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_04_fourth_episode.scene.json",
+        "familia_id": "1ecf7bd03262",
+        "grupo": "36",
+        "ids_das_opcoes": "[\"1867797275593957380\", \"1869156824758378496\", \"1869157901419438080\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Tapeworm: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_04_fourth_episode.scene.json",
+      "grupo": "47",
+      "hash_do_grafo": "c346d4ad39ce60c53f408cd22357a689a730c1e3803dce778288548e9a7fc96c",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_04_fourth_episode.scene.json",
+        "familia_id": "1ecf7bd03262",
+        "grupo": "47",
+        "ids_das_opcoes": "[\"1867822643952508944\", \"1867822643952508928\", \"1949254606365679616\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Tapeworm: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_04_fourth_episode.scene.json",
+      "grupo": "63",
+      "hash_do_grafo": "3c42366c09f3990959d6f5ee740ab570be4c9c898242f7f60ff88e51517393b8",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_04_fourth_episode.scene.json",
+        "familia_id": "1ecf7bd03262",
+        "grupo": "63",
+        "ids_das_opcoes": "[\"1867877243137056768\", \"1927455427866079232\", \"1927469805336211456\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Tapeworm: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_04_fourth_episode.scene.json",
+      "grupo": "77",
+      "hash_do_grafo": "daad05916d135c2e5fc279343cffc58cd95925d297dd20957e0e560b5c0901fb",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_04_fourth_episode.scene.json",
+        "familia_id": "1ecf7bd03262",
+        "grupo": "77",
+        "ids_das_opcoes": "[\"1867883730651602944\", \"1911515621115846656\", \"1867883730668380160\", \"1949325025726717952\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Tapeworm: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_07_finale.scene.json",
+      "grupo": "124",
+      "hash_do_grafo": "6337bccb50754bcd6e1f122e80594769d2a3fa35b495432de3846d75b35e06c0",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_07_finale.scene.json",
+        "familia_id": "3f64676a703d",
+        "grupo": "124",
+        "ids_das_opcoes": "[\"1905586734074716164\", \"1905795529480626176\", \"1905587155719708672\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Tapeworm: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_07_finale.scene.json",
+      "grupo": "197",
+      "hash_do_grafo": "c5476fa532433d63f21ed9b0ae7080d60e6ea4e1bb392c0859adc3e45179f86d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_07_finale.scene.json",
+        "familia_id": "3f64676a703d",
+        "grupo": "197",
+        "ids_das_opcoes": "[\"1905865876951293952\", \"1905879287953121280\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Tapeworm: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_07_finale.scene.json",
+      "grupo": "32",
+      "hash_do_grafo": "45d12d697e7e03530dadc5b5973736466e22ffee122f56b26f09259938ca1a58",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_07_finale.scene.json",
+        "familia_id": "3f64676a703d",
+        "grupo": "32",
+        "ids_das_opcoes": "[\"1905149533499187204\", \"1905152542593540096\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Tapeworm: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_07_finale.scene.json",
+      "grupo": "54",
+      "hash_do_grafo": "46883880ca72c6b5e67b2ba354d52ddab124c7be2071f8d90e5b9fd7800eeafe",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_07_finale.scene.json",
+        "familia_id": "3f64676a703d",
+        "grupo": "54",
+        "ids_das_opcoes": "[\"1905471416702623744\", \"1905471416719400960\", \"1905471416719400976\", \"1911303970160664576\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Tapeworm: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_07/scenes/sts_ep1_07_client_meeting.scene.json",
+      "grupo": "309",
+      "hash_do_grafo": "a0cdf042ab283bb7d2f6a822104194fc970216018e3e4596d81fdad8fa2e74d8",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_07/scenes/sts_ep1_07_client_meeting.scene.json",
+        "familia_id": "d52e37e7ebf4",
+        "grupo": "309",
+        "ids_das_opcoes": "[\"3227482786588172288\", \"3225909561576038400\", \"3324562111392555008\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Roads to Redemption: sem consequência (rastreio de continuação)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_08/scenes/sts_ep1_08_client_meeting.scene.json",
+      "grupo": "838",
+      "hash_do_grafo": "cbccb227a62ae55f6c26306d9be8271783273cd71f6fac3c5eee917051fafd97",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_08/scenes/sts_ep1_08_client_meeting.scene.json",
+        "familia_id": "330b167c2e43",
+        "grupo": "838",
+        "ids_das_opcoes": "[\"3294161483123232772\", \"3294163805542912000\", \"3294163997423931392\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Spy in the Jungle: sem consequência (rastreio de continuação)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_10/scenes/sts_ep1_10_informer.scene.json",
+      "grupo": "400",
+      "hash_do_grafo": "54616f9e31e6f79f2bb410fc485bc5a8f91e7793da72ac88f5cafd45be0e84af",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_10/scenes/sts_ep1_10_informer.scene.json",
+        "familia_id": "09e16da3a578",
+        "grupo": "400",
+        "ids_das_opcoes": "[\"3226025866121248772\", \"3226028965124702208\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Gig: Waiting for Dodger: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_01_pickup.scene.json",
+      "grupo": "338",
+      "hash_do_grafo": "10667f080e6b2db931839db094d3c36ed245d9e355414ec149ff870f83fb533d",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_01_pickup.scene.json",
+        "familia_id": "9dda972a8f4e",
+        "grupo": "338",
+        "ids_das_opcoes": "[\"3276520831592415236\", \"3276521233071194112\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Who Wants to Live Forever: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_03_hospital.scene.json",
+      "grupo": "1204",
+      "hash_do_grafo": "e204b7768baee772dc7f33fd3e054bdd1259a90e06f8ff67a3767af42f2414a4",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_03_hospital.scene.json",
+        "familia_id": "a57ded69c8d0",
+        "grupo": "1204",
+        "ids_das_opcoes": "[\"3589842062240509956\", \"3862356213578768384\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Who Wants to Live Forever: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_03_hospital.scene.json",
+      "grupo": "806",
+      "hash_do_grafo": "6d42bbe0a2b82e10f3ff5f0939365886f8f4609ad353c73284cf522ceb485f16",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_03_hospital.scene.json",
+        "familia_id": "a57ded69c8d0",
+        "grupo": "806",
+        "ids_das_opcoes": "[\"3438907782921379844\", \"3862308031041806336\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Who Wants to Live Forever: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_04_cabride.scene.json",
+      "grupo": "744",
+      "hash_do_grafo": "48309e0d3feea56ff1280aaa8c3ff25adef308b3b2b5f564a3b1bf1f114e0db3",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_04_cabride.scene.json",
+        "familia_id": "b9a37e5c2bb6",
+        "grupo": "744",
+        "ids_das_opcoes": "[\"3357826970422067200\", \"3357817526359408644\", \"3357896367362785280\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Who Wants to Live Forever: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_04_cabride.scene.json",
+      "grupo": "782",
+      "hash_do_grafo": "a0a71c29e13edb1c25bf30c4c757ad542e52f1018514f6751372c9d0ac2eaf35",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_04_cabride.scene.json",
+        "familia_id": "b9a37e5c2bb6",
+        "grupo": "782",
+        "ids_das_opcoes": "[\"3357826970422067200\", \"3357817526359408644\", \"3357896367362785280\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Who Wants to Live Forever: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_04_cabride.scene.json",
+      "grupo": "832",
+      "hash_do_grafo": "8d8e4dec3776052be0bd93a15f758bc3be3e16ecc5d55487c1ab1182a484d569",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_04_cabride.scene.json",
+        "familia_id": "b9a37e5c2bb6",
+        "grupo": "832",
+        "ids_das_opcoes": "[\"3358007814734462976\", \"3358007814734462992\", \"3358007814734463008\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Who Wants to Live Forever: sem_consequencia (revisão em lote)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_06_viktor.scene.json",
+      "grupo": "1018",
+      "hash_do_grafo": "271c82d122d3f859369773da2d51823ad3323be3b451ab0df685fa030f9db828",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_06_viktor.scene.json",
+        "familia_id": "9ffd879567f9",
+        "grupo": "1018",
+        "ids_das_opcoes": "[\"3367942564035149828\", \"3367942784722649088\", \"3367942915433938944\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "Who Wants to Live Forever: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/minor_quests/mq306/scenes/mq306_03_expo_ripper.scene.json",
+      "grupo": "1163",
+      "hash_do_grafo": "9b0cd731415a13f5241e4a8d23d3ad032221089815e19cc3e6c0dfaf3d7aaddc",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/minor_quests/mq306/scenes/mq306_03_expo_ripper.scene.json",
+        "familia_id": "8061e4001a24",
+        "grupo": "1163",
+        "ids_das_opcoes": "[\"3265665999433977860\", \"3265668076772085760\", \"3265668250164613120\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "3",
+        "resultado_familia": "sem_consequencia",
+        "tipo": "cena",
+        "veredito_missao": "No Easy Way Out: sem consequência (rastreio de rota)"
+      },
+      "motivo": "veredito explícito resultado_familia=sem_consequencia",
+      "registrado_em": "2026-12-13T16:11:24+00:00",
+      "tipo": "cena"
+    }
+  ],
+  "version": 1
+}
