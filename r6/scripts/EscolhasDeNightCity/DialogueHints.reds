@@ -453,6 +453,19 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Black Steel ambush: the smoke grenades set q305_use_smoke_granade, which
+    // q305_03_ambush_combat reads.
+    case "Let's use the grenades. It'll mess with their optics, give us an edge.":
+      if HasChoice(choices, "Pass on the 'nades. Reed'll need good visibility.") {
+        return "  ·  The smoke grenades change how the ambush fight starts.";
+      }
+      break;
+    case "Vamos usar as granadas. Elas interferem nas ópticas. Dão uma vantagem.":
+      if HasChoice(choices, "Deixa elas pra lá. O Reed precisa de uma boa visibilidade.") {
+        return "  ·  As granadas de fumaça mudam como a emboscada começa.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
