@@ -25139,6 +25139,1826 @@
       "motivo": "varredura de fatos exclusivos: fato q110_voodoo_queen_dead lido na fase seguinte só para marcar estado já contado ou recompensa comum; ramos juntam no mesmo nó seguinte; sem pulo de jogabilidade manual comprovado",
       "registrado_em": "2026-12-13T18:28:50+00:00",
       "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/fixers/reggie/scenes/reggie_default.scene.json",
+      "grupo": "61",
+      "hash_do_grafo": "98e87100e2d62f72c9a119da7069fd57f60a701951d86f16e1ba0b48ac6fa03d",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/fixers/reggie/scenes/reggie_default.scene.json",
+        "familia_id": "46ea8ff1c926",
+        "grupo": "61",
+        "ids_das_opcoes": "[\"1956220983743279108\", \"1956225175463587840\", \"1995381535222894592\", \"1995385431026667520\", \"1956226567821520896\", \"2353281384965120000\", \"2421308452675690496\"]",
+        "motivo": "recompensa; fato lido: holo_v_calls_reggie_end_activate, mq043_done",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:21+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/fixers/wakako/scenes/wakako_okada_default.scene.json",
+      "grupo": "24",
+      "hash_do_grafo": "a7063a8ec12e6b4682a5d6292b83b7576152d1a1d19ed8d0300bf811eebd0e79",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/fixers/wakako/scenes/wakako_okada_default.scene.json",
+        "familia_id": "232f814adaeb",
+        "grupo": "24",
+        "ids_das_opcoes": "[\"1904295231772180484\", \"1904295473917739008\", \"1904295647209603072\", \"1956063645317132288\", \"1955015509182181376\"]",
+        "motivo": "fato lido: holo_v_calls_wakako_end_activate, q001_wakako_reward_given, q112_wakako_asked (+1)",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:21+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/scenes/sts_characters/dan_default.scene.json",
+      "grupo": "6",
+      "hash_do_grafo": "bb350815b6f7bd5c8b75736e733406ba44888803f41c4705d9790c1924f367df",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/scenes/sts_characters/dan_default.scene.json",
+        "familia_id": "dad499b0cc25",
+        "grupo": "6",
+        "ids_das_opcoes": "[\"1895131979815612416\", \"1895131979815612432\", \"1895131979815612448\", \"1953414807284215808\"]",
+        "motivo": "fato lido: hil_06_car",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:22+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_01/scenes/sts_wat_kab_01_dirtboys.scene.json",
+      "grupo": "21",
+      "hash_do_grafo": "f4186051176c6a48e9b042d734d44bf90c0992808181b82b6bce519cca268f81",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/watson/kabuki/sts_wat_kab_01/scenes/sts_wat_kab_01_dirtboys.scene.json",
+        "familia_id": "904beb52187a",
+        "grupo": "21",
+        "ids_das_opcoes": "[\"1496775353758486528\", \"1496780679215943680\", \"1506706684516864000\"]",
+        "motivo": "fato lido: kab_01_entry_hinted",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:22+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_09/scenes/sts_wbr_jpn_09_netrunner.scene.json",
+      "grupo": "89",
+      "hash_do_grafo": "f6415a65dabbcf2c2cb948ad84563fdfd80790fef123e79f3165e9eb8d1a9667",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_09/scenes/sts_wbr_jpn_09_netrunner.scene.json",
+        "familia_id": "1f152af5b951",
+        "grupo": "89",
+        "ids_das_opcoes": "[\"1734580252290371584\", \"1734580252290371600\", \"1734580898162855936\"]",
+        "motivo": "fato lido: jpn_09_procedure_started, jpn_09_redirection_implemented",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:22+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/city_center/downtown/cct_dtn_food_02/cct_dtn_food_02.scene.json",
+      "grupo": "51",
+      "hash_do_grafo": "9cc915b4547d0b38bbe5f322de7944e58682b391c97e40317ae3c347ad994614",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/city_center/downtown/cct_dtn_food_02/cct_dtn_food_02.scene.json",
+        "familia_id": "a90c6014c9fe",
+        "grupo": "51",
+        "ids_das_opcoes": "[\"1979199944430952452\", \"4115800971752124416\", \"1979202558304428032\", \"1979202635865497600\"]",
+        "motivo": "fato lido: dtn_02_find",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:23+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_foodshop_02/wat_kab_foodshop_02.scene.json",
+      "grupo": "21",
+      "hash_do_grafo": "9c72a6bf766f39823a4a32e84ea0cbfbd84939e9b6b83d712587d7eb2ec38ddc",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_foodshop_02/wat_kab_foodshop_02.scene.json",
+        "familia_id": "cc44c71bcbfe",
+        "grupo": "21",
+        "ids_das_opcoes": "[\"1824261735841673232\", \"1824480955015770112\", \"1824261735841673248\", \"1824274381064253440\", \"1824278930374144000\"]",
+        "motivo": "fato lido: q004_meet_evelyn_scene",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:23+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_netrunner_01/wat_kab_netrunner_01.scene.json",
+      "grupo": "183",
+      "hash_do_grafo": "5054480320ef3214bf202b54768b45c0fad31a29b5cc15d46807bbf140b05ab8",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_netrunner_01/wat_kab_netrunner_01.scene.json",
+        "familia_id": "682587a92a22",
+        "grupo": "183",
+        "ids_das_opcoes": "[\"3221530873945780224\", \"3221530873945780240\"]",
+        "motivo": "fato lido: q305_yoko_despawn_block",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:23+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_netrunner_01/wat_kab_netrunner_01.scene.json",
+      "grupo": "779",
+      "hash_do_grafo": "4618248e52af7487d4f01d8daa8a12071a4d484622cb5a5de23f236b985eb171",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_netrunner_01/wat_kab_netrunner_01.scene.json",
+        "familia_id": "27de6b1d7f92",
+        "grupo": "779",
+        "ids_das_opcoes": "[\"1866072098181238784\", \"1866072098198016012\", \"2166276792588210176\", \"2179525752812138496\", \"3221533237519970304\", \"3437637037442600960\", \"3945128037917265920\", \"3945182577022603264\"]",
+        "motivo": "item; fato lido: q305_yoko_despawn_block",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_ripperdoc_02/wat_kab_ripperdoc_02.scene.json",
+      "grupo": "19",
+      "hash_do_grafo": "3db2abd358fc14de05e48cbeda340e738be2cb0a5ebac61f47bafbec87ef6e9a",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_ripperdoc_02/wat_kab_ripperdoc_02.scene.json",
+        "familia_id": "aee4d9fd51fe",
+        "grupo": "19",
+        "ids_das_opcoes": "[\"1867570727931584512\", \"3378214263787900928\", \"1867570727931584528\", \"1867570727948361732\", \"1867570727948361748\"]",
+        "motivo": "fato lido: kab_ripperdoc_02_ripperdoc_exposed, wat_kab_ripperdoc_02_default_on",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:24+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_ripperdoc_03/wat_kab_ripperdoc_03_ok.scene.json",
+      "grupo": "5",
+      "hash_do_grafo": "72ebe390e54b8dcacd7cf8f6e6b64c9be2b56301997df3fe540b0ec1f2aeb56f",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/kabuki/wat_kab_ripperdoc_03/wat_kab_ripperdoc_03_ok.scene.json",
+        "familia_id": "f565ea983605",
+        "grupo": "5",
+        "ids_das_opcoes": "[\"1983901485680136192\", \"3378219696971862016\", \"1983901485680136208\", \"1983916099339915264\"]",
+        "motivo": "fato lido: sts_wat_kab_08_dave_located, sts_wat_kab_08_npc_persuaded",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:25+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/little_china/wat_lch_foodshop_02/wat_lch_foodshop_02.scene.json",
+      "grupo": "34",
+      "hash_do_grafo": "b5f5aed0d1c511813dd068e85936e1e036990742859e75b613d4d7b5b94249d0",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/little_china/wat_lch_foodshop_02/wat_lch_foodshop_02.scene.json",
+        "familia_id": "a735262e2aac",
+        "grupo": "34",
+        "ids_das_opcoes": "[\"1986542181243453440\", \"4115800971752124416\", \"1986542181243453456\", \"1986542181243453472\"]",
+        "motivo": "item; fato lido: lch_05_alarm, lch_05_blackmaill, lch_05_have_eye (+1)",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:25+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/vendors/watson/little_china/wat_lch_gunsmith_01/wat_lch_gunsmith_01.scene.json",
+      "grupo": "255",
+      "hash_do_grafo": "ad0fe95c5cb9a18e445b23ac51cbf72429dc3fe491f80d231b5a2d3e37a24d00",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/vendors/watson/little_china/wat_lch_gunsmith_01/wat_lch_gunsmith_01.scene.json",
+        "familia_id": "27d4ea939850",
+        "grupo": "255",
+        "ids_das_opcoes": "[\"1886483207677964288\", \"1886483207677964304\"]",
+        "motivo": "item; fato lido: q001_wilson_shop_tutorial_seen",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:25+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q101/scenes/q101_08_takemura_v_room.scene.json",
+      "grupo": "711",
+      "hash_do_grafo": "df973514b8257830851debe0c7d6244e38a14bdd4dfae511efab7477a6f1a554",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q101/scenes/q101_08_takemura_v_room.scene.json",
+        "familia_id": "c1d8f6386659",
+        "grupo": "711",
+        "ids_das_opcoes": "[\"1975314398951530496\", \"1975309848936996868\", \"1975314295100563456\", \"1975311328871997440\"]",
+        "motivo": "fato lido: q101_08_takemura_hmm",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:26+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_02_lizzy_meet_judy.scene.json",
+      "grupo": "1235",
+      "hash_do_grafo": "557d133b1cbb56d4aec1bca204acacd623250360e109faea6ea774c232edd7b2",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_02_lizzy_meet_judy.scene.json",
+        "familia_id": "d0629c1e7c5d",
+        "grupo": "1235",
+        "ids_das_opcoes": "[\"1612948174113824768\", \"1612948591799394304\", \"1612948809282445312\"]",
+        "motivo": "fato lido: q105_02_judy_promise",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:26+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03b_dollhouse_tom.scene.json",
+      "grupo": "896",
+      "hash_do_grafo": "b71f026702bb8b25a53fe1a481bdb8a45dda46bec3081deb738a039c6dc0c4c1",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03b_dollhouse_tom.scene.json",
+        "familia_id": "2f658f17ef37",
+        "grupo": "896",
+        "ids_das_opcoes": "[\"1666315250857656324\", \"1666315785916628992\"]",
+        "motivo": "fato lido: q105_dollhouse_tom",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:26+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_01_market_02.scene.json",
+      "grupo": "420",
+      "hash_do_grafo": "d6c1faa311308139420e7428baf89a5c267e621f25576d4e6aab1ba9f16b9e75",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_01_market_02.scene.json",
+        "familia_id": "a3b52625c613",
+        "grupo": "420",
+        "ids_das_opcoes": "[\"1711585098857463808\", \"1711585098924572684\"]",
+        "motivo": "fato lido: q112_skip_reconnaissance",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:27+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_03_reconnaissance.scene.json",
+      "grupo": "1622",
+      "hash_do_grafo": "6121d8294a6bd04cf6a639dfc903504af83e6debfb1b28f161c6d54cbc1ea538",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_03_reconnaissance.scene.json",
+        "familia_id": "7374bce0a7ee",
+        "grupo": "1622",
+        "ids_das_opcoes": "[\"1906771210339893252\", \"1906775303242399744\"]",
+        "motivo": "fato lido: q112_rec_in_progress, q112_rec_trucks",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:27+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_03_reconnaissance.scene.json",
+      "grupo": "209",
+      "hash_do_grafo": "542529538abcde909290a0afd6f5836c028aed22f5405b21dd52efd9aa28af6e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_03_reconnaissance.scene.json",
+        "familia_id": "bb6752fc300d",
+        "grupo": "209",
+        "ids_das_opcoes": "[\"1660313572861636612\", \"1660313878139858944\"]",
+        "motivo": "fato lido: q112_rec_in_progress",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:28+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_05_av_flight.scene.json",
+      "grupo": "14",
+      "hash_do_grafo": "fefafcbd98b41743422eabe8ff739088783215cff77a9052990fd9f656aea72c",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_05_av_flight.scene.json",
+        "familia_id": "62d74f7fc65e",
+        "grupo": "14",
+        "ids_das_opcoes": "[\"1805365726107537412\", \"1805365991573426176\"]",
+        "motivo": "fato lido: player_drunk",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:28+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+      "grupo": "16",
+      "hash_do_grafo": "0b2557c52d1b53c953ed630f0bef40a321e3151ea9f85b997eafa7fd33b715c6",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+        "familia_id": "bfd4781450e5",
+        "grupo": "16",
+        "ids_das_opcoes": "[\"1756116010283311104\", \"1756116010300088324\"]",
+        "motivo": "fato lido: judy_default_on, kerry_default_on, panam_default_on (+2)",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:28+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_07aa_final_traitor.scene.json",
+      "grupo": "9",
+      "hash_do_grafo": "25af0388b86f31745afad07848446673cbbde84d79e2704ecaa812137fc63b16",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_07aa_final_traitor.scene.json",
+        "familia_id": "69603f478faa",
+        "grupo": "9",
+        "ids_das_opcoes": "[\"1336877988778283008\", \"1329943995956793344\", \"1329943770605228032\", \"1717332283180670976\"]",
+        "motivo": "fato lido: q003_anthony_intimidated",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:29+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq000/scenes/mq000_01_apartment.scene.json",
+      "grupo": "1246",
+      "hash_do_grafo": "a1e57db89fd0078b6385c9dcc554028f7d9aaa4591dfa66a6b484782b3012cdc",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq000/scenes/mq000_01_apartment.scene.json",
+        "familia_id": "e5bf818895d8",
+        "grupo": "1246",
+        "ids_das_opcoes": "[\"2850426924185837568\", \"2851650094028972032\"]",
+        "motivo": "fato lido: mq000_hairdresser_used",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:29+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_05_third.scene.json",
+      "grupo": "7",
+      "hash_do_grafo": "5f73d1f369d19ebdc34ee491399a1e63e571fd11c27aadc1844220a4acf822a9",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_05_third.scene.json",
+        "familia_id": "2583fa5ab79d",
+        "grupo": "7",
+        "ids_das_opcoes": "[\"1815503627748347904\", \"1815503627748347920\", \"1815503627748347936\"]",
+        "motivo": "fato lido: mq014_roundabout",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:29+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq017/scenes/mq017_streetkid_03_confront_thugs.scene.json",
+      "grupo": "305",
+      "hash_do_grafo": "51296744c5b383dd1c2079d6198a20c044d83ace0747f9b8e6a4e52bb74a3ecf",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq017/scenes/mq017_streetkid_03_confront_thugs.scene.json",
+        "familia_id": "8f36daf7a883",
+        "grupo": "305",
+        "ids_das_opcoes": "[\"1922640049263136768\", \"1922640142947110912\", \"1922640377844912128\", \"1922640499563614208\"]",
+        "motivo": "fato lido: mq017_kirk_briefing_ended",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:30+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_08b_denny_henry.scene.json",
+      "grupo": "261",
+      "hash_do_grafo": "73f34bf0848616c2ea9592b6c7b505be146e5afe5572c2d5defb85c3ec134af2",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_08b_denny_henry.scene.json",
+        "familia_id": "6b0e6e3273f6",
+        "grupo": "261",
+        "ids_das_opcoes": "[\"1798817209436037124\", \"1798818818572378112\", \"1798822412470149120\"]",
+        "motivo": "fato lido: sq011_talk_later_denny",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:30+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_06_capitan_caliente.scene.json",
+      "grupo": "1196",
+      "hash_do_grafo": "3b7977420b7d630b3fb01953d581a69337c3cb29353aa9250dd00f8e310778d9",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_06_capitan_caliente.scene.json",
+        "familia_id": "52cefcf42fcb",
+        "grupo": "1196",
+        "ids_das_opcoes": "[\"1927237777056460804\", \"1927238432022196224\"]",
+        "motivo": "fato lido: sq017_us_cracks_char_entry",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:31+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_09_club_inside.scene.json",
+      "grupo": "98",
+      "hash_do_grafo": "03b5ecbffcfccdff2fa700c1b1dcae0ea90e45ddcf519a5a67182ae860493603",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_09_club_inside.scene.json",
+        "familia_id": "72c2ea6f538b",
+        "grupo": "98",
+        "ids_das_opcoes": "[\"1344591638407680000\", \"1821643885346775040\", \"1812602413558394880\", \"1821643129768075264\", \"1821643559013146624\"]",
+        "motivo": "fato lido: sq017_backstage_reached",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:31+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_10_us_crack_intro.scene.json",
+      "grupo": "583",
+      "hash_do_grafo": "69b82b18253020f78cb8a57e30f59c91ad19cd6002c20c00ae01d030c8246a0d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_10_us_crack_intro.scene.json",
+        "familia_id": "264fd0309b7a",
+        "grupo": "583",
+        "ids_das_opcoes": "[\"1833079932979900420\", \"1833082783227572224\", \"1924393575528083456\"]",
+        "motivo": "recompensa; fato lido: sq017_backstage_usc_savelock, sq017_us_cracks_char_entry",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:31+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_03_funeral.scene.json",
+      "grupo": "551",
+      "hash_do_grafo": "fb2185e3b772ca901ec919cf0ac7089673c1601665e961551829f9e8a13ee20e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_03_funeral.scene.json",
+        "familia_id": "b527ff726e2d",
+        "grupo": "551",
+        "ids_das_opcoes": "[\"1856343144634568704\", \"1856343144634568720\", \"1942891821798432768\", \"1942891950764892160\"]",
+        "motivo": "item; fato lido: sq018_03_ball_ofrenda, sq018_03_belt_ofrenda, sq018_03_book_ofrenda (+1)",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:32+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_03_call.scene.json",
+      "grupo": "41",
+      "hash_do_grafo": "c53fb884cac3cef8ef667e82cae874b7a59389efeef1df6f51f2991c3591fdd2",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_03_call.scene.json",
+        "familia_id": "c862eb01e323",
+        "grupo": "41",
+        "ids_das_opcoes": "[\"1937457931819651072\", \"1937457931819651092\", \"1937457931819651112\"]",
+        "motivo": "fato lido: holo_wakako_calls_v_end_activate, holo_wakako_calls_v_end_done",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:32+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_04_glorias_house.scene.json",
+      "grupo": "467",
+      "hash_do_grafo": "3de81dc46f561894b76252f0701e0ed6e7d222d510b391a3b6668835220ff66e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_04_glorias_house.scene.json",
+        "familia_id": "f50a53e954b2",
+        "grupo": "467",
+        "ids_das_opcoes": "[\"1811489986914574340\", \"1811490264359395328\"]",
+        "motivo": "fato lido: sq023_joshua_doubting",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:32+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_04_glorias_house.scene.json",
+      "grupo": "498",
+      "hash_do_grafo": "a04cf51d928a03af0d07f6ae0ea427da04287fdb3f8651617d3792dba0b7c735",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_04_glorias_house.scene.json",
+        "familia_id": "f50a53e954b2",
+        "grupo": "498",
+        "ids_das_opcoes": "[\"1811522415494717440\", \"1811542239067267072\", \"1811542324681400320\"]",
+        "motivo": "fato lido: sq023_joshua_doubting",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:33+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_04b_docks_scene.scene.json",
+      "grupo": "127",
+      "hash_do_grafo": "2e511ed34fdf71cdce05739442f865027dedd9ea90e9ecd9f8a1d5ce2436de80",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_04b_docks_scene.scene.json",
+        "familia_id": "6e7be51ff85e",
+        "grupo": "127",
+        "ids_das_opcoes": "[\"1783773749696274432\", \"1783773749696274448\"]",
+        "motivo": "fato lido: sq024_city_race_accepted_ride_back",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:33+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_05b_trauma_team.scene.json",
+      "grupo": "252",
+      "hash_do_grafo": "b64be0661cb48dbd31454aa18440cc34f42defd700b255fc76a9d332ba029f9d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_05b_trauma_team.scene.json",
+        "familia_id": "6a87d0a82dd7",
+        "grupo": "252",
+        "ids_das_opcoes": "[\"1883376874828079108\", \"1883377053455097856\"]",
+        "motivo": "fato lido: sq024_drive_with_claire_end",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:34+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq025/scenes/sq025_06_reward.scene.json",
+      "grupo": "13",
+      "hash_do_grafo": "2bad2b298bbfaee54af529786c6355f25f5c97614b731316574160abf9a84e28",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq025/scenes/sq025_06_reward.scene.json",
+        "familia_id": "a64a558f5c62",
+        "grupo": "13",
+        "ids_das_opcoes": "[\"1730283129746399236\", \"1740126323413786624\"]",
+        "motivo": "fato lido: delamain_default_on, sq025_delamain_default",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:34+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json",
+      "grupo": "731",
+      "hash_do_grafo": "42b8ef901b370f61bb8b76a89120e31f4431e0e54f8e94d05b6441ed29ef65e6",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json",
+        "familia_id": "93d4d088311d",
+        "grupo": "731",
+        "ids_das_opcoes": "[\"1908164962005532672\", \"1908165408329809920\", \"1908165581504233472\", \"1912863542225887232\"]",
+        "motivo": "fato lido: sq026_05a_combat_start_judy, sq026_05a_combat_start_woodman",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:34+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_01_phone_call.scene.json",
+      "grupo": "62",
+      "hash_do_grafo": "5ef4dacd64d1cd3d6a1312b37d7c5c2cfe084b04609aa15ab0726803e12361a2",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_01_phone_call.scene.json",
+        "familia_id": "5115429284bb",
+        "grupo": "62",
+        "ids_das_opcoes": "[\"1683551661761388544\", \"1683551998798880768\", \"1683552023075512320\"]",
+        "motivo": "fato lido: holo_panam_calls_v_end_activate, holo_panam_calls_v_end_done, holo_v_calls_panam_end_activate (+1)",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:35+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_02_panam_and_santiago.scene.json",
+      "grupo": "1077",
+      "hash_do_grafo": "2c6b386adc31b63363ea343ecbba5933d954decb2e24e9f61a025baacae8b1c9",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_02_panam_and_santiago.scene.json",
+        "familia_id": "29539235cb9d",
+        "grupo": "1077",
+        "ids_das_opcoes": "[\"1934249007584661508\", \"1934261405880176640\"]",
+        "motivo": "fato lido: sq027_declared_together",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:35+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_02_panam_and_santiago.scene.json",
+      "grupo": "3893",
+      "hash_do_grafo": "35da1e489e01ffac6a658ad34d585e50f7a94caa336684be3da3d22e75928bbd",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_02_panam_and_santiago.scene.json",
+        "familia_id": "29539235cb9d",
+        "grupo": "3893",
+        "ids_das_opcoes": "[\"2429861517239545856\", \"2429861517239545880\"]",
+        "motivo": "fato lido: sq027_declared_together",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:36+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_04_preparations_panam.scene.json",
+      "grupo": "1104",
+      "hash_do_grafo": "a55b0d07e44228271042c1b88c4c24e8b8f8c7ef8bc76fc87b44e26f71c34f45",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_04_preparations_panam.scene.json",
+        "familia_id": "c9aa8f436d5b",
+        "grupo": "1104",
+        "ids_das_opcoes": "[\"1882354430614720516\", \"1882354973005336576\"]",
+        "motivo": "fato lido: sq027_prep_bob_mitch_override, sq027_prep_carol_override, sq027_prep_teddy_cassidy_override (+1)",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:36+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_04a_camping.scene.json",
+      "grupo": "331",
+      "hash_do_grafo": "8ebbc9f880a9f7bc55091232202c5e5337ddf73a24b9db7a066bd671818dd214",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_04a_camping.scene.json",
+        "familia_id": "6740474ce854",
+        "grupo": "331",
+        "ids_das_opcoes": "[\"1805498382646841344\", \"1805498795500572672\", \"1805499234258325504\"]",
+        "motivo": "fato lido: player_drunk",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:37+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/victor_vector_default.scene.json",
+      "grupo": "9",
+      "hash_do_grafo": "fbb4c0a81eb1286c92b870a8e6593608abf781f613d7630fa8259fdd3bbb8fe1",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/victor_vector_default.scene.json",
+        "familia_id": "39b9e6b6c303",
+        "grupo": "9",
+        "ids_das_opcoes": "[\"1805318553593868288\", \"1995633727714648064\", \"1995634306176278528\", \"1995635268232175616\"]",
+        "motivo": "fato lido: holo_v_calls_victor_end_activate, mq033_vic_dialogue_off",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:37+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/sandbox_activities/courier_spot/outro_quest/outro_dock/scenes/muammar_end/sa_ep1_courier_outro_end.scene.json",
+      "grupo": "129",
+      "hash_do_grafo": "ea193aae240c08f185ce179e0cb9b66da57f093f32ecbb87a4ced84e31e6dbb9",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/sandbox_activities/courier_spot/outro_quest/outro_dock/scenes/muammar_end/sa_ep1_courier_outro_end.scene.json",
+        "familia_id": "4420077bc0e5",
+        "grupo": "129",
+        "ids_das_opcoes": "[\"3508968253069561856\", \"3508962247044337664\", \"3508962688385781760\"]",
+        "motivo": "recompensa",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:37+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/sandbox_activities/courier_spot/outro_quest/outro_dock/scenes/muammar_end/sa_ep1_courier_outro_end.scene.json",
+      "grupo": "296",
+      "hash_do_grafo": "c073befec1802c2e70f4406d53cfebb5479d50bedaee96102d7c1a97e5436c85",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/sandbox_activities/courier_spot/outro_quest/outro_dock/scenes/muammar_end/sa_ep1_courier_outro_end.scene.json",
+        "familia_id": "4420077bc0e5",
+        "grupo": "296",
+        "ids_das_opcoes": "[\"3508968253069561856\", \"3508962247044337664\", \"3508962688385781760\"]",
+        "motivo": "recompensa",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:38+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/vendors/cz_foodshop_01/cz_foodshop_01.scene.json",
+      "grupo": "6",
+      "hash_do_grafo": "20646122cd92e521c4992e53c701630f04fd985c67b4852f3e4000b2813a2dbf",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/vendors/cz_foodshop_01/cz_foodshop_01.scene.json",
+        "familia_id": "36a25158aa6c",
+        "grupo": "6",
+        "ids_das_opcoes": "[\"2750627359465017344\", \"4115800971752124416\", \"2750627128761520128\", \"2750627089116958720\"]",
+        "motivo": "fato lido: sts_ep1_06_drug_dealer_meeting",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:38+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_05_safehouse.scene.json",
+      "grupo": "4602",
+      "hash_do_grafo": "e72a5a8914e1bc851e96480fe2012820100af3cacc17ed47c60f69051cbece5b",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_05_safehouse.scene.json",
+        "familia_id": "dbc90dd20337",
+        "grupo": "4602",
+        "ids_das_opcoes": "[\"3378292810168012804\", \"3378293217451708416\", \"3378295763226464256\"]",
+        "motivo": "item",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:39+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_07_finale.scene.json",
+      "grupo": "2328",
+      "hash_do_grafo": "c25cf67054dda504c1f7f076cf2ada977cef3ef0b0e290a5fdce06532dc4eb24",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_07_finale.scene.json",
+        "familia_id": "688822b27ea2",
+        "grupo": "2328",
+        "ids_das_opcoes": "[\"3385517102026854400\", \"3173846105067511812\", \"3173846554998890496\", \"3385534778770067456\"]",
+        "motivo": "item",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:39+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_07_finale.scene.json",
+      "grupo": "2330",
+      "hash_do_grafo": "25bfc1d29eee13b892019acf2012c2de7ea08e2edd2b9efb725466861376b2e9",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_07_finale.scene.json",
+        "familia_id": "cf0ae4f02229",
+        "grupo": "2330",
+        "ids_das_opcoes": "[\"3173848102025977856\", \"3385727515142262784\", \"3385727558511366144\", \"3173848102025977868\"]",
+        "motivo": "item",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:40+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_01_holocalls_to_netrunner.scene.json",
+      "grupo": "1377",
+      "hash_do_grafo": "a9132721e6dfdc877470ceca6bc92ac61540cf5adb6c7ff8d064dc585fd887b1",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_01_holocalls_to_netrunner.scene.json",
+        "familia_id": "40d51c96c217",
+        "grupo": "1377",
+        "ids_das_opcoes": "[\"3101251502715310080\", \"3101251502732087300\", \"3111527145765441536\"]",
+        "motivo": "fato lido: holo_v_calls_chang_hoon_nam_end_activate, holo_v_calls_chang_hoon_nam_end_done, q305_chang_return_call (+2)",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:40+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_02b_nix.scene.json",
+      "grupo": "68",
+      "hash_do_grafo": "ba2655b9cfb20d8d4483df5c64a86674132470035cc1ac6e32ae6ade8f4904f3",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_02b_nix.scene.json",
+        "familia_id": "bae683965719",
+        "grupo": "68",
+        "ids_das_opcoes": "[\"3064917587193106436\", \"3064917801018724352\"]",
+        "motivo": "item",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:40+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_02e_sandra.scene.json",
+      "grupo": "29",
+      "hash_do_grafo": "3e61fce24179f296790188c663be57dbd7ef9c9be2e964a9f108f10fd5a89075",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_02e_sandra.scene.json",
+        "familia_id": "500ad3e0b191",
+        "grupo": "29",
+        "ids_das_opcoes": "[\"3068502731535552516\", \"3068502836628033536\", \"3283861882795847680\"]",
+        "motivo": "fato lido: q305_sandra_cool_line_used",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:41+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_12_johnny.scene.json",
+      "grupo": "884",
+      "hash_do_grafo": "04d0130e9f67135b14d700e1e662d5124ccf2eff1486238810e1ef25044cb521",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_12_johnny.scene.json",
+        "familia_id": "cd9e5f99c11e",
+        "grupo": "884",
+        "ids_das_opcoes": "[\"3363324541261770752\", \"3363325775142121472\", \"3363326000913117184\", \"3508321837089951744\"]",
+        "motivo": "fato lido: disable_tutorials",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:41+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+      "grupo": "2349",
+      "hash_do_grafo": "608df7b95fb325980820919b7bed90f87f659b55d26190b9b56b7785f510954f",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+        "familia_id": "f0b2079dc350",
+        "grupo": "2349",
+        "ids_das_opcoes": "[\"3334353666769502224\", \"3334353666769502208\", \"3334353666786279436\", \"3334354433354055680\"]",
+        "motivo": "item; fato lido: q306_launchpad_retreated_scenario",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:42+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+      "grupo": "2510",
+      "hash_do_grafo": "c65350eb12792da6f24f8e4acf29a23de27f6c233566514c4ffd7daa1f02fb0d",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+        "familia_id": "59f6e71ed707",
+        "grupo": "2510",
+        "ids_das_opcoes": "[\"3334412797798858768\", \"3334412797798858752\", \"3334428109592150016\"]",
+        "motivo": "item; fato lido: q306_launchpad_retreated_scenario",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:42+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_13_epilogue.scene.json",
+      "grupo": "365",
+      "hash_do_grafo": "dde66fa354e109a9857508b7d9074fa63a760447a6323d5891211a43cd861837",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_13_epilogue.scene.json",
+        "familia_id": "62d74f7fc65e",
+        "grupo": "365",
+        "ids_das_opcoes": "[\"3103186411618545664\", \"3103185571801444352\", \"3103185792623161344\", \"3103186017739845632\", \"3110000306550120448\", \"3103221059857920000\", \"3103186166553751552\", \"3278311197219581952\"]",
+        "motivo": "fato lido: player_drunk",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:42+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_01_hook.scene.json",
+      "grupo": "556",
+      "hash_do_grafo": "1197915d37b588db9bb015f630201edeba7269012540cb60d01ac8ab3a9edea0",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_01_hook.scene.json",
+        "familia_id": "c04db1cb82e8",
+        "grupo": "556",
+        "ids_das_opcoes": "[\"3293437106453237760\", \"3293434413106089984\", \"3335955448246063104\"]",
+        "motivo": "fato lido: mq303_tool_freed",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:43+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q101/scenes/q101_08_takemura_v_room.scene.json",
+      "grupo": "121",
+      "hash_do_grafo": "56cf6cf8a98aa3101fbbf492c002e5e8ef82a79d91b6602208766f33241ba0bb",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q101/scenes/q101_08_takemura_v_room.scene.json",
+        "familia_id": "6b0d7b39ad01",
+        "grupo": "121",
+        "ids_das_opcoes": "[\"1641827729934962692\", \"1641827729934962692\", \"1641828587217145856\", \"1641828587217145856\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:43+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_02_lizzy_meet_judy.scene.json",
+      "grupo": "1215",
+      "hash_do_grafo": "c344264f61343feda85c28e282731995b019c1cc41549323d3220b8df2e3b148",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_02_lizzy_meet_judy.scene.json",
+        "familia_id": "9018fa60055f",
+        "grupo": "1215",
+        "ids_das_opcoes": "[\"1612814945419485184\", \"1612856105768804352\", \"1612865569997676544\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:44+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_04c_braindance_dealer.scene.json",
+      "grupo": "607",
+      "hash_do_grafo": "d85966caf01ea0998ab3a64ec823a573f96ba7355a25e52503bc33a62aff077d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_04c_braindance_dealer.scene.json",
+        "familia_id": "8b37b051d0f0",
+        "grupo": "607",
+        "ids_das_opcoes": "[\"1611229288022843392\", \"2115391912382734336\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:44+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_13_alt_intro.scene.json",
+      "grupo": "2820",
+      "hash_do_grafo": "81ad07a521d8d9c86a0e2aed0893c1c15db26e4f27c4ea600fa9b80f48f6a813",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_13_alt_intro.scene.json",
+        "familia_id": "bd71e2852824",
+        "grupo": "2820",
+        "ids_das_opcoes": "[\"1947392754903175172\", \"1947396937211465728\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:44+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_13_alt_intro.scene.json",
+      "grupo": "2828",
+      "hash_do_grafo": "18d857406ddb0620fd485d99799c3789977c3620e3b5aac2c6a932b5da6897d9",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_13_alt_intro.scene.json",
+        "familia_id": "bd71e2852824",
+        "grupo": "2828",
+        "ids_das_opcoes": "[\"1947406900193415172\", \"1947407260115030016\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:45+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02d_misty.scene.json",
+      "grupo": "174",
+      "hash_do_grafo": "79c5474b91eeb5c18f266584f258b53508386d62d30976dd762c4121ce5f8c65",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02d_misty.scene.json",
+        "familia_id": "7ff1baf7e78d",
+        "grupo": "174",
+        "ids_das_opcoes": "[\"1764642142649589764\", \"1856283754195918848\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:45+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02d_misty.scene.json",
+      "grupo": "249",
+      "hash_do_grafo": "523d09ec808268874c6760bfaf477257abce29cd3429b6c7479c0e9de6ec7a25",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02d_misty.scene.json",
+        "familia_id": "eee8d2686a01",
+        "grupo": "249",
+        "ids_das_opcoes": "[\"1783833059469955072\", \"1783833913564467200\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:46+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_corpo_02_to_elevators.scene.json",
+      "grupo": "12",
+      "hash_do_grafo": "799f5d310f72388cb53551b8973bb74df0c72105e5f77a9d46482afcc2c986a0",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_corpo_02_to_elevators.scene.json",
+        "familia_id": "d168a6214bd6",
+        "grupo": "12",
+        "ids_das_opcoes": "[\"1660589052871483396\", \"1660604454624206848\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:46+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_kid_01b_meet_your_fixer.scene.json",
+      "grupo": "58",
+      "hash_do_grafo": "7d55bfffaeeb557129086f7b4cb81c782df888954401fabd711d697146231fc1",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_kid_01b_meet_your_fixer.scene.json",
+        "familia_id": "31bae9d079b0",
+        "grupo": "58",
+        "ids_das_opcoes": "[\"1659281257861619716\", \"1659281912525365248\", \"1822945763902025728\", \"2024658295406759936\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:46+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/prologue/q001/scenes/q001_03a_jackie_dex_intro.scene.json",
+      "grupo": "1585",
+      "hash_do_grafo": "d6e72a0bd496c23464d8b06296120a3ebaf553939cca412c0956d55385027d56",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/prologue/q001/scenes/q001_03a_jackie_dex_intro.scene.json",
+        "familia_id": "2613d853f1b3",
+        "grupo": "1585",
+        "ids_das_opcoes": "[\"1569297342290612228\", \"1569305716872859648\", \"1569308812336320512\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:47+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq003/scenes/mq003_01_homeless.scene.json",
+      "grupo": "66",
+      "hash_do_grafo": "3b919497ac855b07d90d6063ef653ab2fe9bd5c0a5742f0a48fac15aac72ca32",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq003/scenes/mq003_01_homeless.scene.json",
+        "familia_id": "340cf7d2cd4f",
+        "grupo": "66",
+        "ids_das_opcoes": "[\"1785209194021007360\", \"1824406674146996224\", \"1785209463832195072\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:47+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_01_hook.scene.json",
+      "grupo": "10",
+      "hash_do_grafo": "05cc141088ffaaff8c273b4e9561f92f7427b79010bead1de6fdf7914a427049",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_01_hook.scene.json",
+        "familia_id": "039334b1796f",
+        "grupo": "10",
+        "ids_das_opcoes": "[\"1815388204881121280\", \"1815389280250335232\", \"1918626568333971456\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:47+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_03_second.scene.json",
+      "grupo": "8",
+      "hash_do_grafo": "68290a73604bf4a5fde4e86159f17716af9191d3884af4e050b47c9f34e0d397",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_03_second.scene.json",
+        "familia_id": "76991e605d3e",
+        "grupo": "8",
+        "ids_das_opcoes": "[\"1815442634850668548\", \"1815443463074713600\", \"1815443105216696320\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:48+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_07_fourth.scene.json",
+      "grupo": "7",
+      "hash_do_grafo": "a095f28e82a49104320c355c142a5ebbc0d3a75b9f28ac513a3e8b373db6b375",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq014/scenes/mq014_07_fourth.scene.json",
+        "familia_id": "684891ffcbc8",
+        "grupo": "7",
+        "ids_das_opcoes": "[\"1815523947540615168\", \"1815523947540615184\", \"1815523947540615200\", \"1922878909019082752\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:48+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_08b_denny_henry.scene.json",
+      "grupo": "572",
+      "hash_do_grafo": "5e792b3f8c2a3df66e3909b131ee85f3a1aa875c4412a40db09fa43cf97ce3ab",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_08b_denny_henry.scene.json",
+        "familia_id": "fb7cb0bf434d",
+        "grupo": "572",
+        "ids_das_opcoes": "[\"1837141194999353344\", \"1837132776091701252\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:48+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_07_restaurant.scene.json",
+      "grupo": "762",
+      "hash_do_grafo": "b2764d1a8b7e2d875ccc5ec1f22d79dd6b562a0dd9e1f66ab3327171a82ef380",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_07_restaurant.scene.json",
+        "familia_id": "a716efe68af7",
+        "grupo": "762",
+        "ids_das_opcoes": "[\"1814459749550809092\", \"1814460083467739136\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:49+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json",
+      "grupo": "958",
+      "hash_do_grafo": "91d92451495a9d6c79fcf4bc768d110779b8138a2811df26e7e7527224aa380b",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json",
+        "familia_id": "979fe053cdfd",
+        "grupo": "958",
+        "ids_das_opcoes": "[\"1908393365128331264\", \"1908393365128331280\", \"1908393365145108496\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:49+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_08_plan.scene.json",
+      "grupo": "1508",
+      "hash_do_grafo": "9620ac37b0b4cd9366a69770364febd16752a74c70422e5b54a5890170392fad",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_08_plan.scene.json",
+        "familia_id": "110cafddee87",
+        "grupo": "1508",
+        "ids_das_opcoes": "[\"1883943187050905600\", \"1883943187067682820\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:50+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_13_hiromi.scene.json",
+      "grupo": "420",
+      "hash_do_grafo": "588df83624e3af5475351cec778a10b28ded436bdf7815a953416aa291bb2e37",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_13_hiromi.scene.json",
+        "familia_id": "c28b49559e36",
+        "grupo": "420",
+        "ids_das_opcoes": "[\"1888273520130744324\", \"1888275691639365632\", \"1888276748083879936\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:50+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_13_hiromi.scene.json",
+      "grupo": "548",
+      "hash_do_grafo": "6a28496fe0f0bd976bbf2a4710c20f3ab1c82b42a7dec4f1659598e78351fd1c",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_13_hiromi.scene.json",
+        "familia_id": "b67f6f045ffc",
+        "grupo": "548",
+        "ids_das_opcoes": "[\"1890974435749093376\", \"1890974634005454848\", \"1890975023522078720\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:51+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_02_panam_and_santiago.scene.json",
+      "grupo": "3866",
+      "hash_do_grafo": "36c2a97ce27775512775b8b0304affbcdc4cb45212617a0849328161b4469a04",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_02_panam_and_santiago.scene.json",
+        "familia_id": "d9ab6db89987",
+        "grupo": "3866",
+        "ids_das_opcoes": "[\"2429848719008755712\", \"2429848719008755736\", \"2429848719008755760\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:51+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_02_panam_and_santiago.scene.json",
+      "grupo": "518",
+      "hash_do_grafo": "37225d118ca516c70ef9111540e06617489462e524b4eeefbe4a4cdb4e5cde67",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_02_panam_and_santiago.scene.json",
+        "familia_id": "1272afe23739",
+        "grupo": "518",
+        "ids_das_opcoes": "[\"1780839744993038340\", \"1888150337297862656\", \"1780842766267650048\", \"1780844865953009664\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:51+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_06_panzer.scene.json",
+      "grupo": "552",
+      "hash_do_grafo": "be5edd8bdce79b7147ba4c740a2126eccbc881d9af24e840b8b529627d46ff4f",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_06_panzer.scene.json",
+        "familia_id": "44f7605f3691",
+        "grupo": "552",
+        "ids_das_opcoes": "[\"1788409814401699844\", \"1788410723106050048\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:52+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_03a_voodoo_baron.scene.json",
+      "grupo": "1266",
+      "hash_do_grafo": "510ca37779371921f5968f81fbf33a01d089df2d8862e5f3abd45b1788ea04fe",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_03a_voodoo_baron.scene.json",
+        "familia_id": "e7bcae40cf27",
+        "grupo": "1266",
+        "ids_das_opcoes": "[\"3226495073194741764\", \"3263807565759385600\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:52+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_01_briefing.scene.json",
+      "grupo": "1421",
+      "hash_do_grafo": "ec99d91d5131bbea3c3c86293ea520717e01f233997a5946ddad9fff97340a22",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_01_briefing.scene.json",
+        "familia_id": "4b4fb365ee56",
+        "grupo": "1421",
+        "ids_das_opcoes": "[\"3239062000650862596\", \"3239062146310651904\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:53+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_01_briefing.scene.json",
+      "grupo": "1433",
+      "hash_do_grafo": "7a273275eebc12af35eb9a606caf9d152a13c9d4bee8db9c263c1f77725c7668",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_01_briefing.scene.json",
+        "familia_id": "4b4fb365ee56",
+        "grupo": "1433",
+        "ids_das_opcoes": "[\"3239106614455877632\", \"3239107512204705792\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:53+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_02d_chang.scene.json",
+      "grupo": "29",
+      "hash_do_grafo": "df63a8642ff78c044b7d3ba3b6a6aff67baa85213edfc30e2d01878de609bd9f",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_02d_chang.scene.json",
+        "familia_id": "713275dd521b",
+        "grupo": "29",
+        "ids_das_opcoes": "[\"3065481389814976512\", \"3065480947936661508\", \"3102940282410602496\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:54+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
+      "grupo": "4241",
+      "hash_do_grafo": "cdc08c035d728c535aeb1b3442b9b31531f8e7f833232c449f29418e85870c32",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
+        "familia_id": "3573d92c3119",
+        "grupo": "4241",
+        "ids_das_opcoes": "[\"3456633426872758276\", \"3456634898939244544\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:54+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
+      "grupo": "5551",
+      "hash_do_grafo": "bf934b679db6c04487f110920418d0e56b9da7960253c6bc6e3f7dfeb3e81a76",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
+        "familia_id": "3573d92c3119",
+        "grupo": "5551",
+        "ids_das_opcoes": "[\"3547429725217681412\", \"3547430136007815168\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:54+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_06b_bunker_intro.scene.json",
+      "grupo": "372",
+      "hash_do_grafo": "6ee9b1e26cf9ded1148358ae0bf5842f74a83fe96ed3a6031bc9a46e364dbb4e",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_06b_bunker_intro.scene.json",
+        "familia_id": "590274a1a865",
+        "grupo": "372",
+        "ids_das_opcoes": "[\"3278277556150603776\", \"3278277556150603792\", \"3303881642871025664\", \"3278277556150603808\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:55+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_07_somi_duty_free.scene.json",
+      "grupo": "2018",
+      "hash_do_grafo": "ba10a5cc0113d2010072808f33c9072c41d9a14a965aa07b5ec1c06e894ab6ae",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_07_somi_duty_free.scene.json",
+        "familia_id": "11e25ee578d9",
+        "grupo": "2018",
+        "ids_das_opcoes": "[\"3549316235015282692\", \"3549330718987182080\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:55+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_01_hook.scene.json",
+      "grupo": "1116",
+      "hash_do_grafo": "2751a9a7fbb500bb8d78baab293e7fd27251187e48f0222d40c7bbe5cca02c7b",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_01_hook.scene.json",
+        "familia_id": "6eb6b74cd206",
+        "grupo": "1116",
+        "ids_das_opcoes": "[\"3343446705680605184\", \"3343445494818594820\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:56+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_01_hook.scene.json",
+      "grupo": "257",
+      "hash_do_grafo": "ba1ae90d543e8510993b13a4ed773736b4a1b9b6686c40090b89df197ce35183",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_01_hook.scene.json",
+        "familia_id": "59f77cddb6c4",
+        "grupo": "257",
+        "ids_das_opcoes": "[\"3236097076716605440\", \"3274027983181729792\", \"3274033581570936832\", \"3293472351240081408\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:56+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_03_jago.scene.json",
+      "grupo": "17",
+      "hash_do_grafo": "f0ee07e1c847fc97c1216719469af52e04da7fc3f1fe6f7f904555c9a8c81e09",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_03_jago.scene.json",
+        "familia_id": "bb4ae69159d8",
+        "grupo": "17",
+        "ids_das_opcoes": "[\"3235941575546933248\", \"3652121156311015424\", \"3652122211883114496\", \"3235942334548185088\", \"3236030452311822336\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2 (lista completa): ramos completos até a fase seguinte juntam no mesmo nó seguinte ou só trocam conversa, rota local ou estado cosmético; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:31:56+00:00",
+      "tipo": "cena"
     }
   ],
   "version": 1
