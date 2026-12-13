@@ -988,6 +988,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido: sq023_quest_time_ends, sq023_crew_gh_despawned
+    case "Really wouldn't mind knowing what's going on.":
+      if HasChoice(choices, "Nice to meet ya.") {
+        return "  ·  Asking what's going on sends the BD crew away and fails the Gloria's house segment";
+      }
+      break;
+    case "Alguém podia me falar o que tá rolando.":
+      if HasChoice(choices, "É um prazer.") {
+        return "  ·  Perguntar o que está acontecendo faz a equipe do BD ir embora e encerra a etapa na casa da Gloria";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

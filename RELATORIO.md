@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **128**.
+Grupos com nova dica automática: **129**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1935**.
+Grupos em `pendentes.csv`: **1934**.
 Grupos com veredito de missão (sem prioridade): **1490**.
-Conferência: **2373 = 128 + 310 + 1935** (fecha).
+Conferência: **2373 = 129 + 310 + 1934** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1490** (`revisado_por_missao`).
-- Prioridade 1: **96**; 2: **53**; 3: **301**; revisado_por_missao: **1485**.
+- Prioridade 1: **95**; 2: **53**; 3: **301**; revisado_por_missao: **1485**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -341,7 +341,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **1935** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **1934** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 445 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 444 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -1011,3 +1011,7 @@ No grupo 666 de `q105_04c_braindance_dealer`, abrir a compra do XBD e adquiri-lo
 ## Phantom Liberty: desconectar compromete a célula
 
 No grupo 726 de `q306_04_meeting_contact`, desconectar grava `q306_fail_cell_busted` e marca a câmera como vista; desligar as câmeras é a rota alternativa. A dica avisa que jacking out aciona detecção e compromete a célula. O grupo saiu da fila e a família foi isolada. A conferência fica em 2373 = 128 + 310 + 1935, com a fila em prioridade 96/53/301/1485. A tela do jogo não foi conferida.
+
+## Sinnerman: perguntar o que está acontecendo na casa da Gloria
+
+No grupo 420 de `sq023_04_glorias_house`, perguntar o que está acontecendo encerra a etapa: o grafo define `sq023_quest_time_ends` e `sq023_crew_gh_despawned` e registra o objetivo `sq023_fail_gh`. A dica PT-BR/EN avisa que a equipe do BD vai embora e a etapa falha. A família foi marcada como coberta para este grupo. A conferência fica em 2373 = 129 + 310 + 1934, com a fila em prioridade 95/53/301/1485. A tela do jogo não foi conferida.

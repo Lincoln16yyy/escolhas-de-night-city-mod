@@ -1789,5 +1789,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_04_glorias_house.scene.json",
+    "grupo": 420,
+    "nivel": 1,
+    "id_opcao": "1811155094926286848",
+    "id_ancora": "1811139031480164356",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **128**.
+Grupos com nova dica automática: **129**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1935**.
+Grupos em `pendentes.csv`: **1934**.
 Grupos com veredito de missão (sem prioridade): **1490**.
-Conferência: **2373 = 128 + 310 + 1935** (fecha).
+Conferência: **2373 = 129 + 310 + 1934** (fecha).
 <!-- estado:fim -->
 
 A lista [pendentes.csv](pendentes.csv) contém os casos REVISAR sem
