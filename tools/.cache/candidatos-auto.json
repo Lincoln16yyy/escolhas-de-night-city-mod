@@ -117,61 +117,6 @@
   "leitor": "mq000.questphase.json"
  },
  {
-  "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_02_linas_mansion.scene.json",
-  "grupo": 102,
-  "prioridade": "1",
-  "familia": "7947f5911bab",
-  "opcao_en": "Found them like this.",
-  "opcao_pt": "Eles já tavam assim quando cheguei.",
-  "guarda_en": "Things got a little out of hand.",
-  "guarda_pt": "A situação saiu do controle.",
-  "string_opcao": "3236335897181917184",
-  "string_guarda": "3236333470676389892",
-  "fatos": [
-   "mq303_lina_wants_cash"
-  ],
-  "leitor": "mq303_messages.questphase.json"
- },
- {
-  "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_02_linas_mansion.scene.json",
-  "grupo": 214,
-  "prioridade": "1",
-  "familia": "17b9cbc55cf4",
-  "opcao_en": "Does Lina Malina live here?",
-  "opcao_pt": "A Lina Malina mora aqui?",
-  "guarda_en": "I'm from the studio. Your shoot's been canceled.",
-  "guarda_pt": "Eu sou do estúdio. A sua gravação foi cancelada.",
-  "string_opcao": "3237587013588717572",
-  "string_guarda": "3237617879572516864",
-  "fatos": [
-   "mq303_combat_started",
-   "mq303_gangers_left_actors",
-   "mq303_gangers_left_sk"
-  ],
-  "leitor": "mq303_consequences.questphase.json"
- },
- {
-  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
-  "grupo": 1891,
-  "prioridade": "2",
-  "familia": "cd8458695858",
-  "opcao_en": "Detes – walk me through 'em?",
-  "opcao_pt": "Pode me contar os detalhes?",
-  "guarda_en": "You folks do the prep, set up the baddest-ass trap you can.",
-  "guarda_pt": "Vocês cuidam da preparação. Façam as melhores armadilhas que conseguirem.",
-  "string_opcao": "3120385768799232000",
-  "string_guarda": "3120384742218162180",
-  "fatos": [
-   "q305_mines_alt_placement",
-   "q305_mines_alt_placement",
-   "q305_mines_option_chosen",
-   "q305_mines_option_chosen",
-   "q305_turrets_alt_placement",
-   "q305_turrets_alt_placement"
-  ],
-  "leitor": "q305_03_ambush.questphase.json"
- },
- {
   "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_02_terminal_recon.scene.json",
   "grupo": 683,
   "prioridade": "2",
@@ -186,21 +131,5 @@
    "q306_attention_points"
   ],
   "leitor": "q306_02_espionage.questphase.json"
- },
- {
-  "arquivo": "scenes/ep1/quest/minor_quests/mq304/scenes/mq304_03_jago.scene.json",
-  "grupo": 38,
-  "prioridade": "2",
-  "familia": "bb4ae69159d8",
-  "opcao_en": "I am tired of talking.",
-  "opcao_pt": "Já cansei de conversar.",
-  "guarda_en": "Quickly.",
-  "guarda_pt": "Então vai, rápido.",
-  "string_opcao": "3236059568582987776",
-  "string_guarda": "3236058872513073156",
-  "fatos": [
-   "mq304_killed_bodguard"
-  ],
-  "leitor": "mq304_jago.questphase.json"
  }
 ]

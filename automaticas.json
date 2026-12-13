@@ -1282,5 +1282,44 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
+    "grupo": 369,
+    "nivel": 1,
+    "id_opcao": "3193928166466977792",
+    "id_ancora": "3193928228894998528",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q301/scenes/q301_00_holocall_hook.scene.json",
+    "grupo": 2515,
+    "nivel": 1,
+    "id_opcao": "3214382433891192832",
+    "id_ancora": "3492769001170640896",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_02_terminal_recon.scene.json",
+    "grupo": 683,
+    "nivel": 1,
+    "id_opcao": "3231998258797707280",
+    "id_ancora": "3231998258797707264",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

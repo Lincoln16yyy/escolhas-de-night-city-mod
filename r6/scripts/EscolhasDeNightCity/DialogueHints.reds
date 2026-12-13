@@ -538,6 +538,42 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido: sts_ep1_13_bar_bad_answer, sts_ep1_13_doors_reset, sts_ep1_13_scan_hand
+    case "If he was that good, you'd remember.":
+      if HasChoice(choices, "Don't know you, pal.") {
+        return "  ·  This is a bad answer: it locks the doors and scans you.";
+      }
+      break;
+    case "Se ele fosse tão bom, você lembraria.":
+      if HasChoice(choices, "Não te conheço, cara.") {
+        return "  ·  Resposta ruim: tranca as portas e faz varredura em você.";
+      }
+      break;
+
+    // fato lido: q301_sb_agreed
+    case "Fine. Willin' to risk it.":
+      if HasChoice(choices, "Nah, not convinced.") {
+        return "  ·  Agreeing here opens the Dogtown job.";
+      }
+      break;
+    case "Beleza. Eu topo arriscar.":
+      if HasChoice(choices, "Você não me convenceu.") {
+        return "  ·  Aceitar aqui abre a missão de Dogtown.";
+      }
+      break;
+
+    // fato lido: q306_attention_points
+    case "\"Please present your ticket...\"":
+      if HasChoice(choices, "OK, you're full of shit. Wanna talk to your supervisor.") {
+        return "  ·  This raises the guards' suspicion.";
+      }
+      break;
+    case "“Apresente a sua passagem…”?":
+      if HasChoice(choices, "Tá de sacanagem. Quero falar com seu supervisor.") {
+        return "  ·  Isso aumenta a suspeita dos seguranças.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
