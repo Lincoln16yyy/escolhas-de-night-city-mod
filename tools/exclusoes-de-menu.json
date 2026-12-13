@@ -1,0 +1,20 @@
+{
+  "descricao": "Opções que o jogo nunca mostra juntas no mesmo menu. A auditoria não lê essas condições do jogo, então o grupo é declarado aqui, em EN e PT. Um conflito só é descartado quando todas as opções marcadas estão dentro de um grupo declarado.",
+  "grupos": [
+    {
+      "scene": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
+      "node": 201,
+      "opcoes": [
+        "[Call] River.",
+        "[Call] Kerry.",
+        "[Call] Judy.",
+        "[Call] Panam.",
+        "[Ligar.] River.",
+        "[Ligar.] Kerry.",
+        "[Ligar.] Judy.",
+        "[Ligar.] Panam."
+      ],
+      "motivo": "Só aparece a ligação do romance ativo do save. O jogo permite um romance por save, então no máximo uma destas quatro opções é oferecida."
+    }
+  ]
+}

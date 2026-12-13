@@ -162,10 +162,16 @@ def main():
     parser.add_argument("--hints", default="r6/scripts/EscolhasDeNightCity/DialogueHints.reds")
     parser.add_argument("--index", default="cyberpunk_choice_groups.json")
     parser.add_argument("--ambiguous", type=int, default=2, help="mínimo de arquivos para listar")
+    parser.add_argument("--exclusoes", default="tools/exclusoes-de-menu.json",
+                        help="opções declaradas como nunca oferecidas juntas")
     args = parser.parse_args()
 
     by_text, menus = index(Path(args.index))
+    exclusive = defaultdict(list)
+    for group in json.loads(Path(args.exclusoes).read_text(encoding="utf-8"))["grupos"]:
+        exclusive[(scene_key(group["scene"]), group["node"])].append(frozenset(group["opcoes"]))
     total = matched = shared = leaks = inactive = conditional = 0
+    explained = set()
     report = []
     recommendations = defaultdict(list)
     hint_path = Path(args.hints)
@@ -229,12 +235,18 @@ def main():
             ]
             marked_options = tuple(mark for mark in marks if mark)
             if len(marked_options) > 1:
+                shown = frozenset(text for mark in marked_options for text in mark)
+                declared = exclusive.get((scene, node), ())
+                if any(shown <= group for group in declared):
+                    explained.add((scene, node, locale, marked_options))
+                    continue
                 conflicts.add((scene, node, locale, marked_options))
     for scene, node, locale, options in sorted(conflicts):
         print(f"[CONFLITO POTENCIAL] {scene} #{node} {locale}: {options!r}")
 
     print(f"\ncaptions: {total} | achadas no índice: {matched} | ambíguas: {shared} "
-          f"| vazando: {leaks} | inativas no índice: {inactive} | possíveis só com opções condicionais ocultas: {conditional} | conflitos potenciais: {len(conflicts)}")
+          f"| vazando: {leaks} | inativas no índice: {inactive} | possíveis só com opções condicionais ocultas: {conditional} "
+          f"| conflitos potenciais: {len(conflicts)} | conflitos descartados por exclusão declarada: {len(explained)}")
 
 
 if __name__ == "__main__":
