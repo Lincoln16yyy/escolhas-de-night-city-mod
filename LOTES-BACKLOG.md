@@ -2572,7 +2572,7 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | 0090b5294609 | 1 | dica_nova | #1150: dizer que Kerry mandou V faz Brick liberar Nancy e avança para escoltá-la para fora do Totentanz. |
 | 01b5f4fbe39d | 1 | aguardando | A ação sobre item exige distinguir concessão ou perda permanente de uso temporário ou processamento. Nós: q104_08_courier_talks.scene.json #1687. |
 | 01d485139210 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q304_04e_alex_heart_to_heart.scene.json #2017. |
-| 024f0222211d | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q303_08_reed_conversation.scene.json #4111. |
+| 024f0222211d | 1 | dica_nova | #4111: chamar os amigos de Reed de presas fáceis grava a provocação do técnico e inicia o confronto no saguão. |
 
 ## Lote 95 — famílias de consequência
 
@@ -2771,7 +2771,7 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 
 | Família | Grupos | Veredito | Evidência |
 | --- | ---: | --- | --- |
-| 349505d13de7 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 1545 → 10, 616, 752, 916, 1250, 1545. Nós: q303_03_voodoo_boys.scene.json #1545. |
+| 349505d13de7 | 1 | dica_nova | #1545: “Gotta be another way in. Let’s look” grava combate com os guardas dos Voodoo Boys. |
 | 34ed8ca89d30 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 2675 → 4260. Nós: q303_02_nighthawks.scene.json #2675. |
 | 35f3ebb0c72a | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 1486 → 1486, 1494. Nós: q105_06b_fingers_interrogation.scene.json #1486. |
 | 361671ddb5bb | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 186 → 18, 186. Nós: mq055_03_japantown.scene.json #186. |

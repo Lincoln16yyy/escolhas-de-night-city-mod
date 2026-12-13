@@ -940,6 +940,30 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Gotta be another way in. Let's look.":
+      if HasChoice(choices, "Let's just chat 'em up.") {
+        return "  ·  Starts combat with the Voodoo Boys guards.";
+      }
+      break;
+    case "Deve ter outra entrada. Vamos procurar.":
+      if HasChoice(choices, "Vamos conversar com eles.") {
+        return "  ·  Inicia o combate com os guardas dos Voodoo Boys.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Your friends – easy prey.":
+      if HasChoice(choices, "Know what it's like to lose a friend.") {
+        return "  ·  Provokes a fight with the tech guy in the lobby.";
+      }
+      break;
+    case "Seus amigos foram presas fáceis.":
+      if HasChoice(choices, "Sei como é perder um amigo.") {
+        return "  ·  Provoca uma briga com o técnico no saguão.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

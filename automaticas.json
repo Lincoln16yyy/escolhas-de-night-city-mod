@@ -1737,5 +1737,31 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_03_voodoo_boys.scene.json",
+    "grupo": 1545,
+    "nivel": 1,
+    "id_opcao": "3205827525159575552",
+    "id_ancora": "3205824141161553920",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_08_reed_conversation.scene.json",
+    "grupo": 4111,
+    "nivel": 1,
+    "id_opcao": "3376476428116795392",
+    "id_ancora": "3376476428133572616",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
