@@ -1180,6 +1180,66 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "[Draw weapon] Not afraid of you.":
+      if HasChoice(choices, "Won't be able to forgive yourself.") {
+        return "Drawing your weapon forces the standoff with Reed and unlocks his retreated-scenario follow-up messages.";
+      }
+      break;
+    case "[Sacar a arma.] Não tenho medo de você.":
+      if HasChoice(choices, "Você não vai conseguir seu perdão.") {
+        return "Sacar a arma força o confronto com Reed e libera as mensagens seguintes dele no cenário de recuo.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "[Draw weapon] Not givin' 'er up to you.":
+      if HasChoice(choices, "Pawns – that's how Myers treats you.") {
+        return "Drawing your weapon forces the standoff with Reed and unlocks his retreated-scenario follow-up messages.";
+      }
+      break;
+    case "[Sacar a arma.] Não vou entregá-la para você.":
+      if HasChoice(choices, "A Myers trata vocês como meros peões.") {
+        return "Sacar a arma força o confronto com Reed e libera as mensagens seguintes dele no cenário de recuo.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "[Draw weapon] No way either you or me'll come around…":
+      if HasChoice(choices, "Sure as hell responsible for Songbird.") {
+        return "Drawing your weapon forces the standoff with Reed and unlocks his retreated-scenario follow-up messages.";
+      }
+      break;
+    case "[Sacar a arma.] Não vai ter acordo entre nós…":
+      if HasChoice(choices, "Você é responsável pela Songbird.") {
+        return "Sacar a arma força o confronto com Reed e libera as mensagens seguintes dele no cenário de recuo.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "[Draw weapon] Nope, not takin' her anywhere.":
+      if HasChoice(choices, "Solomon Reed – loyal soldier of the NUSA.") {
+        return "Drawing your weapon forces the standoff with Reed and unlocks his retreated-scenario follow-up messages.";
+      }
+      break;
+    case "[Sacar a arma.] Não, você não vai levá-la.":
+      if HasChoice(choices, "Solomon Reed — o leal soldado dos NEUA.") {
+        return "Sacar a arma força o confronto com Reed e libera as mensagens seguintes dele no cenário de recuo.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "[Draw weapon] Enough o' this.":
+      if HasChoice(choices, "Really rather not kill you.") {
+        return "Drawing your weapon forces the standoff with Reed and unlocks his retreated-scenario follow-up messages.";
+      }
+      break;
+    case "[Sacar a arma.] Chega disso tudo.":
+      if HasChoice(choices, "Prefiro não ter que te matar.") {
+        return "Sacar a arma força o confronto com Reed e libera as mensagens seguintes dele no cenário de recuo.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

@@ -1984,5 +1984,70 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+    "grupo": 2347,
+    "nivel": 1,
+    "id_opcao": "3334353666702393344",
+    "id_ancora": "3334353666702393360",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+    "grupo": 2438,
+    "nivel": 1,
+    "id_opcao": "3334386975079743512",
+    "id_ancora": "3334389974946627584",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+    "grupo": 2448,
+    "nivel": 1,
+    "id_opcao": "3334386981773852672",
+    "id_ancora": "3334386981790629896",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+    "grupo": 2462,
+    "nivel": 1,
+    "id_opcao": "3334535571284508672",
+    "id_ancora": "3334386994876858368",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+    "grupo": 2502,
+    "nivel": 1,
+    "id_opcao": "3334416647867940864",
+    "id_ancora": "3334412790735650816",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

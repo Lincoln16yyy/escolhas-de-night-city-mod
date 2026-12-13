@@ -7,12 +7,12 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 9083 | 1173 | 12392 |
 
-Grupos com nova dica automática: **143**.
+Grupos com nova dica automática: **148**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **720**.
+Grupos em `pendentes.csv`: **715**.
 Grupos descartados persistentemente após revisão: **1200**.
 Grupos com veredito de missão (sem prioridade): **295**.
-Conferência: **1173 = 143 + 310 + 720** (fecha).
+Conferência: **1173 = 148 + 310 + 715** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -122,7 +122,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **295** (`revisado_por_missao`).
-- Prioridade 1: **82**; 2: **51**; 3: **292**; revisado_por_missao: **295**.
+- Prioridade 1: **77**; 2: **51**; 3: **292**; revisado_por_missao: **295**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -230,7 +230,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **720** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **715** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -419,7 +419,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 425 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 420 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
