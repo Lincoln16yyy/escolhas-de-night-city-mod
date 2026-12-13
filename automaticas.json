@@ -1542,5 +1542,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_01_holocalls_to_netrunner.scene.json",
+    "grupo": 767,
+    "nivel": 1,
+    "id_opcao": "3064717761205637120",
+    "id_ancora": "3064717461749108740",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

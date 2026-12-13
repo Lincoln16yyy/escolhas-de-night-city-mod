@@ -185,45 +185,6 @@
   "leitor": "persistent_content.questphase.json"
  },
  {
-  "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02c_holocalls.scene.json",
-  "grupo": 236,
-  "prioridade": "1",
-  "familia": "a5ad1e25111c",
-  "opcao_en": "[Call Hanako and accept offer]",
-  "opcao_pt": "[Ligar para a Hanako e aceitar a oferta.]",
-  "guarda_en": "[Call Panam for help]",
-  "guarda_pt": "[Ligar e pedir ajuda para a Panam.]",
-  "string_opcao": "2025547093456723972",
-  "string_guarda": "2186499465946341376",
-  "fatos": [
-   "holo_v_calls_hanako_end_activate",
-   "holo_v_calls_hanako_end_done",
-   "holo_v_calls_hanako_start_activate",
-   "holo_v_calls_hanako_start_done",
-   "q115_ripper_roof_called_hanako"
-  ],
-  "leitor": "hanako_holocall.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02c_holocalls.scene.json",
-  "grupo": 237,
-  "prioridade": "1",
-  "familia": "a5ad1e25111c",
-  "opcao_en": "[Stand and call Panam]",
-  "opcao_pt": "[Levantar e ligar para a Panam.]",
-  "guarda_en": "[Stand and call Hanako]",
-  "guarda_pt": "[Levantar-se e ligar para a Hanako.]",
-  "string_opcao": "2025547107432144900",
-  "string_guarda": "2186500501637439488",
-  "fatos": [
-   "holo_v_calls_panam_end_activate",
-   "holo_v_calls_panam_end_done",
-   "holo_v_calls_panam_start_activate",
-   "holo_v_calls_panam_start_done"
-  ],
-  "leitor": "default_dialogs.questphase.json"
- },
- {
   "arquivo": "scenes/base/quest/main_quests/prologue/q003/scenes/q003_07aa_final_traitor.scene.json",
   "grupo": 9,
   "prioridade": "1",
@@ -254,22 +215,6 @@
    "mq014_roundabout"
   ],
   "leitor": "mq014.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/minor_quests/mq028/scenes/mq028_02_park.scene.json",
-  "grupo": 1180,
-  "prioridade": "1",
-  "familia": "e4b986356949",
-  "opcao_en": "I killed your stalker.",
-  "opcao_pt": "Eu matei seu perseguidor.",
-  "guarda_en": "[Say nothing]",
-  "guarda_pt": "[Ficar em silêncio.]",
-  "string_opcao": "1915463148159279104",
-  "string_guarda": "1975313822573043712",
-  "fatos": [
-   "mq028_wrong_target"
-  ],
-  "leitor": "mq028_finished.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_07b_thugs.scene.json",
@@ -534,24 +479,6 @@
  },
  {
   "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/nix_default.scene.json",
-  "grupo": 391,
-  "prioridade": "1",
-  "familia": "52099ebffecb",
-  "opcao_en": "Sit tight. Ring you back.",
-  "opcao_pt": "Aguenta aí, eu te ligo depois.",
-  "guarda_en": "Do your thing, Nix. And thanks.",
-  "guarda_pt": "Manda ver, então, Nix. Valeu.",
-  "string_opcao": "3224447276378091536",
-  "string_guarda": "3224447276378091520",
-  "fatos": [
-   "q305_check_other_netrunners",
-   "q305_nix_return_call",
-   "q305_other_netruners_objective_force_update"
-  ],
-  "leitor": "q305_01_task.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/nix_default.scene.json",
   "grupo": 6,
   "prioridade": "1",
   "familia": "b19b7d246b05",
@@ -589,38 +516,6 @@
   "leitor": "cyberpunk2077_metajournal.questphase.json"
  },
  {
-  "arquivo": "scenes/ep1/openworld/fixers/mr_hands/scenes/mr_hands_combat_zone_default.scene.json",
-  "grupo": 797,
-  "prioridade": "1",
-  "familia": "fc120d0c3488",
-  "opcao_en": "[Pay] Hope this pays off.",
-  "opcao_pt": "[Pagar.] Espero que valha a pena.",
-  "guarda_en": "Need to think about it.",
-  "guarda_pt": "Preciso pensar no assunto.",
-  "string_opcao": "3227427911589818368",
-  "string_guarda": "3227427911589818384",
-  "fatos": [
-   "q305_01_netrunner_picked_Mr_Hands"
-  ],
-  "leitor": "q305_01_task.questphase.json"
- },
- {
-  "arquivo": "scenes/ep1/openworld/fixers/mr_hands/scenes/mr_hands_combat_zone_default.scene.json",
-  "grupo": 829,
-  "prioridade": "1",
-  "familia": "fc120d0c3488",
-  "opcao_en": "[Pay] Get to work.",
-  "opcao_pt": "[Pagar.] Mãos à obra.",
-  "guarda_en": "Need to think about it some more.",
-  "guarda_pt": "Preciso pensar um pouco mais.",
-  "string_opcao": "3227427920934727680",
-  "string_guarda": "3227427920934727696",
-  "fatos": [
-   "q305_01_netrunner_picked_Mr_Hands"
-  ],
-  "leitor": "q305_01_task.questphase.json"
- },
- {
   "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
   "grupo": 395,
   "prioridade": "1",
@@ -636,22 +531,6 @@
    "sts_ep1_13_scan_hand"
   ],
   "leitor": "sts_ep1_13_combat.questphase.json"
- },
- {
-  "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_02_nighthawks.scene.json",
-  "grupo": 6372,
-  "prioridade": "1",
-  "familia": "ba402106f9be",
-  "opcao_en": "[Disarm Alex]",
-  "opcao_pt": "[Desarmar a Alex.]",
-  "guarda_en": "[Show coin] We're workin' for Myers.",
-  "guarda_pt": "[Mostrar a moeda.] A gente trabalha pra Myers.",
-  "string_opcao": "3002990520620195844",
-  "string_guarda": "3231968453771530240",
-  "fatos": [
-   "q303_02_v_disarmed_alex"
-  ],
-  "leitor": "text_messages_alex.questphase.json"
  },
  {
   "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_02b_car_rental.scene.json",
@@ -705,15 +584,15 @@
  },
  {
   "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07b_lab.scene.json",
-  "grupo": 442,
+  "grupo": 862,
   "prioridade": "1",
   "familia": "463e08d72388",
   "opcao_en": "[BETRAY REED] I'm with you.",
-  "opcao_pt": "[TRAIR O REED.] Estou do teu lado.",
-  "guarda_en": "[BETRAY SONGBIRD] One more second.",
-  "guarda_pt": "[TRAIR A SONGBIRD.] Só mais um minuto.",
-  "string_opcao": "3269441598211145728",
-  "string_guarda": "3269440744955494404",
+  "opcao_pt": "[TRAIR O REED.] Tô contigo.",
+  "guarda_en": "[BETRAY SONGBIRD] One more second...",
+  "guarda_pt": "[TRAIR A SONGBIRD.] Espera um pouco.",
+  "string_opcao": "3273911667817205772",
+  "string_guarda": "3273911667800428544",
   "fatos": [
    "q304_songbirds_path"
   ],

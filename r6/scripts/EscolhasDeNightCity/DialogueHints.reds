@@ -760,6 +760,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido: q305_check_other_netrunners, q305_other_netruners_objective_force_update, q305_sandra_return_call
+    case "[Hang up] Lemme think about it.":
+      if HasChoice(choices, "Deal.") {
+        return "  ·  Opens the other netrunners, Sandra too";
+      }
+      break;
+    case "[Desligar.] Vou pensar no assunto.":
+      if HasChoice(choices, "Fechado.") {
+        return "  ·  Libera os outros netrunners, a Sandra também";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
