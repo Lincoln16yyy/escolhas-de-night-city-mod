@@ -1126,5 +1126,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_06_panzer.scene.json",
+    "grupo": 879,
+    "nivel": 1,
+    "id_opcao": "1812641158224220160",
+    "id_ancora": "1874797157625384960",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

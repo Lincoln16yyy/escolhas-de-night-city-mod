@@ -388,6 +388,19 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Queen of the Highway: the Basilisk scene is the only trigger for Panam's
+    // romance. Refusing here closes it for good.
+    case "Nice, but I've had enough, thanks.":
+      if HasChoice(choices, "[Let Panam touch you] Oh, yeah. Let's go.") {
+        return "  ·  Refusing closes the Panam romance.";
+      }
+      break;
+    case "Tranquilo, mas acho que já foi suficiente.":
+      if HasChoice(choices, "[Deixar a Panam encostar em você.] Beleza. Vamos.") || HasChoice(choices, "[Deixar a Panam tocar em você.] Beleza. Vamos.") {
+        return "  ·  Recusar fecha o romance com a Panam.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

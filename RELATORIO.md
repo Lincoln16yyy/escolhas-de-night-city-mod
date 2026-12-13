@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **80**.
+Grupos com nova dica automática: **81**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1983**.
+Grupos em `pendentes.csv`: **1982**.
 Grupos com veredito de missão (sem prioridade): **1490**.
-Conferência: **2373 = 80 + 310 + 1983** (fecha).
+Conferência: **2373 = 81 + 310 + 1982** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1490** (`revisado_por_missao`).
-- Prioridade 1: **130**; 2: **57**; 3: **306**; revisado_por_missao: **1490**.
+- Prioridade 1: **129**; 2: **57**; 3: **306**; revisado_por_missao: **1490**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -341,7 +341,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **1983** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **1982** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 493 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 492 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
