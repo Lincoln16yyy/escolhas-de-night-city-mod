@@ -24999,6 +24999,146 @@
       "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
       "registrado_em": "2026-12-13T18:27:19+00:00",
       "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_03a_haru_kasai_drive.scene.json",
+      "grupo": "211",
+      "hash_do_grafo": "fef6b17a1d4fc7d098a7dbc7029a4fc7afb56825f679b5456e4c3d9431a1967c",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_03a_haru_kasai_drive.scene.json",
+        "familia_id": "7fe2a456d2cd",
+        "grupo": "211",
+        "ids_das_opcoes": "[\"1804234795803230208\", \"1804234795803230240\", \"1804236419888070656\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de fatos exclusivos: fato q112_takemura_dead lido na fase seguinte só para marcar estado já contado ou recompensa comum; ramos juntam no mesmo nó seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:28:48+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_04_preparations_cassidy_teddy.scene.json",
+      "grupo": "509",
+      "hash_do_grafo": "7ecda51ac4753be26e12e5c09c1494340e4d98701d641ec5135444a24107f99b",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_04_preparations_cassidy_teddy.scene.json",
+        "familia_id": "e5b3fcfcad97",
+        "grupo": "509",
+        "ids_das_opcoes": "[\"1756561680298168324\", \"1875070758500978688\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de fatos exclusivos: fato sq027_teddy_prep_keepalive lido na fase seguinte só para marcar estado já contado ou recompensa comum; ramos juntam no mesmo nó seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:28:48+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_04a_camping.scene.json",
+      "grupo": "395",
+      "hash_do_grafo": "efcceb6e8a716596e8c955e6e7a3950f064b5e0c7bf4c6e2c7441755fa9d57ac",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_04a_camping.scene.json",
+        "familia_id": "bcc77e477821",
+        "grupo": "395",
+        "ids_das_opcoes": "[\"1873467562821177348\", \"1873468440554786816\", \"1873468870303174656\", \"1873583158342733824\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de fatos exclusivos: fato sq027_panam_campfire_keepalive lido na fase seguinte só para marcar estado já contado ou recompensa comum; ramos juntam no mesmo nó seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:28:49+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/misty_default.scene.json",
+      "grupo": "3345",
+      "hash_do_grafo": "529a453859afc7c1fb1260cfee2bb30a09f5d41eef38ae0412c7e0a2a809756d",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/misty_default.scene.json",
+        "familia_id": "6335ea813c40",
+        "grupo": "3345",
+        "ids_das_opcoes": "[\"5104923218615889924\", \"5104923976996384768\", \"5104924103597256704\", \"5104924251622633472\", \"5104924473669087232\", \"5109107635232075776\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de fatos exclusivos: fato mq033_minor_grafitti_reward_choose lido na fase seguinte só para marcar estado já contado ou recompensa comum; ramos juntam no mesmo nó seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:28:49+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/vendors/monument_av/cz_monument_av_ripperdoc_anderson/cz_monument_av_ripperdoc_anderson.scene.json",
+      "grupo": "6",
+      "hash_do_grafo": "52bf738f00896cd90e0c0931288aef1704b06cb14ed53e661b71e3cdc194ef8c",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/vendors/monument_av/cz_monument_av_ripperdoc_anderson/cz_monument_av_ripperdoc_anderson.scene.json",
+        "familia_id": "546d3e664221",
+        "grupo": "6",
+        "ids_das_opcoes": "[\"3227390064435736580\", \"3404115667058561024\", \"3227397581198929920\", \"3337424881867726848\", \"3337425161208373248\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de fatos exclusivos: fato nika_alive lido na fase seguinte só para marcar estado já contado ou recompensa comum; ramos juntam no mesmo nó seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:28:49+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_02_nighthawks.scene.json",
+      "grupo": "5415",
+      "hash_do_grafo": "b5f98535b43949f50d24cb4c2845d0ea361921bf05732f5082e6b5e565d5120f",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_02_nighthawks.scene.json",
+        "familia_id": "5136e5ca0b81",
+        "grupo": "5415",
+        "ids_das_opcoes": "[\"3205575319599005700\", \"3205575843031367680\", \"3231851581537390592\", \"3231846172546174976\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de fatos exclusivos: fato cz_con_foodshop_01_default_on lido na fase seguinte só para marcar estado já contado ou recompensa comum; ramos juntam no mesmo nó seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:28:50+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_03a_voodoo_baron.scene.json",
+      "grupo": "2167",
+      "hash_do_grafo": "580a4041f54e0b9b7beb5dfd95491f58368c87f4b1a2509ebfde868f5fe2dabb",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_03a_voodoo_baron.scene.json",
+        "familia_id": "5c419ccd2ab6",
+        "grupo": "2167",
+        "ids_das_opcoes": "[\"3246564079586906116\", \"3246594982228922368\", \"3246595937674596352\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "varredura de fatos exclusivos: fato q110_voodoo_queen_dead lido na fase seguinte só para marcar estado já contado ou recompensa comum; ramos juntam no mesmo nó seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:28:50+00:00",
+      "tipo": "cena"
     }
   ],
   "version": 1

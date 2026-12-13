@@ -3,16 +3,16 @@
 <!-- estado:inicio -->
 | Origem | LIVRE | COSMÉTICO | DESCARTADO | REVISAR | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| cena | 1559 | 44 | 8960 | 1036 | 11599 |
+| cena | 1559 | 44 | 8967 | 1029 | 11599 |
 | sms | 530 | 3 | 179 | 81 | 793 |
-| Total | 2089 | 47 | 9139 | 1117 | 12392 |
+| Total | 2089 | 47 | 9146 | 1110 | 12392 |
 
 Grupos com nova dica automática: **156**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **657**.
-Grupos descartados persistentemente após revisão: **1252**.
+Grupos em `pendentes.csv`: **650**.
+Grupos descartados persistentemente após revisão: **1259**.
 Grupos com veredito de missão (sem prioridade): **277**.
-Conferência: **1117 = 156 + 310 + 657** (não fecha).
+Conferência: **1110 = 156 + 310 + 650** (não fecha).
 <!-- estado:fim -->
 
 A unidade é um grupo no recurso exportado. O diário exportado contém
