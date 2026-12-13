@@ -316,6 +316,11 @@ private func EDNC_PhoneReplyHint(text: String) -> String {
       return "  ·  Recommended";
     case "Não se preocupa. Só lembra do que você me prometeu.":
       return "  ·  Recomendado";
+    // sms lizzy_wizzy/mq019_01_took_job/02_ch_no_trouble: opt 02v atinge a fase do clube (suspender retomar); opt0/opt1 so mandam a mensagem 03
+    case "No promises.":
+      return "  ·  Suspends the job (goes on later)";
+    case "Não prometo nada.":
+      return "  ·  Suspende o serviço (continua depois)";
   }
   return "";
 }

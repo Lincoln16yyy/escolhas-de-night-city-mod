@@ -37339,6 +37339,786 @@
       "motivo": "mq062 Clampdown (fonte wkit-clampdown): ramos ate a fase seguinte juntam quase por completo (139/140, 114-124 nos, 47/48, 22/23, 173/174, 157/158); todos iguais: 0 combate, mesmos spawns, mesmas pausas e mesmos fatos mq062_01_V_Stand/travelling_merchant_lives, mesmo journal objective_05_alt; so troca conversa; sem pulo de jogabilidade manual",
       "registrado_em": "2026-12-13T18:49:11+00:00",
       "tipo": "cena"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/devilery/mq055_gifts/02_car_model_ch",
+      "hash_do_grafo": "25dd1dfa6fbf8b95727eda43214e66daf0e52e2f3714eddc7c1f153c63751e18",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/devilery/mq055_gifts/02_car_model_ch",
+        "ids_das_opcoes": "[\"arch\", \"shion\", \"alvarado\", \"porsche\"]",
+        "motivo": "fato lido: mq055_car_01, mq055_car_02, mq055_car_03 (+1)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: revisado_por_missao (Lote 231, família 033b74075892)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/devilery/mq055_gifts/02_flowers_color_ch",
+      "hash_do_grafo": "b33f4d0f91d22eb23f422c3cae484960300b0e01cb3e5bd482d51638d7b89b60",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/devilery/mq055_gifts/02_flowers_color_ch",
+        "ids_das_opcoes": "[\"red\", \"blue\", \"pink\"]",
+        "motivo": "fato lido: mq055_flowers_blue, mq055_flowers_pink",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 73)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/devilery/mq055_gifts/03_car_note_ch",
+      "hash_do_grafo": "3eac701d4cfd74031329588ed0d4ebbef343d6a516cafff4ec20a064243c8d4f",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/devilery/mq055_gifts/03_car_note_ch",
+        "ids_das_opcoes": "[\"note_01\", \"note_02\", \"note_03\", \"note_04\", \"note_05\"]",
+        "motivo": "fato lido: mq055_note_generic, mq055_note_judy, mq055_note_kerry (+2)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 73)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/devilery/mq055_gifts/04_delivery_ch",
+      "hash_do_grafo": "80c917f63fa667c5f7f7dc76be0f20bb6dbcfd013d74472e51b47800e4c623ac",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/devilery/mq055_gifts/04_delivery_ch",
+        "ids_das_opcoes": "[\"panam\", \"river\", \"kerry\", \"judy\"]",
+        "motivo": "fato lido: mq055_deliver_judy, mq055_deliver_kerry, mq055_deliver_panam",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: revisado_por_missao (Lote 231, família dca548867c8d)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/grandma_alvarez/sq030_rom_ext_interrogation/02_ch_intro",
+      "hash_do_grafo": "4fc83fcfdb49ed0d3ff71cec960be2c7d2aa73ef99b979e1ce43824d6e4bb934",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "2f4363209c8d",
+        "grupo": "contacts/grandma_alvarez/sq030_rom_ext_interrogation/02_ch_intro",
+        "ids_das_opcoes": "[\"02a_ch_yes\", \"02b_ch_interesting\", \"02c_ch_block\"]",
+        "motivo": "fato lido: sq030_rom_ext_abuela_counter",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "sms",
+        "veredito_missao": ""
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_corpo_ch_maiko",
+      "hash_do_grafo": "377528cecf99b0801210fa4d8d9764ab007b8a4778be165669f0e3ff24221d74",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "2f4363209c8d",
+        "grupo": "contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_corpo_ch_maiko",
+        "ids_das_opcoes": "[\"03a_corpo_ch_neither\", \"03b_corpo_ch_notmaiko\", \"03c_corpo_ch_nocorp\"]",
+        "motivo": "fato lido: sq030_rom_ext_abuela_counter",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "sms",
+        "veredito_missao": ""
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_street_ch_history",
+      "hash_do_grafo": "dbf93d195e271e16718d80e4ab324d19716d5cfcb1bbcfb06e486c1edd634c10",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "2f4363209c8d",
+        "grupo": "contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_street_ch_history",
+        "ids_das_opcoes": "[\"03a_street_ch_yes\", \"03b_street_ch_problem\", \"03c_street_ch_left\"]",
+        "motivo": "fato lido: sq030_rom_ext_abuela_counter",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "sms",
+        "veredito_missao": ""
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/grandma_alvarez/sq030_rom_ext_interrogation/05_ch_merc",
+      "hash_do_grafo": "ca0c86065d1a2ebc6d51881534fdcd16ad873f7d14f690a53061d9f28b7075ff",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "2f4363209c8d",
+        "grupo": "contacts/grandma_alvarez/sq030_rom_ext_interrogation/05_ch_merc",
+        "ids_das_opcoes": "[\"05a_ch_arasaka\", \"05b_ch_life\", \"05c_ch_notalk\"]",
+        "motivo": "fato lido: sq030_rom_ext_abuela_counter",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "sms",
+        "veredito_missao": ""
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/jim/hunt/01_ride_ch",
+      "hash_do_grafo": "540d6f30c2d8f569cc5ed813b046c980be9ceb5483901d4af4daef08c0660ae1",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "006924d78e33",
+        "grupo": "contacts/jim/hunt/01_ride_ch",
+        "ids_das_opcoes": "[\"01_what\", \"02_letsgo\"]",
+        "motivo": "fato lido: mws_jim_done",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "sms",
+        "veredito_missao": "Encontro de Jim sem vínculo com a missão The Hunt."
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/judy/mq055_invite/01_06_ch_apartment",
+      "hash_do_grafo": "3102326f31ed220de4e6925bc3824e8bbb2b5e87182b5a27680a8a8e1e3cb16d",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/judy/mq055_invite/01_06_ch_apartment",
+        "ids_das_opcoes": "[\"01_06a_v_megabuilding\", \"01_06b_v_northside\", \"01_06c_v_japantown\", \"01_06d_v_heywood\", \"01_06e_v_downtown\", \"01_06f_v_dogtown\", \"01_06g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/judy/mq055_invite/01_06b_ch_apartment",
+      "hash_do_grafo": "eefeb894b0688e512b4af9bb293a23ce006e5fab693663cb5c73065472278e98",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/judy/mq055_invite/01_06b_ch_apartment",
+        "ids_das_opcoes": "[\"01_06a_v_megabuilding\", \"01_06b_v_northside\", \"01_06c_v_japantown\", \"01_06d_v_heywood\", \"01_06e_v_downtown\", \"01_06g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/judy/mq055_invite/02_03_ch_apartment",
+      "hash_do_grafo": "f87b0a98934b9666003f8bd6e78fa56702d4f8d6974c74406165278b28bd6a9f",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/judy/mq055_invite/02_03_ch_apartment",
+        "ids_das_opcoes": "[\"02_03a_v_megabuilding\", \"02_03b_v_northside\", \"02_03c_v_japantown\", \"02_03d_v_heywood\", \"02_03e_v_downtown\", \"02_03f_v_dogtown\", \"02_03g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/judy/mq055_invite/02_03b_ch_apartment",
+      "hash_do_grafo": "b3aad8e903c3d6ceb036b24e6bee6f0f44003d793b5865b6f3b127d899ba0be0",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/judy/mq055_invite/02_03b_ch_apartment",
+        "ids_das_opcoes": "[\"02_03a_v_megabuilding\", \"02_03b_v_northside\", \"02_03c_v_japantown\", \"02_03d_v_heywood\", \"02_03e_v_downtown\", \"02_03g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/kerry_eurodyne/mq055_invite/01_06_ch_apartment",
+      "hash_do_grafo": "b1c60d04382fd1d5cba18790643d6c98e2e4ffda1564bbfbb03527bf74dcc049",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/kerry_eurodyne/mq055_invite/01_06_ch_apartment",
+        "ids_das_opcoes": "[\"01_06a_v_megabuilding\", \"01_06b_v_northside\", \"01_06c_v_japantown\", \"01_06d_v_heywood\", \"01_06e_v_downtown\", \"01_06f_v_dogtown\", \"01_06g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/kerry_eurodyne/mq055_invite/01_06b_ch_apartment",
+      "hash_do_grafo": "ca0ca26719b14bd1c167fe319db68b11c947ebfab7fbac38663f7fa964d035ad",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/kerry_eurodyne/mq055_invite/01_06b_ch_apartment",
+        "ids_das_opcoes": "[\"01_06a_v_megabuilding\", \"01_06b_v_northside\", \"01_06c_v_japantown\", \"01_06d_v_heywood\", \"01_06e_v_downtown\", \"01_06g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/kerry_eurodyne/mq055_invite/02_03_ch_apartment",
+      "hash_do_grafo": "34bbccedd96adfdc7ce083b7870b5f2e8bdac9cbe8ed1977ea52d48c4268c11f",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/kerry_eurodyne/mq055_invite/02_03_ch_apartment",
+        "ids_das_opcoes": "[\"02_03a_v_megabuilding\", \"02_03b_v_northside\", \"02_03c_v_japantown\", \"02_03d_v_heywood\", \"02_03e_v_downtown\", \"02_03f_v_dogtown\", \"02_03g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/kerry_eurodyne/mq055_invite/02_03b_ch_apartment",
+      "hash_do_grafo": "e165e854370560787d1a2e975b5b1b0138290177491a82d47a09636b9bb20a88",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/kerry_eurodyne/mq055_invite/02_03b_ch_apartment",
+        "ids_das_opcoes": "[\"02_03a_v_megabuilding\", \"02_03b_v_northside\", \"02_03c_v_japantown\", \"02_03d_v_heywood\", \"02_03e_v_downtown\", \"02_03g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/kerry_eurodyne/sq028_after_partner_3/sq028_07_ch_real_puzzle",
+      "hash_do_grafo": "4eb7a06d00a9941acc8c80a02fba4c8f6c1675baed7f09c194aff949062a9c29",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/kerry_eurodyne/sq028_after_partner_3/sq028_07_ch_real_puzzle",
+        "ids_das_opcoes": "[\"sq028_07a_msg_wrong_answer_1\", \"sq028_07b_msg_wrong_answer_2\", \"sq028_07c_msg_right_answer\"]",
+        "motivo": "fato lido: sq028_kerry_vinyl",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "Boat Drinks: revisado_por_missao (Lote 237, família 42bf495f961a)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_followup",
+      "hash_do_grafo": "6d8839627f93d7ef7363e597bd1dbde66fe594a5b314b3311493902101e38555",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "f5ceb6169346",
+        "grupo": "contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_followup",
+        "ids_das_opcoes": "[\"wst_ep1_22_sending_data\", \"wst_ep1_22_how_much_worth\"]",
+        "motivo": "item/recompensa",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "sms",
+        "veredito_missao": ""
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_negotiate",
+      "hash_do_grafo": "95716a6da5d6a9b896c894ac9da28c75f574792a69a86b2b5662be8e1c918f46",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "f5ceb6169346",
+        "grupo": "contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_negotiate",
+        "ids_das_opcoes": "[\"wst_ep1_22_v_gives_price\", \"wst_ep1_22_trust_you\"]",
+        "motivo": "item/recompensa",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "sms",
+        "veredito_missao": ""
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/panam/mq055_invite/01_06_ch_apartment",
+      "hash_do_grafo": "f2c6e3fd827722e5c20b72a3be63ab495c3104f2950c5d59c878b4a0a68b315a",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/panam/mq055_invite/01_06_ch_apartment",
+        "ids_das_opcoes": "[\"01_06a_v_megabuilding\", \"01_06b_v_northside\", \"01_06c_v_japantown\", \"01_06d_v_heywood\", \"01_06e_v_downtown\", \"01_06f_v_dogtown\", \"01_06g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/panam/mq055_invite/01_06b_ch_apartment",
+      "hash_do_grafo": "e16f82cf639a1fb6948deeb3daff43f9d16f09ecd9e3cfb6ff21ee8fe2a41cdd",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/panam/mq055_invite/01_06b_ch_apartment",
+        "ids_das_opcoes": "[\"01_06a_v_megabuilding\", \"01_06b_v_northside\", \"01_06c_v_japantown\", \"01_06d_v_heywood\", \"01_06e_v_downtown\", \"01_06g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/panam/mq055_invite/02_03_ch_apartment",
+      "hash_do_grafo": "c7c276c22c6a755fe041aea26232cdab128c6d163f5c6baeebb5427f31a915c9",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/panam/mq055_invite/02_03_ch_apartment",
+        "ids_das_opcoes": "[\"02_03a_v_megabuilding\", \"02_03b_v_northside\", \"02_03c_v_japantown\", \"02_03d_v_heywood\", \"02_03e_v_downtown\", \"02_03f_v_dogtown\", \"02_03g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/panam/mq055_invite/02_03b_ch_apartment",
+      "hash_do_grafo": "8d2eb1bc33f08d55fab20871d6d44d105034017be9264c21364af19e6e56637a",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/panam/mq055_invite/02_03b_ch_apartment",
+        "ids_das_opcoes": "[\"02_03a_v_megabuilding\", \"02_03b_v_northside\", \"02_03c_v_japantown\", \"02_03d_v_heywood\", \"02_03e_v_downtown\", \"02_03g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq055_invite/01_06_ch_apartment",
+      "hash_do_grafo": "87399ad16359a6fda6cda2f81ba7b15c781d137fcb428f46c7906dafd3e8a0dd",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/river_ward/mq055_invite/01_06_ch_apartment",
+        "ids_das_opcoes": "[\"01_06a_v_megabuilding\", \"01_06b_v_northside\", \"01_06c_v_japantown\", \"01_06d_v_heywood\", \"01_06e_v_downtown\", \"01_06f_v_dogtown\", \"01_06g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq055_invite/01_06b_ch_apartment",
+      "hash_do_grafo": "fe50f7beae13253885303dd04145285946c7f529efd5fb6a9f984264d8e501a3",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/river_ward/mq055_invite/01_06b_ch_apartment",
+        "ids_das_opcoes": "[\"01_06a_v_megabuilding\", \"01_06b_v_northside\", \"01_06c_v_japantown\", \"01_06d_v_heywood\", \"01_06e_v_downtown\", \"01_06g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq055_invite/02_03_ch_apartment",
+      "hash_do_grafo": "b918d464a81f2f172cf3d2329069a70d94ea6d9b922d3a362104d21458cee538",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/river_ward/mq055_invite/02_03_ch_apartment",
+        "ids_das_opcoes": "[\"02_03a_v_megabuilding\", \"02_03b_v_northside\", \"02_03c_v_japantown\", \"02_03d_v_heywood\", \"02_03e_v_downtown\", \"02_03f_v_dogtown\", \"02_03g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/mq055_invite/02_03b_ch_apartment",
+      "hash_do_grafo": "66887d2e559d9bdce83799e70642173154623267362e07489104dbf28c1db477",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/river_ward/mq055_invite/02_03b_ch_apartment",
+        "ids_das_opcoes": "[\"02_03a_v_megabuilding\", \"02_03b_v_northside\", \"02_03c_v_japantown\", \"02_03d_v_heywood\", \"02_03e_v_downtown\", \"02_03g_v_refuse\"]",
+        "motivo": "fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3)",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "I Really Want to Stay at Your House: decisão do jogador (grafo de SMS, Lote 72)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa, presente cosmetico, local de apartamento, contador de romance ou recompensa comum; sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual. Grupo sazonal mq055/judy/kerry/panam/river: fatos mq055_* so marcam escolha de presente/apartamento.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/sq029_after_partner_2/13_ch_corpo",
+      "hash_do_grafo": "36445b287a26a891a7fc078e9e4d4c8235551602a2aecc0815c0b23a0e034471",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/river_ward/sq029_after_partner_2/13_ch_corpo",
+        "ids_das_opcoes": "[\"13a_ch_corpo\", \"13b_ch_default\"]",
+        "motivo": "fato lido: sq029_v_chooses_corpo",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "Following the River: sem consequência (Lote 231, família 2487ae60a08a)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/sq029_after_partner_2/14_ch_nomad",
+      "hash_do_grafo": "6f19f0bfba8fa525941762fb4e43933c32ab3ed851f6d0bff46b9205a7e6580d",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/river_ward/sq029_after_partner_2/14_ch_nomad",
+        "ids_das_opcoes": "[\"14a_ch_nomad\", \"14b_ch_default\"]",
+        "motivo": "fato lido: sq029_v_chooses_nomad",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "Following the River: sem consequência (Lote 231, família 89ffee78e792)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/sq029_after_partner_2/15_ch_skid",
+      "hash_do_grafo": "8e98a791a91462cb4dd2a2dbf46a1676cacace1e916ec1bacb7085c7c90b8f98",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/river_ward/sq029_after_partner_2/15_ch_skid",
+        "ids_das_opcoes": "[\"15a_ch_skid\", \"15b_ch_default\"]",
+        "motivo": "fato lido: sq029_v_chooses_sk",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "Following the River: sem consequência (Lote 231, família f4b7009b8f73)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/sq029_after_partner_2/28_ch_choose",
+      "hash_do_grafo": "c3a9dbfcbe1832b173f5e002b9263e96262c834b6a00ccf064de78ef8187248a",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/river_ward/sq029_after_partner_2/28_ch_choose",
+        "ids_das_opcoes": "[\"28a_ch_option1\", \"28b_ch_option2\"]",
+        "motivo": "fato lido: sq029_rom_ext_v_chose_1, sq029_rom_ext_v_chose_2",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "Following the River: sem consequência (Lote 236, família da4a091eb121)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/sq029_after_partner_4/06_ch_corpo",
+      "hash_do_grafo": "1f9d0f58dce6f0ec9f183e6c782c9c391338b64f1a3bdf1575a068c8bda46ced",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/river_ward/sq029_after_partner_4/06_ch_corpo",
+        "ids_das_opcoes": "[\"06a_ch_corpo\", \"06b_ch_romantic\"]",
+        "motivo": "fato lido: sq029_partner4_romantic",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "Following the River: sem consequência (Lote 236, família 7c03fc05bfe8)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/sq029_after_partner_4/07_ch_nomad",
+      "hash_do_grafo": "129ec481aa5d2e49208101ed33d243d18832e1177b9d254e800da163d93eb3a0",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/river_ward/sq029_after_partner_4/07_ch_nomad",
+        "ids_das_opcoes": "[\"07a_ch_nomad\", \"07b_ch_romantic\"]",
+        "motivo": "fato lido: sq029_partner4_romantic",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "Following the River: sem consequência (Lote 236, família 7c03fc05bfe8)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/river_ward/sq029_after_partner_4/08_ch_sk",
+      "hash_do_grafo": "3ab604b5b9e362b395349b75ad2e04f1d98c4c9d0ed18f86202923543a339b01",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "",
+        "grupo": "contacts/river_ward/sq029_after_partner_4/08_ch_sk",
+        "ids_das_opcoes": "[\"08a_ch_sk\", \"08b_ch_romantic\"]",
+        "motivo": "fato lido: sq029_partner4_romantic",
+        "prioridade": "revisado_por_missao",
+        "prioridade_original": "1",
+        "resultado_familia": "",
+        "tipo": "sms",
+        "veredito_missao": "Following the River: sem consequência (Lote 236, família 7c03fc05bfe8)"
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/judy/q301_rom_after_crash/09a_ch_immortality",
+      "hash_do_grafo": "2e8a8e24d5f6b5caa55bbe45c9b9ed8fb229e238473d96a09ff519b194023a83",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "d5b9fc2d9d0c",
+        "grupo": "contacts/judy/q301_rom_after_crash/09a_ch_immortality",
+        "ids_das_opcoes": "[\"09aa_ch_immortality\", \"09ab_ch_level\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "sms",
+        "veredito_missao": ""
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/judy/q301_rom_after_crash/09b_ch_sane",
+      "hash_do_grafo": "8cc9cff725987164c0976836f714057c3ae6ed829a36b3683c25184a74763f3c",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "d5b9fc2d9d0c",
+        "grupo": "contacts/judy/q301_rom_after_crash/09b_ch_sane",
+        "ids_das_opcoes": "[\"09ba_ch_done\", \"09bb_ch_sane\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "sms",
+        "veredito_missao": ""
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/judy/q301_rom_after_crash/17_ch_got_it",
+      "hash_do_grafo": "bca8d4ef37ac985c9213b19bfa480ec2eb06562cf4dc36992bea3ce7ea425d2d",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "d5b9fc2d9d0c",
+        "grupo": "contacts/judy/q301_rom_after_crash/17_ch_got_it",
+        "ids_das_opcoes": "[\"17a_ch_long_run\", \"17b_ch_got_it\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "sms",
+        "veredito_missao": ""
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
+    },
+    {
+      "arquivo": "base/journal/cooked_journal.journal.json",
+      "grupo": "contacts/marianne/mq058_00_hook/04a_v1",
+      "hash_do_grafo": "951b1f7dea1150ac2d08065056b412b6a13afcd0521ef5d38e32272cd22b8db9",
+      "linha_fila": {
+        "arquivo": "base/journal/cooked_journal.journal.json",
+        "familia_id": "66b11eae7710",
+        "grupo": "contacts/marianne/mq058_00_hook/04a_v1",
+        "ids_das_opcoes": "[\"04a_ch1\", \"04a_ch2\", \"04a_ch3\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "sms",
+        "veredito_missao": ""
+      },
+      "motivo": "revisao estrita sms (40): ramos ate a fase seguinte (reply_effects) so trocam conversa ou estado cosmetico (contador/romance/presente); sem combate, spawn, teleport/follow exclusivo nem fato que prove pulo de jogabilidade manual.",
+      "registrado_em": "2026-12-13T18:55:03+00:00",
+      "tipo": "sms"
     }
   ],
   "version": 1

@@ -4,15 +4,15 @@
 | Origem | LIVRE | COSMÉTICO | DESCARTADO | REVISAR | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | cena | 1559 | 44 | 9577 | 419 | 11599 |
-| sms | 530 | 3 | 179 | 81 | 793 |
-| Total | 2089 | 47 | 9756 | 500 | 12392 |
+| sms | 530 | 3 | 218 | 42 | 793 |
+| Total | 2089 | 47 | 9795 | 461 | 12392 |
 
-Grupos com nova dica automática: **156**.
+Grupos com nova dica automática: **157**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **40**.
-Grupos descartados persistentemente após revisão: **1869**.
-Grupos com veredito de missão (sem prioridade): **28**.
-Conferência: **500 = 156 + 310 + 40** (não fecha).
+Grupos em `pendentes.csv`: **0**.
+Grupos descartados persistentemente após revisão: **1908**.
+Grupos com veredito de missão (sem prioridade): **0**.
+Conferência: **461 = 157 + 310 + 0** (não fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,20 +121,14 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **28** (`revisado_por_missao`).
-- Prioridade 1: **7**; 2: **1**; 3: **4**; revisado_por_missao: **28**.
+- Grupos marcados por veredito de missão: **0** (`revisado_por_missao`).
+- Prioridade 1: **0**; 2: **0**; 3: **0**; revisado_por_missao: **0**.
 
 | Veredito | Grupos |
 | --- | ---: |
-| decisão do jogador | 18 |
-| sem consequência | 7 |
-| revisado_por_missao | 3 |
 
 | Missão | Grupos marcados |
 | --- | ---: |
-| I Really Want to Stay at Your House | 20 |
-| Following the River | 7 |
-| Boat Drinks | 1 |
 
 Grupos não marcados, por motivo: código de missão ambíguo (12); lote de triagem aponta mais de uma missão (605); missão não identificada no caminho (915); missão sem veredito de fechamento (496).
 <!-- prioridades:fim -->
@@ -157,50 +151,10 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **40** de **40** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **0** de **0** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
-| 1 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/02_car_model_ch` | fato lido: mq055_car_01, mq055_car_02, mq055_car_03 (+1) |
-| 2 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/02_flowers_color_ch` | fato lido: mq055_flowers_blue, mq055_flowers_pink |
-| 3 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/03_car_note_ch` | fato lido: mq055_note_generic, mq055_note_judy, mq055_note_kerry (+2) |
-| 4 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/devilery/mq055_gifts/04_delivery_ch` | fato lido: mq055_deliver_judy, mq055_deliver_kerry, mq055_deliver_panam |
-| 5 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/02_ch_intro` | fato lido: sq030_rom_ext_abuela_counter |
-| 6 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_corpo_ch_maiko` | fato lido: sq030_rom_ext_abuela_counter |
-| 7 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/03_street_ch_history` | fato lido: sq030_rom_ext_abuela_counter |
-| 8 | 1 | sms | cooked_journal.journal.json · `contacts/grandma_alvarez/sq030_rom_ext_interrogation/05_ch_merc` | fato lido: sq030_rom_ext_abuela_counter |
-| 9 | 1 | sms | cooked_journal.journal.json · `contacts/jim/hunt/01_ride_ch` | fato lido: mws_jim_done |
-| 10 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 11 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/01_06b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 12 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/02_03_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 13 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/judy/mq055_invite/02_03b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 14 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 15 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/01_06b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 16 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/02_03_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 17 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/mq055_invite/02_03b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 18 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/kerry_eurodyne/sq028_after_partner_3/sq028_07_ch_real_puzzle` | fato lido: sq028_kerry_vinyl |
-| 19 | 1 | sms | cooked_journal.journal.json · `contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_followup` | item/recompensa |
-| 20 | 1 | sms | cooked_journal.journal.json · `contacts/mr_hands/wst_ep1_22_katya_data/wst_ep1_22_ch_sell_data_negotiate` | item/recompensa |
-| 21 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 22 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/01_06b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 23 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/02_03_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 24 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/panam/mq055_invite/02_03b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 25 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/mq055_invite/01_06_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 26 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/mq055_invite/01_06b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 27 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/mq055_invite/02_03_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+4) |
-| 28 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/mq055_invite/02_03b_ch_apartment` | fato lido: mq055_apartment_downtown, mq055_apartment_heywood, mq055_apartment_japantown (+3) |
-| 29 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_2/13_ch_corpo` | fato lido: sq029_v_chooses_corpo |
-| 30 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_2/14_ch_nomad` | fato lido: sq029_v_chooses_nomad |
-| 31 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_2/15_ch_skid` | fato lido: sq029_v_chooses_sk |
-| 32 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_2/28_ch_choose` | fato lido: sq029_rom_ext_v_chose_1, sq029_rom_ext_v_chose_2 |
-| 33 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_4/06_ch_corpo` | fato lido: sq029_partner4_romantic |
-| 34 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_4/07_ch_nomad` | fato lido: sq029_partner4_romantic |
-| 35 | revisado_por_missao | sms | cooked_journal.journal.json · `contacts/river_ward/sq029_after_partner_4/08_ch_sk` | fato lido: sq029_partner4_romantic |
-| 36 | 2 | sms | cooked_journal.journal.json · `contacts/lizzy_wizzy/mq019_01_took_job/02_ch_no_trouble` | diário: diario |
-| 37 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/09a_ch_immortality` | continuação ou evidência incompleta |
-| 38 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/09b_ch_sane` | continuação ou evidência incompleta |
-| 39 | 3 | sms | cooked_journal.journal.json · `contacts/judy/q301_rom_after_crash/17_ch_got_it` | continuação ou evidência incompleta |
-| 40 | 3 | sms | cooked_journal.journal.json · `contacts/marianne/mq058_00_hook/04a_v1` | continuação ou evidência incompleta |
 <!-- pendentes:fim -->
 
 ## Auditoria dos DESCARTADO
@@ -286,7 +240,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 12 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 0 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

@@ -2153,5 +2153,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "sms",
+    "arquivo": "base/journal/cooked_journal.journal.json",
+    "grupo": "contacts/lizzy_wizzy/mq019_01_took_job/02_ch_no_trouble",
+    "nivel": 1,
+    "id_opcao": "02v_ch_no_no_promises",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false,
+    "nota": "revisao estrita sms 40: reply_effects so no opt2 (boundary Out1 + objetivos 01_go_to_riot..03_check_vip_lounge); opt0/opt1 = []"
   }
 ]

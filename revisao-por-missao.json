@@ -1,39 +1,15 @@
 {
-  "marcados": 28,
-  "por_veredito": {
-    "decisão do jogador": 18,
-    "revisado_por_missao": 3,
-    "sem consequência": 7
-  },
-  "por_evidencia": {
-    "família": 10,
-    "grafo de SMS": 18
-  },
-  "prioridade_original": {
-    "1": 35,
-    "2": 1,
-    "3": 4
-  },
+  "marcados": 0,
+  "por_veredito": {},
+  "por_evidencia": {},
+  "prioridade_original": {},
   "por_prioridade": {
-    "1": 7,
-    "2": 1,
-    "3": 4,
-    "revisado_por_missao": 28
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "revisado_por_missao": 0
   },
-  "missoes": [
-    {
-      "missao": "I Really Want to Stay at Your House",
-      "grupos": 20
-    },
-    {
-      "missao": "Following the River",
-      "grupos": 7
-    },
-    {
-      "missao": "Boat Drinks",
-      "grupos": 1
-    }
-  ],
+  "missoes": [],
   "ignorados": {
     "código de missão ambíguo": 12,
     "lote de triagem aponta mais de uma missão": 605,
@@ -192,5 +168,5 @@
       "prioridade": "1"
     }
   ],
-  "grupos_totais": 40
+  "grupos_totais": 0
 }
