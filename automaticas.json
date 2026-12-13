@@ -1490,5 +1490,57 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/fixers/mr_hands/scenes/mr_hands_combat_zone_default.scene.json",
+    "grupo": 797,
+    "nivel": 1,
+    "id_opcao": "3227427911589818368",
+    "id_ancora": "3227427911589818384",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/fixers/mr_hands/scenes/mr_hands_combat_zone_default.scene.json",
+    "grupo": 829,
+    "nivel": 1,
+    "id_opcao": "3227427920934727680",
+    "id_ancora": "3227427920934727696",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/tertiary_characters/default_dialogues/nix_default.scene.json",
+    "grupo": 391,
+    "nivel": 1,
+    "id_opcao": "3224447276378091536",
+    "id_ancora": "3224447276378091520",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/fixers/mr_hands/scenes/mr_hands_combat_zone_default.scene.json",
+    "grupo": 831,
+    "nivel": 1,
+    "id_opcao": "3227427920985059328",
+    "id_ancora": "3227427920985059344",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

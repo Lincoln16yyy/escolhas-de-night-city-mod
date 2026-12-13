@@ -47,7 +47,13 @@ def apply(args):
     reds = open(REDS, encoding="utf-8").read()
     if "case %s:" % json.dumps(op_en, ensure_ascii=False) in reds:
         sys.exit("fala já tem regra no reds: " + op_en)
-    block = ("    // %s\n" % nota + "    case %s:\n" % json.dumps(op_en, ensure_ascii=False)
+    if args.sem_guarda:
+        block = ("    // %s\n" % nota + "    case %s:\n" % json.dumps(op_en, ensure_ascii=False)
+                 + "      return %s;\n" % json.dumps(args.en, ensure_ascii=False)
+                 + "    case %s:\n" % json.dumps(op_pt, ensure_ascii=False)
+                 + "      return %s;\n\n" % json.dumps(args.pt, ensure_ascii=False))
+    else:
+        block = ("    // %s\n" % nota + "    case %s:\n" % json.dumps(op_en, ensure_ascii=False)
              + "      if HasChoice(choices, %s) {\n" % json.dumps(gd_en, ensure_ascii=False)
              + "        return %s;\n" % json.dumps(args.en, ensure_ascii=False)
              + "      }\n      break;\n"
@@ -128,6 +134,8 @@ def main():
     ap.add_argument("--gd-en")
     ap.add_argument("--gd-pt")
     ap.add_argument("--en", required=True)
+    ap.add_argument("--sem-guarda", action="store_true",
+                    help="dica para fala repetida em mais de um menu da mesma cena")
     ap.add_argument("--pt", required=True)
     args = ap.parse_args()
     if args.candidato is None:

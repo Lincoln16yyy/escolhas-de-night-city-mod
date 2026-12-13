@@ -730,6 +730,36 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido: q305_01_netrunner_picked_Mr_Hands
+    case "[Pay] Hope this pays off.":
+      if HasChoice(choices, "Need to think about it.") {
+        return "  ·  Pays Hands and hires his netrunner";
+      }
+      break;
+    case "[Pagar.] Espero que valha a pena.":
+      if HasChoice(choices, "Preciso pensar no assunto.") {
+        return "  ·  Paga o Hands e contrata o netrunner dele";
+      }
+      break;
+
+    // fato lido: q305_01_netrunner_picked_Mr_Hands
+    case "[Pay] Get to work.":
+      return "  ·  Pays Hands and hires his netrunner";
+    case "[Pagar.] Mãos à obra.":
+      return "  ·  Paga o Hands e contrata o netrunner dele";
+
+    // fato lido: q305_check_other_netrunners, q305_nix_return_call, q305_other_netruners_objective_force_update
+    case "Sit tight. Ring you back.":
+      if HasChoice(choices, "Do your thing, Nix. And thanks.") {
+        return "  ·  Postpones Nix and opens the search for others";
+      }
+      break;
+    case "Aguenta aí, eu te ligo depois.":
+      if HasChoice(choices, "Manda ver, então, Nix. Valeu.") {
+        return "  ·  Adia o Nix e libera a busca por outros";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
