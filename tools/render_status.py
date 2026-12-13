@@ -37,6 +37,7 @@ def render(state):
            if state.get('regras_existentes_total', state['regras_existentes'])
            != state['regras_existentes'] else "."),
         f"Grupos em `pendentes.csv`: **{state['pendentes']}**.",
+        f"Grupos descartados persistentemente após revisão: **{state.get('descartadas_da_fila', 0)}**.",
     ]
     if "revisado_por_missao" in state:
         lines.append("Grupos com veredito de missão (sem prioridade): "

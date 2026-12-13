@@ -1168,7 +1168,7 @@
   },
   {
     "tipo": "cena",
-    "arquivo": "scenes/base/quest/main_quests/q113/scenes/q113_11_top_atrium.scene.json",
+    "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_11_top_atrium.scene.json",
     "grupo": 294,
     "nivel": 1,
     "id_opcao": "2206833412344397828",
@@ -1181,7 +1181,7 @@
   },
   {
     "tipo": "cena",
-    "arquivo": "scenes/base/quest/main_quests/q104/scenes/q104_01b_calibration.scene.json",
+    "arquivo": "scenes/base/quest/main_quests/part1/q104/scenes/q104_01b_calibration.scene.json",
     "grupo": 1915,
     "nivel": 1,
     "id_opcao": "1977986094195142688",
@@ -1610,7 +1610,215 @@
   },
   {
     "tipo": "cena",
-    "arquivo": "sq024_02b_santo_domingo_race_end",
+    "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03b_dollhouse_tom.scene.json",
+    "grupo": 653,
+    "nivel": 1,
+    "id_opcao": "1937299944786427904",
+    "id_ancora": "1557633851842347016",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_04_city_race.scene.json",
+    "grupo": 323,
+    "nivel": 1,
+    "id_opcao": "1831257986732924928",
+    "id_ancora": "1831257630854619140",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_07b_thugs.scene.json",
+    "grupo": 1150,
+    "nivel": 1,
+    "id_opcao": "1845989793107562500",
+    "id_ancora": "1912799069431681024",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_01a_claire_garage.scene.json",
+    "grupo": 209,
+    "nivel": 1,
+    "id_opcao": "1962021937652703236",
+    "id_ancora": "1962023161584164864",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+    "grupo": 454,
+    "nivel": 1,
+    "id_opcao": "1609891962040598532",
+    "id_ancora": "1609892256413630464",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+    "grupo": 1075,
+    "nivel": 1,
+    "id_opcao": "3272447646949011456",
+    "id_ancora": "3479414496149192704",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+    "grupo": 367,
+    "nivel": 1,
+    "id_opcao": "1505444361715474436",
+    "id_ancora": "1505444735025307648",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_02_santo_domingo_race.scene.json",
+    "grupo": 411,
+    "nivel": 1,
+    "id_opcao": "1832895208989138948",
+    "id_ancora": "1832895308293480448",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_05_big_race.scene.json",
+    "grupo": 282,
+    "nivel": 1,
+    "id_opcao": "1834162228737089536",
+    "id_ancora": "1834162479187369984",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_03_voodoo_boys.scene.json",
+    "grupo": 1545,
+    "nivel": 1,
+    "id_opcao": "3205827525159575552",
+    "id_ancora": "3205824141161553920",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q303/scenes/q303_08_reed_conversation.scene.json",
+    "grupo": 4111,
+    "nivel": 1,
+    "id_opcao": "3376476428116795392",
+    "id_ancora": "3376476428133572616",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_04c_braindance_dealer.scene.json",
+    "grupo": 666,
+    "nivel": 1,
+    "id_opcao": "1634468002540511236",
+    "id_ancora": "1641574633153036288",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_04_meeting_contact.scene.json",
+    "grupo": 726,
+    "nivel": 1,
+    "id_opcao": "3243282371563323396",
+    "id_ancora": "3277181479906541568",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_04_glorias_house.scene.json",
+    "grupo": 420,
+    "nivel": 1,
+    "id_opcao": "1811155094926286848",
+    "id_ancora": "1811139031480164356",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json",
+    "grupo": 1522,
+    "nivel": 1,
+    "id_opcao": "3028702049639354392",
+    "id_ancora": "3028702049639354368",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07_deal.scene.json",
+    "grupo": 1817,
+    "nivel": 1,
+    "id_opcao": "3051896884474957824",
+    "id_ancora": "3051896884491735048",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_02b_santo_domingo_race_end.scene.json",
     "grupo": 296,
     "nivel": 1,
     "id_opcao": "1936082886882103300",
@@ -1623,7 +1831,7 @@
   },
   {
     "tipo": "cena",
-    "arquivo": "sq024_03b_badlands_race_end",
+    "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_03b_badlands_race_end.scene.json",
     "grupo": 133,
     "nivel": 1,
     "id_opcao": "1857651099735035908",
@@ -1667,19 +1875,6 @@
     "nivel": 1,
     "id_opcao": "1653532736124313616",
     "id_ancora": "1653540934176694272",
-    "idiomas": [
-      "pt-BR",
-      "en-US"
-    ],
-    "testado_em_jogo": false
-  },
-  {
-    "tipo": "cena",
-    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
-    "grupo": 284,
-    "nivel": 1,
-    "id_opcao": "3072295559170076676",
-    "id_ancora": "3072297029676281856",
     "idiomas": [
       "pt-BR",
       "en-US"

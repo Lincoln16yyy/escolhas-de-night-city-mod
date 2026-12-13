@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Analyze reachable facts/items/rewards/journal per choice option in a scene graph."""
 import json, sys, re
+import argparse
+from collections import defaultdict
+from pathlib import Path
 
 def load(path):
     d=json.load(open(path))
@@ -34,6 +37,9 @@ def collect(start, by):
         seen.add(nid); nodes+=1
         n=by.get(nid)
         if not n: continue
+        # Do not attribute actions beyond a later player decision to the
+        # current reply. Those outcomes belong to the next menu's choices.
+        if n.get("$type") == "scnChoiceNode": continue
         walk_sets(n,facts,items,rewards,journal,seen)
         # reward node types
         qt=n.get("questNode",{}).get("Data",{}) if isinstance(n.get("questNode"),dict) else {}
@@ -84,10 +90,39 @@ def analyze(path,node):
                         rewards=sorted(set(rewards)),journal=sorted(set(journal))))
     return out
 
+def read_fact_readers(path):
+    by_fact=defaultdict(set)
+    if not path or not path.exists(): return by_fact
+    for line in path.read_text(encoding="utf-8").splitlines():
+        source,sep,fact=line.rpartition(":")
+        if sep and fact:
+            by_fact[fact].add(source.rsplit("/",1)[-1])
+    return by_fact
+
 def main():
-    path,node=sys.argv[1],int(sys.argv[2])
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("scene")
+    parser.add_argument("group",type=int)
+    parser.add_argument("--json",action="store_true",help="print a structured summary")
+    parser.add_argument("--readers",help="fact-readers.tsv for cross-phase references")
+    args=parser.parse_args()
+    path,node=args.scene,args.group
     res=analyze(path,node)
     if not res: print("no node"); return
+    if args.json:
+        readers=read_fact_readers(Path(args.readers) if args.readers else None)
+        common=set.intersection(*(set(r["facts"]) for r in res)) if res else set()
+        for i,r in enumerate(res):
+            exclusive=[f for f in r["facts"] if f not in common]
+            r["fatos_exclusivos"]=[{"fato":f[0],"valor":f[1],
+                                     "leitores":sorted(readers[f[0]])} for f in exclusive]
+            r["sinais_de_impacto"]=[label for label,pattern in (
+                ("falha/encerramento",r"(?:^|_)(?:fail|failed|bust|end)(?:_|$)"),
+                ("morte",r"(?:^|_)(?:dead|killed|kill)(?:_|$)"),
+                ("combate",r"(?:^|_)(?:combat|hostile|fight)(?:_|$)"),
+            ) if any(re.search(pattern,f[0],re.I) for f in exclusive)]
+        print(json.dumps({"scene":path,"group":node,"options":res},ensure_ascii=False,indent=2))
+        return
     for i,r in enumerate(res):
         print(f"--- option {i} starts={r['start']} nodes={r['nodes']} ---")
         for f in r["facts"]: print("  set:",f[0],"=",f[1])

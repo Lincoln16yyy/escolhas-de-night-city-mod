@@ -821,6 +821,210 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       break;
 
     // fato lido (manual)
+    case "[Holster weapon] Take her, all yours.":
+      if HasChoice(choices, "Song's dyin'.") {
+        return "  ·  Hands Songbird to the FIA; you can still negotiate for the cure.";
+      }
+      break;
+    case "[Guardar a arma.] Pode levar. É toda sua.":
+      if HasChoice(choices, "A Song está morrendo.") {
+        return "  ·  Entrega Songbird à FIA; ainda dá para negociar a cura.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "I wanna talk to Evelyn.":
+      if HasChoice(choices, "I'm not a customer.") {
+        return "  ·  Records that you are looking for Evelyn and advances the investigation.";
+      }
+      break;
+    case "Quero falar com a Evelyn.":
+      if HasChoice(choices, "Não sou cliente.") {
+        return "  ·  Registra que você está procurando a Evelyn e faz a investigação avançar.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Mine.":
+      if HasChoice(choices, "Yours.") {
+        return "  ·  Uses the car you called for the race.";
+      }
+      break;
+    case "O meu.":
+      if HasChoice(choices, "O seu.") {
+        return "  ·  Usa na corrida o carro que você chamou.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Kerry Eurodyne sent me.":
+      if HasChoice(choices, "Should up the security on the \"Ebunike.\"") {
+        return "  ·  Moves to escorting Nancy out of Totentanz.";
+      }
+      break;
+    case "O Kerry Eurodyne me mandou.":
+      if HasChoice(choices, "Você podia melhorar a segurança no “Ebunike”.") {
+        return "  ·  Avança para escoltar a Nancy para fora do Totentanz.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "OK, fine. I'll be your driver.":
+      if HasChoice(choices, "Yeah, I'm willin'. You have fun with it.") {
+        return "  ·  Accepts Claire’s offer and opens the street race series.";
+      }
+      break;
+    case "Tá bom. Eu dirijo.":
+      if HasChoice(choices, "É, vou deixar, sim. Divirta-se.") {
+        return "  ·  Aceita a proposta da Claire e inicia a sequência de corridas.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Looking for Evelyn Parker.":
+      if HasChoice(choices, "You look like a reasonable man – let's make a deal.") {
+        return "  ·  Starts questioning Woodman about Evelyn.";
+      }
+      break;
+    case "Tô procurando a Evelyn Parker.":
+      if HasChoice(choices, "Você parece ser um homem esperto — vamos negociar.") {
+        return "  ·  Começa a interrogar o Woodman sobre a Evelyn.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "That an order?":
+      if HasChoice(choices, "Don't come any closer.") {
+        return "  ·  Escalates the standoff with Reed; he may shoot V.";
+      }
+      break;
+    case "Isso é uma ordem?":
+      if HasChoice(choices, "Não chega perto.") {
+        return "  ·  Escala o confronto com Reed; ele pode atirar em V.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Name and address.":
+      if HasChoice(choices, "Why'd you do that?") {
+        return "  ·  Starts a fight with Woodman.";
+      }
+      break;
+    case "Nome e endereço.":
+      if HasChoice(choices, "Por que você faria isso?") {
+        return "  ·  Começa uma briga com o Woodman.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "We'll use mine.":
+      if HasChoice(choices, "Let's take Beast.") {
+        return "  ·  Uses V’s car for the Santo Domingo race.";
+      }
+      break;
+    case "Eu dirijo o meu.":
+      if HasChoice(choices, "Traz a Fera.") {
+        return "  ·  Usa o carro de V na corrida de Santo Domingo.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "We'll take mine.":
+      if HasChoice(choices, "Beast it is.") {
+        return "  ·  Uses V’s car for the final race.";
+      }
+      break;
+    case "Vamos no meu.":
+      if HasChoice(choices, "Vamos na Fera.") {
+        return "  ·  Usa o carro de V na corrida final.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Gotta be another way in. Let's look.":
+      if HasChoice(choices, "Let's just chat 'em up.") {
+        return "  ·  Starts combat with the Voodoo Boys guards.";
+      }
+      break;
+    case "Deve ter outra entrada. Vamos procurar.":
+      if HasChoice(choices, "Vamos conversar com eles.") {
+        return "  ·  Inicia o combate com os guardas dos Voodoo Boys.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Your friends – easy prey.":
+      if HasChoice(choices, "Know what it's like to lose a friend.") {
+        return "  ·  Provokes a fight with the tech guy in the lobby.";
+      }
+      break;
+    case "Seus amigos foram presas fáceis.":
+      if HasChoice(choices, "Sei como é perder um amigo.") {
+        return "  ·  Provoca uma briga com o técnico no saguão.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "[Browse items] What've you got?":
+      if HasChoice(choices, "Where do you get your goods?") {
+        return "  ·  Buying the XBD gives Judy a lead to the studio.";
+      }
+      break;
+    case "[Olhar artigos.] O que temos aqui?":
+      if HasChoice(choices, "Onde você consegue essas coisas?") {
+        return "  ·  Comprar o XBD dá à Judy uma pista do estúdio.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "[Jack out] Thanks.":
+      if HasChoice(choices, "Cams can be powered down.") {
+        return "  ·  Jacking out triggers detection and busts the cell.";
+      }
+      break;
+    case "[Desplugar.] Valeu.":
+      if HasChoice(choices, "Dá pra desligar as câmeras.") {
+        return "  ·  Desplugar aciona a detecção e compromete a célula.";
+      }
+      break;
+
+    // fato lido: sq023_quest_time_ends, sq023_crew_gh_despawned
+    case "Really wouldn't mind knowing what's going on.":
+      if HasChoice(choices, "Nice to meet ya.") {
+        return "  ·  Asking what's going on sends the BD crew away and fails the Gloria's house segment";
+      }
+      break;
+    case "Alguém podia me falar o que tá rolando.":
+      if HasChoice(choices, "É um prazer.") {
+        return "  ·  Perguntar o que está acontecendo faz a equipe do BD ir embora e encerra a etapa na casa da Gloria";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Impossible.":
+      if HasChoice(choices, "We can manage that.") {
+        return "  ·  This response gets Murphy killed.";
+      }
+      break;
+    case "Impossível.":
+      if HasChoice(choices, "A gente dá um jeito.") {
+        return "  ·  Essa resposta mata Murphy.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "I never worked for Petrochem.":
+      if HasChoice(choices, "I remember buying my way out.") {
+        return "  ·  This response gets Murphy killed.";
+      }
+      break;
+    case "Nunca trabalhei pra Petrochem.":
+      if HasChoice(choices, "Eu me lembro de ter comprado a minha saída.") {
+        return "  ·  Essa resposta mata Murphy.";
+      }
+      break;
+
+    // fato lido (manual)
     case "You sure it was murder?":
       if HasChoice(choices, "So there's more to this race.") {
         return "Asking about Dean's death makes Claire open to sparing Sampson later.";
@@ -877,18 +1081,6 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
     case "Não fala com ela desse jeito.":
       if HasChoice(choices, "[Bater.] Eu tô a um passo de acabar contigo.") {
         return "Defender a Judy faz o Fingers cooperar e contar para a Wakako.";
-      }
-      break;
-
-    // fato lido (manual)
-    case "Song's dyin'.":
-      if HasChoice(choices, "Can't let you take her.") {
-        return "Saying Song is dying keeps Reed from taking her in this ending path.";
-      }
-      break;
-    case "A Song está morrendo.":
-      if HasChoice(choices, "Não posso deixar você levá-la.") {
-        return "Dizer que a Song está morrendo impede Reed de levá-la neste caminho de final.";
       }
       break;
 
