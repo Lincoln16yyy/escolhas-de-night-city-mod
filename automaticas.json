@@ -1971,5 +1971,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
+    "grupo": 1931,
+    "nivel": 1,
+    "id_opcao": "3120412559714705412",
+    "id_ancora": "3120413284876312576",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

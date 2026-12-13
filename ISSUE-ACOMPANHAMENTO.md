@@ -7,12 +7,12 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 9082 | 1174 | 12392 |
 
-Grupos com nova dica automática: **142**.
+Grupos com nova dica automática: **143**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **722**.
+Grupos em `pendentes.csv`: **721**.
 Grupos descartados persistentemente após revisão: **1199**.
 Grupos com veredito de missão (sem prioridade): **298**.
-Conferência: **1174 = 142 + 310 + 722** (fecha).
+Conferência: **1174 = 143 + 310 + 721** (fecha).
 <!-- estado:fim -->
 
 A fase atual acrescentou duas dicas novas: o preço do romance com a Panam em

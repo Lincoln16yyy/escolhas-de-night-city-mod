@@ -1168,6 +1168,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Let's line up the turrets.":
+      if HasChoice(choices, "Better spread the turrets around the site.") {
+        return "Lining up the turrets keeps the standard placement; spreading them uses the alternate placement in the ambush.";
+      }
+      break;
+    case "Vamos alinhar as torretas.":
+      if HasChoice(choices, "Prefiro espalhar as torretas pelo lugar.") {
+        return "Alinhar as torretas mantém a posição padrão; espalhar usa a posição alternativa na emboscada.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
