@@ -1178,5 +1178,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/q104/scenes/q104_01b_calibration.scene.json",
+    "grupo": 1915,
+    "nivel": 1,
+    "id_opcao": "1977986094195142688",
+    "id_ancora": "1977986094195142656",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

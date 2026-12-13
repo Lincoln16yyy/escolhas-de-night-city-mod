@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **84**.
+Grupos com nova dica automática: **85**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1979**.
+Grupos em `pendentes.csv`: **1978**.
 Grupos com veredito de missão (sem prioridade): **1490**.
-Conferência: **2373 = 84 + 310 + 1979** (fecha).
+Conferência: **2373 = 85 + 310 + 1978** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1490** (`revisado_por_missao`).
-- Prioridade 1: **126**; 2: **57**; 3: **306**; revisado_por_missao: **1490**.
+- Prioridade 1: **124**; 2: **57**; 3: **306**; revisado_por_missao: **1490**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -341,7 +341,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **1979** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **1978** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -436,15 +436,15 @@ Primeiros **100** de **1979** grupos, do maior para o menor risco: primeiro reco
 | 89 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `10` | fato lido: q103_kill_quest |
 | 90 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `146` | fato lido: q103_kill_quest |
 | 91 | revisado_por_missao | cena | q103_15_roadhouse_bar.scene.json · `421` | fato lido: q103_kill_quest |
-| 92 | 1 | cena | q104_01b_calibration.scene.json · `1915` | fato lido: q104_plant_surpressed_safe |
-| 93 | revisado_por_missao | cena | q104_07_gas_station_chats.scene.json · `31` | fato lido: q104_owner_told_about_anders |
-| 94 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1419` | fato lido: sq032_sickness_glitch |
-| 95 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1687` | item |
-| 96 | revisado_por_missao | cena | q105_chicken.scene.json · `100` | fato lido: q105_dollhouse_hostile |
-| 97 | revisado_por_missao | cena | q105_chicken.scene.json · `179` | fato lido: q105_dollhouse_hostile |
-| 98 | revisado_por_missao | cena | q105_chicken.scene.json · `267` | fato lido: q105_03_knows_about_tom, q105_dollhouse_tom |
-| 99 | revisado_por_missao | cena | q105_chicken.scene.json · `296` | item |
-| 100 | revisado_por_missao | cena | q105_chicken.scene.json · `306` | fato lido: q001_wakako_reward_given |
+| 92 | revisado_por_missao | cena | q104_07_gas_station_chats.scene.json · `31` | fato lido: q104_owner_told_about_anders |
+| 93 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1419` | fato lido: sq032_sickness_glitch |
+| 94 | revisado_por_missao | cena | q104_08_courier_talks.scene.json · `1687` | item |
+| 95 | revisado_por_missao | cena | q105_chicken.scene.json · `100` | fato lido: q105_dollhouse_hostile |
+| 96 | revisado_por_missao | cena | q105_chicken.scene.json · `179` | fato lido: q105_dollhouse_hostile |
+| 97 | revisado_por_missao | cena | q105_chicken.scene.json · `267` | fato lido: q105_03_knows_about_tom, q105_dollhouse_tom |
+| 98 | revisado_por_missao | cena | q105_chicken.scene.json · `296` | item |
+| 99 | revisado_por_missao | cena | q105_chicken.scene.json · `306` | fato lido: q001_wakako_reward_given |
+| 100 | revisado_por_missao | cena | q105_chicken.scene.json · `321` | fato lido: q110_butcher_shop_done |
 <!-- pendentes:fim -->
 
 ## Auditoria dos DESCARTADO
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 489 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 488 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

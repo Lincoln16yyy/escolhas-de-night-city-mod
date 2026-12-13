@@ -440,6 +440,19 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // Q104 calibration: kicking the transformers sets q104_plant_surpressed_safe,
+    // which q104_gas_station reads.
+    case "I'll kick the transformers out of whack. Things'll go faster.":
+      if HasChoice(choices, "\"Overload the systems?\" Sounds like my kind of job.") {
+        return "  ·  Sabotaging the transformers changes the gas station phase.";
+      }
+      break;
+    case "Vou sair detonando os transformadores. Assim é mais rápido.":
+      if HasChoice(choices, "Sobrecarregar o sistema? Aí você falou minha língua.") {
+        return "  ·  Detonar os transformadores muda a fase do posto de gasolina.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
