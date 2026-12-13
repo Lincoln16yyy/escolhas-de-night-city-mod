@@ -7,6 +7,7 @@ Saida: tools/.cache/candidatos-auto.json
 """
 import collections
 import csv
+import re
 import glob
 import json
 import os
@@ -28,10 +29,24 @@ def _load_cache(path):
 A.load = _load_cache
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REDS = os.path.join(ROOT, "r6", "scripts", "EscolhasDeNightCity", "DialogueHints.reds")
 WORK = os.path.dirname(ROOT)
 CACHE = os.path.join(ROOT, "tools", ".cache")
 SKIP = ("smile", "frown", "cheer", "sad", "emo", "annoy", "shout",
         "angry", "react", "default_on", "lookat")
+
+
+def existing_cases():
+    """Falas que já têm case no reds: uma dica nova não caberia."""
+    out = set()
+    for line in open(REDS, encoding="utf-8"):
+        m = re.match(r'\s*case\s+("(?:\\.|[^"\\])*")\s*:', line)
+        if m:
+            try:
+                out.add(json.loads(m.group(1)))
+            except ValueError:
+                pass
+    return out
 
 
 def fact_readers():
@@ -58,6 +73,7 @@ def main():
         """Guarda que fecha em uma cena: par (fala, guarda) em um único menu."""
         return len({base for base, texts in places.get(caption, ()) if guard in texts}) == 1
     readers = fact_readers()
+    taken = existing_cases()
     scenepath, found, seen = {}, [], set()
     rows = list(csv.DictReader(open(os.path.join(ROOT, "pendentes.csv"), encoding="utf-8")))
     only = sys.argv[1] if len(sys.argv) > 1 else ""
@@ -93,6 +109,9 @@ def main():
             if i >= len(opts) or not opts[i]["text_en"]:
                 continue
             cap = opts[i]["text_en"][0]
+            if cap in taken:
+                # Já existe case no reds; a fala é uma só e não aceita outra dica.
+                continue
             if (base, cap) in seen:
                 # A mesma cena repete o menu em outro nó; a dica sairia duas vezes.
                 break

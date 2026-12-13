@@ -152,22 +152,6 @@
   "leitor": "character_entries.questphase.json"
  },
  {
-  "arquivo": "scenes/base/quest/main_quests/q112/scenes/q112_01_market_02.scene.json",
-  "grupo": 1579,
-  "prioridade": "1",
-  "familia": "084683ec7bd6",
-  "opcao_en": "Sure.",
-  "opcao_pt": "Claro.",
-  "guarda_en": "No, thanks.",
-  "guarda_pt": "Não, obrigado.",
-  "string_opcao": "1979277855036555264",
-  "string_guarda": "1979277855053332480",
-  "fatos": [
-   "q112_wakako_drive"
-  ],
-  "leitor": "q112_00c_wakako.questphase.json"
- },
- {
   "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_05_av_flight.scene.json",
   "grupo": 14,
   "prioridade": "1",
@@ -330,22 +314,6 @@
   "leitor": "mq056.questphase.json"
  },
  {
-  "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_04b_docks_scene.scene.json",
-  "grupo": 127,
-  "prioridade": "1",
-  "familia": "6e7be51ff85e",
-  "opcao_en": "Sure.",
-  "opcao_pt": "Beleza.",
-  "guarda_en": "I'll pass.",
-  "guarda_pt": "Hoje não.",
-  "string_opcao": "1783773749696274432",
-  "string_guarda": "1783773749696274448",
-  "fatos": [
-   "sq024_city_race_accepted_ride_back"
-  ],
-  "leitor": "mq056.questphase.json"
- },
- {
   "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_05_big_race.scene.json",
   "grupo": 282,
   "prioridade": "1",
@@ -392,24 +360,6 @@
    "delamain_briefing_talk"
   ],
   "leitor": "sq025_quest_bugfixes.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_08_plan.scene.json",
-  "grupo": 1128,
-  "prioridade": "1",
-  "familia": "1cba8da75765",
-  "opcao_en": "You can count on me.",
-  "opcao_pt": "Pode contar comigo.",
-  "guarda_en": "[Stand] Got other things on my mind.",
-  "guarda_pt": "[Levantar.] Tenho outra coisas em mente.",
-  "string_opcao": "1772237275236646916",
-  "string_guarda": "1772245040604626944",
-  "fatos": [
-   "judys_apartment_exploration",
-   "sq032_sickness_glitch",
-   "sq032_sickness_headache"
-  ],
-  "leitor": "sq026_judys_roof.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq027/scenes/sq027_01_phone_call.scene.json",
@@ -583,22 +533,6 @@
   "leitor": "q302_08_call.questphase.json"
  },
  {
-  "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07b_lab.scene.json",
-  "grupo": 862,
-  "prioridade": "1",
-  "familia": "463e08d72388",
-  "opcao_en": "[BETRAY REED] I'm with you.",
-  "opcao_pt": "[TRAIR O REED.] Tô contigo.",
-  "guarda_en": "[BETRAY SONGBIRD] One more second...",
-  "guarda_pt": "[TRAIR A SONGBIRD.] Espera um pouco.",
-  "string_opcao": "3273911667817205772",
-  "string_guarda": "3273911667800428544",
-  "fatos": [
-   "q304_songbirds_path"
-  ],
-  "leitor": "ep1_main_quests.questphase.json"
- },
- {
   "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_01_holocalls_to_netrunner.scene.json",
   "grupo": 1377,
   "prioridade": "1",
@@ -613,24 +547,6 @@
    "q305_chang_return_call",
    "q305_check_other_netrunners",
    "q305_other_netruners_objective_force_update"
-  ],
-  "leitor": "q305_01_task.questphase.json"
- },
- {
-  "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_01_holocalls_to_netrunner.scene.json",
-  "grupo": 767,
-  "prioridade": "1",
-  "familia": "eeb7c678ba09",
-  "opcao_en": "[Hang up] Lemme think about it.",
-  "opcao_pt": "[Desligar.] Vou pensar no assunto.",
-  "guarda_en": "Deal.",
-  "guarda_pt": "Fechado.",
-  "string_opcao": "3064717761205637120",
-  "string_guarda": "3064717461749108740",
-  "fatos": [
-   "q305_check_other_netrunners",
-   "q305_other_netruners_objective_force_update",
-   "q305_sandra_return_call"
   ],
   "leitor": "q305_01_task.questphase.json"
  },
@@ -690,12 +606,12 @@
   "grupo": 3866,
   "prioridade": "2",
   "familia": "d9ab6db89987",
-  "opcao_en": "OK, I'm in.",
-  "opcao_pt": "Beleza, tô dentro.",
-  "guarda_en": "[Stand] Don't wanna get involved.",
-  "guarda_pt": "[Levantar-se.] Não quero me envolver.",
-  "string_opcao": "2429848719008755712",
-  "string_guarda": "2429848719008755736",
+  "opcao_en": "It all seems too perfect, too easy…",
+  "opcao_pt": "Tá tudo muito perfeito, muito fácil…",
+  "guarda_en": "OK, I'm in.",
+  "guarda_pt": "Beleza, tô dentro.",
+  "string_opcao": "2429848719008755760",
+  "string_guarda": "2429848719008755712",
   "fatos": [
    "sq027_declared_together"
   ],
