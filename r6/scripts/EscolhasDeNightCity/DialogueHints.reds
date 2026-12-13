@@ -1144,6 +1144,30 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Sorry, grabbed the wrong bag.":
+      if HasChoice(choices, "I'm with security.") {
+        return "Apologizing raises the guards' suspicion. At 5 points it closes the cameras-off option later.";
+      }
+      break;
+    case "Foi mal, peguei a bolsa errada.":
+      if HasChoice(choices, "Sou da segurança.") {
+        return "Pedir desculpas aumenta a suspeita dos seguranças. Com 5 pontos, fecha a opção de desligar as câmeras depois.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Nuh-uh, that was your fuckin' fault.":
+      if HasChoice(choices, "Uh, sorry.") {
+        return "Blaming her raises the guards' suspicion. At 5 points it closes the cameras-off option later.";
+      }
+      break;
+    case "Nada disso, você que é a culpada.":
+      if HasChoice(choices, "Ah, desculpa.") {
+        return "Culpar ela aumenta a suspeita dos seguranças. Com 5 pontos, fecha a opção de desligar as câmeras depois.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

@@ -1945,5 +1945,31 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_03_terminal_mood.scene.json",
+    "grupo": 1994,
+    "nivel": 1,
+    "id_opcao": "3205780310533251076",
+    "id_ancora": "3205804296952520704",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_03_terminal_mood.scene.json",
+    "grupo": 2784,
+    "nivel": 1,
+    "id_opcao": "3294459947802877952",
+    "id_ancora": "3294455517862879236",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
