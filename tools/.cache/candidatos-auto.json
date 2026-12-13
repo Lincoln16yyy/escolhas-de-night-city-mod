@@ -621,22 +621,6 @@
   "leitor": "q305_01_task.questphase.json"
  },
  {
-  "arquivo": "scenes/ep1/openworld/fixers/mr_hands/scenes/mr_hands_combat_zone_default.scene.json",
-  "grupo": 831,
-  "prioridade": "1",
-  "familia": "fc120d0c3488",
-  "opcao_en": "[Pay] Get to work.",
-  "opcao_pt": "[Pagar.] Mãos à obra.",
-  "guarda_en": "Gonna give it another think.",
-  "guarda_pt": "Preciso pensar mais um pouco.",
-  "string_opcao": "3227427920985059328",
-  "string_guarda": "3227427920985059344",
-  "fatos": [
-   "q305_01_netrunner_picked_Mr_Hands"
-  ],
-  "leitor": "q305_01_task.questphase.json"
- },
- {
   "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
   "grupo": 395,
   "prioridade": "1",
@@ -730,22 +714,6 @@
   "guarda_pt": "[TRAIR A SONGBIRD.] Só mais um minuto.",
   "string_opcao": "3269441598211145728",
   "string_guarda": "3269440744955494404",
-  "fatos": [
-   "q304_songbirds_path"
-  ],
-  "leitor": "ep1_main_quests.questphase.json"
- },
- {
-  "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07b_lab.scene.json",
-  "grupo": 862,
-  "prioridade": "1",
-  "familia": "463e08d72388",
-  "opcao_en": "[BETRAY REED] I'm with you.",
-  "opcao_pt": "[TRAIR O REED.] Tô contigo.",
-  "guarda_en": "[BETRAY SONGBIRD] One more second...",
-  "guarda_pt": "[TRAIR A SONGBIRD.] Espera um pouco.",
-  "string_opcao": "3273911667817205772",
-  "string_guarda": "3273911667800428544",
   "fatos": [
    "q304_songbirds_path"
   ],

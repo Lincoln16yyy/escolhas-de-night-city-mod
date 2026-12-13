@@ -58,7 +58,7 @@ def main():
         """Guarda que fecha em uma cena: par (fala, guarda) em um único menu."""
         return len({base for base, texts in places.get(caption, ()) if guard in texts}) == 1
     readers = fact_readers()
-    scenepath, found = {}, []
+    scenepath, found, seen = {}, [], set()
     rows = list(csv.DictReader(open(os.path.join(ROOT, "pendentes.csv"), encoding="utf-8")))
     only = sys.argv[1] if len(sys.argv) > 1 else ""
     if only:
@@ -93,6 +93,9 @@ def main():
             if i >= len(opts) or not opts[i]["text_en"]:
                 continue
             cap = opts[i]["text_en"][0]
+            if (base, cap) in seen:
+                # A mesma cena repete o menu em outro nó; a dica sairia duas vezes.
+                break
             only = [n for (n, _v) in sorted(facts - common)
                     if not any(s in n.lower() for s in SKIP) and n in readers]
             if not only:
@@ -112,6 +115,7 @@ def main():
                 "string_guarda": guards[0]["string_id"],
                 "fatos": only[:6], "leitor": sorted(readers[only[0]])[0],
             })
+            seen.add((base, cap))
             break
     json.dump(found, open(os.path.join(CACHE, "candidatos-auto.json"), "w"),
               ensure_ascii=False, indent=1)
