@@ -33,11 +33,13 @@ REDS = os.path.join(ROOT, "r6", "scripts", "EscolhasDeNightCity", "DialogueHints
 WORK = os.path.dirname(ROOT)
 CACHE = os.path.join(ROOT, "tools", ".cache")
 SKIP = ("smile", "frown", "cheer", "sad", "emo", "annoy", "shout",
-        "angry", "react", "default_on", "lookat",
-        # Descarte de tipos sem efeito tangível:
-        # bebida, contato já visitado, romance e carinho.
-        "drunk", "visited", "romance", "_sex", "sex_done", "kiss",
-        "relationship", "lover")
+        "angry", "react", "default_on", "lookat")
+
+# Descarte só em p3 e revisados: bebida, contato já visitado, romance e carinho.
+# Em p1/p2 fica sem filtro: esses fatos podem abrir rota de final (q115).
+FILA_BAIXA = ("3", "revisado_por_missao")
+SKIP_BAIXA = ("drunk", "visited", "romance", "_sex", "sex_done", "kiss",
+              "relationship", "lover")
 
 
 def existing_cases():
@@ -119,8 +121,9 @@ def main():
             if (base, cap) in seen:
                 # A mesma cena repete o menu em outro nó; a dica sairia duas vezes.
                 break
+            skip = SKIP + (SKIP_BAIXA if row["prioridade"] in FILA_BAIXA else ())
             only = [n for (n, _v) in sorted(facts - common)
-                    if not any(s in n.lower() for s in SKIP) and n in readers]
+                    if not any(s in n.lower() for s in skip) and n in readers]
             if not only:
                 continue
             guards = [o for j, o in enumerate(opts) if j != i and o["text_en"]]
