@@ -868,6 +868,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "OK, fine. I'll be your driver.":
+      if HasChoice(choices, "Yeah, I'm willin'. You have fun with it.") {
+        return "  ·  Accepts Claire’s offer and opens the street race series.";
+      }
+      break;
+    case "Tá bom. Eu dirijo.":
+      if HasChoice(choices, "É, vou deixar, sim. Divirta-se.") {
+        return "  ·  Aceita a proposta da Claire e inicia a sequência de corridas.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

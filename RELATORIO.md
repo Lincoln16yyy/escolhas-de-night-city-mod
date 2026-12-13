@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **118**.
+Grupos com nova dica automática: **119**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1945**.
+Grupos em `pendentes.csv`: **1944**.
 Grupos com veredito de missão (sem prioridade): **1490**.
-Conferência: **2373 = 118 + 310 + 1945** (fecha).
+Conferência: **2373 = 119 + 310 + 1944** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1490** (`revisado_por_missao`).
-- Prioridade 1: **104**; 2: **54**; 3: **302**; revisado_por_missao: **1485**.
+- Prioridade 1: **103**; 2: **54**; 3: **302**; revisado_por_missao: **1485**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -341,7 +341,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **1945** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **1944** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 455 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 454 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -981,3 +981,7 @@ No grupo 323 de `sq024_04_city_race`, “Mine” define o carro chamado por V pa
 ## A Like Supreme: tirar Nancy do Totentanz
 
 No grupo 1150 de `sq011_07b_thugs`, dizer que Kerry mandou V faz Brick liberar Nancy e abre o trecho de escoltá-la para fora. O grafo grava os objetivos de escolta no diário, e o diálogo confirma que Brick deixa Nancy ir. A dica PT-BR/EN foi adicionada e a família isolada. A conferência fica em 2373 = 118 + 310 + 1945, com a fila em prioridade 104/54/302/1485. A tela do jogo não foi conferida.
+
+## The Beast in Me: aceitar ser motorista da Claire
+
+No grupo 209 de `sq024_01a_claire_garage`, aceitar ser motorista registra o encontro com Claire e abre a sequência de corridas; a resposta alternativa recusa a oferta. A transcrição mostra a aceitação levando ao convite de Claire, e o grafo grava `sq024_claire_met`. A dica PT-BR/EN foi adicionada. A conferência fica em 2373 = 119 + 310 + 1944, com a fila em prioridade 103/54/302/1485. A tela do jogo não foi conferida.

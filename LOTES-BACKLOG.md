@@ -3045,7 +3045,7 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | --- | ---: | --- | --- |
 | 7b4bf05928e1 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 1721 → 962, 1305, 1659, 1721, 2404. Nós: sq011_01_kerry_mansion.scene.json #1721. |
 | 7b52e31a1b08 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 8 → 8, 205. Nós: sts_wbr_jpn_01_meeting_sergei.scene.json #8. |
-| 7b6288c03bc3 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 209 → 18, 208, 242. Nós: sq024_01a_claire_garage.scene.json #209. |
+| 7b6288c03bc3 | 1 | dica_nova | #209: aceitar dirigir para Claire registra o encontro e abre a série de corridas; recusar encerra a conversa sem aceitar a oferta. |
 | 7bb1a4621936 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Próximos nós: 257 → 8, 466. Nós: q113_07_mikoshi.scene.json #257. |
 | 7bc0cea28e94 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 658 → 1061, 1487, 1538. Nós: sq026_04_maiko.scene.json #658. |
 | 7c7a4ea9cfc7 | 1 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Próximos nós: 203 → 2, 203, 249. Nós: sq030_00_holocall.scene.json #203. |

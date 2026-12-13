@@ -1659,5 +1659,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq024/scenes/sq024_01a_claire_garage.scene.json",
+    "grupo": 209,
+    "nivel": 1,
+    "id_opcao": "1962021937652703236",
+    "id_ancora": "1962023161584164864",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
