@@ -24619,6 +24619,386 @@
       "motivo": "varredura de sinais (combate/spawn/pausa/falha exclusivo): ramos completos juntam no mesmo nó seguinte ou o sinal é só troca de rota/cena, gorjeta ou tutorial; sem pulo de jogabilidade manual comprovado [spawn_exclusive_r0]",
       "registrado_em": "2026-12-13T18:25:05+00:00",
       "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_08_plan.scene.json",
+      "grupo": "970",
+      "hash_do_grafo": "022edace20a30f3ab6db127980930e8fb3fd71074b8af7d6a7d858e2e2cb9fc7",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_08_plan.scene.json",
+        "familia_id": "dcf7de7325fc",
+        "grupo": "970",
+        "ids_das_opcoes": "[\"1735718756550688768\", \"1888087066154852352\"]",
+        "motivo": "fato lido: judys_apartment_exploration, radio_on",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:54+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06c_finding_studio.scene.json",
+      "grupo": "466",
+      "hash_do_grafo": "1764c3122e26d96df85d4aa6b3d0297d992d6c154e726dab8408fc6ed343cfa8",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06c_finding_studio.scene.json",
+        "familia_id": "7cea5f2ca95e",
+        "grupo": "466",
+        "ids_das_opcoes": "[\"1753465613749411844\", \"1958869473331945472\", \"1774903670726156288\"]",
+        "motivo": "fato lido: q105_06c_contact_fixer, q105_06c_look_dealer, q105_06c_visit_shop",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:54+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07b_lab.scene.json",
+      "grupo": "862",
+      "hash_do_grafo": "8ed52c830996873dafe1af618f16b6965b3f009a5f692782538ee83bfa74083b",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07b_lab.scene.json",
+        "familia_id": "463e08d72388",
+        "grupo": "862",
+        "ids_das_opcoes": "[\"3273911667817205772\", \"3273911667800428544\"]",
+        "motivo": "fato lido: audio_songbird_calls_v_end_activate, holo_songbird_calls_v_end_done",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:55+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_09a_lookout_intercept.scene.json",
+      "grupo": "12",
+      "hash_do_grafo": "a40fc1342d24986d5895d26722c8841fb52b4a1123d4a631eaf4d7b3ad314410",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_09a_lookout_intercept.scene.json",
+        "familia_id": "69c71e394956",
+        "grupo": "12",
+        "ids_das_opcoes": "[\"1643227357101707264\", \"1599616870304256000\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:55+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_09c_confrontation.scene.json",
+      "grupo": "935",
+      "hash_do_grafo": "8a51c5c2a5e58e3a5dbb64c731c86ef5fa31a9f1ebb00f32f5e9ee404b9ba420",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_09c_confrontation.scene.json",
+        "familia_id": "838983179fc7",
+        "grupo": "935",
+        "ids_das_opcoes": "[\"1692401179394330624\", \"1692401179411107844\", \"1692401866018672640\", \"1705586853076602880\"]",
+        "motivo": "fato lido: q110_brigitte_char_entry, voodoo_queen_default_on",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:56+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_03_songbird_meeting.scene.json",
+      "grupo": "1719",
+      "hash_do_grafo": "8439712a387004c68dda1cfacd1ad5183d04cf62259caacc3ae5ff48f60d4c00",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_03_songbird_meeting.scene.json",
+        "familia_id": "c298031e3526",
+        "grupo": "1719",
+        "ids_das_opcoes": "[\"3222884541098119172\", \"3222896400945664000\", \"3222885283154382848\"]",
+        "motivo": "fato lido: holo_v_calls_reed_end_activate, holo_v_calls_reed_end_done",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:56+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_04_maiko.scene.json",
+      "grupo": "1061",
+      "hash_do_grafo": "98cb532cd81893d7f3fc297a1541d4a4a6a5de749ea811969b781bb671f54dc3",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_04_maiko.scene.json",
+        "familia_id": "fc5cd6c48940",
+        "grupo": "1061",
+        "ids_das_opcoes": "[\"1869282426579804164\", \"1869283039451504640\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:56+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_02e_sandra.scene.json",
+      "grupo": "35",
+      "hash_do_grafo": "69c59401cd0a802251857b9b540f6827e20c20974578d4e115608eb4484a54db",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_02e_sandra.scene.json",
+        "familia_id": "dbb02f415f3f",
+        "grupo": "35",
+        "ids_das_opcoes": "[\"3068503358651109380\", \"3068503456210620416\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:57+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q114/scenes/q114_03b_training.scene.json",
+      "grupo": "992",
+      "hash_do_grafo": "a48da94f16c7662bacf5570c8ff8f61789fe11969ce230ae3a28fc758f93db1a",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q114/scenes/q114_03b_training.scene.json",
+        "familia_id": "7891157eb5d7",
+        "grupo": "992",
+        "ids_das_opcoes": "[\"1883491848096968708\", \"1883492800136867840\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:57+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q301/scenes/q301_05a_crashsite.scene.json",
+      "grupo": "325",
+      "hash_do_grafo": "059b733fd34fcbb96cef72686b373d741ff080d84d7a0426485ee89028a5675f",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q301/scenes/q301_05a_crashsite.scene.json",
+        "familia_id": "97701ce5f0a2",
+        "grupo": "325",
+        "ids_das_opcoes": "[\"3111467000958771204\", \"3155161645623742464\", \"3509889744626884608\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:57+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+      "grupo": "128",
+      "hash_do_grafo": "cac552b4da7f8aab6600e1f35629d7cbcd3fd6c0763f0e91d34c94e6d2228e11",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+        "familia_id": "235230da14f5",
+        "grupo": "128",
+        "ids_das_opcoes": "[\"3091299006558040068\", \"3091300690386546688\", \"3091301541394051072\", \"3091343989747019776\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:58+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+      "grupo": "804",
+      "hash_do_grafo": "501a560e279bd2067245c649e42607ef8804703b144b9f440908b6cc3bf4ccd7",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_12/scenes/sts_ep1_12_courier_scene.scene.json",
+        "familia_id": "235230da14f5",
+        "grupo": "804",
+        "ids_das_opcoes": "[\"3091299006558040068\", \"3091300690386546688\", \"3091301541394051072\", \"3091343989747019776\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:58+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json",
+      "grupo": "739",
+      "hash_do_grafo": "2f2f1cd949bfa21ca23c3e9f55a2c9856a632a97c59584998bce9c697d916b95",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_05a_leave.scene.json",
+        "familia_id": "22a103c3d39a",
+        "grupo": "739",
+        "ids_das_opcoes": "[\"1908166521447759876\", \"1908167008087687168\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:59+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/mq025_08_finale.scene.json",
+      "grupo": "253",
+      "hash_do_grafo": "9e7d45dd18894a69e1d15f789a9593566728f9ffe2e03a72a397e14e1c69fa4f",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/minor_quests/mq025/scenes/mq025_08_finale.scene.json",
+        "familia_id": "eb3d28e15b1a",
+        "grupo": "253",
+        "ids_das_opcoes": "[\"1863454616763514880\", \"1863455063289118720\"]",
+        "motivo": "fato lido: mq025_razor_walks",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:59+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_05_garage.scene.json",
+      "grupo": "479",
+      "hash_do_grafo": "a54f38a643320263b89eeddcb4359c9bde145e5015855218249d7fc9d2f3d643",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_05_garage.scene.json",
+        "familia_id": "48ec7b59669b",
+        "grupo": "479",
+        "ids_das_opcoes": "[\"3092537354899238916\", \"3731923694713647104\"]",
+        "motivo": "fato lido: q304_outfit_time",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:26:59+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/open_world/street_stories/heywood/wellsprings/sts_hey_spr_01/scenes/sts_hey_spr_01_padre_fixer_conversation.scene.json",
+      "grupo": "234",
+      "hash_do_grafo": "2a4944f0a1f41f0a5d4fbc09107c04a3e105c022fde4dbfe47494b9669f21b68",
+      "linha_fila": {
+        "arquivo": "scenes/base/open_world/street_stories/heywood/wellsprings/sts_hey_spr_01/scenes/sts_hey_spr_01_padre_fixer_conversation.scene.json",
+        "familia_id": "b87828496a08",
+        "grupo": "234",
+        "ids_das_opcoes": "[\"1924626100610502660\", \"1924626993678487552\"]",
+        "motivo": "fato lido: holo_v_calls_padre_end_activate",
+        "prioridade": "1",
+        "prioridade_original": "",
+        "resultado_familia": "estacionada",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:27:00+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_09c_confrontation.scene.json",
+      "grupo": "562",
+      "hash_do_grafo": "0c43ad455d870d3e8d58b201b0527f5a1c754cad4bf405be1aacff88c1bd8a6e",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_09c_confrontation.scene.json",
+        "familia_id": "ba8494787ec6",
+        "grupo": "562",
+        "ids_das_opcoes": "[\"1740295495078326272\", \"1632917406201745408\", \"1632917406218522632\", \"1661928162754629632\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:27:00+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_11_shotgun.scene.json",
+      "grupo": "163",
+      "hash_do_grafo": "80e8f9b298757544699e6934e2e3c2ce2e2a94a4776b836b0384018394693207",
+      "linha_fila": {
+        "arquivo": "scenes/base/quest/main_quests/part1/q112/scenes/q112_11_shotgun.scene.json",
+        "familia_id": "683dc3c294d0",
+        "grupo": "163",
+        "ids_das_opcoes": "[\"1709752128954568704\", \"1711243625470234624\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:27:00+00:00",
+      "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_01_hook.scene.json",
+      "grupo": "908",
+      "hash_do_grafo": "2d7c58e808d5dc9db6f55c2a6ddb8be0c417a96bbf87ca665918305c37aaf2ec",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_01_hook.scene.json",
+        "familia_id": "30bad70827c2",
+        "grupo": "908",
+        "ids_das_opcoes": "[\"3335970042679152640\", \"3335967418789679108\"]",
+        "motivo": "diário: diario",
+        "prioridade": "2",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisão estrita prioridade 1/2: ramos completos juntam no mesmo nó seguinte ou o fato exclusivo só marca estado já contado na fase seguinte; sem pulo de jogabilidade manual comprovado",
+      "registrado_em": "2026-12-13T18:27:19+00:00",
+      "tipo": "cena"
     }
   ],
   "version": 1

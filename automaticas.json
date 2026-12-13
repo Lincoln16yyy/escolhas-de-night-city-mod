@@ -2127,5 +2127,31 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q110/scenes/q110_09a_lookout_intercept.scene.json",
+    "grupo": 201,
+    "nivel": 1,
+    "id_opcao": "1643227780374089744",
+    "id_ancora": "1643227780374089728",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q301/scenes/q301_05a_crashsite.scene.json",
+    "grupo": 365,
+    "nivel": 1,
+    "id_opcao": "3111475231038857220",
+    "id_ancora": "3111475650167267328",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
