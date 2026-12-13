@@ -1264,6 +1264,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Then let's go.":
+      if HasChoice(choices, "I'll be back in a sec.") {
+        return "Saying this makes you follow Ricky Wu right away; the other line sends you off on your own errand first.";
+      }
+      break;
+    case "Então vamos lá.":
+      if HasChoice(choices, "Eu volto em um segundo.") {
+        return "Falar isso faz você seguir Ricky Wu na hora; a outra fala manda você fazer um recado sozinho primeiro.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

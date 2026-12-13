@@ -2075,5 +2075,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/open_world/street_stories/watson/little_china/sts_wat_lch_03/scenes/sts_wat_lch_03_ricky_wu.scene.json",
+    "grupo": 15,
+    "nivel": 1,
+    "id_opcao": "1253139389836926988",
+    "id_ancora": "1894999211720888320",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
