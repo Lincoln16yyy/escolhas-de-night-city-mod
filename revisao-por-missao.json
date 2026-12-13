@@ -18,12 +18,12 @@
     "referências do grafo": 4
   },
   "prioridade_original": {
-    "1": 191,
+    "1": 185,
     "2": 78,
     "3": 451
   },
   "por_prioridade": {
-    "1": 77,
+    "1": 76,
     "2": 51,
     "3": 292,
     "revisado_por_missao": 295
@@ -472,5 +472,5 @@
       "prioridade": "1"
     }
   ],
-  "grupos_totais": 715
+  "grupos_totais": 714
 }
