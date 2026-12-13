@@ -478,6 +478,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "ICE here - clearly optimizable.":
+      if HasChoice(choices, "All set.") {
+        return "  ·  This hack changes the stadium entry.";
+      }
+      break;
+    case "Aqui o CAI. Melhorado.":
+      if HasChoice(choices, "Tudo certo.") {
+        return "  ·  Esse hack muda a entrada no estádio.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

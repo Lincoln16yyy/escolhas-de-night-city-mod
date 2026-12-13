@@ -15,6 +15,18 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import analyze_choice as A
 
+_orig_load = A.load
+_grafos = {}
+
+
+def _load_cache(path):
+    if path not in _grafos:
+        _grafos[path] = _orig_load(path)
+    return _grafos[path]
+
+
+A.load = _load_cache
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORK = os.path.dirname(ROOT)
 CACHE = os.path.join(ROOT, "tools", ".cache")
@@ -79,8 +91,7 @@ def main():
                     if not any(s in n.lower() for s in SKIP) and n in readers]
             if not only:
                 continue
-            guards = [o for j, o in enumerate(opts)
-                      if j != i and o["text_en"] and counts.get(o["text_en"][0], 99) == 1]
+            guards = [o for j, o in enumerate(opts) if j != i and o["text_en"]]
             if not guards:
                 continue
             found.append({

@@ -1217,5 +1217,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_04_entering_stadium.scene.json",
+    "grupo": 1115,
+    "nivel": 1,
+    "id_opcao": "3021590818519904256",
+    "id_ancora": "3021586481542459396",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
