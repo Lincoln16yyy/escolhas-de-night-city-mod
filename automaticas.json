@@ -1555,5 +1555,31 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/minor_quests/mq010/scenes/mq010_01_ncpd_door.scene.json",
+    "grupo": 15,
+    "nivel": 1,
+    "id_opcao": "1770784294632058880",
+    "id_ancora": "1770784034199334916",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/minor_quests/mq026/scenes/mq026_02_death.scene.json",
+    "grupo": 55,
+    "nivel": 1,
+    "id_opcao": "1912520111208701956",
+    "id_ancora": "1912536983182417920",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

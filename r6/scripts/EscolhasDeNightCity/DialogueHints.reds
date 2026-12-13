@@ -772,6 +772,30 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido: mq010_talk_to_barry_maybe
+    case "We'll see.":
+      if HasChoice(choices, "Sure thing.") {
+        return "  ·  Keeps Barry's invitation open";
+      }
+      break;
+    case "Vou pensar no seu caso.":
+      if HasChoice(choices, "Com certeza.") {
+        return "  ·  Mantém o convite do Barry em aberto";
+      }
+      break;
+
+    // fato lido: mq026_small_donation
+    case "I can spare a bit.":
+      if HasChoice(choices, "I can do better. He's earned it.") {
+        return "  ·  Donates a small amount";
+      }
+      break;
+    case "Posso dar um pouco.":
+      if HasChoice(choices, "Eu posso fazer melhor. Ele mereceu.") {
+        return "  ·  Doa uma quantia pequena";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

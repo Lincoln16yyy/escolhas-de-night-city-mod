@@ -1,0 +1,109 @@
+candidatos: 107
+por prioridade: {'revisado_por_missao': 82, '3': 25}
+dakota_smith_defaut.scene.json           22    previsado_por_missao Tell me about the Badlands.                   -> dakota.questphase.json
+dyno_default.scene.json                  9     previsado_por_missao What's up in City Center?                     -> dyno.questphase.json
+muamar_reyes_default.scene.json          10    previsado_por_missao Tell me about Santo Domingo.                  -> el_capitan.questphase.json
+padre_default.scene.json                 9     previsado_por_missao Heywood's a rough neighborhood.               -> padre.questphase.json
+ue_metro_02_station_v3.scene.json        3     previsado_por_missao [Red Line: Watson]                            -> ue_metro_cleanup.questphase.json
+aaron_mccarlson_default.scene.json       10    previsado_por_missao [Sit and drink] To love.                      -> persistent_content.questphase.json
+aaron_mccarlson_default.scene.json       12    previsado_por_missao [Sit and drink] What was on that recording, a -> persistent_content.questphase.json
+sts_hey_gle_01_tucker.scene.json         4     previsado_por_missao Surprise me.                                  -> sts_hey_gle_01_streetstory.questphase.json
+q201_06_cabin_day_8_to_29.scene.json     2407  previsado_por_missao [Throw cube] Fuck! Enough!                    -> q201_heir.questphase.json
+q103_15_roadhouse_bar.scene.json         10    previsado_por_missao Maybe we get just one room?                   -> q104_chicken.questphase.json
+q103_15_roadhouse_bar.scene.json         421   previsado_por_missao Sure, good idea.                              -> q104_chicken.questphase.json
+q105_03a_dollhouse_doll_01.scene.json    1275  previsado_por_missao Tell me about this "incident"?                -> q105_dollhouse_investigations.questphase.json
+q105_03a_dollhouse_doll_02.scene.json    799   previsado_por_missao A customer attacked her?                      -> q105_dollhouse_investigations.questphase.json
+q105_06a_fingers_escape.scene.json       787   previsado_por_missao I'll wait.                                    -> q105_fingers.questphase.json
+q113_05_av_flight.scene.json             38    previsado_por_missao [Finish champagne] Well, no time to lose, the -> persistent_content.questphase.json
+q114_03b_training.scene.json             939   previsado_por_missao [Take beer] Why not.                          -> persistent_content.questphase.json
+q000_vr_tutorial.scene.json              10439 previsado_por_missao [TUTORIAL TO UNLOCK MOTION PATTERNS] Sure, a  -> q000_vr_tutorial_course_02.questphase.json
+q003_00_call_jackie.scene.json           133   previsado_por_missao Visit Maelstrom first.                        -> q003.questphase.json
+q003_07a_final_corp.scene.json           2143  previsado_por_missao I know the mole's identity.                   -> q003_stout.questphase.json
+q004_03_this_is_judy.scene.json          19    previsado_por_missao What'd you choose?                            -> q004_bd_tut_store_cinematics.questphase.json
+q005_05_hotel_fluff.scene.json           191   previsado_por_missao Keep it down. You're talking about Saburo Ara -> q005_03_outside.questphase.json
+mq007_01_gun_found.scene.json            28    previsado_por_missao Stone Cold Killer, please.                    -> mq007.questphase.json
+mq010_01_ncpd_door.scene.json            15    previsado_por_missao We'll see.                                    -> mq010_02_barry_talk.questphase.json
+mq015_02_seller_holocall.scene.json      7     previsado_por_missao That's right.                                 -> mq015_01_hook.questphase.json
+mq018_02_fortuneteller.scene.json        64    previsado_por_missao [Disconnect from Net]                         -> mq018__finished.questphase.json
+mq026_02_death.scene.json                55    previsado_por_missao I can spare a bit.                            -> q307_03_hospital.questphase.json
+mq036_stefan_dialogues.scene.json        31    previsado_por_missao What's on the recording?                      -> mq036_quest_bugfixes.questphase.json
+takemura_default.scene.json              6     previsado_por_missao How are you?                                  -> q112_00c_wakako.questphase.json
+judy_default.scene.json                  1543  previsado_por_missao [Hang up] See ya, Judy.                       -> default_dialogs.questphase.json
+sq006_02a_tour.scene.json                6     previsado_por_missao OK, lead the way.                             -> sq006_apartment.questphase.json
+sq012_07a_conclusions.scene.json         75    previsado_por_missao Don't do it.                                  -> sq021_txt_messages_before.questphase.json
+sq012_08a_peralez_apartment.scene.json   58    previsado_por_missao Holt's behind it.                             -> ch01_n54_news.questphase.json
+sq012_08a_peralez_apartment.scene.json   66    previsado_por_missao Weldon Holt.                                  -> ch01_n54_news.questphase.json
+sq012_08a_peralez_apartment.scene.json   9     previsado_por_missao Got a decent picture of what went down.       -> ch01_n54_news.questphase.json
+sq018_03_funeral.scene.json              321   previsado_por_missao [Drink]                                       -> persistent_content.questphase.json
+sq018_03d_barman.scene.json              7     previsado_por_missao [Sit and drink] Yeah, for Jackie.             -> persistent_content.questphase.json
+sq026_07_judys.scene.json                1104  previsado_por_missao Locust pepperoni. And extra cheese.           -> mq055_gifts.questphase.json
+sq028_05_sex.scene.json                  10    previsado_por_missao [Kiss]                                        -> sq028_02_cruiser.questphase.json
+sq028_07_trashy_beach.scene.json         49    previsado_por_missao [Fast travel] 'Course.                        -> sq028_03_beach.questphase.json
+sq028_07_trashy_beach.scene.json         59    previsado_por_missao [Hug] Pencil me in.                           -> default_dialogs.questphase.json
+sq029_01a_phonecall.scene.json           128   previsado_por_missao Please... hasn't been that long.              -> q307_03_hospital.questphase.json
+sq029_01a_phonecall.scene.json           133   previsado_por_missao Hey, we'll do our secret handshake another ti -> q307_03_hospital.questphase.json
+sq029_04a_dinner.scene.json              404   previsado_por_missao [Kiss]                                        -> sq029_messages.questphase.json
+sq029_04a_dinner.scene.json              422   previsado_por_missao I can see what you're doin'.                  -> sq029_messages.questphase.json
+sq029_05_morning_after.scene.json        138   previsado_por_missao [Kiss] I feel good around you.                -> default_dialogs.questphase.json
+sq029_05_morning_after.scene.json        24    previsado_por_missao [Kiss] Yes.                                   -> default_dialogs.questphase.json
+sq030_01_dam_meetup.scene.json           37    previsado_por_missao [Stand] Diving's not my thing.                -> sq030_quest_bugfixes.questphase.json
+sq030_09_pier.scene.json                 649   previsado_por_missao [Touch] It is ours.                           -> mq303_messages.questphase.json
+sq030_09_pier.scene.json                 810   previsado_por_missao [Kiss] Stop thinking about it.                -> mq303_messages.questphase.json
+sq030_11_morning.scene.json              115   previsado_por_missao The beginning of something amazing.           -> mq303_messages.questphase.json
+sq032_03_third_episode.scene.json        159   previsado_por_missao Me and Mikoshi – how're we linked at all?     -> glossary_entries.questphase.json
+misty_default.scene.json                 4     previsado_por_missao You got these cards from Jackie, right?       -> mq033_tarot.questphase.json
+sts_ep1_01_odel.scene.json               44    previsado_por_missao How do I get inside?                          -> sts_ep1_01_openworld.questphase.json
+q302_04_squot.scene.json                 10271 previsado_por_missao I vow to uphold the values set forth…         -> cyberpunk2077_metajournal.questphase.json
+q302_04_squot.scene.json                 398   previsado_por_missao [Take oath] OK, oath it is.                   -> cyberpunk2077_metajournal.questphase.json
+q302_04_squot.scene.json                 5126  previsado_por_missao I, V, do solemnly swear…                      -> cyberpunk2077_metajournal.questphase.json
+q302_04_squot.scene.json                 6748  previsado_por_missao …to faithfully serve the NUSA…                -> cyberpunk2077_metajournal.questphase.json
+q302_04_squot.scene.json                 6754  previsado_por_missao I pledge to protect my country…               -> cyberpunk2077_metajournal.questphase.json
+q306_13_epilogue.scene.json              767   previsado_por_missao [Drink] To those with principles.             -> persistent_content.questphase.json
+q307_00_pickup_holocall.scene.json       39    previsado_por_missao OK, yeah, I'm ready.                          -> q307_00_opt_in.questphase.json
+mq301_02_initiation.scene.json           3390  previsado_por_missao [Get up] Talk later.                          -> mq301.questphase.json
+mq304_06_kurts_wake.scene.json           102   previsado_por_missao Control yourself.                             -> container_zone_combat.questphase.json
+mq305_01_holocall_hook.scene.json        266   previsado_por_missao Don't have time for this.                     -> mq305_01_hook.questphase.json
+mq305_04b_lab_exploration.scene.json     1200  previsado_por_missao Knew a media like you once.                   -> mq305_04_bunker_confrontation.questphase.json
+q005_01a_slice_of_afterlife.scene.json   139   previsado_por_missao Guess there's no such thing as living legends -> persistent_content.questphase.json
+q302_04_squot.scene.json                 3428  previsado_por_missao [Remove battery] Oughta do it.                -> base_quest_save_position_fixing.questphase.json
+mq305_04b_lab_exploration.scene.json     1191  previsado_por_missao Nah. First, some answers.                     -> mq305_04_bunker_confrontation.questphase.json
+sts_std_arr_01_cleaner_new.scene.json    10    p3        Sure, doesn't matter.                         -> sts_std_arr_01_openworld.questphase.json
+sts_std_arr_06_scn.scene.json            1005  previsado_por_missao Fuck you.                                     -> sts_std_arr_06_ow.questphase.json
+sts_wat_kab_04_receptionist.scene.json   12    previsado_por_missao Special delivery for Mikhail Akulov.          -> sts_wat_kab_04_combat.questphase.json
+q203_04_delamain.scene.json              229   previsado_por_missao Just get me to the Afterlife, stat.           -> q203_av_ride.questphase.json
+q203_04_delamain.scene.json              437   previsado_por_missao Get me to the Afterlife, stat.                -> q203_av_ride.questphase.json
+q104_01b_calibration.scene.json          1559  p3        This power station serves the whole city?     -> q104_gas_station.questphase.json
+q105_03a_dollhouse_manager.scene.json    1219  p3        Looking for an Evelyn Parker.                 -> q105_encounter_bugfixes.questphase.json
+q105_06b_fingers_interrogation.scene.jso 1462  p3        Don't talk to her that way.                   -> default_dialogs.questphase.json
+q114_04b_party.scene.json                3000  p3        Aldecaldos'll survive. I'll make sure of it.  -> persistent_content.questphase.json
+q115_00b_hanako.scene.json               416   p3        Gotta think about it.                         -> persistent_content.questphase.json
+q115_02b_ripperdoc_roof.scene.json       1256  previsado_por_missao The more you explain things, the less I like  -> q114_nomads.questphase.json
+q003_07a_final_corp.scene.json           194   p3        You tricked me.                               -> q003_stout.questphase.json
+q005_05_hotel_fluff.scene.json           104   previsado_por_missao What'll affect everyone?                      -> q005_03_outside.questphase.json
+mq006_01_intro.scene.json                44    previsado_por_missao You're trying to fix this?                    -> mq006.questphase.json
+mq015_05_afterlife.scene.json            6     previsado_por_missao Got something interesting here...             -> mq015_04_afterlife.questphase.json
+mq026_01_prophecy.scene.json             662   previsado_por_missao I'll do better than "humble."                 -> mq026.questphase.json
+mq033_ep1_grafitti.scene.json            395   p3        Thanks. Though still not sure I really unders -> mq033_tarot.questphase.json
+mq037_01_brendan_scenes.scene.json       232   previsado_por_missao Go for it.                                    -> mq037_brendan.questphase.json
+sq017_09_club_inside.scene.json          572   previsado_por_missao [Sit] Hey.                                    -> sq017_02b_club_inside.questphase.json
+sq017_18_premiere.scene.json             430   p3        You can tell me.                              -> sidequests.questphase.json
+sq018_04b_valentinos_el_coyote.scene.jso 80    previsado_por_missao You guys knew Jackie?                         -> persistent_content.questphase.json
+sq023_03_call.scene.json                 54    p3        I'll do it.                                   -> q105_finding_studio.questphase.json
+sq024_00_claire_hook.scene.json          67    p3        Racing? Don't think so. No thanks.            -> sq024_00_hook.questphase.json
+sq024_01a_claire_garage.scene.json       170   p3        Not my thing, I don't think.                  -> sq024.questphase.json
+sq027_04_preparations_panam.scene.json   593   p3        [Stand by window] What'd you wanna talk about -> sq027_msg_panam_midquest.questphase.json
+sq027_09_new_camp_wakeup.scene.json      556   p3        It's the busted tech in my head.              -> sq027_msg_panam_romance_extension.questphase.json
+sq029_04a_dinner.scene.json              427   previsado_por_missao Just don't fall in love…                      -> sq029_messages.questphase.json
+sts_ep1_13_v_auction.scene.json          337   p3        San Diego Shredders.                          -> sts_ep1_13_openworld.questphase.json
+q303_02_nighthawks.scene.json            5415  p3        [Sit] Beer.                                   -> q303_02_nighthawks.questphase.json
+q303_02_nighthawks.scene.json            8839  p3        Beer.                                         -> q303_02_nighthawks.questphase.json
+q305_02e_sandra.scene.json               23    p3        Synthapples – synthoranges. My issue's more u -> q305_11_after_quest.questphase.json
+q305_04_pre_ambush_meeting.scene.json    1931  p3        Let's line up the turrets.                    -> q305_03_ambush.questphase.json
+q305_04_pre_ambush_meeting.scene.json    1941  p3        Stairs and hotel entrance – mines go there.   -> q305_03_ambush.questphase.json
+q306_03_terminal_mood.scene.json         1320  p3        Nah, doesn't sound familiar.                  -> q306_02_espionage.questphase.json
+q306_03_terminal_mood.scene.json         1994  p3        Sorry, grabbed the wrong bag.                 -> q306_02_espionage.questphase.json
+q306_03_terminal_mood.scene.json         2784  p3        Nuh-uh, that was your fuckin' fault.          -> q306_02_espionage.questphase.json
+q306_03_terminal_mood.scene.json         633   p3        [Take pic] Preem idea!                        -> q306_02_espionage.questphase.json
+q306_10_finale.scene.json                284   p3        Song's dyin'.                                 -> q306_06_epilogues.questphase.json
+mq305_04_bunker.scene.json               2890  previsado_por_missao [Play file – REC_09/25/68.vid]                -> character_entries.questphase.json
+mq306_03_expo_ripper.scene.json          1163  previsado_por_missao Your friends came by.                         -> mq306_04a_aaron_meeting.questphase.json
