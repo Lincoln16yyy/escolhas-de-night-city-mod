@@ -23,3 +23,6 @@ classificacao.jsonl
 /TESTAR-EM-JOGO-NOVAS.md
 
 /TESTAR-EM-JOGO-NOVAS.local.md
+
+# Pacote de publicacao (gerado, nao versionado)
+dist/
