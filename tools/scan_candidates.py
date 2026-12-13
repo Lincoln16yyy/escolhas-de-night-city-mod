@@ -46,13 +46,17 @@ def fact_readers():
 def main():
     idx = json.load(open(os.path.join(WORK, "cyberpunk_choice_groups.json")))
     groups = idx if isinstance(idx, list) else idx.get("groups")
-    by_key, counts = {}, collections.Counter()
+    by_key, places = {}, collections.defaultdict(set)
     for g in groups:
         base = os.path.basename(g.get("scene_file", "")).replace(".scene.json", "")
         by_key[(base, g["node_id"])] = g
-        for c in g["choice_group"]:
-            for t in c["text_en"]:
-                counts[t] += 1
+        texts = {t for c in g["choice_group"] for t in c["text_en"]}
+        for t in texts:
+            places[t].add((base, frozenset(texts)))
+
+    def one_scene(caption, guard):
+        """Guarda que fecha em uma cena: par (fala, guarda) em um único menu."""
+        return len({base for base, texts in places.get(caption, ()) if guard in texts}) == 1
     readers = fact_readers()
     scenepath, found = {}, []
     rows = list(csv.DictReader(open(os.path.join(ROOT, "pendentes.csv"), encoding="utf-8")))
@@ -63,7 +67,7 @@ def main():
     for row in rows:
         scene = row["arquivo"]
         base = os.path.basename(scene).replace(".scene.json", "")
-        if "vendors" in scene or base.endswith("_default"):
+        if "vendors" in scene:
             continue
         if not row["grupo"].isdigit():
             continue
@@ -89,13 +93,12 @@ def main():
             if i >= len(opts) or not opts[i]["text_en"]:
                 continue
             cap = opts[i]["text_en"][0]
-            if counts.get(cap, 99) != 1:
-                continue
             only = [n for (n, _v) in sorted(facts - common)
                     if not any(s in n.lower() for s in SKIP) and n in readers]
             if not only:
                 continue
             guards = [o for j, o in enumerate(opts) if j != i and o["text_en"]]
+            guards = [o for o in guards if one_scene(cap, o["text_en"][0])]
             if not guards:
                 continue
             found.append({
