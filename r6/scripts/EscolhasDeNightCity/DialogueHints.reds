@@ -880,6 +880,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Looking for Evelyn Parker.":
+      if HasChoice(choices, "You look like a reasonable man – let's make a deal.") {
+        return "  ·  Starts questioning Woodman about Evelyn.";
+      }
+      break;
+    case "Tô procurando a Evelyn Parker.":
+      if HasChoice(choices, "Você parece ser um homem esperto — vamos negociar.") {
+        return "  ·  Começa a interrogar o Woodman sobre a Evelyn.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

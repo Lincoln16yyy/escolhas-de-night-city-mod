@@ -3541,7 +3541,7 @@ Reordenação após ler a qualidade e as tags do TweakDB já instalado. A varian
 | fb4a913a2023 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 523: cena:4025, cena:4026, cena:4099, cena:4547, menu:1590, menu:523. Nós: sq011_01_kerry_mansion.scene.json #523. |
 | fb7cb0bf434d | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 572: menu:572. Nós: sq011_08b_denny_henry.scene.json #572. |
 | fc06d6d2f68f | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 6: menu:31, menu:6. Nós: sts_std_arr_01_cleaner_new.scene.json #6. |
-| fc1092a17221 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 454: menu:1140, menu:1357, menu:3285, menu:454. Nós: q105_03c_dollhouse_woodman.scene.json #454. |
+| fc1092a17221 | 1 | dica_nova | #454: perguntar a Woodman por Evelyn abre os objetivos de interrogatório e avança a busca no diário. |
 | fc5750325cf2 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 14: cena:2, cena:223, menu:14. Nós: sq018_03c_padre.scene.json #14. |
 | fc5cd6c48940 | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 1061: cena:1281, cena:2, cena:714, menu:1179, menu:1572. Nós: sq026_04_maiko.scene.json #1061. |
 | fc8ce33c528a | 1 | aguardando | Os caminhos ainda precisam ser comparados após os primeiros limites. Limites do recorte: 414: menu:1709, menu:414, menu:420. Nós: sq026_13_hiromi.scene.json #414. |

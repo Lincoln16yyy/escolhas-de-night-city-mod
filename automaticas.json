@@ -1672,5 +1672,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03c_dollhouse_woodman.scene.json",
+    "grupo": 454,
+    "nivel": 1,
+    "id_opcao": "1609891962040598532",
+    "id_ancora": "1609892256413630464",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
