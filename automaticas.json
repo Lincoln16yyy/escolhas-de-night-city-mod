@@ -1646,5 +1646,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq011/scenes/sq011_07b_thugs.scene.json",
+    "grupo": 1150,
+    "nivel": 1,
+    "id_opcao": "1845989793107562500",
+    "id_ancora": "1912799069431681024",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

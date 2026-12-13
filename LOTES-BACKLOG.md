@@ -2569,7 +2569,7 @@ A pré-triagem de nível 2 usou as operações com Items.Q*. O TweakDB local est
 | e7f80fd99da7 | 2 | aguardando | Não foi confirmada equivalência das continuações. O recorte inicial não identifica uma ação que resolva esta família. Nós: dlc6_apart_hey_gle_interactions.scene.json #1394, dlc6_apart_hey_gle_interactions.scene.json #658. |
 | e8606efefd41 | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: wbr_hil_foodshop_02.scene.json #30, wbr_hil_foodshop_02.scene.json #307. |
 | ebe17cfaa4eb | 2 | aguardando | A diferença está nas escritas de fatos. Falta demonstrar qual leitor usa o fato e o efeito no resultado da missão. Nós: hey_gle_prostitute_female.scene.json #24, hey_gle_prostitute_female.scene.json #49. |
-| 0090b5294609 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: sq011_07b_thugs.scene.json #1150. |
+| 0090b5294609 | 1 | dica_nova | #1150: dizer que Kerry mandou V faz Brick liberar Nancy e avança para escoltá-la para fora do Totentanz. |
 | 01b5f4fbe39d | 1 | aguardando | A ação sobre item exige distinguir concessão ou perda permanente de uso temporário ou processamento. Nós: q104_08_courier_talks.scene.json #1687. |
 | 01d485139210 | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q304_04e_alex_heart_to_heart.scene.json #2017. |
 | 024f0222211d | 1 | aguardando | As atualizações do diário diferem; falta verificar se são objetivos alternativos ou se afetam a conclusão. Nós: q303_08_reed_conversation.scene.json #4111. |

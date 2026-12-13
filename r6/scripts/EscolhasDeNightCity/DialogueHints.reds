@@ -856,6 +856,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Kerry Eurodyne sent me.":
+      if HasChoice(choices, "Should up the security on the \"Ebunike.\"") {
+        return "  ·  Moves to escorting Nancy out of Totentanz.";
+      }
+      break;
+    case "O Kerry Eurodyne me mandou.":
+      if HasChoice(choices, "Você podia melhorar a segurança no “Ebunike”.") {
+        return "  ·  Avança para escoltar a Nancy para fora do Totentanz.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
