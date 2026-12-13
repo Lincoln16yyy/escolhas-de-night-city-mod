@@ -3,16 +3,16 @@
 <!-- estado:inicio -->
 | Origem | LIVRE | COSMÉTICO | DESCARTADO | REVISAR | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| cena | 1559 | 44 | 8903 | 1093 | 11599 |
+| cena | 1559 | 44 | 8904 | 1092 | 11599 |
 | sms | 530 | 3 | 179 | 81 | 793 |
-| Total | 2089 | 47 | 9082 | 1174 | 12392 |
+| Total | 2089 | 47 | 9083 | 1173 | 12392 |
 
 Grupos com nova dica automática: **143**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **721**.
-Grupos descartados persistentemente após revisão: **1199**.
-Grupos com veredito de missão (sem prioridade): **298**.
-Conferência: **1174 = 143 + 310 + 721** (fecha).
+Grupos em `pendentes.csv`: **720**.
+Grupos descartados persistentemente após revisão: **1200**.
+Grupos com veredito de missão (sem prioridade): **295**.
+Conferência: **1173 = 143 + 310 + 720** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,17 +121,17 @@ muda depois de descontado o roteamento de mensagens.
 <!-- prioridades:inicio -->
 ### Pendências por prioridade
 
-- Grupos marcados por veredito de missão: **298** (`revisado_por_missao`).
-- Prioridade 1: **82**; 2: **51**; 3: **293**; revisado_por_missao: **295**.
+- Grupos marcados por veredito de missão: **295** (`revisado_por_missao`).
+- Prioridade 1: **82**; 2: **51**; 3: **292**; revisado_por_missao: **295**.
 
 | Veredito | Grupos |
 | --- | ---: |
 | revisado_por_missao | 189 |
-| outro veredito | 48 |
+| outro veredito | 46 |
 | decisão do jogador | 18 |
 | sem consequência | 13 |
-| já coberta | 12 |
 | coberta | 11 |
+| já coberta | 11 |
 | descartado | 4 |
 | sem escolha de diálogo | 3 |
 
@@ -144,8 +144,8 @@ muda depois de descontado o roteamento de mensagens.
 | Tapeworm | 11 |
 | Cena sem código de missão | 10 |
 | Rádio Growl | 10 |
-| Desperate Measures | 8 |
 | Heaviest of Hearts | 8 |
+| Desperate Measures | 7 |
 | Clampdown | 6 |
 | Interação de bar | 6 |
 | Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution | 5 |
@@ -164,9 +164,7 @@ muda depois de descontado o roteamento de mensagens.
 | Killing In The Name | 3 |
 | Lucretia My Reflection | 3 |
 | Sinnerman | 3 |
-| Who Wants to Live Forever | 3 |
 | Beat on the Brat | 2 |
-| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 2 |
 | Bring Me the Head of Gustavo Orta | 2 |
 | Conversa de bar | 2 |
 | Eye for an Eye / Gig: Eye for an Eye | 2 |
@@ -179,7 +177,9 @@ muda depois de descontado o roteamento de mensagens.
 | Spellbound | 2 |
 | Sweet Dreams | 2 |
 | The Ballad of Buck Ravers | 2 |
+| Who Wants to Live Forever | 2 |
 | Backs Against the Wall | 1 |
+| Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure | 1 |
 | Cadeia de Brendan | 1 |
 | Concrete Cage Trap | 1 |
 | Cuckoo's Nest | 1 |
@@ -230,7 +230,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **721** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **720** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -419,7 +419,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 423 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 425 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.

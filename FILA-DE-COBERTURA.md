@@ -3,16 +3,16 @@
 <!-- estado:inicio -->
 | Origem | LIVRE | COSMÉTICO | DESCARTADO | REVISAR | Total |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| cena | 1559 | 44 | 8903 | 1093 | 11599 |
+| cena | 1559 | 44 | 8904 | 1092 | 11599 |
 | sms | 530 | 3 | 179 | 81 | 793 |
-| Total | 2089 | 47 | 9082 | 1174 | 12392 |
+| Total | 2089 | 47 | 9083 | 1173 | 12392 |
 
 Grupos com nova dica automática: **143**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **721**.
-Grupos descartados persistentemente após revisão: **1199**.
-Grupos com veredito de missão (sem prioridade): **298**.
-Conferência: **1174 = 143 + 310 + 721** (fecha).
+Grupos em `pendentes.csv`: **720**.
+Grupos descartados persistentemente após revisão: **1200**.
+Grupos com veredito de missão (sem prioridade): **295**.
+Conferência: **1173 = 143 + 310 + 720** (fecha).
 <!-- estado:fim -->
 
 A lista [pendentes.csv](pendentes.csv) contém os casos REVISAR sem

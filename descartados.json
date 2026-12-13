@@ -23979,6 +23979,26 @@
       "motivo": "revisão manual do scanner: fala 'Whole new man in a clean uniform.'; efeito exclusivo registrado: wst_ep1_11_ncpd_start; a verificação do ramo até a próxima escolha não confirmou perda de rota, falha, combate ou recompensa única.",
       "registrado_em": "2026-12-13T16:38:53+00:00",
       "tipo": "cena"
+    },
+    {
+      "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_02b_car_rental.scene.json",
+      "grupo": "466",
+      "hash_do_grafo": "f53c16b1ca8eafc9ddc90c5b907f086bfcac7fb9113b9c8e261bddffb5acde12",
+      "linha_fila": {
+        "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_02b_car_rental.scene.json",
+        "familia_id": "4ddab038eeb7",
+        "grupo": "466",
+        "ids_das_opcoes": "[\"3303933869874499588\", \"3303934752792268800\", \"3303934885248389120\", \"3600059040731938816\"]",
+        "motivo": "continuação ou evidência incompleta",
+        "prioridade": "3",
+        "prioridade_original": "",
+        "resultado_familia": "fora_do_escopo",
+        "tipo": "cena",
+        "veredito_missao": ""
+      },
+      "motivo": "revisao manual: fato q304_02b_alex_scene_started lido como Equal 0 em q304_02_briefing junto com trigger de area; sem perda de rota, item, recompensa ou combate",
+      "registrado_em": "2026-12-13T17:46:10+00:00",
+      "tipo": "cena"
     }
   ],
   "version": 1

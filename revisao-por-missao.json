@@ -1,31 +1,31 @@
 {
-  "marcados": 298,
+  "marcados": 295,
   "por_veredito": {
     "coberta": 11,
     "decisão do jogador": 18,
     "descartado": 4,
-    "já coberta": 12,
-    "outro veredito": 48,
+    "já coberta": 11,
+    "outro veredito": 46,
     "revisado_por_missao": 189,
     "sem consequência": 13,
     "sem escolha de diálogo": 3
   },
   "por_evidencia": {
-    "família": 64,
+    "família": 63,
     "grafo de SMS": 18,
     "grafo de cena": 32,
-    "outro": 180,
+    "outro": 178,
     "referências do grafo": 4
   },
   "prioridade_original": {
-    "1": 195,
-    "2": 80,
-    "3": 460
+    "1": 191,
+    "2": 78,
+    "3": 451
   },
   "por_prioridade": {
     "1": 82,
     "2": 51,
-    "3": 293,
+    "3": 292,
     "revisado_por_missao": 295
   },
   "missoes": [
@@ -58,12 +58,12 @@
       "grupos": 10
     },
     {
-      "missao": "Desperate Measures",
+      "missao": "Heaviest of Hearts",
       "grupos": 8
     },
     {
-      "missao": "Heaviest of Hearts",
-      "grupos": 8
+      "missao": "Desperate Measures",
+      "grupos": 7
     },
     {
       "missao": "Clampdown",
@@ -138,15 +138,7 @@
       "grupos": 3
     },
     {
-      "missao": "Who Wants to Live Forever",
-      "grupos": 3
-    },
-    {
       "missao": "Beat on the Brat",
-      "grupos": 2
-    },
-    {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
       "grupos": 2
     },
     {
@@ -198,7 +190,15 @@
       "grupos": 2
     },
     {
+      "missao": "Who Wants to Live Forever",
+      "grupos": 2
+    },
+    {
       "missao": "Backs Against the Wall",
+      "grupos": 1
+    },
+    {
+      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
       "grupos": 1
     },
     {
@@ -472,5 +472,5 @@
       "prioridade": "1"
     }
   ],
-  "grupos_totais": 721
+  "grupos_totais": 720
 }
