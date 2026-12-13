@@ -820,6 +820,78 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "You sure it was murder?":
+      if HasChoice(choices, "So there's more to this race.") {
+        return "Asking about Dean's death makes Claire open to sparing Sampson later.";
+      }
+      break;
+    case "Você tem certeza que ele foi assassinado?":
+      if HasChoice(choices, "Então tem mais pra essa corrida.") {
+        return "Perguntar sobre a morte de Dean faz Claire considerar poupar Sampson mais tarde.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "How'd he die?":
+      if HasChoice(choices, "You doin' this for him?") {
+        return "Asking how Dean died makes Claire open to sparing Sampson later.";
+      }
+      break;
+    case "Como ele morreu?":
+      if HasChoice(choices, "Você tá fazendo isso por ele?") {
+        return "Perguntar como Dean morreu faz Claire considerar poupar Sampson mais tarde.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Don't do it.":
+      if HasChoice(choices, "Go ahead.") {
+        return "Warning River changes his later text messages.";
+      }
+      break;
+    case "Não faz isso.":
+      if HasChoice(choices, "Vai em frente.") {
+        return "Alertar o River muda as mensagens de texto dele depois.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "How do I get inside?":
+      if HasChoice(choices, "Where's Anderson?") {
+        return "Asking about getting inside teaches you the window route in.";
+      }
+      break;
+    case "Como eu entro na clínica?":
+      if HasChoice(choices, "O Anderson tá lá dentro?") {
+        return "Perguntar como entrar ensina o caminho da janela para dentro.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Don't talk to her that way.":
+      if HasChoice(choices, "[Punch] I'm a hair away from putting you down.") {
+        return "Standing up for Judy makes Fingers cooperate and tell Wakako.";
+      }
+      break;
+    case "Não fala com ela desse jeito.":
+      if HasChoice(choices, "[Bater.] Eu tô a um passo de acabar contigo.") {
+        return "Defender a Judy faz o Fingers cooperar e contar para a Wakako.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Song's dyin'.":
+      if HasChoice(choices, "Can't let you take her.") {
+        return "Saying Song is dying keeps Reed from taking her in this ending path.";
+      }
+      break;
+    case "A Song está morrendo.":
+      if HasChoice(choices, "Não posso deixar você levá-la.") {
+        return "Dizer que a Song está morrendo impede Reed de levá-la neste caminho de final.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

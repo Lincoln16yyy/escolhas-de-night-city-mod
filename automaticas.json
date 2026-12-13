@@ -1607,5 +1607,83 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "sq024_02b_santo_domingo_race_end",
+    "grupo": 296,
+    "nivel": 1,
+    "id_opcao": "1936082886882103300",
+    "id_ancora": "1936083028280479744",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "sq024_03b_badlands_race_end",
+    "grupo": 133,
+    "nivel": 1,
+    "id_opcao": "1857651099735035908",
+    "id_ancora": "1857651246535675904",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/side_quests/sq012/scenes/sq012_07a_conclusions.scene.json",
+    "grupo": 75,
+    "nivel": 1,
+    "id_opcao": "1750436216094445568",
+    "id_ancora": "1750435921905963012",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_01/scenes/sts_ep1_01_odel.scene.json",
+    "grupo": 44,
+    "nivel": 1,
+    "id_opcao": "3276654866989096960",
+    "id_ancora": "3263720045216309252",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_06b_fingers_interrogation.scene.json",
+    "grupo": 1462,
+    "nivel": 1,
+    "id_opcao": "1653532736124313616",
+    "id_ancora": "1653540934176694272",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+    "grupo": 284,
+    "nivel": 1,
+    "id_opcao": "3072295559170076676",
+    "id_ancora": "3072297029676281856",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
