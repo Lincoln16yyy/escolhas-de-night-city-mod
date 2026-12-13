@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Move explicitly reviewed no-consequence groups out of the active queue.
 
-The default bulk mode only consumes rows whose result_familia is exactly
-``sem_consequencia``. Each record is protected by a hash of its choice and
-reachable branch; a changed graph returns it to review on the next classify/scan.
+The bulk mode only consumes explicit ``sem_consequencia`` family results or
+``sem consequência`` mission verdicts. Each record is protected by a hash of
+its choice and reachable branch; a changed graph returns it to review.
 """
 import argparse
 import csv
@@ -72,7 +72,9 @@ def update_review(rows, removed):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed-explicit", action="store_true",
-                        help="consume rows explicitly marked sem_consequencia")
+                        help="consume explicit no-consequence verdicts (scene groups only)")
+    parser.add_argument("--review-candidates", action="store_true",
+                        help="record the current scanner candidates after manual review")
     parser.add_argument("--dry-run", action="store_true",
                         help="hash and count eligible rows without changing files")
     parser.add_argument("--scene", help="single scene relative to wkit-raw")
@@ -81,15 +83,27 @@ def main():
     parser.add_argument("--work", type=Path, default=Path(os.environ.get(
         "EDNC_DATA_ROOT", ROOT.parent / "Documents/Codex/2026-11-29/eu-p/work")))
     args = parser.parse_args()
-    if not args.seed_explicit and not (args.scene and args.group and args.reason):
-        parser.error("use --seed-explicit or specify --scene, --group and --reason")
+    modes = sum((args.seed_explicit, args.review_candidates, bool(args.scene)))
+    if modes != 1 or (args.scene and not (args.group and args.reason)):
+        parser.error("use --seed-explicit, --review-candidates, or specify --scene, --group and --reason")
 
     pending_path = ROOT / "pendentes.csv"
     with pending_path.open(encoding="utf-8") as stream:
         original = [{key: value for key, value in row.items() if key is not None}
                     for row in csv.DictReader(stream)]
+    reviewed = {}
+    if args.review_candidates:
+        cache = ROOT / "tools/.cache/candidatos-auto.json"
+        reviewed = {(item["arquivo"], str(item["grupo"])): item
+                    for item in json.loads(cache.read_text(encoding="utf-8"))}
     targets = [row for row in original if (
-        row.get("resultado_familia") == "sem_consequencia" if args.seed_explicit else
+        row["tipo"] == "cena" and (
+            row.get("resultado_familia") == "sem_consequencia"
+            or "sem consequência" in row.get("veredito_missao", "").casefold()
+            or "sem_consequencia" in row.get("veredito_missao", "").casefold()
+        ) if args.seed_explicit else
+        (row["tipo"] == "cena" and (row["arquivo"], row["grupo"]) in reviewed)
+        if args.review_candidates else
         row["tipo"] == "cena" and row["arquivo"] == args.scene and row["grupo"] == str(args.group))]
     if not targets:
         raise SystemExit("nenhum grupo elegível encontrado na fila")
@@ -112,8 +126,15 @@ def main():
             continue
         item_key = key(row["tipo"], row["arquivo"], row["grupo"])
         old = existing.get(item_key)
-        reason = ("veredito explícito resultado_familia=sem_consequencia" if args.seed_explicit
-                  else args.reason.strip())
+        candidate = reviewed.get((row["arquivo"], row["grupo"]))
+        reason = (("veredito explícito resultado_familia=sem_consequencia"
+                   if row.get("resultado_familia") == "sem_consequencia"
+                   else "veredito explícito de missão: " + row.get("veredito_missao", "").strip())
+                  if args.seed_explicit
+                  else ("revisão manual do scanner: fala '" + candidate["opcao_en"]
+                        + "'; efeito exclusivo registrado: " + ", ".join(candidate.get("fatos", []))
+                        + "; a verificação do ramo até a próxima escolha não confirmou perda de rota, falha, combate ou recompensa única."
+                        if args.review_candidates else args.reason.strip()))
         if old and old.get("hash_do_grafo") == graph_hash:
             removed_keys.add(item_key)
             continue

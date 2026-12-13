@@ -43,8 +43,17 @@ SKIP = ("smile", "frown", "cheer", "sad", "emo", "annoy", "shout",
 FILA_BAIXA = ("3", "revisado_por_missao")
 SEM_VALOR = {"drunk", "visited", "romance", "lover", "sex", "kiss",
              "relationship"}
-TRIVIAL = re.compile(r"(?:^|_)(?:count|counter|visited|drunk|smile|frown|cheer|sad|emo|annoy|shout|angry|react|default_on|lookat)(?:_|$)", re.I)
+TRIVIAL = re.compile(r"(?:^|_)(?:count|counter|visited|drunk|smile|frown|cheer|sad|emo|annoy|shout|angry|react|default_on|lookat|scene_end|scene_finished)(?:_|$)", re.I)
 HIGH_IMPACT = re.compile(r"(?:^|_)(?:fail|failed|dead|killed|combat|hostile|bust|betray|escape|recruit|reward|item|route|ending)(?:_|$)", re.I)
+TRIVIAL_EXACT = {"radio_on", "disable_combat_events", "disable_tutorials"}
+GENERIC_READERS = {
+    "cyberpunk2077_metajournal.questphase.json", "base_quest_save_position_fixing.questphase.json",
+    "radio_content.questphase.json", "tutorials.questphase.json", "open_world_combat_events.questphase.json",
+    "ep1_main_quests.questphase.json", "ep1_minor_quests.questphase.json",
+    "ep1_quest_community.questphase.json", "ep1_persistent_content.questphase.json",
+    "ep1_open_world.questphase.json", "ep1_vendors.questphase.json",
+    "ep1_world_encounters.questphase.json",
+}
 
 
 def normalize(path):
@@ -52,14 +61,22 @@ def normalize(path):
 
 
 def quest_code(value):
-    match = re.search(r"(?:^|/)((?:mq|sq|q)\d+)(?=_|/|\.|$)", normalize(value), re.I)
+    value = normalize(value)
+    match = (re.search(r"(?:^|/)((?:mq|sq|q)\d+)(?=_|/|\.|$)", value, re.I)
+             or re.search(r"(?:^|/)(sts_[a-z0-9]+_[a-z0-9]+_\d+)(?=_|/|\.|$)", value, re.I)
+             or re.search(r"(?:^|/)(sa_ep1_\d+)(?=_|/|\.|$)", value, re.I))
     return match.group(1).lower() if match else None
 
 
-def score_candidate(scene, facts, readers, result):
+def meaningful_readers(scene, fact, readers):
     source_quest = quest_code(scene)
-    outside = {phase for fact in facts for phase in readers[fact]
-               if not source_quest or quest_code(phase) != source_quest}
+    return {phase for phase in readers[fact] if phase not in GENERIC_READERS
+            and not re.search(r"(?:debug|bugfix|test)", phase, re.I)
+            and (not source_quest or quest_code(phase) != source_quest)}
+
+
+def score_candidate(scene, facts, readers, result):
+    outside = {phase for fact in facts for phase in meaningful_readers(scene, fact, readers)}
     score = 3 if outside else 0
     if any(HIGH_IMPACT.search(fact) for fact in facts):
         score += 3
@@ -230,7 +247,6 @@ def main():
         if record:
             stale.add(discard_key)
         factsets = [set(r["facts"]) for r in res]
-        common = set.intersection(*factsets)
         opts = g["choice_group"]
         for i, facts in enumerate(factsets):
             if i >= len(opts) or not opts[i]["text_en"]:
@@ -243,21 +259,23 @@ def main():
                 # A mesma cena repete o menu em outro nó; a dica sairia duas vezes.
                 break
             baixa = row["prioridade"] in FILA_BAIXA
-            only = [n for (n, _v) in sorted(facts - common)
+            competing = set.union(*(factsets[j] for j in range(len(factsets)) if j != i))
+            only = [n for (n, _v) in sorted(facts - competing)
                     if not any(s in n.lower() for s in SKIP)
                     and not (baixa and descarte_baixa(n))
                     and not TRIVIAL.search(n)
-                    and n in readers and readers[n]
-                    and (not quest_code(scene) or any(
-                        quest_code(phase) != quest_code(scene) for phase in readers[n]))]
+                    and n not in TRIVIAL_EXACT
+                    and meaningful_readers(scene, n, readers)]
             if not only:
                 continue
-            only.sort(key=lambda fact: (-len(readers[fact]), fact))
+            only.sort(key=lambda fact: (-len(meaningful_readers(scene, fact, readers)), fact))
             guards = [o for j, o in enumerate(opts) if j != i and o["text_en"]]
             guards = [o for o in guards if one_scene(cap, o["text_en"][0])]
             if not guards:
                 continue
             score, other_readers = score_candidate(scene, only, readers, res[i])
+            tier = "revisao_prioritaria" if score >= 7 else (
+                "revisao_manual" if score >= 5 else "adiar")
             found.append({
                 "arquivo": scene, "grupo": key[1], "prioridade": row["prioridade"],
                 "familia": row["familia_id"],
@@ -267,9 +285,10 @@ def main():
                 "guarda_pt": guards[0]["text_ptbr"][0] if guards[0]["text_ptbr"] else "",
                 "string_opcao": opts[i]["string_id"],
                 "string_guarda": guards[0]["string_id"],
-                "fatos": only[:6], "numero_leitores": len(readers[only[0]]),
-                "leitor": sorted(readers[only[0]])[0],
+                "fatos": only[:6], "numero_leitores": len(meaningful_readers(scene, only[0], readers)),
+                "leitor": sorted(meaningful_readers(scene, only[0], readers))[0],
                 "pontuacao": score, "leitores_externos": other_readers,
+                "faixa": tier,
                 "hash_do_grafo": graph_hash,
                 "resumo_consequencias": {
                     "fatos_exclusivos_lidos_fora_da_missao": only[:6],
@@ -298,6 +317,7 @@ def main():
               ensure_ascii=False, indent=1)
     print("candidatos:", len(found))
     print("por prioridade:", dict(collections.Counter(x["prioridade"] for x in found)))
+    print("por faixa:", dict(collections.Counter(x["faixa"] for x in found)))
     for x in found:
         print("%2d %-40s %-5s p%-18s %-45s -> %s" % (x["numero_leitores"],
               os.path.basename(x["arquivo"])[:40], x["grupo"], x["prioridade"],

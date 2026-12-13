@@ -11,7 +11,7 @@ Expandir a cobertura de *Escolhas de Night City* com dicas PT-BR e EN-US que avi
 - Um descarte exige motivo específico e evidência. Registre-o com `tools/discard_pending.py`; o registro inclui hash do menu e dos nós alcançáveis até a próxima escolha.
 - O scanner e `tools/classify_all.py` só respeitam o descarte se o hash atual corresponder. Se mudar, o grupo volta à fila para revisão.
 - `fora_do_escopo`, `estacionada` e “evidência incompleta” não significam “sem consequência”; nunca os migre automaticamente para `descartados.json`.
-- A migração em lote `--seed-explicit` só aceita `resultado_familia=sem_consequencia`, status explícito já registrado. Revise a amostra e preserve a evidência histórica no backlog.
+- A migração em lote `--seed-explicit` só aceita decisões explícitas `sem_consequencia`/`sem consequência` já registradas. Grupos sem arquivo ou hash ficam na fila; preserve a evidência histórica no backlog.
 
 ## Triagem e faixas
 

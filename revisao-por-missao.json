@@ -1,167 +1,56 @@
 {
-  "marcados": 1292,
+  "marcados": 298,
   "por_veredito": {
     "coberta": 11,
     "decisão do jogador": 18,
     "descartado": 4,
     "já coberta": 12,
-    "outro veredito": 49,
-    "revisado_por_missao": 194,
-    "sem consequência": 1001,
+    "outro veredito": 48,
+    "revisado_por_missao": 189,
+    "sem consequência": 13,
     "sem escolha de diálogo": 3
   },
   "por_evidencia": {
-    "código": 4,
-    "família": 569,
+    "família": 64,
     "grafo de SMS": 18,
-    "grafo de cena": 283,
-    "outro": 414,
+    "grafo de cena": 32,
+    "outro": 180,
     "referências do grafo": 4
   },
   "prioridade_original": {
-    " família 4e286f83b744)": 3,
-    " família ef06f963aa23)": 1,
-    "1": 428,
-    "2": 206,
-    "3": 1103
+    "1": 195,
+    "2": 80,
+    "3": 460
   },
   "por_prioridade": {
-    "1": 95,
+    "1": 83,
     "2": 53,
     "3": 301,
-    "revisado_por_missao": 1292
+    "revisado_por_missao": 298
   },
   "missoes": [
-    {
-      "missao": "Cena sem código de missão",
-      "grupos": 190
-    },
-    {
-      "missao": "Automatic Love",
-      "grupos": 78
-    },
     {
       "missao": "I Really Want to Stay at Your House",
       "grupos": 72
     },
     {
-      "missao": "Who Wants to Live Forever",
-      "grupos": 34
-    },
-    {
-      "missao": "Lucretia My Reflection",
-      "grupos": 32
+      "missao": "Following the River",
+      "grupos": 20
     },
     {
       "missao": "Play It Safe / Search and Destroy",
-      "grupos": 32
+      "grupos": 15
     },
     {
-      "missao": "Following the River",
-      "grupos": 27
-    },
-    {
-      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
-      "grupos": 26
-    },
-    {
-      "missao": "Tapeworm",
-      "grupos": 25
-    },
-    {
-      "missao": "Practice Makes Perfect / The Corpo-Rat / The Nomad / The Streetkid",
-      "grupos": 22
-    },
-    {
-      "missao": "Ghost Town",
-      "grupos": 21
-    },
-    {
-      "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
-      "grupos": 20
-    },
-    {
-      "missao": "I Fought the Law",
-      "grupos": 20
-    },
-    {
-      "missao": "I Walk the Line / M'ap Tann Pèlen / Transmission",
-      "grupos": 19
-    },
-    {
-      "missao": "Belly of the Beast / Forward to Death / We Gotta Live Together",
-      "grupos": 18
-    },
-    {
-      "missao": "The Damned / You Know My Name",
-      "grupos": 18
-    },
-    {
-      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
-      "grupos": 17
-    },
-    {
-      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
-      "grupos": 17
-    },
-    {
-      "missao": "I Walk the Line / Transmission",
-      "grupos": 17
-    },
-    {
-      "missao": "Pyramid Song",
-      "grupos": 17
-    },
-    {
-      "missao": "Birds with Broken Wings / Firestarter e missões associadas",
-      "grupos": 14
-    },
-    {
-      "missao": "Dream On",
-      "grupos": 14
-    },
-    {
-      "missao": "The Hunt",
-      "grupos": 14
-    },
-    {
-      "missao": "The Pickup",
-      "grupos": 14
-    },
-    {
-      "missao": "The Information",
+      "missao": "Automatic Love",
       "grupos": 13
     },
     {
-      "missao": "Never Fade Away (quest)",
-      "grupos": 12
-    },
-    {
-      "missao": "Queen of the Highway / With a Little Help from My Friends",
-      "grupos": 12
-    },
-    {
-      "missao": "I Don't Wanna Hear It / Off the Leash (quest) / Rebel! Rebel!",
+      "missao": "Tapeworm",
       "grupos": 11
     },
     {
-      "missao": "Life During Wartime / Lightning Breaks",
-      "grupos": 11
-    },
-    {
-      "missao": "Love Like Fire / Playing for Time",
-      "grupos": 11
-    },
-    {
-      "missao": "Black Steel In The Hour of Chaos / Four Score and Seven / Leave in Silence / Somewhat Damaged / This Corrosion",
-      "grupos": 10
-    },
-    {
-      "missao": "New Dawn Fades",
-      "grupos": 10
-    },
-    {
-      "missao": "Riders on the Storm",
+      "missao": "Cena sem código de missão",
       "grupos": 10
     },
     {
@@ -169,84 +58,12 @@
       "grupos": 10
     },
     {
-      "missao": "The Beast in Me: Badlands / The Beast in Me: City Center / The Beast in Me: Santo Domingo / The Beast in Me: The Big Race",
-      "grupos": 10
-    },
-    {
-      "missao": "The Heist",
-      "grupos": 10
-    },
-    {
-      "missao": "Heaviest of Hearts",
-      "grupos": 9
-    },
-    {
-      "missao": "Sinnerman / There Is A Light That Never Goes Out / They Won't Go When I Go",
-      "grupos": 9
-    },
-    {
-      "missao": "Where is My Mind?",
-      "grupos": 9
-    },
-    {
-      "missao": "A Cool Metal Fire / Blistering Love / Chippin' In (quest)",
-      "grupos": 8
-    },
-    {
       "missao": "Desperate Measures",
       "grupos": 8
     },
     {
-      "missao": "Epistrophy e missões da Delamain",
+      "missao": "Heaviest of Hearts",
       "grupos": 8
-    },
-    {
-      "missao": "Machine Gun",
-      "grupos": 8
-    },
-    {
-      "missao": "Missões de Judy entre Both Sides, Now e Pisces",
-      "grupos": 8
-    },
-    {
-      "missao": "Path of Glory",
-      "grupos": 8
-    },
-    {
-      "missao": "Boat Drinks",
-      "grupos": 7
-    },
-    {
-      "missao": "Cadeia de Brendan",
-      "grupos": 7
-    },
-    {
-      "missao": "Changes",
-      "grupos": 7
-    },
-    {
-      "missao": "Dogtown Saints",
-      "grupos": 7
-    },
-    {
-      "missao": "Heroes",
-      "grupos": 7
-    },
-    {
-      "missao": "Prólogo e treinamento",
-      "grupos": 7
-    },
-    {
-      "missao": "Rota dos Aldecaldos",
-      "grupos": 7
-    },
-    {
-      "missao": "Beat on the Brat",
-      "grupos": 6
-    },
-    {
-      "missao": "Chippin’ In / Blistering Love",
-      "grupos": 6
     },
     {
       "missao": "Clampdown",
@@ -257,51 +74,11 @@
       "grupos": 6
     },
     {
-      "missao": "Rota de Rogue",
-      "grupos": 6
-    },
-    {
-      "missao": "Sacrum Profanum",
-      "grupos": 6
-    },
-    {
-      "missao": "The Beast in Me",
-      "grupos": 6
-    },
-    {
-      "missao": "The Rescue / The Ride / The Ripperdoc",
-      "grupos": 6
-    },
-    {
-      "missao": "Concrete Cage Trap",
+      "missao": "Both Sides, Now / Ex-Factor / Pisces / Talkin' 'bout a Revolution",
       "grupos": 5
     },
     {
-      "missao": "Dazed and Confused / Get It Together",
-      "grupos": 5
-    },
-    {
-      "missao": "From Her to Eternity / The Killing Moon / Through Pain to Heaven / Unfinished Sympathy",
-      "grupos": 5
-    },
-    {
-      "missao": "Killing In The Name",
-      "grupos": 5
-    },
-    {
-      "missao": "Love Rollercoaster",
-      "grupos": 5
-    },
-    {
-      "missao": "Rota de Songbird em Phantom Liberty",
-      "grupos": 5
-    },
-    {
-      "missao": "Shot by Both Sides",
-      "grupos": 5
-    },
-    {
-      "missao": "Sinnerman",
+      "missao": "Changes",
       "grupos": 5
     },
     {
@@ -309,44 +86,24 @@
       "grupos": 5
     },
     {
-      "missao": "Gig: Talent Academy / Talent Academy",
+      "missao": "A Like Supreme (quest) / Holdin' On / Second Conflict (quest)",
       "grupos": 4
     },
     {
-      "missao": "Happy Together",
+      "missao": "Machine Gun",
       "grupos": 4
     },
     {
-      "missao": "Last Caress / Totalimmortal",
+      "missao": "Pyramid Song",
       "grupos": 4
     },
     {
-      "missao": "No Easy Way Out",
+      "missao": "The Heist",
       "grupos": 4
     },
     {
-      "missao": "Phantom Liberty (quest)",
+      "missao": "The Pickup",
       "grupos": 4
-    },
-    {
-      "missao": "Run This Town",
-      "grupos": 4
-    },
-    {
-      "missao": "Spellbound",
-      "grupos": 4
-    },
-    {
-      "missao": "mq009",
-      "grupos": 4
-    },
-    {
-      "missao": "q201",
-      "grupos": 4
-    },
-    {
-      "missao": "All Along the Watchtower",
-      "grupos": 3
     },
     {
       "missao": "Balls to the Wall",
@@ -357,51 +114,39 @@
       "grupos": 3
     },
     {
+      "missao": "Boat Drinks",
+      "grupos": 3
+    },
+    {
       "missao": "Breaking News / Gig: Breaking News",
       "grupos": 3
     },
     {
-      "missao": "Fixer, Merc, Soldier, Spy",
+      "missao": "I Fought the Law",
       "grupos": 3
     },
     {
-      "missao": "Gig: Prototype in the Scraper / Prototype in the Scraper",
+      "missao": "Killing In The Name",
       "grupos": 3
     },
     {
-      "missao": "Gig: Roads to Redemption / Roads to Redemption",
+      "missao": "Lucretia My Reflection",
       "grupos": 3
     },
     {
-      "missao": "Hippocratic Oath",
+      "missao": "Sinnerman",
       "grupos": 3
     },
     {
-      "missao": "I'll Fly Away",
+      "missao": "Who Wants to Live Forever",
       "grupos": 3
     },
     {
-      "missao": "KOLD MIRAGE",
-      "grupos": 3
+      "missao": "Beat on the Brat",
+      "grupos": 2
     },
     {
-      "missao": "Monster Hunt",
-      "grupos": 3
-    },
-    {
-      "missao": "On a Tight Leash",
-      "grupos": 3
-    },
-    {
-      "missao": "Violence",
-      "grupos": 3
-    },
-    {
-      "missao": "q103",
-      "grupos": 3
-    },
-    {
-      "missao": "A Day In The Life",
+      "missao": "Birds with Broken Wings / Dirty Second Hands / Firestarter / I've Seen That Face Before / Moving Heat / Voodoo Treasure",
       "grupos": 2
     },
     {
@@ -413,43 +158,15 @@
       "grupos": 2
     },
     {
-      "missao": "Don't Lose Your Mind / Epistrophy / Epistrophy: Badlands / Epistrophy: Coastview / Epistrophy: North Oak / Epistrophy: Northside / Epistrophy: Rancho Coronado / Epistrophy: The Glen / Epistrophy: Wellsprings / Human Nature / Tune Up",
-      "grupos": 2
-    },
-    {
       "missao": "Eye for an Eye / Gig: Eye for an Eye",
       "grupos": 2
     },
     {
-      "missao": "Fool on the Hill e missões associadas",
+      "missao": "Ghost Town",
       "grupos": 2
     },
     {
-      "missao": "Fortunate Son",
-      "grupos": 2
-    },
-    {
-      "missao": "Full Disclosure",
-      "grupos": 2
-    },
-    {
-      "missao": "Gig: MIA / MIA",
-      "grupos": 2
-    },
-    {
-      "missao": "Gig: Occupational Hazard / Occupational Hazard",
-      "grupos": 2
-    },
-    {
-      "missao": "Gig: Serious Side Effects",
-      "grupos": 2
-    },
-    {
-      "missao": "Gig: Spy in the Jungle / Spy in the Jungle / The Show Must Go On",
-      "grupos": 2
-    },
-    {
-      "missao": "Gig: The Man Who Killed Jason Foreman / The Man Who Killed Jason Foreman",
+      "missao": "Gig: Talent Academy / Talent Academy",
       "grupos": 2
     },
     {
@@ -457,23 +174,19 @@
       "grupos": 2
     },
     {
-      "missao": "Lightning Breaks / Life During Wartime",
+      "missao": "Happy Together",
       "grupos": 2
     },
     {
-      "missao": "Raymond Chandler Evening",
+      "missao": "Riders on the Storm",
       "grupos": 2
     },
     {
-      "missao": "Rebel! Rebel! / I Don’t Wanna Hear It / Off the Leash",
+      "missao": "Shot by Both Sides",
       "grupos": 2
     },
     {
-      "missao": "Send in the Clowns",
-      "grupos": 2
-    },
-    {
-      "missao": "Shoot To Thrill",
+      "missao": "Spellbound",
       "grupos": 2
     },
     {
@@ -485,31 +198,15 @@
       "grupos": 2
     },
     {
-      "missao": "The Highwayman",
-      "grupos": 2
-    },
-    {
-      "missao": "The Man Who Killed Jason Foreman",
-      "grupos": 2
-    },
-    {
-      "missao": "Woman of La Mancha",
-      "grupos": 2
-    },
-    {
-      "missao": "q004",
-      "grupos": 2
-    },
-    {
-      "missao": "sts_wat_nid_01",
-      "grupos": 2
-    },
-    {
       "missao": "Backs Against the Wall",
       "grupos": 1
     },
     {
-      "missao": "Burning Desire",
+      "missao": "Cadeia de Brendan",
+      "grupos": 1
+    },
+    {
+      "missao": "Concrete Cage Trap",
       "grupos": 1
     },
     {
@@ -517,63 +214,35 @@
       "grupos": 1
     },
     {
-      "missao": "Dirty Biz",
-      "grupos": 1
-    },
-    {
-      "missao": "Dog Eat Dog / Hole in the Sky / Spider and the Fly",
-      "grupos": 1
-    },
-    {
-      "missao": "Double Life",
-      "grupos": 1
-    },
-    {
-      "missao": "Every Breath You Take",
-      "grupos": 1
-    },
-    {
       "missao": "Eye for an Eye",
       "grupos": 1
     },
     {
-      "missao": "Fifth Column / Gig: Fifth Column",
+      "missao": "Fixer, Merc, Soldier, Spy",
       "grupos": 1
     },
     {
-      "missao": "Gig: Bloodsport",
+      "missao": "For Whom the Bell Tolls / Knockin' on Heaven's Door",
       "grupos": 1
     },
     {
-      "missao": "Gig: Nasty Hangover / Nasty Hangover",
+      "missao": "Fortunate Son",
       "grupos": 1
     },
     {
-      "missao": "Gig: No Fixers / No Fixers",
+      "missao": "Full Disclosure",
       "grupos": 1
     },
     {
-      "missao": "Gig: Olive Branch",
+      "missao": "Gig: Occupational Hazard / Occupational Hazard",
       "grupos": 1
     },
     {
-      "missao": "Gig: Serial Suicide / Serial Suicide",
+      "missao": "Heroes",
       "grupos": 1
     },
     {
-      "missao": "Gig: Tyger and Vulture / Tyger and Vulture",
-      "grupos": 1
-    },
-    {
-      "missao": "Gig: Wakako's Favorite / Wakako's Favorite",
-      "grupos": 1
-    },
-    {
-      "missao": "Goodbye, Night City",
-      "grupos": 1
-    },
-    {
-      "missao": "Imagine / Meetings Along The Edge / Poem Of The Atoms / Stairway To Heaven",
+      "missao": "Hippocratic Oath",
       "grupos": 1
     },
     {
@@ -581,7 +250,15 @@
       "grupos": 1
     },
     {
-      "missao": "Life's Work",
+      "missao": "KOLD MIRAGE",
+      "grupos": 1
+    },
+    {
+      "missao": "Love Rollercoaster",
+      "grupos": 1
+    },
+    {
+      "missao": "No Easy Way Out",
       "grupos": 1
     },
     {
@@ -589,23 +266,35 @@
       "grupos": 1
     },
     {
-      "missao": "Rota de Reed em Phantom Liberty",
+      "missao": "Raymond Chandler Evening",
+      "grupos": 1
+    },
+    {
+      "missao": "Rota de Songbird em Phantom Liberty",
+      "grupos": 1
+    },
+    {
+      "missao": "Rota dos Aldecaldos",
+      "grupos": 1
+    },
+    {
+      "missao": "Run This Town",
+      "grupos": 1
+    },
+    {
+      "missao": "Send in the Clowns",
+      "grupos": 1
+    },
+    {
+      "missao": "The Hunt",
+      "grupos": 1
+    },
+    {
+      "missao": "The Information",
       "grupos": 1
     },
     {
       "missao": "The Lord Giveth and Taketh Away",
-      "grupos": 1
-    },
-    {
-      "missao": "Upgrade U",
-      "grupos": 1
-    },
-    {
-      "missao": "Waiting for Dodger",
-      "grupos": 1
-    },
-    {
-      "missao": "Wakako's Favorite",
       "grupos": 1
     },
     {
@@ -617,39 +306,11 @@
       "grupos": 1
     },
     {
-      "missao": "With a Little Help from My Friends / Queen of the Highway",
+      "missao": "Where is My Mind?",
       "grupos": 1
     },
     {
-      "missao": "mq000",
-      "grupos": 1
-    },
-    {
-      "missao": "mq037",
-      "grupos": 1
-    },
-    {
-      "missao": "q005",
-      "grupos": 1
-    },
-    {
-      "missao": "q202",
-      "grupos": 1
-    },
-    {
-      "missao": "sts_std_rcr_104",
-      "grupos": 1
-    },
-    {
-      "missao": "sts_wat_kab_08",
-      "grupos": 1
-    },
-    {
-      "missao": "sts_wat_kab_103",
-      "grupos": 1
-    },
-    {
-      "missao": "sts_wbr_jpn_09",
+      "missao": "Woman of La Mancha",
       "grupos": 1
     }
   ],
@@ -811,5 +472,5 @@
       "prioridade": "1"
     }
   ],
-  "grupos_totais": 1741
+  "grupos_totais": 735
 }
