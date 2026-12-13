@@ -466,6 +466,18 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "[Kiss] OK.":
+      if HasChoice(choices, "Nope, nuh-uh.") {
+        return "  ·  Kissing it changes this gig's later messages.";
+      }
+      break;
+    case "[Beijar.] Tá bom.":
+      if HasChoice(choices, "Não. Não mesmo.") {
+        return "  ·  Beijar muda as mensagens seguintes da missão.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

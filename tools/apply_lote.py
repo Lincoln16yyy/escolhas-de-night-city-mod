@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""Aplica um lote de dica a partir de um candidato da varredura.
+
+Uso:
+  python3 tools/apply_lote.py --candidato 3 --en "  ·  texto" --pt "  ·  texto"
+  python3 tools/apply_lote.py --scene <arquivo> --grupo N --opcao <id> \
+      --guarda <id> --op-en "fala" --op-pt "fala" --gd-en "fala" --gd-pt "fala" \
+      --en "  ·  texto" --pt "  ·  texto"
+
+Faz: bloco no DialogueHints.reds, entrada em automaticas.json, saída de
+pendentes.csv, família para dica_nova, contadores, render e auditoria.
+"""
+import argparse
+import csv
+import json
+import os
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REDS = os.path.join(ROOT, "r6", "scripts", "EscolhasDeNightCity", "DialogueHints.reds")
+ANCHOR = "    // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups."
+MARK = "    // {}\n"
+
+
+def read_candidate(i):
+    path = os.path.join(ROOT, "tools", ".cache", "candidatos-auto.json")
+    data = json.load(open(path))
+    return data[i]
+
+
+def apply(args):
+    if args.candidato is not None:
+        c = read_candidate(args.candidato)
+        scene, grupo = c["arquivo"], c["grupo"]
+        opcao, guarda = c["string_opcao"], c["string_guarda"]
+        op_en, op_pt = c["opcao_en"], c["opcao_pt"]
+        gd_en, gd_pt = c["guarda_en"], c["guarda_pt"]
+        familia, nota = c["familia"], "fato lido: " + ", ".join(c["fatos"])
+    else:
+        scene, grupo = args.scene, args.grupo
+        opcao, guarda = args.opcao, args.guarda
+        op_en, op_pt = args.op_en, args.op_pt
+        gd_en, gd_pt = args.gd_en, args.gd_pt
+        familia, nota = "", "fato lido (manual)"
+
+    reds = open(REDS, encoding="utf-8").read()
+    if '"%s"' % op_en in reds:
+        sys.exit("fala já tem regra no reds: " + op_en)
+    block = ("    // %s\n" % nota + "    case %s:\n" % json.dumps(op_en, ensure_ascii=False)
+             + "      if HasChoice(choices, %s) {\n" % json.dumps(gd_en, ensure_ascii=False)
+             + "        return %s;\n" % json.dumps(args.en, ensure_ascii=False)
+             + "      }\n      break;\n"
+             + "    case %s:\n" % json.dumps(op_pt, ensure_ascii=False)
+             + "      if HasChoice(choices, %s) {\n" % json.dumps(gd_pt, ensure_ascii=False)
+             + "        return %s;\n" % json.dumps(args.pt, ensure_ascii=False)
+             + "      }\n      break;\n\n")
+    assert reds.count(ANCHOR) == 1
+    open(REDS, "w", encoding="utf-8").write(reds.replace(ANCHOR, block + ANCHOR))
+
+    autos = json.load(open(os.path.join(ROOT, "automaticas.json")))
+    autos.append({"tipo": "cena", "arquivo": scene, "grupo": grupo, "nivel": 1,
+                  "id_opcao": opcao, "id_ancora": guarda,
+                  "idiomas": ["pt-BR", "en-US"], "testado_em_jogo": False})
+    json.dump(autos, open(os.path.join(ROOT, "automaticas.json"), "w"),
+              ensure_ascii=False, indent=2)
+    open(os.path.join(ROOT, "automaticas.json"), "a").write("\n")
+
+    pend = os.path.join(ROOT, "pendentes.csv")
+    with open(pend, encoding="utf-8") as fh:
+        rows = list(csv.reader(fh))
+    keep = [r for r in rows if not (len(r) > 2 and r[1] == scene and r[2] == str(grupo))]
+    if len(keep) != len(rows) - 1:
+        sys.exit("linha não encontrada em pendentes.csv")
+    with open(pend, "w", encoding="utf-8", newline="") as fh:
+        csv.writer(fh, lineterminator="\n").writerows(keep)
+
+    if familia:
+        fpath = os.path.join(ROOT, "familias.csv")
+        lines = open(fpath, encoding="utf-8").read().splitlines(True)
+        idx = [i for i, l in enumerate(lines) if l.startswith(familia + ",")]
+        if len(idx) != 1:
+            sys.exit("família não encontrada ou repetida: " + familia)
+        lines[idx[0]] = lines[idx[0]].rstrip("\n").rsplit(",", 1)[0] + ",dica_nova\n"
+        open(fpath, "w", encoding="utf-8").writelines(lines)
+
+    estado = json.load(open(os.path.join(ROOT, "estado.json")))
+    estado["automaticas"] = len(autos)
+    estado["pendentes"] = len(keep) - 1
+    estado["por_prioridade"] = dict(sorted(
+        {k: sum(1 for r in keep[1:] if len(r) > 3 and r[3] == k)
+         for k in {r[3] for r in keep[1:] if len(r) > 3}}.items()))
+    json.dump(estado, open(os.path.join(ROOT, "estado.json"), "w"),
+              ensure_ascii=False, indent=2)
+    open(os.path.join(ROOT, "estado.json"), "a").write("\n")
+
+    rev = json.load(open(os.path.join(ROOT, "revisao-por-missao.json")))
+    rev["grupos_totais"] = estado["pendentes"]
+    rev["por_prioridade"] = estado["por_prioridade"]
+    json.dump(rev, open(os.path.join(ROOT, "revisao-por-missao.json"), "w"),
+              ensure_ascii=False, indent=2)
+    open(os.path.join(ROOT, "revisao-por-missao.json"), "a").write("\n")
+
+    docs = ["RELATORIO.md", "COBERTURA.md", "FILA-DE-COBERTURA.md", "INVENTARIO.md",
+            "ISSUE-ACOMPANHAMENTO.md", "README.md"]
+    subprocess.run([sys.executable, "tools/render_status.py", "estado.json"] + docs,
+                   cwd=ROOT, check=True)
+    subprocess.run([sys.executable, "tools/render_status.py", "estado.json"] + docs
+                   + ["--check"], cwd=ROOT, check=True)
+    print("lote aplicado: %s #%s | auto=%d pend=%d %s" % (
+        os.path.basename(scene), grupo, estado["automaticas"], estado["pendentes"],
+        estado["por_prioridade"]))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--candidato", type=int)
+    ap.add_argument("--scene")
+    ap.add_argument("--grupo", type=int)
+    ap.add_argument("--opcao")
+    ap.add_argument("--guarda")
+    ap.add_argument("--op-en")
+    ap.add_argument("--op-pt")
+    ap.add_argument("--gd-en")
+    ap.add_argument("--gd-pt")
+    ap.add_argument("--en", required=True)
+    ap.add_argument("--pt", required=True)
+    args = ap.parse_args()
+    if args.candidato is None:
+        missing = [k for k in ("scene", "grupo", "opcao", "guarda", "op_en", "op_pt",
+                               "gd_en", "gd_pt") if getattr(args, k) in (None, "")]
+        if missing:
+            sys.exit("faltam: " + ", ".join(missing))
+    apply(args)
+
+
+if __name__ == "__main__":
+    main()

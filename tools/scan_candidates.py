@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+"""Lista menus pendentes que mudam fato lido por outra questphase.
+
+Checagens: fato exclusivo de um ramo, lido em algum *.questphase.json
+(tools/.cache/fact-readers.tsv) e fala do menu exclusiva.
+Saida: tools/.cache/candidatos-auto.json
+"""
+import collections
+import csv
+import glob
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import analyze_choice as A
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+WORK = os.path.dirname(ROOT)
+CACHE = os.path.join(ROOT, "tools", ".cache")
+SKIP = ("smile", "frown", "cheer", "sad", "emo", "annoy", "shout",
+        "angry", "react", "default_on", "lookat")
+
+
+def fact_readers():
+    out = collections.defaultdict(set)
+    for line in open(os.path.join(CACHE, "fact-readers.tsv"), encoding="utf-8"):
+        path, _s, fact = line.rstrip("\n").rpartition(":")
+        if fact:
+            out[fact].add(os.path.basename(path))
+    return out
+
+
+def main():
+    idx = json.load(open(os.path.join(WORK, "cyberpunk_choice_groups.json")))
+    groups = idx if isinstance(idx, list) else idx.get("groups")
+    by_key, counts = {}, collections.Counter()
+    for g in groups:
+        base = os.path.basename(g.get("scene_file", "")).replace(".scene.json", "")
+        by_key[(base, g["node_id"])] = g
+        for c in g["choice_group"]:
+            for t in c["text_en"]:
+                counts[t] += 1
+    readers = fact_readers()
+    scenepath, found = {}, []
+    rows = list(csv.DictReader(open(os.path.join(ROOT, "pendentes.csv"), encoding="utf-8")))
+    for row in rows:
+        scene = row["arquivo"]
+        base = os.path.basename(scene).replace(".scene.json", "")
+        if "vendors" in scene or base.endswith("_default"):
+            continue
+        if not row["grupo"].isdigit():
+            continue
+        key = (base, int(row["grupo"]))
+        g = by_key.get(key)
+        if not g or len(g["choice_group"]) < 2:
+            continue
+        if base not in scenepath:
+            c = glob.glob(os.path.join(WORK, "wkit-raw/**/" + base + ".scene.json"), recursive=True)
+            scenepath[base] = c[0] if c else ""
+        if not scenepath[base]:
+            continue
+        try:
+            res = A.analyze(scenepath[base], key[1])
+        except Exception:
+            continue
+        if not res or len(res) < 2:
+            continue
+        factsets = [set(r["facts"]) for r in res]
+        common = set.intersection(*factsets)
+        opts = g["choice_group"]
+        for i, facts in enumerate(factsets):
+            if i >= len(opts) or not opts[i]["text_en"]:
+                continue
+            cap = opts[i]["text_en"][0]
+            if counts.get(cap, 99) != 1:
+                continue
+            only = [n for (n, _v) in sorted(facts - common)
+                    if not any(s in n.lower() for s in SKIP) and n in readers]
+            if not only:
+                continue
+            guards = [o for j, o in enumerate(opts)
+                      if j != i and o["text_en"] and counts.get(o["text_en"][0], 99) == 1]
+            if not guards:
+                continue
+            found.append({
+                "arquivo": scene, "grupo": key[1], "prioridade": row["prioridade"],
+                "familia": row["familia_id"],
+                "opcao_en": cap,
+                "opcao_pt": opts[i]["text_ptbr"][0] if opts[i]["text_ptbr"] else "",
+                "guarda_en": guards[0]["text_en"][0],
+                "guarda_pt": guards[0]["text_ptbr"][0] if guards[0]["text_ptbr"] else "",
+                "string_opcao": opts[i]["string_id"],
+                "string_guarda": guards[0]["string_id"],
+                "fatos": only[:6], "leitor": sorted(readers[only[0]])[0],
+            })
+            break
+    json.dump(found, open(os.path.join(CACHE, "candidatos-auto.json"), "w"),
+              ensure_ascii=False, indent=1)
+    print("candidatos:", len(found))
+    print("por prioridade:", dict(collections.Counter(x["prioridade"] for x in found)))
+    for x in found:
+        print("%-40s %-5s p%-8s %-45s -> %s" % (os.path.basename(x["arquivo"])[:40], x["grupo"],
+              x["prioridade"], x["opcao_en"][:45], x["leitor"]))
+
+
+if __name__ == "__main__":
+    main()

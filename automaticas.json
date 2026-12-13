@@ -1204,5 +1204,18 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/minor_quests/mq303/scenes/mq303_01_hook.scene.json",
+    "grupo": 918,
+    "nivel": 1,
+    "id_opcao": "3336059264165498884",
+    "id_ancora": "3564331265845551104",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
