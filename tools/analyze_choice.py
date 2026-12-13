@@ -34,6 +34,9 @@ def collect(start, by):
         seen.add(nid); nodes+=1
         n=by.get(nid)
         if not n: continue
+        # Do not attribute actions beyond a later player decision to the
+        # current reply. Those outcomes belong to the next menu's choices.
+        if n.get("$type") == "scnChoiceNode": continue
         walk_sets(n,facts,items,rewards,journal,seen)
         # reward node types
         qt=n.get("questNode",{}).get("Data",{}) if isinstance(n.get("questNode"),dict) else {}

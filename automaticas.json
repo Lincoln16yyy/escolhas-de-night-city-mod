@@ -1607,5 +1607,31 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_10_finale.scene.json",
+    "grupo": 284,
+    "nivel": 1,
+    "id_opcao": "3277137562274459648",
+    "id_ancora": "3072295559170076676",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q105/scenes/q105_03b_dollhouse_tom.scene.json",
+    "grupo": 653,
+    "nivel": 1,
+    "id_opcao": "1937299944786427904",
+    "id_ancora": "1557633851842347016",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

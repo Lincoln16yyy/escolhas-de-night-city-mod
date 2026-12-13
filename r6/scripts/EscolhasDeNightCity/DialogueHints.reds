@@ -820,6 +820,30 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "[Holster weapon] Take her, all yours.":
+      if HasChoice(choices, "Song's dyin'.") {
+        return "  ·  Hands Songbird to the FIA; you can still negotiate for the cure.";
+      }
+      break;
+    case "[Guardar a arma.] Pode levar. É toda sua.":
+      if HasChoice(choices, "A Song está morrendo.") {
+        return "  ·  Entrega Songbird à FIA; ainda dá para negociar a cura.";
+      }
+      break;
+
+    // fato lido (manual)
+    case "I wanna talk to Evelyn.":
+      if HasChoice(choices, "I'm not a customer.") {
+        return "  ·  Records that you are looking for Evelyn and advances the investigation.";
+      }
+      break;
+    case "Quero falar com a Evelyn.":
+      if HasChoice(choices, "Não sou cliente.") {
+        return "  ·  Registra que você está procurando a Evelyn e faz a investigação avançar.";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

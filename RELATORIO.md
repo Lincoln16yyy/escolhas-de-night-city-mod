@@ -7,11 +7,11 @@
 | sms | 530 | 3 | 179 | 81 | 793 |
 | Total | 2089 | 47 | 7883 | 2373 | 12392 |
 
-Grupos com nova dica automática: **114**.
+Grupos com nova dica automática: **116**.
 Grupos com regra existente identificada: **310**.
-Grupos em `pendentes.csv`: **1949**.
+Grupos em `pendentes.csv`: **1947**.
 Grupos com veredito de missão (sem prioridade): **1490**.
-Conferência: **2373 = 114 + 310 + 1949** (fecha).
+Conferência: **2373 = 116 + 310 + 1947** (fecha).
 <!-- estado:fim -->
 
 ## O que mudou
@@ -121,7 +121,7 @@ muda depois de descontado o roteamento de mensagens.
 ### Pendências por prioridade
 
 - Grupos marcados por veredito de missão: **1490** (`revisado_por_missao`).
-- Prioridade 1: **106**; 2: **54**; 3: **304**; revisado_por_missao: **1487**.
+- Prioridade 1: **106**; 2: **54**; 3: **302**; revisado_por_missao: **1485**.
 
 | Veredito | Grupos |
 | --- | ---: |
@@ -341,7 +341,7 @@ incompleta. A coluna `prioridade` registra essa ordem e `motivo` registra
 a evidência correspondente.
 
 <!-- pendentes:inicio -->
-Primeiros **100** de **1949** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
+Primeiros **100** de **1947** grupos, do maior para o menor risco: primeiro recompensa, item ou fato lido; depois diário; por último continuação ou evidência incompleta.
 
 | # | Prioridade | Origem | Arquivo / grupo | Motivo |
 | ---: | ---: | --- | --- | --- |
@@ -530,7 +530,7 @@ ser executado em PT-BR e inglês, com saves anteriores aos menus.
 - [Fila de cobertura](FILA-DE-COBERTURA.md)
 - [Roteiro de validação em jogo](TESTES-EM-JOGO.md)
 
-<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 459 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
+<!-- pendencia:inicio -->Sem marcação = sem consequência confirmada; 457 grupos têm diferenças técnicas não avaliadas (pendentes.csv).<!-- pendencia:fim --> A conclusão se
 limita à evidência que a análise encontrou para a indicação em jogo.
 Compilação e auditoria estática fazem parte da entrega; a exibição em
 todas as combinações de mods continua dependendo do roteiro de teste.
@@ -963,3 +963,13 @@ Na rota do Reed, a ligação para escolher o trilha-rede (`q305_01_holocalls_to_
 As dicas avisam o custo ou a recompensa de cada contato em PT-BR e EN, sem recomendar uma rota: a escolha depende de qual item o jogador quer. Os grupos 758, 825, 1369, 389 e 811 saíram de `pendentes.csv` e entraram em `automaticas.json`; as famílias `08fb5e6cc72d`, `ec0e6e59e082`, `e95be2b95f6c`, `82abb76dec85` e `fc120d0c3488` passaram para `dica_nova`. A conferência fica em 2373 = 80 + 310 + 1983, com a fila em prioridade 130/57/306.
 
 A auditoria continua sem vazamento, com 761 legendas conferidas e os dois conflitos já conhecidos em `mq040_01_bar`.
+
+## The Killing Moon: entregar Songbird à FIA
+
+No grupo 284 de `q306_10_finale`, guardar a arma e aceitar a proposta de Reed entrega Songbird à FIA; ainda é possível negociar a cura nos diálogos seguintes. A dica PT-BR/EN explicita essa consequência. O grupo saiu da fila e entrou em `automaticas.json`; a família compartilhada foi dividida, deixando o grupo 1075 pendente para análise própria. A conferência fica em 2373 = 115 + 310 + 1948, com a fila em prioridade 106/54/303/1485.
+
+A tela do jogo ainda não foi conferida. A auditoria de legendas mantém os dois conflitos potenciais já conhecidos em `mq040_01_bar`.
+
+## Automatic Love: perguntar por Evelyn no Dollhouse
+
+No grupo 653 de `q105_03b_dollhouse_tom`, perguntar por Evelyn como não cliente grava a busca por ela e avança a investigação. A dica foi adicionada em PT-BR/EN e o grupo saiu da fila; os grupos com a mesma assinatura foram separados para avaliação individual. A conferência fica em 2373 = 116 + 310 + 1947, com a fila em prioridade 106/54/302/1485. A tela do jogo não foi conferida.

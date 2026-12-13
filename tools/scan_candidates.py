@@ -30,7 +30,9 @@ A.load = _load_cache
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REDS = os.path.join(ROOT, "r6", "scripts", "EscolhasDeNightCity", "DialogueHints.reds")
-WORK = os.path.dirname(ROOT)
+# The large WKIT export and choice index are kept outside the repository.
+# Set EDNC_DATA_ROOT when they are not the repository's parent directory.
+WORK = os.path.abspath(os.environ.get("EDNC_DATA_ROOT", os.path.dirname(ROOT)))
 CACHE = os.path.join(ROOT, "tools", ".cache")
 SKIP = ("smile", "frown", "cheer", "sad", "emo", "annoy", "shout",
         "angry", "react", "default_on", "lookat")
@@ -89,7 +91,16 @@ def main():
         return len({base for base, texts in places.get(caption, ()) if guard in texts}) == 1
     readers = fact_readers()
     taken = existing_cases()
+    # Index scene files once; recursive globbing per pending group re-walks the
+    # full WKIT export hundreds of times.
     scenepath, found, seen = {}, [], set()
+    scene_index = collections.defaultdict(list)
+    for path in glob.iglob(os.path.join(WORK, "wkit-raw", "**", "*.scene.json"),
+                           recursive=True):
+        base = os.path.basename(path).replace(".scene.json", "")
+        scene_index[base].append(path)
+    for paths in scene_index.values():
+        paths.sort(key=lambda path: ("/versions/" in path, path))
     rows = list(csv.DictReader(open(os.path.join(ROOT, "pendentes.csv"), encoding="utf-8")))
     only = sys.argv[1] if len(sys.argv) > 1 else ""
     if only:
@@ -107,8 +118,7 @@ def main():
         if not g or len(g["choice_group"]) < 2:
             continue
         if base not in scenepath:
-            c = glob.glob(os.path.join(WORK, "wkit-raw/**/" + base + ".scene.json"), recursive=True)
-            scenepath[base] = c[0] if c else ""
+            scenepath[base] = scene_index[base][0] if scene_index[base] else ""
         if not scenepath[base]:
             continue
         try:
@@ -137,6 +147,7 @@ def main():
                     and n in readers]
             if not only:
                 continue
+            only.sort(key=lambda fact: (-len(readers[fact]), fact))
             guards = [o for j, o in enumerate(opts) if j != i and o["text_en"]]
             guards = [o for o in guards if one_scene(cap, o["text_en"][0])]
             if not guards:
@@ -150,7 +161,8 @@ def main():
                 "guarda_pt": guards[0]["text_ptbr"][0] if guards[0]["text_ptbr"] else "",
                 "string_opcao": opts[i]["string_id"],
                 "string_guarda": guards[0]["string_id"],
-                "fatos": only[:6], "leitor": sorted(readers[only[0]])[0],
+                "fatos": only[:6], "numero_leitores": len(readers[only[0]]),
+                "leitor": sorted(readers[only[0]])[0],
             })
             seen.add((base, cap))
             break
@@ -159,8 +171,9 @@ def main():
     print("candidatos:", len(found))
     print("por prioridade:", dict(collections.Counter(x["prioridade"] for x in found)))
     for x in found:
-        print("%-40s %-5s p%-8s %-45s -> %s" % (os.path.basename(x["arquivo"])[:40], x["grupo"],
-              x["prioridade"], x["opcao_en"][:45], x["leitor"]))
+        print("%2d %-40s %-5s p%-18s %-45s -> %s" % (x["numero_leitores"],
+              os.path.basename(x["arquivo"])[:40], x["grupo"], x["prioridade"],
+              x["opcao_en"][:45], x["leitor"]))
 
 
 if __name__ == "__main__":
