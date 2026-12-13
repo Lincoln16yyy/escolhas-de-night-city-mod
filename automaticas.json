@@ -1321,5 +1321,44 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q305/scenes/q305_04_pre_ambush_meeting.scene.json",
+    "grupo": 4210,
+    "nivel": 1,
+    "id_opcao": "3456566183321268228",
+    "id_ancora": "3456603864310870016",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_09c_songbird_escape_combat.scene.json",
+    "grupo": 130,
+    "nivel": 1,
+    "id_opcao": "3152145841574137856",
+    "id_ancora": "3152145841574137868",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/minor_quests/mq301/scenes/mq301_06_contacts.scene.json",
+    "grupo": 2247,
+    "nivel": 1,
+    "id_opcao": "3342691967955275780",
+    "id_ancora": "3342696339409899520",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]

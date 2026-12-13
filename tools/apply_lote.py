@@ -45,7 +45,7 @@ def apply(args):
         familia, nota = "", "fato lido (manual)"
 
     reds = open(REDS, encoding="utf-8").read()
-    if '"%s"' % op_en in reds:
+    if "case %s:" % json.dumps(op_en, ensure_ascii=False) in reds:
         sys.exit("fala já tem regra no reds: " + op_en)
     block = ("    // %s\n" % nota + "    case %s:\n" % json.dumps(op_en, ensure_ascii=False)
              + "      if HasChoice(choices, %s) {\n" % json.dumps(gd_en, ensure_ascii=False)
@@ -59,6 +59,9 @@ def apply(args):
     open(REDS, "w", encoding="utf-8").write(reds.replace(ANCHOR, block + ANCHOR))
 
     autos = json.load(open(os.path.join(ROOT, "automaticas.json")))
+    if any(a["arquivo"] == scene and a["grupo"] == grupo and a["id_opcao"] == opcao
+           for a in autos):
+        sys.exit("opção já está em automaticas.json: %s #%s" % (scene, grupo))
     autos.append({"tipo": "cena", "arquivo": scene, "grupo": grupo, "nivel": 1,
                   "id_opcao": opcao, "id_ancora": guarda,
                   "idiomas": ["pt-BR", "en-US"], "testado_em_jogo": False})
@@ -70,8 +73,9 @@ def apply(args):
     with open(pend, encoding="utf-8") as fh:
         rows = list(csv.reader(fh))
     keep = [r for r in rows if not (len(r) > 2 and r[1] == scene and r[2] == str(grupo))]
-    if len(keep) != len(rows) - 1:
-        sys.exit("linha não encontrada em pendentes.csv")
+    if len(keep) == len(rows):
+        # Grupo já saiu da fila: outra opção dele já recebeu dica.
+        print("aviso: grupo %s já não estava em pendentes.csv" % grupo)
     with open(pend, "w", encoding="utf-8", newline="") as fh:
         csv.writer(fh, lineterminator="\n").writerows(keep)
 

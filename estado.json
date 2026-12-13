@@ -23,16 +23,16 @@
     "gameJournalPhoneChoiceGroup": 793
   },
   "fatos_com_referencia": 14322,
-  "automaticas": 95,
+  "automaticas": 98,
   "regras_existentes": 310,
   "regras_existentes_total": 310,
-  "pendentes": 1968,
+  "pendentes": 1965,
   "revisado_por_missao": 1490,
   "por_prioridade": {
     "1": 118,
     "2": 54,
-    "3": 306,
-    "revisado_por_missao": 1490
+    "3": 304,
+    "revisado_por_missao": 1489
   },
   "triagem_inofensiva": {
     "lotes": 7,

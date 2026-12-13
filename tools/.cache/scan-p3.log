@@ -1,0 +1,26 @@
+candidatos: 24
+por prioridade: {'revisado_por_missao': 14, '3': 10}
+q000_vr_tutorial.scene.json              10439 previsado_por_missao [TUTORIAL TO UNLOCK MOTION PATTERNS] Sure, a  -> q000_vr_tutorial_course_02.questphase.json
+sts_ep1_01_odel.scene.json               44    previsado_por_missao How do I get inside?                          -> sts_ep1_01_openworld.questphase.json
+q302_04_squot.scene.json                 10271 previsado_por_missao I vow to uphold the values set forth…         -> cyberpunk2077_metajournal.questphase.json
+q302_04_squot.scene.json                 398   previsado_por_missao [Take oath] OK, oath it is.                   -> cyberpunk2077_metajournal.questphase.json
+q302_04_squot.scene.json                 5126  previsado_por_missao I, V, do solemnly swear…                      -> cyberpunk2077_metajournal.questphase.json
+q302_04_squot.scene.json                 6748  previsado_por_missao …to faithfully serve the NUSA…                -> cyberpunk2077_metajournal.questphase.json
+q302_04_squot.scene.json                 6754  previsado_por_missao I pledge to protect my country…               -> cyberpunk2077_metajournal.questphase.json
+q306_13_epilogue.scene.json              767   previsado_por_missao [Drink] To those with principles.             -> persistent_content.questphase.json
+q307_00_pickup_holocall.scene.json       39    previsado_por_missao OK, yeah, I'm ready.                          -> q307_00_opt_in.questphase.json
+mq301_06_contacts.scene.json             2247  previsado_por_missao Friend from NCPD'll help out.                 -> mq301_06_contacts.questphase.json
+mq305_04b_lab_exploration.scene.json     1200  previsado_por_missao Knew a media like you once.                   -> mq305_04_bunker_confrontation.questphase.json
+q302_04_squot.scene.json                 3428  previsado_por_missao [Remove battery] Oughta do it.                -> base_quest_save_position_fixing.questphase.json
+mq305_04b_lab_exploration.scene.json     1191  previsado_por_missao Nah. First, some answers.                     -> mq305_04_bunker_confrontation.questphase.json
+sts_ep1_13_v_auction.scene.json          337   p3        San Diego Shredders.                          -> sts_ep1_13_openworld.questphase.json
+q304_09c_songbird_escape_combat.scene.js 130   p3        Start the cars.                               -> q304_08a_escape_reed.questphase.json
+q305_04_pre_ambush_meeting.scene.json    1931  p3        Let's line up the turrets.                    -> q305_03_ambush.questphase.json
+q305_04_pre_ambush_meeting.scene.json    1941  p3        Stairs and hotel entrance – mines go there.   -> q305_03_ambush.questphase.json
+q305_04_pre_ambush_meeting.scene.json    4210  p3        Turrets, I say – need me some more firepower. -> q305_03_ambush.questphase.json
+q306_03_terminal_mood.scene.json         1320  p3        Nah, doesn't sound familiar.                  -> q306_02_espionage.questphase.json
+q306_03_terminal_mood.scene.json         1994  p3        Sorry, grabbed the wrong bag.                 -> q306_02_espionage.questphase.json
+q306_03_terminal_mood.scene.json         2784  p3        Nuh-uh, that was your fuckin' fault.          -> q306_02_espionage.questphase.json
+q306_03_terminal_mood.scene.json         633   p3        [Take pic] Preem idea!                        -> q306_02_espionage.questphase.json
+q306_10_finale.scene.json                284   p3        Song's dyin'.                                 -> q306_06_epilogues.questphase.json
+mq305_04_bunker.scene.json               2890  previsado_por_missao [Play file – REC_09/25/68.vid]                -> character_entries.questphase.json

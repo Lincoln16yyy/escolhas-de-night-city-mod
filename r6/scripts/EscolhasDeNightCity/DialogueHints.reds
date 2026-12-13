@@ -574,6 +574,42 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido (manual)
+    case "Turrets, I say – need me some more firepower.":
+      if HasChoice(choices, "Mines're the thing – let's control the battlefield.") {
+        return "  ·  Turrets guard the ambush, not mines";
+      }
+      break;
+    case "Torretas, eu diria. Preciso de mais poder de fogo.":
+      if HasChoice(choices, "Minas são ótimas pra controlar o campo de batalha.") {
+        return "  ·  Torretas guardam a emboscada, não minas";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Start the cars.":
+      if HasChoice(choices, "Fire up the turret.") {
+        return "  ·  The escape cars get destroyed";
+      }
+      break;
+    case "Liga os carros.":
+      if HasChoice(choices, "Ativa a torreta.") {
+        return "  ·  Os carros da fuga são destruídos";
+      }
+      break;
+
+    // fato lido (manual)
+    case "Friend from NCPD'll help out.":
+      if HasChoice(choices, "Nomads'll get you two outta here.") {
+        return "  ·  River also helps with the generators";
+      }
+      break;
+    case "Um pessoal da polícia vai ajudar.":
+      if HasChoice(choices, "Os nômades vão tirar vocês dois daqui.") {
+        return "  ·  River também ajuda com os geradores";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {
