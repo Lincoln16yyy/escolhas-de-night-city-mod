@@ -670,6 +670,42 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
+    // fato lido: q304_songbirds_path
+    case "[BETRAY REED] I'm with you.":
+      if HasChoice(choices, "[BETRAY SONGBIRD] One more second.") {
+        return "  ·  The escape follows Songbird's route";
+      }
+      break;
+    case "[TRAIR O REED.] Estou do teu lado.":
+      if HasChoice(choices, "[TRAIR A SONGBIRD.] Só mais um minuto.") {
+        return "  ·  A fuga segue a rota da Songbird";
+      }
+      break;
+
+    // fato lido: holo_v_calls_hanako_end_activate, holo_v_calls_hanako_end_done, holo_v_calls_hanako_start_activate, holo_v_calls_hanako_start_done, q115_ripper_roof_called_hanako
+    case "[Call Hanako and accept offer]":
+      if HasChoice(choices, "[Call Panam for help]") {
+        return "  ·  Accepts Arasaka's plan for the finale";
+      }
+      break;
+    case "[Ligar para a Hanako e aceitar a oferta.]":
+      if HasChoice(choices, "[Ligar e pedir ajuda para a Panam.]") {
+        return "  ·  Aceita o plano da Arasaka para o final";
+      }
+      break;
+
+    // fato lido: holo_v_calls_panam_end_activate, holo_v_calls_panam_end_done, holo_v_calls_panam_start_activate, holo_v_calls_panam_start_done
+    case "[Stand and call Panam]":
+      if HasChoice(choices, "[Stand and call Hanako]") {
+        return "  ·  Chooses the nomads' plan for the finale";
+      }
+      break;
+    case "[Levantar e ligar para a Panam.]":
+      if HasChoice(choices, "[Levantar-se e ligar para a Hanako.]") {
+        return "  ·  Escolhe o plano dos nômades para o final";
+      }
+      break;
+
     // Sinnerman: refusing to ride with Joshua ends the job and its follow-ups.
     case "Not about to go anywhere with you.":
       if HasChoice(choices, "Why me?") {

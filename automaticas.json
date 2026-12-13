@@ -1425,5 +1425,44 @@
       "en-US"
     ],
     "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/ep1/quest/main_quests/q304/scenes/q304_07b_lab.scene.json",
+    "grupo": 442,
+    "nivel": 1,
+    "id_opcao": "3269441598211145728",
+    "id_ancora": "3269440744955494404",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02c_holocalls.scene.json",
+    "grupo": 236,
+    "nivel": 1,
+    "id_opcao": "2025547093456723972",
+    "id_ancora": "2186499465946341376",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
+  },
+  {
+    "tipo": "cena",
+    "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02c_holocalls.scene.json",
+    "grupo": 237,
+    "nivel": 1,
+    "id_opcao": "2025547107432144900",
+    "id_ancora": "2186500501637439488",
+    "idiomas": [
+      "pt-BR",
+      "en-US"
+    ],
+    "testado_em_jogo": false
   }
 ]
