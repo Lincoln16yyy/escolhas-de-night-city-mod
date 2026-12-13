@@ -1142,19 +1142,6 @@
   },
   {
     "tipo": "cena",
-    "arquivo": "scenes/base/open_world/street_stories/westbrook/japantown/sts_wbr_jpn_09/scenes/sts_wbr_jpn_09_netrunner.scene.json",
-    "grupo": 89,
-    "nivel": 1,
-    "id_opcao": "1734580898162855936",
-    "id_ancora": "1734580252290371584",
-    "idiomas": [
-      "pt-BR",
-      "en-US"
-    ],
-    "testado_em_jogo": false
-  },
-  {
-    "tipo": "cena",
     "arquivo": "scenes/base/quest/minor_quests/mq037/scenes/mq037_01_brendan_scenes.scene.json",
     "grupo": 602,
     "nivel": 1,

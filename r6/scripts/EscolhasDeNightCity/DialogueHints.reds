@@ -401,19 +401,6 @@ private func DialogueRecommendation(choices: array<String>, text: String) -> Str
       }
       break;
 
-    // Japantown netrunner gig: cutting the virus signal to the router keeps it
-    // away from its coder and changes the end of the job.
-    case "We can limit the virus's signal to the router.":
-      if HasChoice(choices, "All right. Let's get moving.") {
-        return "  ·  The virus cannot reach its coder this way.";
-      }
-      break;
-    case "Podemos restringir o sinal do vírus ao roteador.":
-      if HasChoice(choices, "Certo. Vamos indo.") {
-        return "  ·  Assim o vírus não chega ao programador.";
-      }
-      break;
-
     // Brendan: the threat makes the front desk clerk hostile. The bribe costs
     // eddies, and "Brendan is special." also gets you in for free.
     case "Let me in or regret it.":
