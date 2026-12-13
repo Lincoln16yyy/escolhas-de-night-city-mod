@@ -33,7 +33,11 @@ REDS = os.path.join(ROOT, "r6", "scripts", "EscolhasDeNightCity", "DialogueHints
 WORK = os.path.dirname(ROOT)
 CACHE = os.path.join(ROOT, "tools", ".cache")
 SKIP = ("smile", "frown", "cheer", "sad", "emo", "annoy", "shout",
-        "angry", "react", "default_on", "lookat")
+        "angry", "react", "default_on", "lookat",
+        # Descarte de tipos sem efeito tangível:
+        # bebida, contato já visitado, romance e carinho.
+        "drunk", "visited", "romance", "_sex", "sex_done", "kiss",
+        "relationship", "lover")
 
 
 def existing_cases():

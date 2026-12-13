@@ -1,73 +1,5 @@
 [
  {
-  "arquivo": "scenes/base/open_world/fixers/dakota/scenes/dakota_smith_defaut.scene.json",
-  "grupo": 22,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "Tell me about the Badlands.",
-  "opcao_pt": "Me fala sobre as Terras Baldias.",
-  "guarda_en": "A nomad who doesn't move?",
-  "guarda_pt": "Uma nômade que não sai do lugar?",
-  "string_opcao": "1854875169391554560",
-  "string_guarda": "1854875270205845504",
-  "fatos": [
-   "dakota_visited",
-   "dakota_visited"
-  ],
-  "leitor": "dakota.questphase.json"
- },
- {
-  "arquivo": "scenes/base/open_world/fixers/dyno/scenes/dyno_default.scene.json",
-  "grupo": 9,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "What's up in City Center?",
-  "opcao_pt": "O que tá rolando no centro?",
-  "guarda_en": "You knew Silverhand?",
-  "guarda_pt": "Você conhecia o Silverhand?",
-  "string_opcao": "1888169154675449860",
-  "string_guarda": "1948666588734353408",
-  "fatos": [
-   "dyno_visited",
-   "dyno_visited"
-  ],
-  "leitor": "dyno.questphase.json"
- },
- {
-  "arquivo": "scenes/base/open_world/fixers/el_capitan/scenes/muamar_reyes_default.scene.json",
-  "grupo": 10,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "Tell me about Santo Domingo.",
-  "opcao_pt": "Me fala sobre Santo Domingo.",
-  "guarda_en": "Why do they call you El Capitan?",
-  "guarda_pt": "Por que te chamam de El Capitan?",
-  "string_opcao": "1954731240346021892",
-  "string_guarda": "1954738414468132864",
-  "fatos": [
-   "el_capitan_visited",
-   "el_capitan_visited"
-  ],
-  "leitor": "el_capitan.questphase.json"
- },
- {
-  "arquivo": "scenes/base/open_world/fixers/padre/scenes/padre_default.scene.json",
-  "grupo": 9,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "Heywood's a rough neighborhood.",
-  "opcao_pt": "Heywood é um lugar da pesada.",
-  "guarda_en": "Why'd you become a priest?",
-  "guarda_pt": "Por que você virou um padre?",
-  "string_opcao": "1948679986532511748",
-  "string_guarda": "1948680799120191488",
-  "fatos": [
-   "padre_visited",
-   "padre_visited"
-  ],
-  "leitor": "padre.questphase.json"
- },
- {
   "arquivo": "scenes/base/open_world/metro/ue_metro/scenes/ue_metro_02_station_v3.scene.json",
   "grupo": 3,
   "prioridade": "revisado_por_missao",
@@ -83,38 +15,6 @@
    "ue_metro_track_selected"
   ],
   "leitor": "ue_metro_cleanup.questphase.json"
- },
- {
-  "arquivo": "scenes/base/open_world/scenes/sts_characters/aaron_mccarlson_default.scene.json",
-  "grupo": 10,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "[Sit and drink] To love.",
-  "opcao_pt": "[Sentar e beber.] Ao amor.",
-  "guarda_en": "Pay me more to keep my silence.",
-  "guarda_pt": "Me pague mais pelo meu silêncio.",
-  "string_opcao": "1976744216249077760",
-  "string_guarda": "1976727311140360196",
-  "fatos": [
-   "player_drunk"
-  ],
-  "leitor": "persistent_content.questphase.json"
- },
- {
-  "arquivo": "scenes/base/open_world/scenes/sts_characters/aaron_mccarlson_default.scene.json",
-  "grupo": 12,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "[Sit and drink] What was on that recording, anyway?",
-  "opcao_pt": "[Sentar e beber.] Aliás, o que tinha naquela gravação?",
-  "guarda_en": "No, thanks.",
-  "guarda_pt": "Não, valeu.",
-  "string_opcao": "1976727439972601860",
-  "string_guarda": "1976727646013591552",
-  "fatos": [
-   "player_drunk"
-  ],
-  "leitor": "persistent_content.questphase.json"
  },
  {
   "arquivo": "scenes/base/open_world/street_stories/heywood/glenn/sts_hey_gle_01/scenes/sts_hey_gle_01_tucker.scene.json",
@@ -231,38 +131,6 @@
   "leitor": "q105_fingers.questphase.json"
  },
  {
-  "arquivo": "scenes/base/quest/main_quests/part1/q113/scenes/q113_05_av_flight.scene.json",
-  "grupo": 38,
-  "prioridade": "revisado_por_missao",
-  "familia": "3a3fb42dcea3",
-  "opcao_en": "[Finish champagne] Well, no time to lose, then.",
-  "opcao_pt": "[Terminar champanhe.] Sem tempo a perder, então.",
-  "guarda_en": "[Set glass down] Not thirsty anymore.",
-  "guarda_pt": "[Abaixar a taça.] Não tô mais com sede.",
-  "string_opcao": "1825611203411316740",
-  "string_guarda": "1825612911348682752",
-  "fatos": [
-   "player_drunk"
-  ],
-  "leitor": "persistent_content.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/main_quests/part1/q114/scenes/q114_03b_training.scene.json",
-  "grupo": 939,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "[Take beer] Why not.",
-  "opcao_pt": "[Pegar cerveja.] Por que não?",
-  "guarda_en": "I'm good, thanks.",
-  "guarda_pt": "Tô de boa, valeu.",
-  "string_opcao": "1835779613627568132",
-  "string_guarda": "1835780932249636864",
-  "fatos": [
-   "player_drunk"
-  ],
-  "leitor": "persistent_content.questphase.json"
- },
- {
   "arquivo": "scenes/base/quest/main_quests/prologue/q000/scenes/q000_vr_tutorial.scene.json",
   "grupo": 10439,
   "prioridade": "revisado_por_missao",
@@ -359,22 +227,6 @@
   "leitor": "mq007.questphase.json"
  },
  {
-  "arquivo": "scenes/base/quest/minor_quests/mq010/scenes/mq010_01_ncpd_door.scene.json",
-  "grupo": 15,
-  "prioridade": "revisado_por_missao",
-  "familia": "a02e37427232",
-  "opcao_en": "We'll see.",
-  "opcao_pt": "Vou pensar no seu caso.",
-  "guarda_en": "Sure thing.",
-  "guarda_pt": "Com certeza.",
-  "string_opcao": "1770784294632058880",
-  "string_guarda": "1770784034199334916",
-  "fatos": [
-   "mq010_talk_to_barry_maybe"
-  ],
-  "leitor": "mq010_02_barry_talk.questphase.json"
- },
- {
   "arquivo": "scenes/base/quest/minor_quests/mq015/scenes/mq015_02_seller_holocall.scene.json",
   "grupo": 7,
   "prioridade": "revisado_por_missao",
@@ -405,22 +257,6 @@
    "mq018_swedenborg_disabled"
   ],
   "leitor": "mq018__finished.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/minor_quests/mq026/scenes/mq026_02_death.scene.json",
-  "grupo": 55,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "I can spare a bit.",
-  "opcao_pt": "Posso dar um pouco.",
-  "guarda_en": "I can do better. He's earned it.",
-  "guarda_pt": "Eu posso fazer melhor. Ele mereceu.",
-  "string_opcao": "1912520111208701956",
-  "string_guarda": "1912536983182417920",
-  "fatos": [
-   "mq026_small_donation"
-  ],
-  "leitor": "q307_03_hospital.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/minor_quests/mq036/scenes/mq036_stefan_dialogues.scene.json",
@@ -566,26 +402,9 @@
   "string_opcao": "1725623255585169412",
   "string_guarda": "1741399012064272384",
   "fatos": [
-   "player_drunk",
    "sq018_03_padre_onspot"
   ],
-  "leitor": "persistent_content.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_03d_barman.scene.json",
-  "grupo": 7,
-  "prioridade": "revisado_por_missao",
-  "familia": "1e1fb9ee8c77",
-  "opcao_en": "[Sit and drink] Yeah, for Jackie.",
-  "opcao_pt": "[Sentar e beber.] Sim, pelo Jackie.",
-  "guarda_en": "[Drink] I'll take another.",
-  "guarda_pt": "[Beber.] Manda ver.",
-  "string_opcao": "1722537764551827456",
-  "string_guarda": "1744245844347887616",
-  "fatos": [
-   "player_drunk"
-  ],
-  "leitor": "persistent_content.questphase.json"
+  "leitor": "sq018_03_funeral.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq026/scenes/sq026_07_judys.scene.json",
@@ -602,22 +421,6 @@
    "sq026_pepperoni_pizza"
   ],
   "leitor": "mq055_gifts.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/side_quests/sq028/scenes/sq028_05_sex.scene.json",
-  "grupo": 10,
-  "prioridade": "revisado_por_missao",
-  "familia": "85a1e0617735",
-  "opcao_en": "[Kiss]",
-  "opcao_pt": "[Beijar.]",
-  "guarda_en": "[Stop Kerry] Hey, you got it wrong.",
-  "guarda_pt": "[Parar o Kerry.] Você entendeu errado...",
-  "string_opcao": "1376445104495005696",
-  "string_guarda": "1376445224183664640",
-  "fatos": [
-   "sq028_kerry_sex"
-  ],
-  "leitor": "sq028_02_cruiser.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq028/scenes/sq028_07_trashy_beach.scene.json",
@@ -647,10 +450,9 @@
   "string_opcao": "1701201789549965312",
   "string_guarda": "1701201789549965324",
   "fatos": [
-   "sq028_kerry_relationship",
    "sq028_taxi_together"
   ],
-  "leitor": "default_dialogs.questphase.json"
+  "leitor": "sq028_03_beach.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_01a_phonecall.scene.json",
@@ -685,68 +487,37 @@
   "leitor": "q307_03_hospital.questphase.json"
  },
  {
-  "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_04a_dinner.scene.json",
-  "grupo": 404,
-  "prioridade": "revisado_por_missao",
-  "familia": "c28f35c5b7ce",
-  "opcao_en": "[Kiss]",
-  "opcao_pt": "[Beijar.]",
-  "guarda_en": "I can't, River. I'm sorry.",
-  "guarda_pt": "Não dá, River. Desculpa.",
-  "string_opcao": "2059396238429061120",
-  "string_guarda": "1960615631613210640",
-  "fatos": [
-   "sq029_river_had_sex"
-  ],
-  "leitor": "sq029_messages.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_04a_dinner.scene.json",
-  "grupo": 422,
-  "prioridade": "revisado_por_missao",
-  "familia": "c28f35c5b7ce",
-  "opcao_en": "I can see what you're doin'.",
-  "opcao_pt": "Já sei onde você quer chegar.",
-  "guarda_en": "I like you, but not like that.",
-  "guarda_pt": "Gosto de você, mas nem tanto.",
-  "string_opcao": "1960615631965532160",
-  "string_guarda": "1960615631982309380",
-  "fatos": [
-   "sq029_river_had_sex"
-  ],
-  "leitor": "sq029_messages.questphase.json"
- },
- {
   "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_05_morning_after.scene.json",
   "grupo": 138,
   "prioridade": "revisado_por_missao",
   "familia": "1370e0ee2cf9",
-  "opcao_en": "[Kiss] I feel good around you.",
-  "opcao_pt": "[Beijar.] Eu me sinto bem perto de você.",
-  "guarda_en": "Can't really plan for the future.",
-  "guarda_pt": "Não posso me planejar pro futuro.",
-  "string_opcao": "1970593692906881024",
-  "string_guarda": "1970586708686077952",
+  "opcao_en": "Can't really plan for the future.",
+  "opcao_pt": "Não posso me planejar pro futuro.",
+  "guarda_en": "[Kiss] I feel good around you.",
+  "guarda_pt": "[Beijar.] Eu me sinto bem perto de você.",
+  "string_opcao": "1970586708686077952",
+  "string_guarda": "1970593692906881024",
   "fatos": [
-   "sq029_river_lover"
+   "sq021_sobchak_friend",
+   "sq029_river_knows_johnny"
   ],
-  "leitor": "default_dialogs.questphase.json"
+  "leitor": "q307_03_hospital.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_05_morning_after.scene.json",
   "grupo": 24,
   "prioridade": "revisado_por_missao",
   "familia": "4544ed47fcef",
-  "opcao_en": "[Kiss] Yes.",
-  "opcao_pt": "[Beijar.] Sim.",
-  "guarda_en": "[Step away] Sorry. I can't.",
-  "guarda_pt": "[Afastar-se.] Foi mal, não dá.",
-  "string_opcao": "1960480432854282240",
-  "string_guarda": "1978105404226031616",
+  "opcao_en": "[Step away] Sorry. I can't.",
+  "opcao_pt": "[Afastar-se.] Foi mal, não dá.",
+  "guarda_en": "[Kiss] Yes.",
+  "guarda_pt": "[Beijar.] Sim.",
+  "string_opcao": "1978105404226031616",
+  "string_guarda": "1960480432854282240",
   "fatos": [
-   "sq029_river_lover"
+   "sq021_sobchak_friend"
   ],
-  "leitor": "default_dialogs.questphase.json"
+  "leitor": "q307_03_hospital.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_01_dam_meetup.scene.json",
@@ -763,54 +534,6 @@
    "sq030_refused_dive"
   ],
   "leitor": "sq030_quest_bugfixes.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_09_pier.scene.json",
-  "grupo": 649,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "[Touch] It is ours.",
-  "opcao_pt": "[Encostar.] É nosso.",
-  "guarda_en": "[Lean away] Bad idea.",
-  "guarda_pt": "[Se afastar.] Má ideia.",
-  "string_opcao": "1803996064561586180",
-  "string_guarda": "1803996257147248640",
-  "fatos": [
-   "sq030_sex_done"
-  ],
-  "leitor": "mq303_messages.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_09_pier.scene.json",
-  "grupo": 810,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "[Kiss] Stop thinking about it.",
-  "opcao_pt": "[Beijar.] Para de pensar nisso.",
-  "guarda_en": "You'd blame yourself even more if you hadn't tried.",
-  "guarda_pt": "Você se sentiria muito pior se não tivesse tentado.",
-  "string_opcao": "1844433620373823492",
-  "string_guarda": "1844438491823038464",
-  "fatos": [
-   "sq030_sex_done"
-  ],
-  "leitor": "mq303_messages.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/side_quests/sq030/scenes/sq030_11_morning.scene.json",
-  "grupo": 115,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "The beginning of something amazing.",
-  "opcao_pt": "O começo de algo incrível.",
-  "guarda_en": "A pleasant distraction.",
-  "guarda_pt": "Uma distração prazerosa.",
-  "string_opcao": "1751658319592800260",
-  "string_guarda": "1751658742043099136",
-  "fatos": [
-   "sq030_11_romance"
-  ],
-  "leitor": "mq303_messages.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq032/scenes/sq032_03_third_episode.scene.json",
@@ -946,22 +669,6 @@
   "leitor": "cyberpunk2077_metajournal.questphase.json"
  },
  {
-  "arquivo": "scenes/ep1/quest/main_quests/q306/scenes/q306_13_epilogue.scene.json",
-  "grupo": 767,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "[Drink] To those with principles.",
-  "opcao_pt": "[Beber.] Às pessoas com princípios.",
-  "guarda_en": "[Do not drink] To those with principles.",
-  "guarda_pt": "[Não beber.] Às pessoas com princípios.",
-  "string_opcao": "3278438751456817156",
-  "string_guarda": "3278439411506049024",
-  "fatos": [
-   "player_drunk"
-  ],
-  "leitor": "persistent_content.questphase.json"
- },
- {
   "arquivo": "scenes/ep1/quest/main_quests/q307/scenes/q307_00_pickup_holocall.scene.json",
   "grupo": 39,
   "prioridade": "revisado_por_missao",
@@ -1046,22 +753,6 @@
   "leitor": "mq305_04_bunker_confrontation.questphase.json"
  },
  {
-  "arquivo": "scenes/base/quest/main_quests/prologue/q005/scenes/q005_01a_slice_of_afterlife.scene.json",
-  "grupo": 139,
-  "prioridade": "revisado_por_missao",
-  "familia": "",
-  "opcao_en": "Guess there's no such thing as living legends.",
-  "opcao_pt": "Parece que não existe esse negócio de lenda viva.",
-  "guarda_en": "Steep price to pay.",
-  "guarda_pt": "Preço alto a se pagar.",
-  "string_opcao": "1682402598288412672",
-  "string_guarda": "1682402598288412688",
-  "fatos": [
-   "player_drunk"
-  ],
-  "leitor": "persistent_content.questphase.json"
- },
- {
   "arquivo": "scenes/ep1/quest/main_quests/q302/scenes/q302_04_squot.scene.json",
   "grupo": 3428,
   "prioridade": "revisado_por_missao",
@@ -1075,10 +766,10 @@
   "fatos": [
    "ep1_side_content",
    "myers_default",
-   "player_drunk",
    "q302_04_caliente",
    "q302_04_clear_for_hands",
-   "q302_04_myers_combat_start"
+   "q302_04_myers_combat_start",
+   "q302_jacob_airdrop_text"
   ],
   "leitor": "base_quest_save_position_fixing.questphase.json"
  },
@@ -1232,39 +923,6 @@
   "leitor": "default_dialogs.questphase.json"
  },
  {
-  "arquivo": "scenes/base/quest/main_quests/part1/q114/scenes/q114_04b_party.scene.json",
-  "grupo": 3000,
-  "prioridade": "3",
-  "familia": "d8ea6ac6c7a4",
-  "opcao_en": "Aldecaldos'll survive. I'll make sure of it.",
-  "opcao_pt": "Os Aldecaldos vão sobreviver. Eu garanto.",
-  "guarda_en": "Best be goin'. See you tomorrow.",
-  "guarda_pt": "É melhor eu ir. Até amanhã.",
-  "string_opcao": "1886355051990609920",
-  "string_guarda": "1886402358253580292",
-  "fatos": [
-   "player_drunk"
-  ],
-  "leitor": "persistent_content.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_00b_hanako.scene.json",
-  "grupo": 416,
-  "prioridade": "3",
-  "familia": "5f45c6e10b80",
-  "opcao_en": "Gotta think about it.",
-  "opcao_pt": "Preciso pensar um pouco.",
-  "guarda_en": "Don't like what I'm hearin'.",
-  "guarda_pt": "Não gosto do que tô ouvindo.",
-  "string_opcao": "1682288154709463040",
-  "string_guarda": "1682289000096600064",
-  "fatos": [
-   "player_drunk",
-   "player_drunk"
-  ],
-  "leitor": "persistent_content.questphase.json"
- },
- {
   "arquivo": "scenes/base/quest/main_quests/part1/q115/scenes/q115_02b_ripperdoc_roof.scene.json",
   "grupo": 1256,
   "prioridade": "revisado_por_missao",
@@ -1414,22 +1072,6 @@
   "leitor": "sq017_02b_club_inside.questphase.json"
  },
  {
-  "arquivo": "scenes/base/quest/side_quests/sq017/scenes/sq017_18_premiere.scene.json",
-  "grupo": 430,
-  "prioridade": "3",
-  "familia": "a882138bf44c",
-  "opcao_en": "You can tell me.",
-  "opcao_pt": "Pode me contar.",
-  "guarda_en": "Little too heavy for me right now.",
-  "guarda_pt": "Acho que é demais pra mim.",
-  "string_opcao": "1835575790216540164",
-  "string_guarda": "1835576060799479808",
-  "fatos": [
-   "sq017_kerry_kiss"
-  ],
-  "leitor": "sidequests.questphase.json"
- },
- {
   "arquivo": "scenes/base/quest/side_quests/sq018/scenes/sq018_04b_valentinos_el_coyote.scene.json",
   "grupo": 80,
   "prioridade": "revisado_por_missao",
@@ -1441,10 +1083,9 @@
   "string_opcao": "1705378385532723200",
   "string_guarda": "1863314373312565248",
   "fatos": [
-   "player_drunk",
    "sq018_04b_val_drink"
   ],
-  "leitor": "persistent_content.questphase.json"
+  "leitor": "sq018_03_funeral.questphase.json"
  },
  {
   "arquivo": "scenes/base/quest/side_quests/sq023/scenes/sq023_03_call.scene.json",
@@ -1525,22 +1166,6 @@
    "sq027_panam_doesnt_know_about_johnny"
   ],
   "leitor": "sq027_msg_panam_romance_extension.questphase.json"
- },
- {
-  "arquivo": "scenes/base/quest/side_quests/sq029/scenes/sq029_04a_dinner.scene.json",
-  "grupo": 427,
-  "prioridade": "revisado_por_missao",
-  "familia": "53f1d862b0ef",
-  "opcao_en": "Just don't fall in love…",
-  "opcao_pt": "É só não se apaixonar...",
-  "guarda_en": "We're friends. Rather keep it that way.",
-  "guarda_pt": "Somos amigos. E prefiro que continue assim.",
-  "string_opcao": "1960615632166858752",
-  "string_guarda": "1960615632183635972",
-  "fatos": [
-   "sq029_river_had_sex"
-  ],
-  "leitor": "sq029_messages.questphase.json"
  },
  {
   "arquivo": "scenes/ep1/openworld/street_stories/sts_ep1_13/scenes/sts_ep1_13_v_auction.scene.json",
